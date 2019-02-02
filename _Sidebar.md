@@ -10,7 +10,7 @@
 * Parking restrictions
 * Vehicle restrictions
 
-### Junctions
+### At Junctions
 
 * Lane arrows
 * Lane connector
