@@ -1,6 +1,6 @@
 > This documentation is under construction
 
-Use this tool to disable on-road parking.
+Use this tool to selectively disable on-road parking.
 
 ## Activate tool
 
@@ -12,11 +12,13 @@ Tool button missing? Make sure Parking Restrictions is enabled in [mod options](
 
 ## Usage
 
-On roads that support in-road parking, you'll see icons appear (one per road segment):
+On roads that support on-road parking, you'll see icons to toggle the parking areas:
 
-(todo: images)
+(todo: screenshot)
 
 Clicking an icon toggles between the two states, enabling or disabling parking for that road segment.
+
+(todo: table with icon states)
 
 Press ```Shift``` key whilst clicking an icon to toggle parking on all road segments up to the next junction.
 
