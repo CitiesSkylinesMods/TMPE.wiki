@@ -1,6 +1,7 @@
 ### Getting Started
 
 * [[Installation]]
+    * [[Incompatible mods]]
 * [[Settings]]
     * [[General]]
     * [[Gameplay]]
