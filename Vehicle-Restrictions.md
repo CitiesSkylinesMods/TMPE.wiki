@@ -8,7 +8,7 @@ From the in-game toolbar, click the Vehicle Restrictions button:
 
 (todo: image)
 
-Tool button missing? Make sure Vehicle Restrictions is enabled in [mod options](Maintenance Tab).
+Tool button missing? Make sure Vehicle Restrictions is enabled on the [[Maintenance tab]] in [[mod settings]].
 
 ## Usage
 
