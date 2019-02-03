@@ -12,19 +12,19 @@ These options affect the user interface.
 
 **Lock main menu position**
 
-* If enabled, the position of the [[in-game toolbar]] cannot be changed. Otherwise, you can drag the toolbar around the screen.
+* If enabled, the position of the [[toolbar]] cannot be changed. Otherwise, you can drag the toolbar around the screen.
 
 **Lock main menu button position**
 
-* If enabled, the position of the button that toggles the [[in-game toolbar]] cannot be changed. Otherwise, you can drag the button around the screen.
+* If enabled, the position of the button that toggles the [[toolbar]] cannot be changed. Otherwise, you can drag the button around the screen.
 
 **Compact main menu**
 
-* If enabled the [[in-game toolbar]] will use smaller buttons, making it more compact.
+* If enabled the [[toolbar]] will use smaller buttons, making it more compact.
 
 **Window transparency**
 
-* Use this slider to set transparency of all TM:PE panels and windows, including the [[in-game toolbar]].
+* Use this slider to set transparency of all TM:PE panels and windows, including the [[toolbar]].
 
 **Overlay transparency**
 
