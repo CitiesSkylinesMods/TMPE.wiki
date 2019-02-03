@@ -1,7 +1,3 @@
-Use these tools to customise traffic lights.
-
-### Tools
-
 Tree tools are available on the [[in-game toolbar]]:
 
 (todo: image)
