@@ -4,49 +4,49 @@ Use this tool to customise on-road parking.
 
 ### Activate
 
-From the in-game toolbar, click the Parking Restrictions button:
+Choose **Parking Restrictions** on the [[in-game toolbar]]:
 
 (todo: image)
 
-> Tool button missing? Enable **Parking Restrictions** on the [[Maintenance]] tab.
+> Button missing? Enable **Parking Restrictions** on the [[Maintenance]] tab.
 
 ### Customise
 
-On roads that support parking, you'll see icons to toggle the parking areas:
+Applicable parking lanes are shown on the map:
 
 (todo: screenshot)
 
-Clicking an icon toggles between the two states, enabling or disabling parking for that lane of the road segment. You can customise each parking lane separately (for example: to only allow parking along one side of a road).
+**Click** to toggle between parking and no parking:
 
 (todo: table with icon states)
 
-Tip: Hold ```Shift``` key whilst clicking to apply changes to all segments between two junctions.
+**Shift+Click** to change parking on all road segments between two junctions.
 
 ### Deactivate
 
-* Press ```Esc```, or
-* Click the Parking Restrictions button on the in-game toolbar, or
-* Click a different tool button on the in-game toolbar, or
-* Click on any other tool or build menu in the game
+Press **Esc** or switch to any other tool when you're finished.
 
-The parking icons will disappear, unless you enabled persistent [[overlays]].
+> The parking icons will disappear, unless you enabled persistent [[overlays]].
 
 ### FAQ
 
-**The icons don't appear on some roads**
-> The icons will only appear on roads which support in-road parking.
+**Some roads don't have parking icons?**
+> The road has to support in-road parking lanes; there's no way to add them in-game. Also, green 'parking allowed' icons aren't shown in the persistent [[overlays]]; they only appear while the parking restrictions tool is active.
 
-**The icons don't appear on "Parking Lot Roads"**
-> The [Parking Lot Roads](https://steamcommunity.com/sharedfiles/filedetails/?id=1285201733) (by Badi_Dea) use special parking 'building props' that are not part of the road, so TM:PE can't alter those.
+**Does it work on [Parking Lot Roads](https://steamcommunity.com/sharedfiles/filedetails/?id=1285201733)?**
+> No. They use special 'building props': Use [Find It!](https://steamcommunity.com/sharedfiles/filedetails/?id=837734529) to add, [Move It!](https://steamcommunity.com/sharedfiles/filedetails/?id=1619685021) to move/copy, and bulldozer to delete.
 
-**Roadside parking meter props don't update when I toggle parking**
-> The props are randomly placed irrespective of parking availability, so won't change :(
+**Can I remove parking spaces from buildings?**
+> No. You can sometimes achieve that with [Prop It Up mod](https://steamcommunity.com/sharedfiles/filedetails/?id=878991312), but only if the building uses a parking prop rather than a parking marker.
 
-**Lane markings don't change when I toggle parking**
-> The lane markings are defined by the road prefab irrespective of parking availability, so won't change :(
+**Why don't parking meter props appear/disappear?**
+> They're randomly placed during road creation or upgrade and don't change to reflect parking availability.
 
-**Parking is enabled, but tourists and non-residents refuse to park there**
-> The [Old Town](https://skylines.paradoxwikis.com/Policies) city/district policy restricts vehicle access to only residents of the city and/or district it has been applied to.
+**Why don't lane markings change?**
+> Lane markings are 'hard coded' in to the road design so won't change.
+
+**Only local residents are parking here; why?**
+> If the [Old Town](https://skylines.paradoxwikis.com/Policies) city/district policy is active, non-local residents will avoid the affected roads.
 
 ### See Also
 
