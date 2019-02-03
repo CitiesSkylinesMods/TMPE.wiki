@@ -1,12 +1,17 @@
 ### Getting Started
 
-* Installation
-* Mod Settings
+* [[Installation]]
+* Mod settings
+    * [[General Tab]]
+    * [[Gameplay Tab]]
+    * [[Policies & Restrictions Tab]]
+    * [[Overlays Tab]]
+    * [[Maintenance Tab]]
 * In-game toolbar
 
 ### Roads and Rails
 
-* Speed limits
+* [[Speed limits]]
 * [[Parking restrictions]]
 * [[Vehicle restrictions]]
 
