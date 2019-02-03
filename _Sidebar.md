@@ -28,7 +28,7 @@
 ### Advanced:
 
 * AIs:
-    * [[Advanced Vehicle AI]]
+    * [[Vehicle AI]]
     * [[Parking AI]]
 * Roads:
     * [[Highway Rules]]
