@@ -40,10 +40,10 @@ Press **Esc** or switch to any other tool when you're finished.
 > No. You can try [Prop It Up](https://steamcommunity.com/sharedfiles/filedetails/?id=878991312), but it only works on parking props, not parking markers (which are what most buildings use).
 
 **Why don't parking meter props appear/disappear?**
-> They're randomly placed during road creation or upgrade and don't change to reflect parking availability.
+> They're randomly placed during road creation or upgrade; they won't change to reflect parking availability.
 
 **Why don't lane markings change?**
-> Lane markings are 'hard coded' in to the road design so won't change.
+> Lane markings are 'hard coded' in to the road design; they won't change to reflect parking availability.
 
 **Only local residents are parking here; why?**
 > If the [Old Town](https://skylines.paradoxwikis.com/Policies) city/district policy is active, non-local residents will avoid the affected roads.
