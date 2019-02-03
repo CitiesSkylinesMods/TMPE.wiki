@@ -37,12 +37,12 @@ At this point it is advisable to configure the mod. For more information, see: [
 
 You're now ready to start a game! The TM:PE tools are accessed via the [[in-game toolbar]].
 
-### FAQ
+# FAQ
 
 **Will this mod impair frame rate?**
 > Yes, some of its features can cause fps drop or lag, especially on large cities. Disable any features you don't want in the [[mod settings]] to minimise performance issues. You might also benefit from some of the stuff in the [Performance Tuning Guide](https://steamcommunity.com/sharedfiles/filedetails/?id=1637663252).
 
-### Having problems?
+# Having problems?
 
 If you have any problems, please let us know!
 
