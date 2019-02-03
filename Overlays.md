@@ -35,8 +35,11 @@ Debug overlays:
 
 ### FAQ
 
+**Do they affect framerate or cause lag?**
+> Yes, sometimes severely. They render extra stuff to the map on every frame, which means they also need to check your customisations every frame. If that's a problem, turn them off.
+
 **An enabled overlay doesn't show**
 > Ensure corresponding features are enabled in [[Maintenance]]. Also, the [[in-game toolbar]] must be visible to see the overlays.
 
-**Some icons disappear from overlays**
-> Any values that are same as defaults will be hidden to reduce clutter.
+**Some icons disappear from overlays if associated tool is not active**
+> Only customisations are shown, to reduce clutter and reduce lag. Anything using default values is hidden.
