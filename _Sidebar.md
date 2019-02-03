@@ -8,7 +8,7 @@
 
 * Speed limits
 * [[Parking restrictions]]
-* Vehicle restrictions
+* [[Vehicle restrictions]]
 
 ### At Junctions
 
