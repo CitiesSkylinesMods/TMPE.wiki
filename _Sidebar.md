@@ -1,4 +1,4 @@
-### Getting Started
+### Getting Started:
 
 * [[Installation]]
     * [[Incompatible mods]]
@@ -9,7 +9,7 @@
     * [[Overlays]]
     * [[Maintenance]]
 
-### [[In-game Toolbar]]
+### [[In-game Toolbar]]:
 
 * Road & Rail:
     * [[Speed Limits]]
@@ -21,3 +21,10 @@
     * [[Junction Restrictions]]
     * [[Traffic Lights]]
     * [[Stop, Yield, Priority]]
+* Other:
+    * [[Toggle Despawn]]
+    * [[Clear Traffic]]
+
+### Advanced:
+
+* (todo)
