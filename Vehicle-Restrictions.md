@@ -32,8 +32,11 @@ Press **Esc** or switch to any other tool when you're finished.
 
 # FAQ
 
+**Does it affect framerate or cause lag?**
+> Yes, a little; it adds extra work for the pathfinder. If that's a problem, you can disable the feature via [[Maintenance]] tab.
+
 **Some traffic is unexpectedly avoiding my roads**
-> City and district [policies](https://skylines.paradoxwikis.com/Policies) add further restrictions:
+> Check your [[lane arrows]], [[lane connector]]s, [[traffic lights]] and [[speed restrictions]], all of which affect vehicle route pathfinding. Also, check your city/district [policies](https://skylines.paradoxwikis.com/Policies):
 > * Bike ban on sidewalks
 > * Combustion engine ban
 > * Encourage biking
@@ -45,7 +48,7 @@ Press **Esc** or switch to any other tool when you're finished.
 > Currently, the mod only supports road and train networks.
 
 **But cyclists...**
-> See [#18](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/18) for some discussions. Use **Bike ban on sidewalks** city/district [policy](https://skylines.paradoxwikis.com/Policies) to make cyclists prefer dedicated bicycle lanes.
+> See [#18](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/18) for some discussions. The **Encourage biking** and/or **Bike ban on sidewalks** city/district [policies](https://skylines.paradoxwikis.com/Policies) give little extra control.
 
 **Regional vs. local trains?**
 > Not at the moment, sorry.
