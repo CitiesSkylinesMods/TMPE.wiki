@@ -15,7 +15,7 @@
 * [[Parking Restrictions]]
 * [[Vehicle Restrictions]]
 
-### At Junctions
+### Junctions
 
 * [[Lane Arrows]]
 * [[Lane Connector]]
