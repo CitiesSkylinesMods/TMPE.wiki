@@ -24,10 +24,3 @@ Junctions:
 * [[Junction Restrictions]]
 * [[Traffic Lights]]
 * [[Stop, Yield, Priority]]
-
-### Contributing
-
-* [[Localisation]]
-* [[Documentation]]
-* [Report a bug](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/new)
-* [Suggest an improvement](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/new)
