@@ -50,6 +50,12 @@ Press **Esc** or switch to any other tool when you're finished.
 **But cyclists...**
 > See [#18](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/18) for some discussions. The **Encourage biking** and/or **Bike ban on sidewalks** city/district [policies](https://skylines.paradoxwikis.com/Policies) give little extra control.
 
+**Can I block specific vehicle assets?**
+> Not with TM:PE, but other mods might help:
+* [Advanced Vehicle Options](https://steamcommunity.com/sharedfiles/filedetails/?id=1548831935)
+* [Service Vehicle Selector](https://steamcommunity.com/sharedfiles/filedetails/?id=934994075) or [Service Vehicles Manager](https://steamcommunity.com/sharedfiles/filedetails/?id=1632320836)
+* [Improved Public Transport](https://steamcommunity.com/sharedfiles/filedetails/?id=928128676) or [Transport Lines Manager](https://steamcommunity.com/sharedfiles/filedetails/?id=1312767991)
+
 **Regional vs. local trains?**
 > Not at the moment, sorry.
 
