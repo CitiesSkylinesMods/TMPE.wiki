@@ -57,5 +57,5 @@ Settings:
 
 Tools:
 
-* [Vehicle Restrictions]
-* [Junction Restrictions]
+* [[Vehicle Restrictions]]
+* [[Junction Restrictions]]
