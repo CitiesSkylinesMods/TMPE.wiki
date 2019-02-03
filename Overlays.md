@@ -2,7 +2,9 @@ Use these [[settings]] to create persistent overlays.
 
 (todo: mod options image)
 
-## Overview
+### Overview
+
+> The corresponding tool must be enabled in [[Maintenance]]!
 
 By default, overlays are only shown while a tool is active:
 
@@ -12,9 +14,9 @@ You can make overlays persistent so they remain visible, albeit in simplified fo
 
 (todo: image showing multiple overlays)
 
-Persistent overlays are not interactive (unless the corresponding tool is active) and are only shown while the [[in-game toolbar]] is visible. The corresponding tool must be enabled in [[Maintenance Tab]].
+Persistent overlays are not interactive (unless the corresponding tool is active) and are only shown while the [[in-game toolbar]] is visible.
 
-## Options
+### Options
 
 Tool overlays:
 
@@ -30,3 +32,11 @@ Debug overlays:
 
 * Nodes and Segments
 * Lanes
+
+### FAQ
+
+**An enabled overlay doesn't show**
+> Ensure corresponding features are enabled in [[Maintenance]]. Also, the [[in-game toolbar]] must be visible to see the overlays.
+
+**Some icons disappear from overlays**
+> Any values that are same as defaults will be hidden to reduce clutter.
