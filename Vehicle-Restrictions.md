@@ -33,9 +33,7 @@ Press **Esc** or switch to any other tool when you're finished.
 # FAQ
 
 **Some traffic is unexpectedly avoiding my roads**
-> There are numerous district/city [policies](https://skylines.paradoxwikis.com/Policies) that can cause certain types of traffic to avoid affected roads.
-
-**Which [policies](https://skylines.paradoxwikis.com/Policies)?**
+> City and district [policies](https://skylines.paradoxwikis.com/Policies) add further restrictions:
 > * Bike ban on sidewalks
 > * Combustion engine ban
 > * Encourage biking
