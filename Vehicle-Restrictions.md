@@ -22,7 +22,7 @@ Available restrictions are shown on the map:
 
 **Shift+Click** to change restrictions on all segments between two junctions.
 
-> Tip: You only really need to change the segments next to a junction; if a vehicle can't enter the road or rail, it doesn't matter what the other segments are set to.
+> Tip: It's best to put restrictions on segments that are next to junctions; doing so reduces savegame data size, and adds a small performance boost as invalid paths will be 'culled' faster during pathfinding.
 
 ### Deactivate
 
