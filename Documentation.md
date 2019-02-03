@@ -1,7 +1,7 @@
 There are two versions of the documentation:
 
-* New version: https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/wiki
-* Old version: https://tmpe.viathinksoft.com/wiki/
+* New: https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/wiki
+* Old: https://tmpe.viathinksoft.com/wiki/
 
 ### Contributing
 
