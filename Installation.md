@@ -22,7 +22,7 @@ See [[Incompatible mods]] for details.
 
 At this point it is advisable to configure the mod. For more information, see: [[Settings]].
 
-You're now ready to start a game! The TM:PE tools are accessed via the [[in-game toolbar]].
+You're now ready to start a game! Once in-game, the various tools are accessed via the [[toolbar]].
 
 # FAQ
 
