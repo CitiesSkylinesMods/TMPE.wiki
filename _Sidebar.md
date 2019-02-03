@@ -3,7 +3,7 @@
 * [[Installation]]
 * [[Settings]]
     * [[General]]
-    * [[Gameplay Tab]]
+    * [[Gameplay]]
     * [[Policies & Restrictions]]
     * [[Overlays]]
     * [[Maintenance]]
