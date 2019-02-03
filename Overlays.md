@@ -4,8 +4,6 @@ Use these [[settings]] to create persistent overlays.
 
 ### Overview
 
-> The corresponding tool must be enabled in [[Maintenance]]!
-
 By default, overlays are only shown while a tool is active:
 
 (todo: screenshot w & w/o overlay)
@@ -19,6 +17,8 @@ Persistent overlays are not interactive (unless the corresponding tool is active
 ### Options
 
 Tool overlays:
+
+> The corresponding tool must be enabled in [[Maintenance]]!
 
 * Priority Signs = [[Stop, Yield, Priority]]
 * Timed [[Traffic Lights]]
