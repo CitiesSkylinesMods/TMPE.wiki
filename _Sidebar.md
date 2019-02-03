@@ -1,27 +1,27 @@
 ### Getting Started
 
 * [[Installation]]
-* Mod settings
-    * [[General Tab]]
-    * [[Gameplay Tab]]
-    * [[Policies & Restrictions Tab]]
-    * [[Overlays Tab]]
-    * [[Maintenance Tab]]
-* In-game toolbar
+* [[Mod settings]]
+    * [General](General Tab)
+    * [Gameplay Tab](Gameplay Tab)
+    * [Policies & Restrictions](Policies Tab)
+    * [Overlays](Overlays Tab)
+    * [Maintenance](Maintenance Tab)
+* [[In-game toolbar]]
 
 ### Roads and Rails
 
-* [[Speed limits]]
-* [[Parking restrictions]]
-* [[Vehicle restrictions]]
+* [[Speed Limits]]
+* [[Parking Restrictions]]
+* [[Vehicle Restrictions]]
 
 ### At Junctions
 
-* Lane arrows
-* Lane connector
-* Junction restrictions
-* Traffic lights
-* Stop / Yield / Priority
+* [[Lane Arrows]]
+* [[Lane Connector]]
+* [[Junction Restrictions]]
+* [[Traffic Lights]]
+* [[Stop, Yield, Priority]]
 
 ### Contributing
 
