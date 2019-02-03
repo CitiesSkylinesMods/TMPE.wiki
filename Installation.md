@@ -26,8 +26,12 @@ You're now ready to start a game! The TM:PE tools are accessed via the [[in-game
 
 # FAQ
 
-**Will this mod impair frame rate?**
-> Yes, some of its features can cause fps drop or lag, especially on large cities. Disable any features you don't want in the [[mod settings]] to minimise performance issues. You might also benefit from some of the stuff in the [Performance Tuning Guide](https://steamcommunity.com/sharedfiles/filedetails/?id=1637663252).
+**Does it reduce framerate or cause lag?**
+> Yes, some of its features can cause fps drop or lag, and it will be worse on large cities. The documentation page for each feature includes an FAQ with more specific details.  
+>  
+> Unwanted features can be disabled in [[settings]] (especially the [[maintenance]] tab) to minimise performance impact.  
+>  
+> You might also want to check [C:SL Performance Tuning Guide](https://steamcommunity.com/sharedfiles/filedetails/?id=1637663252).
 
 # Having problems?
 
