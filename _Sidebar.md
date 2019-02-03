@@ -11,16 +11,13 @@
 
 ### [[In-game Toolbar]]
 
-Roads and Rails:
-
-* [[Speed Limits]]
-* [[Parking Restrictions]]
-* [[Vehicle Restrictions]]
-
-Junctions:
-
-* [[Lane Arrows]]
-* [[Lane Connector]]
-* [[Junction Restrictions]]
-* [[Traffic Lights]]
-* [[Stop, Yield, Priority]]
+* Road & Rail:
+    * [[Speed Limits]]
+    * [[Parking Restrictions]]
+    * [[Vehicle Restrictions]]
+* Junctions:
+    * [[Lane Arrows]]
+    * [[Lane Connector]]
+    * [[Junction Restrictions]]
+    * [[Traffic Lights]]
+    * [[Stop, Yield, Priority]]
