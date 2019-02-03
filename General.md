@@ -46,9 +46,7 @@ These options affect the quality and responsiveness of the traffic simulation.
 
 **Simulation accuracy**
 
-Determines the amount of processing resource allocated to the traffic simulation.
-
-The higher the accuracy, the more work needs to be done, and this can reduce frame rate and increase lag. If you need faster performance, reduce the accuracy.
+Determines the amount of processing resource allocated to the traffic simulation. If set too high for your computer specs, it might cause a reduction in frame rate and increase lag.
 
 **Customisations come in to effect immediately**
 
