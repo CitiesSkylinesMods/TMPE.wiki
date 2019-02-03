@@ -36,7 +36,7 @@ Press **Esc** or switch to any other tool when you're finished.
 > Yes, a little; it adds extra work for the pathfinder. If that's a problem, you can disable the feature via [[Maintenance]] tab.
 
 **Some traffic is unexpectedly avoiding my roads**
-> Check your [[lane arrows]], [[lane connector]]s, [[traffic lights]] and [[speed restrictions]], all of which affect vehicle route pathfinding. Fires and disasters will block roads to most traffic. Also, check your city/district [policies](https://skylines.paradoxwikis.com/Policies):
+> Check your [[lane arrows]], [[lane connector]]s, [[traffic lights]], [[speed restrictions]], and mod [[settings]], all of which affect vehicle route pathfinding. Fires and disasters will block roads to most traffic. Also, check your city/district [policies](https://skylines.paradoxwikis.com/Policies):
 > * Bike ban on sidewalks
 > * Combustion engine ban
 > * Encourage biking
