@@ -17,7 +17,7 @@ So, if you have any of the following mods installed, unsubscribe them:
 * [City Drive](http://steamcommunity.com/sharedfiles/filedetails/?id=844180955)
 * [CSL Service Reserve](https://steamcommunity.com/sharedfiles/filedetails/?id=529979180)
 
-You should also check [this online lists](https://docs.google.com/spreadsheets/d/1mVFkj_7ij4FLzKs2QJaONNmb9Z-SRqUeG6xFGqEX1ew/htmlview#) of known broken and incompatible mods; unsubscribe any that cause problems.
+You should also check the [online lists of broken and incompatible mods](https://docs.google.com/spreadsheets/d/1mVFkj_7ij4FLzKs2QJaONNmb9Z-SRqUeG6xFGqEX1ew/htmlview#); unsubscribe any that cause problems.
 
 ## 2. Subscribe the TM:PE mod
 
