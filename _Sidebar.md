@@ -9,7 +9,7 @@
     * [[Overlays]]
     * [[Maintenance]]
 
-### [[In-game Toolbar]]:
+### [[Toolbar]]:
 
 * Road & Rail:
     * [[Parking Restrictions]]
