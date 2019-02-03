@@ -1,13 +1,13 @@
 ### Getting Started
 
 * [[Installation]]
-* [[Mod settings]]
-    * [General](General Tab)
-    * [Gameplay Tab](Gameplay Tab)
-    * [Policies & Restrictions](Policies Tab)
-    * [Overlays](Overlays Tab)
-    * [Maintenance](Maintenance Tab)
-* [[In-game toolbar]]
+* [[Settings]]
+    * [[General]]
+    * [[Gameplay Tab]]
+    * [[Policies & Restrictions]]
+    * [[Overlays]]
+    * [[Maintenance]]
+* [[In-game Toolbar]]
 
 ### Roads and Rails
 
