@@ -4,6 +4,8 @@ Use these [[settings]] to configure the user interface and control simulation ac
 
 ### General
 
+These options affect the user interface.
+
 **Language**
 
 Defaults to same language as the game, but you can choose a different language if desired (useful if you are working on [[localisation]] updates).
@@ -40,9 +42,13 @@ If another mod conflicts with TM:PE, should an error be shown on screen?
 
 ### Simulation
 
+These options affect the quality and responsiveness of the traffic simulation.
+
 **Simulation accuracy**
 
-The higher the simulation accuracy, the more load is put on your computer; this can cause drop in frame rate and increased lag. To improve overall performance, you can lower the accuracy if desired.
+Determines the amount of processing resource allocated to the traffic simulation.
+
+The higher the accuracy, the more work needs to be done, and this can reduce frame rate and increase lag. If you need faster performance, reduce the accuracy.
 
 **Customisations come in to effect immediately**
 
