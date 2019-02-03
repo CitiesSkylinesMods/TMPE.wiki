@@ -8,37 +8,38 @@ These options affect the user interface.
 
 **Language**
 
-Defaults to same language as the game, but you can choose a different language if desired (useful if you are working on [[localisation]] updates).
+* Defaults to same language as the game, but you can choose a different language if desired (useful if you are working on [[localisation]] updates).
 
 **Lock main menu position**
 
-If enabled, the position of the [[in-game toolbar]] cannot be changed. Otherwise, you can drag the toolbar around the screen.
+* If enabled, the position of the [[in-game toolbar]] cannot be changed. Otherwise, you can drag the toolbar around the screen.
 
 **Lock main menu button position**
 
-If enabled, the position of the button that toggles the [[in-game toolbar]] cannot be changed. Otherwise, you can drag the button around the screen.
+* If enabled, the position of the button that toggles the [[in-game toolbar]] cannot be changed. Otherwise, you can drag the button around the screen.
 
 **Compact main menu**
 
-Enable this button if you want the [[in-game toolbar]] to have smaller buttons, making it more compact.
+* If enabled the [[in-game toolbar]] will use smaller buttons, making it more compact.
 
 **Window transparency**
 
-Use this slider to set transparency of all TM:PE panels and windows, including the [[in-game toolbar]].
+* Use this slider to set transparency of all TM:PE panels and windows, including the [[in-game toolbar]].
 
 **Overlay transparency**
 
-Use this option to set the transparency of tool overlays (both active and persistent).
+* Use this option to set the transparency of tool overlays (both active and persistent).
 
 **Enable tutorial messages**
 
-Determines whether tutorial messages are shown when using TM:PE tools.
+* If enabled, tutorial messages will be displayed when you first use various features on a new map.
 
 **Show error message if mod incompatibility is detected**
 
-If another mod conflicts with TM:PE, should an error be shown on screen?
-
-> Errors are always logged to the ```TMPE.log``` file regardless of this setting.
+* Other mods can conflict with TM:PE if they try and alter the same game code
+* Enable this option if you want to be notified on-screen of any conflicts
+* Conflicts will always be logged to the ```TMPE.log``` file, regardless of this setting
+* See also: [[Incompatible Mods]]
 
 ### Simulation
 
@@ -46,18 +47,17 @@ These options affect the quality and responsiveness of the traffic simulation.
 
 **Simulation accuracy**
 
-Determines the amount of processing resource allocated to the traffic simulation. If set too high for your computer specs, it might cause a reduction in frame rate and increase lag.
+* Determines the amount of processing resource allocated to the traffic simulation.
+* If set too high for your computer specs, it might cause a reduction in frame rate and increase lag.
 
 **Customisations come in to effect immediately**
 
-If enabled, any existing vehicles that would be affected by the change will be updated accordingly. Otherwise, only subsequently spawned vehicles will be affected.
-
-This setting only applies to the following tools:
-
-* [[Junction Restrictions]]
-* [[Lane Arrows]]
-* [[Lane Connectors]]
-* [[Vehicle Restrictions]]
+* If enabled, any existing vehicles that would be affected by the change will be updated accordingly. Otherwise, only subsequently spawned vehicles will be affected.
+* This setting only applies to the following tools:
+    * [[Junction Restrictions]]
+    * [[Lane Arrows]]
+    * [[Lane Connectors]]
+    * [[Vehicle Restrictions]]
 
 # FAQ
 
