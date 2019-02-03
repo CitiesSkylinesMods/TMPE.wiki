@@ -1,6 +1,6 @@
 Use this tool to quickly toggle traffic lights at a junction.
 
-> It does exactly the same as **Traffic Routes > Junctions** info view, without the hassle of opening that info view.
+> It does exactly the same as [Traffic Routes > Junctions](https://skylines.paradoxwikis.com/Roads#Traffic_Routes) info view, without the hassle of opening that info view.
 
 ### Activate
 
