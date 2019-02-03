@@ -1,30 +1,22 @@
 Use these tools to customise traffic lights.
 
-### Activate
+### Tools
 
-There are three tools to choose from on the [[in-game toolbar]]:
+Tree tools are available on the [[in-game toolbar]]:
 
 (todo: image)
 
-> Button missing? Enable **Timed Traffic Lights** on the [[Maintenance]] tab.
-
-### Customise
-
-Which tool did you choose?
+For tool-specific information, see:
 
 * [[Toggle Traffic Lights]]
 * [[Manual Traffic Lights]]
 * [[Timed Traffic Lights]]
 
-### Deactivate
-
-Press **Esc** or switch to any other tool when you're finished.
-
-Any icons on the map will disappear, unless you enable persistent [[overlays]].
+> Button missing? Enable **Timed Traffic Lights** on the [[Maintenance]] tab.
 
 # FAQ
 
-See pages linked in **Customise** section above for tool-specific FAQs.
+See pages linked above for tool-specific FAQs.
 
 # See Also
 
