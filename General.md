@@ -1,0 +1,68 @@
+Use these [[settings]] to configure the user interface and control simulation accuracy.
+
+(todo: mod options image)
+
+### General
+
+**Language**
+
+Defaults to same language as the game, but you can choose a different language if desired (useful if you are working on [[localisation]] updates).
+
+**Lock main menu position**
+
+If enabled, the position of the [[in-game toolbar]] cannot be changed. Otherwise, you can drag the toolbar around the screen.
+
+**Lock main menu button position**
+
+If enabled, the position of the button that toggles the [[in-game toolbar]] cannot be changed. Otherwise, you can drag the button around the screen.
+
+**Compact main menu**
+
+Enable this button if you want the [[in-game toolbar]] to have smaller buttons, making it more compact.
+
+**Window transparency**
+
+Use this slider to set transparency of all TM:PE panels and windows, including the [[in-game toolbar]].
+
+**Overlay transparency**
+
+Use this option to set the transparency of tool overlays (both active and persistent).
+
+**Enable tutorial messages**
+
+Determines whether tutorial messages are shown when using TM:PE tools.
+
+**Show error message if mod incompatibility is detected**
+
+If another mod conflicts with TM:PE, should an error be shown on screen?
+
+> Errors are always logged to the ```TMPE.log``` file regardless of this setting.
+
+### Simulation
+
+**Simulation accuracy**
+
+The higher the simulation accuracy, the more load is put on your computer; this can cause drop in frame rate and increased lag. To improve overall performance, you can lower the accuracy if desired.
+
+**Customisations come in to effect immediately**
+
+If enabled, any existing vehicles that would be affected by the change will be updated accordingly. Otherwise, only subsequently spawned vehicles will be affected.
+
+This setting only applies to the following tools:
+
+* [[Junction Restrictions]]
+* [[Lane Arrows]]
+* [[Lane Connectors]]
+* [[Vehicle Restrictions]]
+
+# FAQ
+
+**Do these settings alter frame rate or cause lag?**
+> The simulation settings will, as follows:  
+>  
+> * Simulation accuracy: The higher it is, the more it will impact frame rate and cause lag. Reduce the accuracy if you need better performance.
+> * Customisations come in to effect immediately: If enabled, there might be some temporary lag after you make changes. The lag will only last a short time, while affected vehicles are being updated, and then things will go back to normal.
+
+# See Also
+
+* (todo)
