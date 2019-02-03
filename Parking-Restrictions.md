@@ -2,7 +2,7 @@
 
 Use this tool to customise on-road parking.
 
-### Activate tool
+### Activate
 
 From the in-game toolbar, click the Parking Restrictions button:
 
@@ -10,7 +10,7 @@ From the in-game toolbar, click the Parking Restrictions button:
 
 > Tool button missing? Enable **Parking Restrictions** on the [[Maintenance]] tab.
 
-### Usage
+### Customise
 
 On roads that support parking, you'll see icons to toggle the parking areas:
 
@@ -22,7 +22,7 @@ Clicking an icon toggles between the two states, enabling or disabling parking f
 
 Tip: Hold ```Shift``` key whilst clicking to apply changes to all segments between two junctions.
 
-### Deactivate tool
+### Deactivate
 
 * Press ```Esc```, or
 * Click the Parking Restrictions button on the in-game toolbar, or
