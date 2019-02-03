@@ -4,20 +4,7 @@
 
 TM:PE updates the pathfinder and various AIs; any other mod that changes the same code might cause problems.
 
-So, if you have any of the following mods installed, unsubscribe them:
-
-* [Traffic Manager: President Edition](https://steamcommunity.com/sharedfiles/filedetails/?id=583429740)
-* [Traffic Manager + Improved AI](http://steamcommunity.com/sharedfiles/filedetails/?id=498363759)
-* Any older versions of Traffic Manager
-* Transit Addon Mod (TAM)
-* [Traffic++](https://steamcommunity.com/sharedfiles/filedetails/?id=409184143) and [Traffic++ V2](https://steamcommunity.com/sharedfiles/filedetails/?id=626024868)
-* Enhanced Garbage Truck AI (all versions)
-* Enhanced Hearse AI (all versions)
-* [No Despawn Mod](http://steamcommunity.com/sharedfiles/filedetails/?id=407335588)
-* [City Drive](http://steamcommunity.com/sharedfiles/filedetails/?id=844180955)
-* [CSL Service Reserve](https://steamcommunity.com/sharedfiles/filedetails/?id=529979180)
-
-You should also check the [online lists of broken and incompatible mods](https://docs.google.com/spreadsheets/d/1mVFkj_7ij4FLzKs2QJaONNmb9Z-SRqUeG6xFGqEX1ew/htmlview#); unsubscribe any that cause problems.
+See [[Incompatible mods]] for details.
 
 ### 2. Subscribe the TM:PE mod
 
