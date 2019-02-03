@@ -1,4 +1,4 @@
-Use these [[settings]] to manage stuck vehicles, global configuration, and the [[in-game toolbar]] features.
+Use these [[settings]] to manage stuck vehicles, global configuration, and determine which tools are shown on the [[toolbar]].
 
 (todo: mod options image)
 
@@ -16,9 +16,9 @@ Use these [[settings]] to manage stuck vehicles, global configuration, and the [
 
 ### Activated features
 
-These options enable or disable the features that are shown on the [[in-game toolbar]].
+These options enable or disable the features that are shown on the [[toolbar]].
 
-When a feature is disabled, any associated workload from the pathfinder and AIs is also removed, improving game performance (it improves fps and reduces lag).
+When a feature is **disabled**, it no longer affects the pathfinder or AIs so performance is improved (faster frame rate, less lag).
 
 For more information on the features, see:
 
@@ -30,7 +30,7 @@ For more information on the features, see:
 * [[Junction restrictions]]
 * [[Lane connector]]
 
-Some of the toolbar features can't be disabled:
+Some of the toolbar features can't be disabled (luckily they don't cause any performance issues):
 
 * [[Toggle traffic lights]]
 * [[Lane arrows]]
