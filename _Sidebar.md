@@ -21,7 +21,7 @@
     * [[Lane Connector]]
     * [[Stop, Yield, Priority]]
     * [[Traffic Lights]]
-* Other:
+* Vehicles:
     * [[Clear Traffic]]
     * [[Toggle Despawn]]
 
