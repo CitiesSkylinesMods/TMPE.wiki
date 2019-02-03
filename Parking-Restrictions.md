@@ -37,7 +37,7 @@ Press **Esc** or switch to any other tool when you're finished.
 > No. They use special 'building props': Use [Find It!](https://steamcommunity.com/sharedfiles/filedetails/?id=837734529) to add, [Move It!](https://steamcommunity.com/sharedfiles/filedetails/?id=1619685021) to move/copy, and bulldozer to delete.
 
 **Can I remove parking spaces from buildings?**
-> No. You can sometimes achieve that with [Prop It Up mod](https://steamcommunity.com/sharedfiles/filedetails/?id=878991312), but only if the building uses a parking prop rather than a parking marker.
+> No. You can try [Prop It Up](https://steamcommunity.com/sharedfiles/filedetails/?id=878991312), but it only works on parking props, not parking markers (which are what most buildings use).
 
 **Why don't parking meter props appear/disappear?**
 > They're randomly placed during road creation or upgrade and don't change to reflect parking availability.
