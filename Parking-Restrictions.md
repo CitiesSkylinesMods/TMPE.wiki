@@ -2,11 +2,13 @@
 
 Use this tool to disable on-road parking.
 
-## Activate the tool
+## Activate tool
 
-From the in-game toolbar, click the Parking button:
+From the in-game toolbar, click the Parking Restrictions button:
 
 (todo: image)
+
+Tool button missing? Make sure Parking Restrictions is enabled in [mod options](Maintenance Tab).
 
 ## Usage
 
@@ -17,6 +19,15 @@ On roads that support in-road parking, you'll see icons appear (one per road seg
 Clicking an icon toggles between the two states, enabling or disabling parking for that road segment.
 
 Press ```Shift``` key whilst clicking an icon to toggle parking on all road segments up to the next junction.
+
+## Deactivate tool
+
+* Press ```Esc```, or
+* Click the Parking Restrictions button on the in-game toolbar, or
+* Click a different tool button on the in-game toolbar, or
+* Click on any other tool or build menu in the game
+
+The parking icons will disappear, unless the [Parking Restrictions overlay](Overlays Tab) is enabled.
 
 ## FAQ
 
@@ -34,6 +45,9 @@ Press ```Shift``` key whilst clicking an icon to toggle parking on all road segm
 
 ## See Also
 
-* Parking AI (mod option)
-* Vehicle Restrictions (tool)
-* Junction Restrictions (tool)
+Mod options:
+* Parking AI
+* [Overlays](Overlays Tab)
+Tools:
+* [Vehicle Restrictions]
+* [Junction Restrictions]
