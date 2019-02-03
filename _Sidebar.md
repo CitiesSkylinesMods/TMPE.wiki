@@ -8,15 +8,16 @@
     * [[Policies & Restrictions]]
     * [[Overlays]]
     * [[Maintenance]]
-* [[In-game Toolbar]]
 
-### Roads and Rails
+### [[In-game Toolbar]]
+
+Roads and Rails:
 
 * [[Speed Limits]]
 * [[Parking Restrictions]]
 * [[Vehicle Restrictions]]
 
-### Junctions
+Junctions:
 
 * [[Lane Arrows]]
 * [[Lane Connector]]
@@ -26,10 +27,7 @@
 
 ### Contributing
 
-* Localisation
+* [[Localisation]]
+* [[Documentation]]
 * [Report a bug](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/new)
 * [Suggest an improvement](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/new)
-
-### Other
-
-* [Old documentation](https://tmpe.viathinksoft.com/wiki/)
