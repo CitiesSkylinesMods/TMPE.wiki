@@ -38,7 +38,7 @@ These options affect the user interface.
 
 * Other mods can conflict with TM:PE if they try and alter the same game code
 * Enable this option if you want to be notified on-screen of any conflicts
-* Conflicts will always be logged to the ```TMPE.log``` file, regardless of this setting
+* Conflicts will always be logged to the [[TMPE.log]] file, regardless of this setting
 * See also: [[Incompatible Mods]]
 
 ### Simulation
