@@ -1,5 +1,7 @@
 In [[Policies and Restrictions]] settings, set **Vehicle restrictions aggression** to **Low**.
 
+> Remember to reset the value after testing ;)
+
 Does that solve the problem?
 
 ### Yes
