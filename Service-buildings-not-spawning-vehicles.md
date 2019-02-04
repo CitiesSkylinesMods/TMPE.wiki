@@ -6,9 +6,8 @@ Does that solve the problem?
 
 ### Yes
 
-* The vehicles must have a valid path between service building and their destinations
-   * Check your [[vehicle restrictions]]
-   * Check your [[lane connectors]]
+* Check your [[speed limits]] - if the whole route is really slow it could stop vehicles using it
+* Make sure there aren't any [[vehicle restrictions]] blocking the desired route
 
 Problem solved?
 
@@ -21,5 +20,7 @@ Problem solved?
    * Check which vehicles are selected for the service building or transport route
    * If you are using a service limiter (eg. District Service Limit) check that the settings are still valid, for example does the district still exist?
    * Make sure the vehicle asset still exists (use [Advanced Vehicle Options](https://steamcommunity.com/sharedfiles/filedetails/?id=1548831935) mod to see which vehicles you have installed)
+* Check your [[lane connectors]] allow the required route
+* If you use [[timed traffic lights]], make sure they have 'green time' for the required route
 
 If you're still having problems, please ask for assistance on the mods' Steam workshop page.
