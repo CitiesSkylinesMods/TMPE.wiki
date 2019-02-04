@@ -4,11 +4,11 @@ Use this tool to restrict which vehicle types can use your roads and rails.
 
 ### Activate
 
-Choose **Vehicle Restrictions** on the [[in-game toolbar]]:
+Choose **Vehicle Restrictions** on the [[toolbar]]:
 
 (todo: image)
 
-> Button missing? Enable **Vehicle Restrictions** on the [[Maintenance]] tab.
+> Button missing? Enable **Vehicle Restrictions** on the [[maintenance]] tab.
 
 ### Customise
 
@@ -33,10 +33,10 @@ Press **Esc** or switch to any other tool when you're finished.
 # FAQ
 
 **Does it affect framerate or cause lag?**
-> Yes, a little; it adds extra work for the pathfinder. If that's a problem, you can disable the feature via [[Maintenance]] tab.
+> Yes, a little; it adds extra work for the pathfinder. If that's a problem, you can disable the feature on the [[maintenance]] tab.
 
 **Some traffic is unexpectedly avoiding my roads**
-> Check your [[lane arrows]], [[lane connector]]s, [[traffic lights]], [[speed restrictions]], and mod [[settings]], all of which affect vehicle route pathfinding. Fires and disasters will block roads to most traffic. Also, check your city/district [policies](https://skylines.paradoxwikis.com/Policies):
+> Check your [[lane arrows]], [[lane connector]]s, [[traffic lights]], [[speed restrictions]], and [[settings]], all of which affect vehicle route pathfinding. Fires and disasters will block roads to most traffic. Also, check your [city/district policies](https://skylines.paradoxwikis.com/Policies):
 > * Bike ban on sidewalks
 > * Combustion engine ban
 > * Encourage biking
@@ -48,7 +48,7 @@ Press **Esc** or switch to any other tool when you're finished.
 > Currently, the mod only supports road and train networks.
 
 **But cyclists...**
-> See [#18](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/18) for some discussions. The **Encourage biking** and/or **Bike ban on sidewalks** city/district [policies](https://skylines.paradoxwikis.com/Policies) give little extra control.
+> See [#18](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/18) for some discussions. The **Encourage biking** and/or **Bike ban on sidewalks** [city/district policies](https://skylines.paradoxwikis.com/Policies) give little extra control.
 
 **Can I block specific vehicle assets?**
 > Not with TM:PE, but other mods might help:
