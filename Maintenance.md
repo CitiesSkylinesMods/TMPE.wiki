@@ -6,8 +6,8 @@ Use these [[settings]] to manage stuck vehicles, global configuration, and deter
 
 **Reset stuck cims and vehicles**
 
-* Finds then removes any 'stuck' cims and vehicles.
-* A less-destructive alternative to the [[Clear Traffic]] tool.
+* Finds then removes any 'stuck' cims and vehicles
+* A less-destructive alternative to the [[Clear Traffic]] tool
 
 **Reload global configuration**
 
