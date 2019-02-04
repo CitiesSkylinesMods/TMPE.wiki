@@ -8,6 +8,7 @@
     * [[Policies and Restrictions]]
     * [[Overlays]]
     * [[Maintenance]]
+* [[Troubleshooting]]
 
 ### [[Toolbar]]:
 
