@@ -28,7 +28,7 @@ When a feature is **disabled**, it no longer affects the pathfinder or AIs so pe
 For more information on the features, see:
 
 * Priority signs = [[Stop, Yield, Priority]]
-* Timed [[traffic lights]]
+* [[Timed traffic lights]]
 * [[Speed limits]]
 * [[Vehicle restrictions]]
 * [[Parking restrictions]]
