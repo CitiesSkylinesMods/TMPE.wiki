@@ -3,7 +3,7 @@
 Use this tool to set the maximum speed for:
 
 * Roads
-* Tram tracks (except those which are part of a road)
+* Tram tracks
 * Monorail tracks
 * Metro tracks
 * Train tracks
@@ -44,6 +44,8 @@ After choosing a speed, apply it to your roads and rails:
 * **Control+Click** to set the speed of individual lanes
 
 > Tip: If you're doing a lot of lane-specific speed limits, enable **Show lane-wise speed limits** in the floating panel.
+
+> Note: If setting the speed of a tram track that's part of a road, both the road and the tram track will be set to the same speed.
 
 #### Default speeds:
 
