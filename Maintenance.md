@@ -4,15 +4,20 @@ Use these [[settings]] to manage stuck vehicles, global configuration, and deter
 
 ### Maintenance
 
-* **Reset stuck cims and vehicles**:
-    * Finds then removes any 'stuck' cims and vehicles.
-    * A less-destructive alternative to the [[Clear Traffic]] tool.
-* **Reload global configuration**:
-    * Reloads [[Global Configuration]] file from disk
-    * Useful if you make changes while the game is running
-* **Reset global configuration**
-    * Reset [[Global Configuration]] to default values
-    * Deleting the config file has the same effect
+**Reset stuck cims and vehicles**
+
+* Finds then removes any 'stuck' cims and vehicles.
+* A less-destructive alternative to the [[Clear Traffic]] tool.
+
+**Reload global configuration**
+
+* Reloads [[Global Configuration]] file from disk
+* Useful if you make changes while the game is running
+
+**Reset global configuration**
+
+* Reset [[Global Configuration]] to default values
+* Deleting the config file has the same effect
 
 ### Activated features
 
