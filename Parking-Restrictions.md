@@ -4,11 +4,11 @@ Use this tool to customise on-road parking.
 
 ### Activate
 
-Choose **Parking Restrictions** on the [[in-game toolbar]]:
+Choose **Parking Restrictions** on the [[toolbar]]:
 
 (todo: image)
 
-> Button missing? Enable **Parking Restrictions** on the [[Maintenance]] tab.
+> Button missing? Enable **Parking Restrictions** on the [[maintenance]] tab.
 
 ### Customise
 
@@ -46,14 +46,14 @@ Press **Esc** or switch to any other tool when you're finished.
 > Lane markings are 'hard coded' in to the road design; they won't change to reflect parking availability.
 
 **Only local residents are parking here; why?**
-> If the [Old Town](https://skylines.paradoxwikis.com/Policies) city/district policy is active, non-local residents will avoid the affected roads.
+> If the **Old Town** [city/district policy](https://skylines.paradoxwikis.com/Policies) is active, non-local residents will avoid the affected roads.
 
 # See Also
 
 Settings:
 
-* Parking AI - improved parking, particularly in large car parks
-* [Overlays](Overlays) - toggle persistent overlay
+* [[Parking AI]] - improved parking, particularly in large car parks
+* [[Overlays]] - toggle persistent overlay
 
 Tools:
 
