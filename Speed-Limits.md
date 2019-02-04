@@ -36,7 +36,7 @@ In the floating panel, **Click** to select the speed you want to use:
 
 #### Step 2: Apply the speed
 
-**After choosing a speed**, apply it to your roads and rails:
+After choosing a speed, apply it to your roads and rails:
 
 * **Click** one or more speed icons to set their speed
 * **Click+Drag** along a series of segments to set their speed
