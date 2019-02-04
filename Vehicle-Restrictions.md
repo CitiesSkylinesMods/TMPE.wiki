@@ -72,6 +72,7 @@ Press **Esc** or switch to any other tool when you're finished.
 
 Settings:
 
+* [[General]] - should changes take effect immediately?
 * [[Overlays]] - toggle persistent overlay
 
 Tools:
