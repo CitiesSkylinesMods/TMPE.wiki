@@ -5,7 +5,7 @@
 * [[Settings]]
     * [[General]]
     * [[Gameplay]]
-    * [[Policies & Restrictions]]
+    * [[Policies and Restrictions]]
     * [[Overlays]]
     * [[Maintenance]]
 
