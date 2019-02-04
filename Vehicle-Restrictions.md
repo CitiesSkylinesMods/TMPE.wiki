@@ -1,5 +1,3 @@
-> This documentation is under construction
-
 Use this tool to restrict which vehicle types can use your roads and rails.
 
 ### Activate
@@ -8,7 +6,7 @@ Choose **Vehicle Restrictions** on the [[toolbar]]:
 
 (todo: image)
 
-> Button missing? Enable **Vehicle Restrictions** on the [[maintenance]] tab.
+> Button missing? Enable **Vehicle Restrictions** in [[maintenance]] settings.
 
 ### Customise
 
@@ -22,18 +20,25 @@ Available restrictions are shown on the map:
 
 **Shift+Click** to change restrictions on all segments between two junctions.
 
-> Tip: It's best to put restrictions on segments that are next to junctions; doing so reduces savegame data size, and adds a small performance boost as invalid paths will be 'culled' faster during pathfinding.
-
 ### Deactivate
 
 Press **Esc** or switch to any other tool when you're finished.
 
 > The restriction icons will disappear, unless you enabled persistent [[overlays]].
 
+# Notes
+
+If you want to prevent a certain type of vehicle from using a road between two junctions, there's no need to set the restriction on each segment of that road - just apply the restrictions to the segments next to the junctions. This reduces the amount of data required to control which vehicles can access that road.
+
+Remember to provide alternate routes for vehicles, otherwise they might not be able to reach their destination.
+
 # FAQ
 
 **Does it affect framerate or cause lag?**
-> Yes, a little; it adds extra work for the pathfinder. If that's a problem, you can disable the feature on the [[maintenance]] tab.
+> Yes, a little; it adds extra work for the pathfinder. If that's a problem, you can disable the feature in [[maintenance]] settings.
+
+**Why are my restrictions being ignored?**
+> [[Reckless Drivers]] ignore vehicle restrictions. Also, restrictions only apply to newly spawned vehicles - if you want all vehicles to be instantly updated, enable **Customisations come in to effect immediately** in [[general]] settings.
 
 **Some traffic is unexpectedly avoiding my roads**
 > Check your [[lane arrows]], [[lane connector]]s, [[traffic lights]], [[speed restrictions]], and [[settings]], all of which affect vehicle route pathfinding. Fires and disasters will block roads to most traffic. Also, check your [city/district policies](https://skylines.paradoxwikis.com/Policies):
@@ -51,7 +56,7 @@ Press **Esc** or switch to any other tool when you're finished.
 > See [#18](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/18) for some discussions. The **Encourage biking** and/or **Bike ban on sidewalks** [city/district policies](https://skylines.paradoxwikis.com/Policies) give little extra control.
 
 **Can I block specific vehicle assets?**
-> Not with TM:PE, but other mods might help:
+> Not with TM:PE, but other mods can control which vehicles will be spawned:
 * [Advanced Vehicle Options](https://steamcommunity.com/sharedfiles/filedetails/?id=1548831935)
 * [Service Vehicle Selector](https://steamcommunity.com/sharedfiles/filedetails/?id=934994075) or [Service Vehicles Manager](https://steamcommunity.com/sharedfiles/filedetails/?id=1632320836)
 * [Improved Public Transport](https://steamcommunity.com/sharedfiles/filedetails/?id=928128676) or [Transport Lines Manager](https://steamcommunity.com/sharedfiles/filedetails/?id=1312767991)
