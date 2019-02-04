@@ -18,5 +18,6 @@ Problem solved?
 * Busses can only change one lane per node
     * See: [[Flexible Bus Routing]]
 * Ensure [[lane connectors]] allow access to the required lanes
+* If you use [[timed traffic lights]], make sure they have 'green time' for the required route
 
 If you're still having problems, please ask for assistance on the mods' Steam workshop page
