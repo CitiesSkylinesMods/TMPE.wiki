@@ -26,7 +26,7 @@ Current speed limits, for nearby roads and rails, are indicated on the map:
 
 > To see the speeds for more distant roads and rails, scroll the camera towards them. Depending on camera position, you might need to zoom in a little.
 
-#### Choosing a speed
+#### Step 1: Choose a speed
 
 In the floating panel, **Click** to select the speed you want to use:
 
@@ -34,7 +34,7 @@ In the floating panel, **Click** to select the speed you want to use:
 
 > The white circle with black stripes means "maximum possible speed".
 
-#### Setting a speed
+#### Step 2: Apply the speed
 
 **After choosing a speed**, apply it to your roads and rails:
 
