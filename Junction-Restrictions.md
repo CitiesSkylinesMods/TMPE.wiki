@@ -12,9 +12,7 @@ Choose **Junction Restrictions** on the [[toolbar]]:
 
 ### Customise
 
-**Click** the orange circle on the road junction you want to customise.
-
-The current settings for that junction will be displayed:
+**Click** on the road junction you want to customise. The current settings for that junction will be displayed:
 
 (todo: screenshot)
 
@@ -32,4 +30,23 @@ Press **Esc** or switch to any other tool when you're finished.
 
 # FAQ
 
+**Does it affect frame rate or cause lag?**
+> Not usually. However, if you start disabling pedestrian crossings, it can cause more work for the pathfinder which may cause performance issues on larger cities.
+
+**I clicked on a rail junction but no icons appear?**
+> Only junctions that contain a road are supported (including **level crossings**). Rail-only junctions are not currently supported.
+
 # See Also
+
+[[Toolbar]]:
+
+* [[Lane Arrows]]
+* [[Lane Connectors]]
+
+[[Settings]]:
+
+* [[Policies and Restrictions]] - set default junction restrictions
+
+Advanced:
+
+* [[Reckless Drivers]] - they ignore junction restrictions
