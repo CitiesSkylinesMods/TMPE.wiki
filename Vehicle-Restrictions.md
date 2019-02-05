@@ -38,7 +38,9 @@ Remember to provide alternate routes for vehicles, otherwise they might not be a
 > Yes, a little; it adds extra work for the pathfinder. If that's a problem, you can disable the feature in [[maintenance]] settings.
 
 **Why are my restrictions being ignored?**
-> [[Reckless Drivers]] ignore vehicle restrictions. Also, restrictions only apply to newly spawned vehicles - if you want all vehicles to be instantly updated, enable **Customisations come in to effect immediately** in [[general]] settings.
+> 1. [[Reckless Drivers]] ignore vehicle restrictions.
+> 2. By default, restrictions only affect vehicles spawned after the restriction was defined. If you want existing vehicles to be updated, enable **Customisations come in to effect immediately** in [[general]] settings.
+> 3. Restrictions are implemented as a 'pathfinding cost'; if a vehicle has no other route to a destination, it will ignore the restrictions. For more information see: [[Vehicle Restriction Aggression]].
 
 **Some traffic is unexpectedly avoiding my roads**
 > Check your [[lane arrows]], [[lane connector]]s, [[traffic lights]], [[speed restrictions]], and [[settings]], all of which affect vehicle route pathfinding. Fires and disasters will block roads to most traffic. Also, check your [city/district policies](https://skylines.paradoxwikis.com/Policies):
