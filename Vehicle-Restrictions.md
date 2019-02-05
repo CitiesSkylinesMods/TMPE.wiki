@@ -10,11 +10,11 @@ Choose **Vehicle Restrictions** on the [[toolbar]]:
 
 ### Customise
 
-Available restrictions are shown on the map:
+**Click** the road or rail segment you want to customise. The available restrictions will be shown on the map:
 
 (todo: screenshot)
 
-**Click** to toggle which vehicle types are allowed:
+**Click** the icons to toggle which vehicle types are allowed:
 
 (todo: table with icons & descriptions)
 
@@ -35,7 +35,7 @@ Remember to provide alternate routes for vehicles, otherwise they might not be a
 # FAQ
 
 **Does it affect framerate or cause lag?**
-> Yes, a little; it adds extra work for the pathfinder. If that's a problem, you can disable the feature in [[maintenance]] settings.
+> Yes, a little; it adds extra work for the pathfinder especially if you use the feature extensively. If that's a problem, you can disable the feature in [[maintenance]] settings.
 
 **Why are my restrictions being ignored?**
 > * [[Reckless Drivers]] ignore vehicle restrictions.
