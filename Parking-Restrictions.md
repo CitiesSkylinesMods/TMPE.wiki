@@ -30,11 +30,16 @@ Press **Esc** or switch to any other tool when you're finished.
 
 # FAQ
 
+**Does this affect frame rate or cause lag?**
+> No.
+
 **Some roads don't have parking icons?**
-> The road has to support in-road parking lanes; there's no way to add them in-game. Also, green 'parking allowed' icons aren't shown in the persistent [[overlays]]; they only appear while the parking restrictions tool is active.
+> * The road has to support in-road parking lanes; there's no way to add parking to roads that don't support it.
+> * Green 'parking allowed' icons aren't shown in the persistent [[overlays]]; they only appear while the parking restrictions tool is active.
+> * Parking icons disappear if the road is too far from the camera; move the camera closer to the road.
 
 **Some vehicles still use the parking lanes**
-> [[Reckless Drivers]] ignore restrictions.
+> [[Reckless Drivers]] ignore parking restrictions.
 
 **Does it work on [Parking Lot Roads](https://steamcommunity.com/sharedfiles/filedetails/?id=1285201733)?**
 > No. They use special 'building props': Use [Find It!](https://steamcommunity.com/sharedfiles/filedetails/?id=837734529) to add, [Move It!](https://steamcommunity.com/sharedfiles/filedetails/?id=1619685021) to move/copy, and bulldozer to delete.
