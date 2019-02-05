@@ -8,7 +8,7 @@ Choose **Parking Restrictions** on the [[toolbar]]:
 
 (todo: image)
 
-> Button missing? Enable **Parking Restrictions** on the [[maintenance]] tab.
+> Button missing? Enable **Parking Restrictions** in [[maintenance]] settings.
 
 ### Customise
 
