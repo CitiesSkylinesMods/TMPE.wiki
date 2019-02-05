@@ -43,7 +43,7 @@ Remember to provide alternate routes for vehicles, otherwise they might not be a
 > 3. Restrictions are implemented as a 'pathfinding cost'; if a vehicle has no other route to a destination, it will ignore the restrictions. For more information see: [[Vehicle Restriction Aggression]].
 
 **Some traffic is unexpectedly avoiding my roads**
-> Check your [[lane arrows]], [[lane connector]]s, [[traffic lights]], [[speed restrictions]], and [[settings]], all of which affect vehicle route pathfinding. Fires and disasters will block roads to most traffic. Also, check your [city/district policies](https://skylines.paradoxwikis.com/Policies):
+> Check your [[lane arrows]], [[lane connectors]], [[traffic lights]], [[speed restrictions]], and [[settings]], all of which affect vehicle route pathfinding. Fires and disasters will block roads to most traffic. Also, check your [city/district policies](https://skylines.paradoxwikis.com/Policies):
 > * Bike ban on sidewalks
 > * Combustion engine ban
 > * Encourage biking
