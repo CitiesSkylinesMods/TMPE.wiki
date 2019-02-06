@@ -26,7 +26,9 @@ If all vehicle LODs are flashing, it's likely that the game had to rescale textu
 
 Some, but not all, vehicles are flashing:
 
-* Unsubscribe the asset, and leave a note on the asset authors workshop page so they and others know there is a LOD problem
+* Check the list of [[Broken Vehicle Assets]]
+* For any other assets, unsubscribe as applicable (please let us know so we can add to our list)
+* Please leave a comment on the asset workshop page so author and other users know it has a problem
 
 All vehicles are flashing:
 
