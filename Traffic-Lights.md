@@ -1,4 +1,4 @@
-Three tools are available on the [[in-game toolbar]]:
+Three tools are available on the [[toolbar]]:
 
 (todo: image)
 
