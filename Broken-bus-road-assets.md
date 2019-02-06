@@ -1,4 +1,4 @@
-We have identified some bus road assets which are broken (as in the asset itself has bugs):
+We have identified some bus road assets which are broken (the assets themselves are broken):
 
 > We recommend unsubscribing these roads.
 
