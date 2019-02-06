@@ -10,11 +10,11 @@ Default speed of vehicles is defined by the vehicle asset. Use the [Advanced Veh
 
 If the **Realistic speeds** option is enabled, newly spawned vehicles will have their default speed altered by a percentage depending on the vehicle type:
 
+* **Heavy vehicles:** -10% .. ±0%
 * **[[Reckless Drivers]]:** [+10% .. +60%](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/23#issuecomment-461201452)
     * When responding to emergencies, emergency vehicles are treated as reckless drivers
 * **All other vehicles:** -20% .. +30%
-    * Includes off-duty emergency services, park and road maintenance, taxis, busses, etc.
-* **Heavy vehicles:** -10% .. ±0%
+    * Includes off-duty emergency services, park and road maintenance, taxis, busses, cars, trucks, etc.
 
 The speed the vehicle travels at is affected by other factors, such as:
 
