@@ -6,4 +6,6 @@
 
 ### [[Vehicle LODs are flashing]]:
 
+> **Asset creators:** Fix your LODs! Specifically the [**Illumination** (```_i```) and/or **Color** (```_c```) maps](https://cslmodding.info/asset/vehicle/).
+
 * We'll list them as we find them
