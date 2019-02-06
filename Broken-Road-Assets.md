@@ -1,4 +1,4 @@
-We have identified some bus road assets which are broken (the assets themselves are broken).
+We have identified some road assets which are broken (the assets themselves are broken).
 
 ### Bus Roads
 
