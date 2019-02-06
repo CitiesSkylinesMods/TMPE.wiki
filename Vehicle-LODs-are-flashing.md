@@ -24,7 +24,7 @@ If all vehicle LODs are flashing, it's likely that the game had to rescale textu
 
 Some, but not all, vehicles are flashing:
 
-* **Users:** Unsubscribe the asset, and leave a note on the asset authors workshop page so they and others know there is a LOD problem
+* Unsubscribe the asset, and leave a note on the asset authors workshop page so they and others know there is a LOD problem
 
 > **Asset creators:** Fix your LODs! Specifically the [**Illumination** (```_i```) and/or **Color** (```_c```) maps](https://cslmodding.info/asset/vehicle/).
 
