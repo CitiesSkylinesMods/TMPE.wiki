@@ -20,6 +20,10 @@ The speed the vehicle travels at is affected by other factors, such as:
 
 * [[Speed limits]]
 * [[Road Conditions]]
+* [City and District Policies]():
+    * Automated Toll
+    * Bike Ban On Sidewalks (depends on which routes cyclists choose)
+    * Studded Tires
 
 # FAQ
 
