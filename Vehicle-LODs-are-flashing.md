@@ -12,7 +12,7 @@ One or more of the following symptoms can occur:
 
 ### Cause
 
-This is almost always caused by the LOD texture not having the correct colours for brake lights or indicators.
+This is almost always caused by the LOD texture not having the correct colours for brake lights, indicators or emergency lights.
 
 In many cases, asset authors will use basic tools to shrink down textures, effectively resizing the texture images. This causes some blurring, which in turn can change the colours used to depict where indicators and break lights are.
 
