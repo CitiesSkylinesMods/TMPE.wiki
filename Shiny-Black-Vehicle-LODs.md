@@ -15,15 +15,11 @@ This issue is caused by an as-yet-unknown fault in a vehicle asset, which causes
 
 ### Solution
 
+Check the list of [[Broken Vehicle Assets]] and unsubscribe any you have installed.
+
 You have to use trial and error to find which asset is broken.
 
 * Disable a batch of assets ([**Content Manager > Assets**](https://skylines.paradoxwikis.com/Content_Manager))
 * Load a game and see if that fixed the problem
     * **Fixed?** One of those vehicles is the problem; enable one at a time until you find the one that breaks LODs
     * **Not fixed?** Enable the previous batch and disable a new batch, repeat the process above
-
-Assets known to cause this problem:
-
-* [Small Ship](https://steamcommunity.com/sharedfiles/filedetails/?id=667891104)
-
-Please let us know (with links!) if you find any more.
