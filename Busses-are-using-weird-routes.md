@@ -19,6 +19,7 @@ Try these things in this order:
 1. Unsubscribe any roads on this list: [[Broken bus road assets]].
 2. In [[Policies and Restrictions]] settings, set **Vehicle restrictions aggression** to **Low**.
     * Did that fix it? If so, make sure there aren't any [[vehicle restrictions]] blocking the desired route
+    * Note: There are other things it could have fixed, which you should also check, see: [[Vehicle Restriction Aggression]]
 3. Check the [[speed limits]] applied to bus lanes and adjacent normal road lanes
     * If the normal lanes are faster, busses will prefer them
     * Try making bus lanes +10 faster than the normal road lanes
