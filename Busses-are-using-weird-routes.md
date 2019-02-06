@@ -1,23 +1,28 @@
-In [[Policies and Restrictions]] settings, set **Vehicle restrictions aggression** to **Low**.
+### Symptom
 
-> Remember to reset the value after testing ;)
+* Bus routes are taking huge detours rather than shortest route
+* Bus routes aren't taking advantage of bus lanes
 
-Does that solve the problem?
+### Cause
 
-### Yes
+There are numerous causes for these symptoms, including broken road assets, bad road customisations and wrong mod settings.
 
-* Check the [[speed limits]] applied to bus lanes and adjacent normal road lanes
-    * If the normal lanes are much faster, busses will prefer them
-    * Try making bus lanes speed +10 faster than adjacent normal road lanes
-* Make sure there aren't any [[vehicle restrictions]] blocking the desired route
+### Solution
 
-Problem solved?
+Try these things in this order:
 
-### No
-
-* Busses can only change one lane per node
-    * See: [[Flexible Bus Routing]]
-* Ensure [[lane connectors]] allow access to the required lanes
-* If you use [[timed traffic lights]], make sure they have 'green time' for the required route
+1. Unsubscribe any roads on this list: [[Broken bus roads]].
+2. In [[Policies and Restrictions]] settings, set **Vehicle restrictions aggression** to **Low**.
+    * Did that fix it? If so, make sure there aren't any [[vehicle restrictions]] blocking the desired route
+3. Check the [[speed limits]] applied to bus lanes and adjacent normal road lanes
+    * If the normal lanes are faster, busses will prefer them
+    * Try making bus lanes +10 faster than the normal road lanes
+4. Busses might need more places to change lanes in order to reach a bus lane
+    * In [[Policies and Restrictions]] settings, enable **Busses may ignore lane arrows**
+    * At junctions along the route:
+        * If you use [[lane connectors]], make sure they facilitate the required lane changes
+        * If you use [[timed traffic lights]], make sure they have 'green time' for the required route
+        * In [[junction restrictions]], enable **Vehicles going straight on may change lanes** (you can set this as default for all junctions in [[Policies and Restrictions]] settings)
+    * If the bus still can't reach the desired lane, see: [[Flexible Bus Routing]]
 
 If you're still having problems, please ask for assistance on the mods' Steam workshop page
