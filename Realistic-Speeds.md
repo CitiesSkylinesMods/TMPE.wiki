@@ -6,7 +6,7 @@ Choose the **Realistic speeds** option in [[Gameplay]] settings.
 
 ### Notes
 
-Default speed of vehicles is defined by the vehicle asset. Use the [Advanced Vehicle Options](https://steamcommunity.com/sharedfiles/filedetails/?id=1548831935) mod if you want to view or change them
+Default speed of vehicles is defined by the vehicle asset. Use the [Advanced Vehicle Options](https://steamcommunity.com/sharedfiles/filedetails/?id=1548831935) mod if you want to view or change them.
 
 If the **Realistic speeds** option is enabled, newly spawned vehicles will have their default speed altered by a percentage depending on the vehicle type:
 
