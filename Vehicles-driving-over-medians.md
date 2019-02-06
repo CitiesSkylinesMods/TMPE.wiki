@@ -1,4 +1,4 @@
-> Note: If you are looking for how to stop vehicles doing u-turns at junctions, see: [[Junction Restrictions]]
+> Want to stop vehicles doing u-turns at junctions? See: [[Junction Restrictions]]
 
 ### Symptom
 
