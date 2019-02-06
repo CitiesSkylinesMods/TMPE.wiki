@@ -18,7 +18,7 @@ In many cases, asset authors will use basic tools to shrink down textures, effec
 
 When the game can't find the colours its looking for, it flashes all or part of the vehicle. This is likely done as a reminder to the asset creator to fix their LOD texture, but it seems some creators release their vehicle without realising there's a problem.
 
-If all vehicle LODs are flashing, it's likely that the game had to rescale textures to fit everything in your graphics RAM (VRAM). This is either due to having too many assets (their textures can't fit in VRAM) or due to user setting low quality textures in graphics settings.
+If all vehicle LODs are flashing, it's likely that the game had to rescale textures. This is either due to having too many assets (their textures can't fit in VRAM) or due to user choosing low quality textures in graphics settings.
 
 ### Solution
 
