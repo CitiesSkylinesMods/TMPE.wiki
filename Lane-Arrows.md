@@ -14,14 +14,14 @@ Choose **Lane Arrows** on the [[toolbar]]:
 
 **Click** a road segment next to a junction to select it.
 
-Floating panels will appear above the road, each panel representing a specific lane:
+Floating panels appear allowing you to edit the directions for each lane.
 
-There are three arrow buttons for each lane: **Left***, **Ahead**, and **Right**. The colour of the arrow indicates whether vehicles can go in that direction when they enter the junction:
+(todo: image)
 
-* **White** = yes
-* **Red** = no
+**Click** the buttons to toggle their state:
 
-**Click** the buttons to toggle their state. You'll also see the lane arrows on the road change to reflect the changes.
+* A **white arrow** means the direction is allowed.
+* A **red arrow** means it's not allowed.
 
 ### Deactivate
 
