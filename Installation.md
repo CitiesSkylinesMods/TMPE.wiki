@@ -37,5 +37,6 @@ You're now ready to start a game! Once in-game, the various tools are accessed v
 
 If you have any problems, please let us know!
 
+* First, try the  [[Troubleshooting]] guide
 * Leave us a comment on the mods' Steam Workshop page
 * Or [post an error report on github](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/new)
