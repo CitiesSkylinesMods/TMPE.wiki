@@ -1,3 +1,5 @@
+**Red links are broken, I'll be finishing the docs over the next week or two**
+
 ### Getting Started:
 
 * [[Installation]]
