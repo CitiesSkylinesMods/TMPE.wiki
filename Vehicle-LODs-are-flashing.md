@@ -1,6 +1,6 @@
 > **LOD** means **Level of Detail**. When you zoom out, the game uses simplified LOD models and textures for assets (cims, buildings, vehicles, etc) to reduce graphics workload.
 
-### Symptoms
+### Symptom
 
 One or more of the following symptoms can occur:
 
@@ -10,7 +10,7 @@ One or more of the following symptoms can occur:
 
 > Shiny black LODs? See: [[Shiny Black Vehicle LODs]]
 
-### Causes
+### Cause
 
 This is almost always caused by the LOD texture not having the correct colours for brake lights or indicators.
 
@@ -20,7 +20,7 @@ When the game can't find the colours its looking for, it flashes all or part of 
 
 If all vehicle LODS are flashing, it's likely that the game had to rescale textures to fit everything in your graphics RAM (VRAM). It can also be caused by low quality setting in the games' graphics settings screen.
 
-### How to fix
+### Solution
 
 Some, but not all vehicles, are flashing:
 
