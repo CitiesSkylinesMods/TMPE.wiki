@@ -39,8 +39,9 @@ Press **Esc** or switch to any other tool when you're finished.
 > * [[Reckless Drivers]] will sometimes ignore lane arrows.
 
 **Can I make exceptions for my bus routes?**
-> * For bus routes, choose **Busses may ignore lane arrows** in [[Policies and Restrictions]] settings.
-> * For emergency routes, choose **Evacuation busses may ignore traffic rules**  in [[Policies and Restrictions]] settings.
+> In [[Policies and Restrictions]] settings:
+> * For normal bus routes, choose **Busses may ignore lane arrows**
+> * For emergency routes, choose **Evacuation busses may ignore traffic rules**
 
 **Why can't I edit lane arrows on highways?**
 > * Lane arrows on highways can't be edited if **Enable highway-specific lane merging/splitting rules** is chosen in [[Policies and Restrictions]] settings.
