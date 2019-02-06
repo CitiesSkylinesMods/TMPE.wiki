@@ -25,6 +25,8 @@ When the game can't find the colours its looking for, it flashes all or part of 
 
 If all vehicle LODS are flashing, it's likely that the game had to rescale textures to fit everything in your graphics RAM (VRAM).
 
+It can also be caused by low quality setting in the games' graphics settings screen.
+
 ### How to fix
 
 **Symptoms 1, 2, and 3:**
@@ -34,4 +36,6 @@ If all vehicle LODS are flashing, it's likely that the game had to rescale textu
 
 **Symptom 4:**
 
-* **Users:** You'll have to unsubscribe some assets (and maybe even mods if they include large image textures) to reduce the amount of VRAM being used. [Kick your subscription addiction](https://steamcommunity.com/sharedfiles/filedetails/?id=449998850)!
+* If your graphics card can handle it, try medium or high quality textures in graphics settings
+    * Note: If you have too many assets, this would actually make things worse
+* You'll have to unsubscribe some assets (and maybe even mods if they include large image textures) to reduce the amount of VRAM being used. [Kick your subscription addiction](https://steamcommunity.com/sharedfiles/filedetails/?id=449998850)!
