@@ -16,7 +16,7 @@ Choose **Junction Restrictions** on the [[toolbar]]:
 
 (todo: screenshot)
 
-Each road or rail leading in to the junction will have 4 icons (or 2, if rail) depicting options specific to that road:
+You'll see icons for each road or rail leading in to the junction:
 
 (todo: describe icons in table)
 
