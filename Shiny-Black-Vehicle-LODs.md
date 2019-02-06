@@ -2,15 +2,16 @@
 
 ### Symptoms
 
-* Some or all vehicle LODs have turned 'shiny black'
-    * Busses, in particular, are seen to suffer the most
+* Some or all vehicle LODs have turned 'black or shiny black'
 * In addition, they may become more box-like (brick-shaped)
+
+> Busses and other large vehicles seem to be more susceptible to this issue
 
 ### Cause
 
-This issue can be caused by an as-yet-unknown fault in a vehicle asset, which causes other vehicle assets to exhibit 'shiny black' LODs.
-
 It's important to note that the vehicles with 'shiny black' LODs aren't usually the problem assets, they are just symptoms of some other asset that is broken (and it doesn't even have to be the same type of vehicle).
+
+This issue is caused by an as-yet-unknown fault in a vehicle asset, which causes other vehicle assets to exhibit 'shiny black' LODs.
 
 ### Solution
 
