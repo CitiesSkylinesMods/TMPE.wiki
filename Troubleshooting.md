@@ -9,7 +9,7 @@ Solutions to some common problems are listed below.
 ### Public transport
 
 * [[Cims not using public transport]]
-* [[Busses are using weird routes]] (see also: [[Broken bus road assets]])
+* [[Busses are using weird routes]]
 
 ### Service vehicles
 
