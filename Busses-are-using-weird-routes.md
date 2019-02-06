@@ -11,7 +11,7 @@ There are numerous causes for these symptoms, including broken road assets, bad 
 
 Try these things in this order:
 
-1. Unsubscribe any roads on this list: [[Broken bus roads]].
+1. Unsubscribe any roads on this list: [[Broken bus road assets]].
 2. In [[Policies and Restrictions]] settings, set **Vehicle restrictions aggression** to **Low**.
     * Did that fix it? If so, make sure there aren't any [[vehicle restrictions]] blocking the desired route
 3. Check the [[speed limits]] applied to bus lanes and adjacent normal road lanes
