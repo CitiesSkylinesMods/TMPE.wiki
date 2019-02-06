@@ -7,6 +7,11 @@
 
 There are numerous causes for these symptoms, including broken road assets, bad road customisations and wrong mod settings.
 
+We are also investigating two possible bugs in TM:PE:
+
+* [#19](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/19): Vehicles not crossing road to enter building on other side (eg. bus terminals)
+* [#30](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/30): Inner bus lane not being used
+
 ### Solution
 
 Try these things in this order:
