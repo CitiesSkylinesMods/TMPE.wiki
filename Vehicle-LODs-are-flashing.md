@@ -18,6 +18,8 @@ In many cases, asset authors will use basic tools to shrink down textures, effec
 
 When the game can't find the colours its looking for, it flashes all or part of the vehicle. This is likely done as a reminder to the asset creator to fix their LOD texture, but it seems some creators release their vehicle without realising there's a problem.
 
+> **Asset creators:** Fix your LODs! Specifically the [**Illumination** (```_i```) and/or **Color** (```_c```) maps](https://cslmodding.info/asset/vehicle/).
+
 If all vehicle LODs are flashing, it's likely that the game had to rescale textures. This is either due to having too many assets (their textures can't fit in VRAM) or due to user choosing low quality textures in graphics settings.
 
 ### Solution
@@ -25,8 +27,6 @@ If all vehicle LODs are flashing, it's likely that the game had to rescale textu
 Some, but not all, vehicles are flashing:
 
 * Unsubscribe the asset, and leave a note on the asset authors workshop page so they and others know there is a LOD problem
-
-> **Asset creators:** Fix your LODs! Specifically the [**Illumination** (```_i```) and/or **Color** (```_c```) maps](https://cslmodding.info/asset/vehicle/).
 
 All vehicles are flashing:
 
