@@ -16,7 +16,7 @@ We are also investigating two possible bugs in TM:PE:
 
 Try these things in this order:
 
-1. Unsubscribe any roads on this list: [[Broken bus road assets]].
+1. Unsubscribe any roads on this list: [[Broken Road Assets]].
 2. In [[Policies and Restrictions]] settings, set **Vehicle restrictions aggression** to **Low**.
     * Did that fix it? If so, make sure there aren't any [[vehicle restrictions]] blocking the desired route
     * Note: There are other things it could have fixed, which you should also check, see: [[Vehicle Restriction Aggression]]
