@@ -36,9 +36,9 @@ This will:
 >  
 > These are **not** removed:
 > * Pedestrians and their pets
-> * Industry workers (eg. farmer or miner)
-> * Service workers and animals (eg. disaster recovery teams and their dogs)
-> * Birds, livestock (farm animals) and other wildlife (deer, dolphins, etc.)
+> * Industry workers (eg. farmers, miners...)
+> * Service workers and animals (eg. disaster recovery teams and their dogs, firemen...)
+> * Birds, livestock (farm animals) and other wildlife (deer, dolphins...)
 
 # See Also
 
