@@ -26,18 +26,19 @@ This will:
 
 **Which vehicles are affected?**
 > These are removed:
-> * Pedestrians, bicycles, busses, taxis
+> * Bicycles, busses, taxis
 > * Cars, motorcycles, vans, trucks, lorries
 > * Emergency, maintenance and service vehicles
 > * Trains (passenger and cargo), trams, metros, monorails, cable cars
 > * Planes (cargo and passenger), Hot air balloons, blimps, helicopters
-> * Ferries, ships (cargo and passenger)
-> * Meteors and tornados (requires [Natural Disasters DLC](https://store.steampowered.com/app/515191/Cities_Skylines__Natural_Disasters/))
+> * Ships (cargo and passenger), ferries
+> * Meteors, tornados (requires [Natural Disasters DLC](https://store.steampowered.com/app/515191/Cities_Skylines__Natural_Disasters/))
 >  
 > These are **not** removed:
+> * Pedestrians and their pets
 > * Industry workers (eg. farmer or miner)
 > * Service workers and animals (eg. disaster recovery teams and their dogs)
-> * Dogs (pets), Birds, livestock (farm animals) and other wildlife (deer, dolphins, etc.)
+> * Birds, livestock (farm animals) and other wildlife (deer, dolphins, etc.)
 
 * TODO: check https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/35
 
