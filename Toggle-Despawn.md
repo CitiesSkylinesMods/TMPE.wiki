@@ -17,4 +17,4 @@ Click the **Toggle Despawn** button on the [[toolbar]] to set the desired state:
 > Cims: *Just disable despawning, duh!*
 
 **I am a lunatic, how can I get bigger traffic jams?**
-> Install the [Real Time](https://steamcommunity.com/sharedfiles/filedetails/?id=1420955187) mod and you will experience spectacular traffic jams during rush hour periods.
+> Install the [Real Time](https://steamcommunity.com/sharedfiles/filedetails/?id=1420955187) mod and you will experience spectacular traffic jams during rush hour periods. Also, Real Time tracks if cims get to work on time, so be sure to check for red buildings on the **Traffic Routes** view!
