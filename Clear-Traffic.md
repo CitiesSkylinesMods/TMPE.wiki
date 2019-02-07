@@ -1,14 +1,18 @@
 > This documentation is under construction
 
-Use this to remove all road traffic, or specific vehicles.
+Use this to remove all vehicles, or specific vehicles.
 
 ### Clear all traffic
 
-Choose **Clear Traffic** on the [[toolbar]]:
+Click **Clear Traffic** on the [[toolbar]]:
 
 (todo: image)
 
-All road traffic will be cleared.
+This will:
+
+* Instantly remove all vehicles (see list in **FAQs** section below)
+* Reset traffic statistics (traffic flows, average lane speeds, etc)
+* Vehicles, including public transport, will then gradually respawn
 
 ### Clear individual vehicle
 
@@ -18,7 +22,24 @@ All road traffic will be cleared.
 # FAQ
 
 **Does this affect frame rate or cause lag?**
-> If you clear all traffic, there might be some momentary lag while large numbers of new vehicles are spawned to replace the traffic you just cleared.
+> Temporarily. There might be some temporary lag if large numbers of vehicles need to respawn (lots of work for path finder).
+
+**Which vehicles are affected?**
+> These are removed:
+> * Pedestrians, bicycles, busses, taxis
+> * Cars, motorcycles, vans, trucks, lorries
+> * Emergency, maintenance and service vehicles
+> * Trains (passenger and cargo), trams, metros, monorails, cable cars
+> * Planes (cargo and passenger), Hot air balloons, blimps, helicopters
+> * Ferries, ships (cargo and passenger)
+> * Meteors and tornados (requires [Natural Disasters DLC](https://store.steampowered.com/app/515191/Cities_Skylines__Natural_Disasters/))
+>  
+> These are **not** removed:
+> * Industry workers (eg. farmer or miner)
+> * Service workers and animals (eg. disaster recovery teams and their dogs)
+> * Dogs (pets), Birds, livestock (farm animals) and other wildlife (deer, dolphins, etc.)
+
+* TODO: check https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/35
 
 # See Also
 
