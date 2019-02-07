@@ -11,7 +11,10 @@ Click **Clear Traffic** on the [[toolbar]]:
 This will:
 
 * Instantly remove all vehicles (see list in **FAQs** section below)
-* Reset traffic statistics (traffic flows, average lane speeds, etc)
+* Reset traffic statistics (traffic flows, average lane speeds...)
+
+And then:
+
 * Vehicles, including public transport, will then gradually respawn
 
 ### Clear individual vehicle
