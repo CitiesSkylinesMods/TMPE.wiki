@@ -5,9 +5,11 @@ The following mods are known to be incompatible with TM:PE:
 * Any older versions of Traffic Manager
 * Transit Addon Mod (TAM)
 * [Traffic++](https://steamcommunity.com/sharedfiles/filedetails/?id=409184143) and [Traffic++ V2](https://steamcommunity.com/sharedfiles/filedetails/?id=626024868)
+* [No Despawn Mod](http://steamcommunity.com/sharedfiles/filedetails/?id=407335588)
 * Enhanced Garbage Truck AI (all versions)
 * Enhanced Hearse AI (all versions)
-* [No Despawn Mod](http://steamcommunity.com/sharedfiles/filedetails/?id=407335588)
+* Any of the **ARIS** mods (all versions)
+* Any mod with **Deprecated** or **Broken** in its title
 * [City Drive](http://steamcommunity.com/sharedfiles/filedetails/?id=844180955)
 * [CSL Service Reserve](https://steamcommunity.com/sharedfiles/filedetails/?id=529979180)
 
