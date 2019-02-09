@@ -18,7 +18,7 @@ The following vehicle types apply to roads:
 
 | Icon                                    | Vehicles        | Notes
 | ---                                     | ---             | ---
-| ![[/img/bus_allowed.png|Bus]]            | **Busses**      |
+| ![Bus](/img/bus_allowed.png)            | **Busses**      |
 | ![Taxi](/img/taxi_allowed.png)          | **Taxis**       | 
 | ![Car](/img/passengercar_allowed.png)   | **Cars**        | Includes motorbikes
 | ![Truck](/img/cargotruck_allowed.png)   | **Trucks**      | Includes Industries DLC trucks
