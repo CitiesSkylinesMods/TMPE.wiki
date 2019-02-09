@@ -1,0 +1,27 @@
+### Log file locations
+
+First, locate your log file...
+
+**Windows:**
+
+> ```<SteamFolder>\SteamApps\common\Cities_Skylines\Cities_Data\output_log.txt```
+
+**Apple Mac:**
+
+> ```Users/<username>/Library/Logs/Unity/Player.log```
+
+**Linux:**
+
+> ```~/.config/unity3d/Colossal Order/Cities: Skylines/Player.log```
+
+### Sharing your log file
+
+Where are you contacting us?
+
+**On Steam**
+
+Log files are too big for Steam, so you'll have to upload the file somewhere else (Google Docs, or some other file sharing site) and send us a link.
+
+**On GitHub (Issues tab)**
+
+Just drag and drop your log file in to your error report or comment. Wait for it to upload, then click the green button (**Submit new issue** or **Comment**).
