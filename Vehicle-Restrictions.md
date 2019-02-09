@@ -16,21 +16,21 @@ Choose **Vehicle Restrictions** on the [[toolbar]]:
 
 The following vehicle types apply to roads:
 
-| Icon                                     | Vehicles        | Notes
-| ---                                      | ---             | ---
-| ![Bus](./img/bus_allowed.png)            | **Busses**      |
-| ![Taxi](./img/taxi_allowed.png)          | **Taxis**       | 
-| ![Car](./img/passengercar_allowed.png)   | **Cars**        | Includes motorbikes
-| ![Truck](./img/cargotruck_allowed.png)   | **Trucks**      | Includes Industries DLC trucks
-| ![Service](./img/service_allowed.png)    | **Services**    | All service vehicles, including emergency vehicles
-| ![Emergency](./img/emergency_allowed.png)| **Emergencies** | Emergency vehicles, but only when responding to emergencies (lights flashing)
+| Icon                                    | Vehicles        | Notes
+| ---                                     | ---             | ---
+| ![Bus](/img/bus_allowed.png)            | **Busses**      |
+| ![Taxi](/img/taxi_allowed.png)          | **Taxis**       | 
+| ![Car](/img/passengercar_allowed.png)   | **Cars**        | Includes motorbikes
+| ![Truck](/img/cargotruck_allowed.png)   | **Trucks**      | Includes Industries DLC trucks
+| ![Service](/img/service_allowed.png)    | **Services**    | All service vehicles, including emergency vehicles
+| ![Emergency](/img/emergency_allowed.png)| **Emergencies** | Emergency vehicles, but only when responding to emergencies (lights flashing)
 
 The following types apply to **train** tracks (including those at **level crossings**):
 
-| Icon                                          | Vehicles
-| ---                                           | ---
-| ![Passenger](./img/passengertrain_allowed.png)| **Passenger Trains**
-| ![Cargo](./img/cargotrain_allowed.png)        | **Cargo Trains**
+| Icon                                         | Vehicles
+| ---                                          | ---
+| ![Passenger](/img/passengertrain_allowed.png)| **Passenger Trains**
+| ![Cargo](/img/cargotrain_allowed.png)        | **Cargo Trains**
 
 **Click** the icons to toggle which vehicle types are allowed:
 
