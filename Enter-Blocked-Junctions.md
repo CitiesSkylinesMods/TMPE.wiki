@@ -24,4 +24,4 @@ Before you can use this feature, you have to enable **Junction Restrictions** in
 
 If you want to customise individual junctions, use the [[Vehicle Restrictions]] tool.
 
-If you want vehicles to be able to enter all blocked junctions by default, enable **Vehicles may enter blocked junctions** in [[Policies and Restrictions]] settings.
+To allow vehicles to enter blocked junctions across the entire map, enable **Vehicles may enter blocked junctions** in [[Policies and Restrictions]] settings. You can still override individual junctions if you want to.
