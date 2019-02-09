@@ -1,1 +1,1 @@
-[[Contributing]] | [Report a bug](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/new) | [Suggest an improvement](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/new)
+[[Contributing]] | [[Report a Bug]] | [Suggest an improvement](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/new)
