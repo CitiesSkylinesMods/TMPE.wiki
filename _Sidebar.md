@@ -10,8 +10,8 @@
     * [[Policies and Restrictions]]
     * [[Overlays]]
     * [[Maintenance]]
-* [[Troubleshooting]]
-* [[Notes for Asset Creators]]
+* [[Report a problem]]
+    * [[Troubleshooting]]
 
 ### [[Toolbar]]:
 
@@ -54,3 +54,4 @@
 * Files:
     * [[Global Configuration]]
     * [[TMPE.log]]
+* [[Notes for Asset Creators]]
