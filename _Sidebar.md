@@ -11,6 +11,7 @@
     * [[Overlays]]
     * [[Maintenance]]
 * [[Troubleshooting]]
+* [[Notes for Asset Creators]]
 
 ### [[Toolbar]]:
 
