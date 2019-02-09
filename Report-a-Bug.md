@@ -5,4 +5,8 @@
 
 ## Create a bug report
 
-If you can, please [[Sharing a Savegame on Steam]].
+If possible, please [[Share your Savegame on Steam]] - this helps us recreate the problem you were having.
+
+Also, please [[Share your Cities Skylines log file]] - this provides full details about any errors that occurred.
+
+You can report bugs on our [Steam Workshop Page]() and also in the [Github **Issues** tab](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/new).
