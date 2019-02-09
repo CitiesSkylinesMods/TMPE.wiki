@@ -10,7 +10,7 @@
     * [[Policies and Restrictions]]
     * [[Overlays]]
     * [[Maintenance]]
-* [[Report a Bug]]
+* **[[Report a Bug]]**
     * [[Troubleshooting]]
 
 ### [[Toolbar]]:
