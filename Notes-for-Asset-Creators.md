@@ -4,7 +4,7 @@ A great source of information for asset creators: https://cslmodding.info/
 
 ## Flashing Vehicle LODs
 
-This is a common problem with vehicle assets, and people often as if it's TM:PE that's causing the problem.
+This is a common problem with vehicle assets, and people often ask if it's TM:PE that's causing the problem.
 
 It's not.
 
