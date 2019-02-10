@@ -15,7 +15,7 @@ You can choose to make some of your cims drive recklessly; they will:
 
 However, they will still obey some rules:
 
-* They will follow custom [[lane connectors]]
+* They will obey custom [[lane connectors]]
 * They will not [[enter blocked junctions]]
 
 ### Enable
