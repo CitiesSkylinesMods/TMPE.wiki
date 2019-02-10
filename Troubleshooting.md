@@ -1,5 +1,12 @@
 Solutions to some common problems are listed below.
 
+### Bugs we are investigating
+
+If you encounter these problems, please [[Report a bug]] to help us track down the problem.
+
+* Changing roads (adding junctions, upgrading, etc) breaks nearby bus routes
+* Service vehicles despawning shortly after leaving service building
+
 ### Broken stuff
 
 * [[Incompatible Mods]]
