@@ -77,3 +77,8 @@ Press **Esc** or switch to any other tool when you're finished.
 > Use these mods to control their speeds:
 > * [Advanced Vehicle Options](https://steamcommunity.com/sharedfiles/filedetails/?id=1548831935) - set max speed of the citizen and bicycle 'vehicles'
 > * [Realistic Walking Speed](https://steamcommunity.com/sharedfiles/filedetails/?id=1412844620) - much more realistic speed, which works great with [RealTime](https://steamcommunity.com/sharedfiles/filedetails/?id=1420955187).
+
+# See Also
+
+* [[Evacuation Bus Rules]]
+* [[Reckless Drivers]]
