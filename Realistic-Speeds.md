@@ -24,6 +24,7 @@ The speed the vehicle travels at is affected by other factors, such as:
     * Automated Toll
     * Bike Ban On Sidewalks (depends on which routes cyclists choose)
     * Studded Tires
+* [[Evacuation Bus Rules]] (requires [Natural Disasters DLC](https://store.steampowered.com/app/515191/Cities_Skylines__Natural_Disasters/))
 
 # FAQ
 
