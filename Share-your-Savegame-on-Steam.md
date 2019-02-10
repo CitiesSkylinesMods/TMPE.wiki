@@ -20,8 +20,10 @@ If there is a warning about the file being private or friends only:
 * Click **Change Visibility** in the sidebar
 * Set it to **Public** (otherwise we won't be able to subscribe to it)
 
-Now copy the URL shown at the top of the savegame **Description** page. It will look something like this:
+Now copy the URL shown at the top of the savegame **Description** page.
+
+It will look something like this:
 
 > ```https://steamcommunity.com/sharedfiles/filedetails/?id=1564441481```
 
-Send us that URL and we'll be able to load your savegame and hopefully reproduce the error you were having.
+Send us your URL and we'll be able to load your savegame and hopefully reproduce the error you were having.
