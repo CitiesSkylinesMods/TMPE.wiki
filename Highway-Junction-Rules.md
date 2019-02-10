@@ -55,7 +55,12 @@ As vehicles drive up an entry ramp, their speed should increase. As they drive d
 > When highway rules are active, the lane arrows are automatically set and can't be changed. However, you can still use [[Lane Connectors]] and/or the [[Lane Change at Junctions]] features if you need to apply some further customisations.
 
 **Where can I highways with different numbers of lanes?**
-> Try [Network Extensions 2](https://steamcommunity.com/sharedfiles/filedetails/?id=812125426), [Highway over a concrete wall](https://steamcommunity.com/workshop/filedetails/?id=1336987320), [中国高速 Langshao China Expressway](https://steamcommunity.com/workshop/filedetails/?id=1292187026), [CSUR](https://steamcommunity.com/workshop/filedetails/?id=1423096565), and UK Roads Revived collections. You can find even more in the Steam Workshop.
+> There are many highway, expressway, motorway and national road assets in the Steam Workshop. Some of our favourites are:
+> * [Network Extensions 2](https://steamcommunity.com/sharedfiles/filedetails/?id=812125426)
+> * [Highway over a concrete wall](https://steamcommunity.com/workshop/filedetails/?id=1336987320)
+> * [中国高速 Langshao China Expressway](https://steamcommunity.com/workshop/filedetails/?id=1292187026)
+> * [CSUR](https://steamcommunity.com/workshop/filedetails/?id=1423096565) (advanced users only!)
+> * UK Roads Revived
 
 # See Also
 
