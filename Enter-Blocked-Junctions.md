@@ -16,12 +16,21 @@ There's not much space between each of those junctions, so vehicles will have to
 
 To get round this problem, you can allow vehicles to enter blocked junctions.
 
-## Enable
+### Enable
 
 Before you can use this feature, you have to enable **Junction Restrictions** in the [[Maintenance]] settings.
 
-## Customise
+### Customise
 
-If you want to customise individual junctions, use the [[Vehicle Restrictions]] tool.
+If you want to customise individual junctions, use the [[Junction Restrictions]] tool.
 
 To allow vehicles to enter blocked junctions across the entire map, enable **Vehicles may enter blocked junctions** in [[Policies and Restrictions]] settings. You can still override individual junctions if you want to.
+
+# FAQ
+
+**Does this affect frame rate or cause lag?**
+> (todo: test to see what effect it has)
+
+# See Also
+
+* [[Junction Restrictions]]
