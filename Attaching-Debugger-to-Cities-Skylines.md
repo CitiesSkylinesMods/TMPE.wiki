@@ -36,10 +36,11 @@ Next, add two environment variables:
     * Choose **OK**
 * On the **Advanced** tab, choose **Environment Variables...**
 * The variables to add are shown below:
-    1. > **key:** ```DNSPY_UNITY_DBG```  
-       > **value:** ```--debugger-agent=transport=dt_socket,server=y,address=127.0.0.1:55555,defer=y,no-hide-debugger```
-    2. > **key:** ```DNSPY_UNITY_DBG2```  
-       > **value:** ```--debugger-agent=transport=dt_socket,server=y,address=127.0.0.1:55555,suspend=n,no-hide-debugger```
+
+1. > **key:** ```DNSPY_UNITY_DBG```  
+   > **value:** ```--debugger-agent=transport=dt_socket,server=y,address=127.0.0.1:55555,defer=y,no-hide-debugger```
+2. > **key:** ```DNSPY_UNITY_DBG2```  
+   > **value:** ```--debugger-agent=transport=dt_socket,server=y,address=127.0.0.1:55555,suspend=n,no-hide-debugger```
 
 Finally, unarchive **dnSpy**:
 
