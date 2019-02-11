@@ -86,10 +86,10 @@ If you want to return the game back to normal:
 
 I'm sure you can work out how to simplify or automate toggling between the two ```mono.dll``` files :)
 
-### Tips:
+### Tips
 
 * Use **Search** tab _(Ctrl+Shift+K)_ for to find class, property, field, method, etc...
-* You can right-click method definitions and select **Analyze** to check where it's used
+* You can right-click a method definition then select **Analyze** to see where it's used
 
 ### Notes
 
