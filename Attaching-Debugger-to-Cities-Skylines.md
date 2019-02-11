@@ -1,5 +1,5 @@
 > **Notes:**
-> * Attaching a debugger to the game can significantly reduce frame rate and cause lots of lag.
+> * Attaching a debugger can significantly reduce frame rate and cause lots of lag.
 > * This has only been tested on Windows.
 
 ### Initial Setup
