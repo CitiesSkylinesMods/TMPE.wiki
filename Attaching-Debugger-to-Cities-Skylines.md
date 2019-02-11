@@ -47,7 +47,7 @@ Finally, unarchive **dnSpy**:
 * Extract the downloaded ```dnSpy-net472.zip``` to a folder
     * It can be anywhere, eg. ```dnSpy/``` on your desktop
 
-### Start a debug session
+### Debugging
 
 > Do this each time you want to debug the game.
 
@@ -75,6 +75,16 @@ Now run the game and attach **dnSpy**:
 * **Right-click** on any of them, then **Sort Assemblies** to make the list easier to work with
 
 That's it, you are debugging. Now your mods are sure to be bugless :P 
+
+### Reverting
+
+If you want to return the game back to normal:
+
+* Exit the game
+* Replace the downloaded ```mono.dll`` with your backup of the original ```mono.dll```
+* Start the game
+
+I'm sure you can work out how to simplify or automate toggling between the two ```mono.dll``` files :)
 
 ### Tips:
 
