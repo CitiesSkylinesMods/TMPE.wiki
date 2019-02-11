@@ -55,7 +55,7 @@ First, launch **dnSpy**:
 
 * Run ```dnSpy.exe```
 * On the left, in **Assembly Explorer**, remove any ```.dll``` files that are listed
-    * Tip: Select one, press **Ctrl+A** then **Delete***
+    * Tip: Select one, press **Ctrl+A** then **Delete**
 
 Now run the game and attach **dnSpy**:
 
