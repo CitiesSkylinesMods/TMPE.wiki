@@ -2,7 +2,7 @@
 > * Attaching a debugger can significantly reduce frame rate and cause lots of lag.
 > * This has only been tested on Windows.
 
-### Initial Setup
+### Setup
 
 > You only need to follow these steps once to set up your debug environment.
 
