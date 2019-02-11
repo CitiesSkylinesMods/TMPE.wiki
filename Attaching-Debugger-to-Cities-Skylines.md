@@ -31,7 +31,7 @@ Now we apply a new ```mono.dll``` and test the game is working:
 
 Next, add two environment variables:
 
-* Press ```Win+R``` (_Run dialog appears_):
+* Press **Win+R** (_Run dialog appears_):
     * Enter ```sysdm.cpl```
     * Choose **OK**
 * On the **Advanced** tab, choose **Environment Variables...**
