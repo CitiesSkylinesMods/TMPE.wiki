@@ -59,7 +59,7 @@ First, launch **dnSpy**:
 
 Now run the game and attach **dnSpy**:
 
-* Start `Cities.exe```
+* Start ```Cities.exe```
 * **Alt+Tab** to **dnSpy** app
 * Press **F5** (or choose **Start**) and select:
     * **Debug Engine:** ```Unity (Connect)```
