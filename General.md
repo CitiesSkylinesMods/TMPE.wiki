@@ -58,6 +58,8 @@ These options affect the quality and responsiveness of the traffic simulation.
     * [[Lane Arrows]]
     * [[Lane Connectors]]
     * [[Vehicle Restrictions]]
+* Notably, it does not apply to:
+    * [[Highway Junction Rules]]
 
 # FAQ
 
