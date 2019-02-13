@@ -8,4 +8,5 @@
 
 > **Asset creators:** Fix your LODs! Specifically the [**Illumination** (```_i```) and/or **Color** (```_c```) maps](https://cslmodding.info/asset/vehicle/).
 
-* We'll list them as we find them
+* [Royal Mail Van Transit](https://steamcommunity.com/sharedfiles/filedetails/?id=1549566008)
+* We'll list more as we find them
