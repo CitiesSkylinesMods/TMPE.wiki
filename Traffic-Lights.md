@@ -22,7 +22,7 @@ Settings:
 
 Tools:
 
-* [[Stop, Yield, Priority]]
 * [[Junction Restrictions]]
 * [[Lane arrows]]
 * [[Lane connectors]]
+* [[Priority, Yield, Stop]]
