@@ -42,6 +42,7 @@ Press **Esc** or switch to any other tool when you're finished.
 
 * [[Lane Arrows]]
 * [[Lane Connectors]]
+* [[Priority, Yield, Stop]]
 
 [[Settings]]:
 
