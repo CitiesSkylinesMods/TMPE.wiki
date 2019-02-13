@@ -20,7 +20,7 @@ Hopefully it's an asset we know about:
 * Quit the game (to desktop)
 * Relaunch the game and see if it's fixed
 
-Still having problems? You'll have to use trial-and-error approach to find the broken asset:
+Still having problems? You'll have to use a [process of elimination](https://en.wikipedia.org/wiki/Process_of_elimination) to find the broken asset:
 
 * If game is running, exit to desktop
 * Launch the Cities: Skylines app
