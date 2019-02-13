@@ -23,7 +23,7 @@
     * [[Junction Restrictions]]
     * [[Lane Arrows]]
     * [[Lane Connector]]
-    * [[Stop, Yield, Priority]]
+    * [[Priority, Yield, Stop]]
     * [[Traffic Lights]]
 * Vehicles:
     * [[Clear Traffic]]
