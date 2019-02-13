@@ -1,6 +1,6 @@
 Use this signs to define the priorities of roads entering a junction.
 
-## Activate
+# Activate
 
 Choose **Priority Signs** on the [[Toolbar]]:
 
@@ -8,11 +8,11 @@ Choose **Priority Signs** on the [[Toolbar]]:
 
 > Button missing? Enable **Priority Signs** in [[Maintenance]] settings.
 
-## Customise
+# Customise
 
 First, [[Select a Junction]] to customise.
 
-### Adding signs
+## Adding signs
 
 If the junction has no priority signs, empty spots will appear where you can place the signs:
 
@@ -24,13 +24,13 @@ If the junction has no priority signs, empty spots will appear where you can pla
 
 > Tip: If you click a second time, the sign will change to **Yield** ("give way") and all other roads at the junction will be given **Priority** sign.
 
-### Changing signs
+## Changing signs
 
 **Click** any sign to cycle through the available options:
 
 (todo: table listing options)
 
-### Removing signs
+## Removing signs
 
 **Click** the red **X** icon in the middle of the junction to clear signs for that junction.
 
