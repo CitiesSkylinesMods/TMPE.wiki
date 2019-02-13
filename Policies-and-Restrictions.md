@@ -31,7 +31,7 @@ Use these [[settings]] to customise the default behaviour of roads and junctions
 **Vehicles follow priority rules at junctions with timed traffic lights**
 
 * This can be used to make vehicles yield at unprotected turning lights.
-* See: [[Unprotected Turns]]
+* See: [[Priority, Yield, Stop]] and [[Unprotected Turns]]
 
 ### On Roads
 
