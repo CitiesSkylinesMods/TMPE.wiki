@@ -13,6 +13,12 @@
 * [Royal Mail Van Transit](https://steamcommunity.com/sharedfiles/filedetails/?id=1549566008)
 * We'll list more as we find them
 
+### Distorted LODs
+
+> If you still want to use the vehicle, you could try an extreme option: [Disable LODs!](https://steamcommunity.com/sharedfiles/filedetails/?id=561888259)  
+
+* [NS Mercedes Sprinter Ambulance](https://steamcommunity.com/sharedfiles/filedetails/?id=447824501)
+
 ### Bloated Assets
 
 > To find bloated assets, which can reduce frame rate and cause lag, use the [Mesh Info mod](https://steamcommunity.com/sharedfiles/filedetails/?id=453956891).
