@@ -1,25 +1,38 @@
-> **LOD** means **Level of Detail**. When you zoom out, the game uses simplified LOD models and textures for assets (cims, buildings, vehicles, etc) to reduce graphics workload.
+# Symptoms
 
-### Symptoms
+> **LOD** means **Level of Detail**. When you zoom out, the game uses simplified LOD models and textures for assets (cims, buildings, vehicles, etc) to reduce graphics workload.
 
 * Some or all vehicle LODs have turned 'black or shiny black'
 * In addition, they may become more box-like (brick-shaped)
+* Busses and other large vehicles seem to be more susceptible to this issue
 
-> Busses and other large vehicles seem to be more susceptible to this issue
-
-### Cause
+# Cause
 
 It's important to note that the vehicles with 'shiny black' LODs aren't usually the problem assets, they are just symptoms of some other asset that is broken (and it doesn't even have to be the same type of vehicle).
 
-This issue is caused by an as-yet-unknown fault in a vehicle asset, which causes other vehicle assets to exhibit 'shiny black' LODs.
+The problem is caused by an as-yet-unknown fault in a vehicle asset, which causes other vehicle assets to exhibit 'shiny black LODs'.
 
-### Solution
+# Solution
 
-Check the list of [[Broken Vehicle Assets]] and unsubscribe any you have installed.
+Hopefully it's an asset we know about:
 
-You have to use trial and error to find which asset is broken.
+* Unsubscribe any [[Broken Vehicle Assets]]
+* Quit the game (to desktop)
+* Relaunch the game and see if it's fixed
 
-* Disable a batch of assets ([**Content Manager > Assets**](https://skylines.paradoxwikis.com/Content_Manager))
-* Load a game and see if that fixed the problem
-    * **Fixed?** One of those vehicles is the problem; enable one at a time until you find the one that breaks LODs
-    * **Not fixed?** Enable the previous batch and disable a new batch, repeat the process above
+Still having problems? You'll have to use trial-and-error approach to find the broken asset:
+
+* If game is running, exit to desktop
+* Launch the Cities: Skylines app
+* Disable a batch of assets ([**Main Menu > Content Manager > Assets**](https://skylines.paradoxwikis.com/Content_Manager))
+* Load a savegame - any better?
+    * **Fixed?** One of the disabled vehicles is the problem; enable one at a time until you find the one that breaks LODs
+    * **Not fixed?** Enable the previous batch, then disable a new batch, and repeat the process (yeah, it's a pain)
+
+If you find a broken asset, please, PLEASE, let us know! We'll add it to our list.
+
+# Fixed?
+
+If not, please let us know: [[Report a Bug]]
+
+Other problems? See: [[Troubleshooting]]
