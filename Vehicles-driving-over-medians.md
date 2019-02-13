@@ -1,22 +1,28 @@
 > Want to stop vehicles doing u-turns at junctions? See: [[Junction Restrictions]]
 
-### Symptom
+# Symptom
 
 * Vehicles are driving over medians or central barriers
 * This can also apply to bus routes
 
-### Cause
+# Cause
 
-This is almost certainly caused by the road asset itself.
+This is mostly caused by a bug in the vanilla game, where it ignores some settings of the road.
 
-### Solution
+In some cases it can also be caused by broken road assets.
 
-* Unsubscribe any [[Broken Road Assets]]
-* Use [[Lane Connectors]] to control lane changes at nodes and/or junctions.
-* At junctions you can also use [[Lane Arrows]] to get the same effect.
+> **Asset authors:** You should always set [**```NetInfo.m_CanCrossLane```**](https://cslmodding.info/asset/network/):
+> * ```true```: Allow vehicles to cross on-coming traffic
+> * ```false```: Vehicles unable to cross on-coming traffic
 
-> **Asset authors:** You should test with different values of the **```NetInfo.m_CanCrossLane```** setting:
-> * ```true```: Allow vehicles to cross medians
-> * ```false```: Vehicles unable to cross medians
->  
-> See also: [CLS Modding Guide](https://cslmodding.info/asset/network/)
+# Solution
+
+* First, unsubscribe any [[Broken Road Assets]]
+* Use [[Lane Connectors]] to precisely control where vehicles can go
+    * The **Straight Ahead** feature  of the lane connector is often useful for this
+
+# Fixed?
+
+If not, please let us know: [[Report a Bug]]
+
+Other problems? See: [[Troubleshooting]]
