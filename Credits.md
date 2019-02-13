@@ -28,9 +28,10 @@ Junctions:
 
 Priority:
 
-* Priority
-* Yield
-* Stop
+* Priority - [Roadgeek 2005 SignBacks - Michael D. Adams](https://www.fontspace.com/michael-d-adams/roadgeek-2005/2910/charmap)
+* Yield - [Roadgeek 2005 SignBacks - Michael D. Adams](https://www.fontspace.com/michael-d-adams/roadgeek-2005/2910/charmap)
+* Stop - [Roadgeek 2005 SignBacks - Michael D. Adams](https://www.fontspace.com/michael-d-adams/roadgeek-2005/2910/charmap) (text font unknown; not from RoadGeek series)
+* Empty Spot - [Victor Phillip](https://github.com/VictorPhilipp), updated by [aubergine10](https://github.com/aubergine10)
 
 Speeds:
 
