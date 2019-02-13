@@ -27,9 +27,9 @@ It has taken a huge amount of effort by [many people over many years](https://gi
 
 Logo:
 
-* Traffic Lights - [IconDrawer](http://www.icondrawer.com/icons_512_addon_preview.php)
-
 > **Commercial Image**, licensed to [FireController1847](https://github.com/FireController1847) for use with TM:PE
+
+* Traffic Lights - [IconDrawer](http://www.icondrawer.com/icons_512_addon_preview.php)
 
 Backgrounds:
 
