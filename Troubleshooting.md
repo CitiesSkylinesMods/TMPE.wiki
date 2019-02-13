@@ -7,6 +7,10 @@ If you encounter these problems, please [[Report a bug]] to help us track down t
 * Changing roads (adding junctions, upgrading, etc) breaks nearby bus routes
 * Service vehicles despawning shortly after leaving service building
 
+### Settings
+
+* [[Settings not copied from old TMPE]]
+
 ### Broken stuff
 
 * [[Incompatible Mods]]
