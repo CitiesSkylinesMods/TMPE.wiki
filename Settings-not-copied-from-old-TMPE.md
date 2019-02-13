@@ -15,10 +15,12 @@ This can be caused by two things:
 # Solution
 
 * Fully **unsubscribe** old versions of the mod:
-    * You can do this either in **Content Manager > Mods** or via the Steam Workshop page for a mod.
-    * Also, make sure you don't have any [[Incompatible Mods]] installed.
+    * Do this from **Content Manager > Mods**, or from the Steam Workshop page for a mod
+    * Also, make sure you don't have any [[Incompatible Mods]] installed
 * Exit the game completely, and then start it again
 * Make sure the current version of **TM:PE** is enabled in **Content Manager > Mods**
+
+> Remember: Mod settings are per save, so you'll need to load a save to see them
 
 You should now see settings and customisations work when you load a saved game.
 
