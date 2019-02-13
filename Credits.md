@@ -25,6 +25,12 @@ It has taken a huge amount of effort by [many people over many years](https://gi
 
 # Icons
 
+Logo:
+
+* Traffic Lights - [IconDrawer](http://www.icondrawer.com/icons_512_addon_preview.php)
+
+> **Commercial Image**, licensed to [FireController1847](https://github.com/FireController1847) for use with TM:PE
+
 Backgrounds:
 
 * Green and red circles - [Victor Phillip](https://github.com/VictorPhilipp)
