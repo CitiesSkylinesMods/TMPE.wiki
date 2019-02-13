@@ -2,6 +2,10 @@
 
 # Icons
 
+Backgrounds:
+
+* Green and red circles - [Victor Phillip](https://github.com/VictorPhilipp)
+
 Vehicles:
 
 * Bicycle
@@ -10,7 +14,7 @@ Vehicles:
 * Car
 * Truck
 * Services - [Public Domain Nouns](https://thenounproject.com/term/recycle/60/)
-* Emergency - Uses [**Roadgeek 2005 Mittelschrift**](https://www.fontspace.com/michael-d-adams/roadgeek-2005/2890/charmap) - Michael D. Adams
+* Emergency - [Roadgeek 2005 Mittelschrift - Michael D. Adams](https://www.fontspace.com/michael-d-adams/roadgeek-2005/2890/charmap)
 * Passenger Train - [Rémy Médard](https://thenounproject.com/term/passenger/188591/)
 * Cargo Train (I have link for this on other computer)
 
@@ -30,4 +34,5 @@ Priority:
 
 Speeds:
 
-* Uses [**Roadgeek 2005 Mittelschrift**](https://www.fontspace.com/michael-d-adams/roadgeek-2005/2890/charmap) font - Michael D. Adams
+* 10..130 - [Roadgeek 2005 Mittelschrift - Michael D. Adams](https://www.fontspace.com/michael-d-adams/roadgeek-2005/2890/charmap)
+* 'No Limit' - [Victor Phillip](https://github.com/VictorPhilipp)
