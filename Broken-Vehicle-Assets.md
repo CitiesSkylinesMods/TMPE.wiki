@@ -12,3 +12,9 @@
 
 * [Royal Mail Van Transit](https://steamcommunity.com/sharedfiles/filedetails/?id=1549566008)
 * We'll list more as we find them
+
+### Bloated Assets
+
+> To find bloated assets, which can reduce frame rate and cause lag, use the [Mesh Info mod](https://steamcommunity.com/sharedfiles/filedetails/?id=453956891).
+
+* [Audi TT](https://steamcommunity.com/sharedfiles/filedetails/?id=449730427) - huge LOD (1800 tris!)
