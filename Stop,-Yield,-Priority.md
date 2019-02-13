@@ -7,3 +7,55 @@ Choose **Priority Signs** on the [[Toolbar]]:
 (todo: image)
 
 > Button missing? Enable **Priority Signs** in [[Maintenance]] settings.
+
+### Customise
+
+First, [[Select a Junction]] to customise.
+
+#### Adding signs
+
+If the junction has no priority signs, empty spots will appear where you can place the signs:
+
+(todo: image)
+
+**Click** a spot to add a **Priority** ("right of way") sign to it.
+
+(todo: image)
+
+> Tip: If you click a second time, the sign will change to **Yield** ("give way") and all other roads at the junction will be given **Priority** sign.
+
+#### Changing signs
+
+**Click** any sign to cycle through the available options:
+
+(todo: table listing options)
+
+#### Removing signs
+
+**Click** the red **X** icon in the middle of the junction to clear signs for that junction.
+
+# Notes
+
+When traffic from multiple roads is entering a junction, there can be confusion over who gets to enter the junction first.
+
+> **Confusion** causes hesitation. **Hesitation** causes delays. **Delays** cause traffic jams.
+
+To reduce confusion, standard road rules apply to all junctions. From the perspective of a driver:
+
+If vehicles drive on the **right**:
+
+(todo: need to find a clear way to explain this)
+
+If vehicles drive on the **left**:
+
+(todo: need to find a clear way to explain this)
+
+# FAQ
+
+**Does this affect frame rate or cause lag?**
+> Very little. The game already has to determine priority order of roads at a junction; we're just feeding it custom information.
+
+# Related
+
+* [[Traffic Lights]]
+* [[Junction Restrictions]]
