@@ -4,11 +4,11 @@ Use this tool to customise lane arrows at road junctions.
 
 ### Activate
 
-Choose **Lane Arrows** on the [[toolbar]]:
+Choose **Lane Arrows** on the [[Toolbar]]:
 
 (todo: image)
  
-> Button missing? Enable **Lane Arrows** in [[maintenance]] settings.
+> Button missing? Enable **Lane Arrows** in [[Maintenance]] settings.
 
 ### Customise
 
