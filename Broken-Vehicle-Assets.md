@@ -6,8 +6,8 @@
 
 ### [[Vehicle LODs are flashing]]:
 
-> **Users:** If you desperately want to use the vehicle, you could try an extreme option: [Disable LODs!](https://steamcommunity.com/sharedfiles/filedetails/?id=561888259) (You'll need a top-end graphics card for this!)  
-> **Asset creators:** Fix your LODs! Specifically the [**Illumination** (```_i```) and/or **Color** (```_c```) maps](https://cslmodding.info/asset/vehicle/).
+> * **Users:** If you desperately want to use the vehicle, you could try an extreme option: [Disable LODs!](https://steamcommunity.com/sharedfiles/filedetails/?id=561888259) (You'll need a top-end graphics card for this!)
+> * **Asset creators:** Fix your LODs! Specifically the [**Illumination** (```_i```) and/or **Color** (```_c```) maps](https://cslmodding.info/asset/vehicle/).
 
 * [Royal Mail Van Transit](https://steamcommunity.com/sharedfiles/filedetails/?id=1549566008)
 * We'll list more as we find them
