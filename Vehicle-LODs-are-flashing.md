@@ -30,6 +30,8 @@ Some, but not all, vehicles are flashing:
 * For any other assets, unsubscribe as applicable (please let us know so we can add to our list)
 * Please leave a comment on the asset workshop page so author and other users know it has a problem
 
+> If you desperately want to use the vehicle, you could try an extreme option: [Disable LODs!](https://steamcommunity.com/sharedfiles/filedetails/?id=561888259) (You'll need a top-end graphics card for this!)
+
 All vehicles are flashing:
 
 * Subscribe and activate the [Loading Screen Mod](https://steamcommunity.com/workshop/filedetails/?id=667342976) - it greatly reduces RAM and VRAM consumption, especially if you have lots of assets
