@@ -1,4 +1,4 @@
-> this is temporary page, needs to go in main repo
+> this is temporary page, will eventually move to main repo
 
 # Code
 
@@ -45,7 +45,7 @@ Vehicles:
 * Services - [Public Domain Nouns](https://thenounproject.com/term/recycle/60/)
 * Emergency - [Roadgeek 2005 Mittelschrift - Michael D. Adams](https://www.fontspace.com/michael-d-adams/roadgeek-2005/2890/charmap)
 * Passenger Train - [Rémy Médard](https://thenounproject.com/term/passenger/188591/)
-* Cargo Train (I have link for this on other computer)
+* Cargo Train - [Gatot Supriyadi](https://thenounproject.com/term/boxes/2133988/)
 
 Junctions:
 
