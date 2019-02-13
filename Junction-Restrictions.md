@@ -4,11 +4,11 @@ Use this tool to customise various features of road junctions.
 
 ### Activate
 
-Choose **Junction Restrictions** on the [[toolbar]]:
+Choose **Junction Restrictions** on the [[Toolbar]]:
 
 (todo: image)
  
-> Button missing? Enable **Junction Restrictions** in [[maintenance]] settings.
+> Button missing? Enable **Junction Restrictions** in [[Maintenance]] settings.
 
 ### Customise
 
@@ -26,7 +26,7 @@ You'll see icons for each road or rail leading in to the junction:
 
 Press **Esc** or switch to any other tool when you're finished.
 
-> The junction icons will disappear, unless you enabled persistent [[overlays]].
+> The junction icons will disappear, unless you enabled persistent [[Overlays]].
 
 # FAQ
 
