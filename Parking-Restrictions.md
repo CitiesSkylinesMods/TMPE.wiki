@@ -4,11 +4,11 @@ Use this tool to customise on-road parking.
 
 ### Activate
 
-Choose **Parking Restrictions** on the [[toolbar]]:
+Choose **Parking Restrictions** on the [[Toolbar]]:
 
 (todo: image)
 
-> Button missing? Enable **Parking Restrictions** in [[maintenance]] settings.
+> Button missing? Enable **Parking Restrictions** in [[Maintenance]] settings.
 
 ### Customise
 
@@ -26,7 +26,7 @@ Applicable parking lanes are shown on the map:
 
 Press **Esc** or switch to any other tool when you're finished.
 
-> The parking icons will disappear, unless you enabled persistent [[overlays]].
+> The parking icons will disappear, unless you enabled persistent [[Overlays]].
 
 # FAQ
 
@@ -35,7 +35,7 @@ Press **Esc** or switch to any other tool when you're finished.
 
 **Some roads don't have parking icons?**
 > * The road has to support in-road parking lanes; there's no way to add parking to roads that don't support it.
-> * Green 'parking allowed' icons aren't shown in the persistent [[overlays]]; they only appear while the parking restrictions tool is active.
+> * Green 'parking allowed' icons aren't shown in the persistent [[Overlays]]; they only appear while the parking restrictions tool is active.
 > * Parking icons disappear if the road is too far from the camera; move the camera closer to the road.
 
 **Some vehicles still use the parking lanes**
