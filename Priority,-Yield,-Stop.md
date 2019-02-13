@@ -55,6 +55,10 @@ If vehicles drive on the **left**:
 **Does this affect frame rate or cause lag?**
 > Very little. The game already has to determine priority order of roads at a junction; we're just feeding it custom information.
 
+**Some vehicles seem to ignore the rules!**
+> * [[Reckless Drivers]] ignore priority rules
+> * Emergency vehicles, while responding to emergencies, can ignore the rules
+
 # Related
 
 * [[Traffic Lights]]
