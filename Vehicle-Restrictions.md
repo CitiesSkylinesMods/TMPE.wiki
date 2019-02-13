@@ -2,11 +2,11 @@ Use this tool to restrict which vehicle types can use your roads and rails.
 
 ### Activate
 
-Choose **Vehicle Restrictions** on the [[toolbar]]:
+Choose **Vehicle Restrictions** on the [[Toolbar]]:
 
 (todo: image)
 
-> Button missing? Enable **Vehicle Restrictions** in [[maintenance]] settings.
+> Button missing? Enable **Vehicle Restrictions** in [[Maintenance]] settings.
 
 ### Customise
 
@@ -42,7 +42,7 @@ The following types apply to **train** tracks (including those at **level crossi
 
 Press **Esc** or switch to any other tool when you're finished.
 
-> The restriction icons will disappear, unless you enabled persistent [[overlays]].
+> The restriction icons will disappear, unless you enabled persistent [[Overlays]].
 
 # Notes
 
@@ -53,11 +53,11 @@ Remember to provide alternate routes for vehicles, otherwise they might not be a
 # FAQ
 
 **Does it affect framerate or cause lag?**
-> Yes, a little; it adds extra work for the pathfinder especially if you use the feature extensively. If that's a problem, you can disable the feature in [[maintenance]] settings.
+> Yes, a little; it adds extra work for the pathfinder especially if you use the feature extensively. If that's a problem, you can disable the feature in [[Maintenance]] settings.
 
 **Why are my restrictions being ignored?**
 > * [[Reckless Drivers]] ignore vehicle restrictions.
-> * By default, restrictions only affect vehicles spawned after the restriction was defined. If you want existing vehicles to be updated, enable **Customisations come in to effect immediately** in [[general]] settings.
+> * By default, restrictions only affect vehicles spawned after the restriction was defined. If you want existing vehicles to be updated, enable **Customisations come in to effect immediately** in [[General]] settings.
 > * Restrictions are implemented as a 'pathfinding cost'; if a vehicle has no other route to a destination, it will ignore the restrictions. For more information see: [[Vehicle Restriction Aggression]].
 
 **Some traffic is unexpectedly avoiding my roads**
