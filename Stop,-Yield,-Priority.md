@@ -18,11 +18,11 @@ If the junction has no priority signs, empty spots will appear where you can pla
 
 (todo: image)
 
-**Click** a spot to add a **Priority** ("right of way") sign to it.
+**Click** a spot to add a **Priority** ("right of way") sign:
 
 (todo: image)
 
-> Tip: If you click a second time, the sign will change to **Yield** ("give way") and all other roads at the junction will be given **Priority** sign.
+> Tip: Save time by starting with a non-priority road: Click twice to give it a **Yield** ("give way") sign, and all other roads at the junction will automatically be given **Priority** signs.
 
 ## Changing signs
 
