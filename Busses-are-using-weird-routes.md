@@ -1,9 +1,9 @@
-### Symptom
+# Symptom
 
 * Bus routes are taking huge detours rather than shortest route
 * Bus routes aren't taking advantage of bus lanes
 
-### Cause
+# Cause
 
 There are numerous causes for these symptoms, including broken road assets, bad road customisations and wrong mod settings.
 
@@ -12,7 +12,7 @@ We are also investigating two possible bugs in TM:PE:
 * [#19](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/19): Vehicles not crossing road to enter building on other side (eg. bus terminals)
 * [#30](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/30): Inner bus lane not being used
 
-### Solution
+# Solution
 
 Try these things in this order:
 
@@ -31,4 +31,8 @@ Try these things in this order:
         * In [[junction restrictions]], enable **Vehicles going straight on may change lanes** (you can set this as default for all junctions in [[Policies and Restrictions]] settings)
     * If the bus still can't reach the desired lane, see: [[Flexible Bus Routing]]
 
-If you're still having problems, please ask for assistance on the mods' Steam workshop page
+# Fixed?
+
+If not, please let us know: [[Report a Bug]]
+
+Other problems? See: [[Troubleshooting]]
