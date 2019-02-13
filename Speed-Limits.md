@@ -12,11 +12,11 @@ You can set the speed for individual lanes, segments or even networks.
 
 ### Activate
 
-Choose **Speed Limits** on the [[toolbar]]:
+Choose **Speed Limits** on the [[Toolbar]]:
 
 (todo: image)
 
-> Button missing? Enable **Speed Limits** on the [[maintenance]] tab.
+> Button missing? Enable **Speed Limits** in [[Maintenance]] settings.
 
 ### Customise
 
@@ -66,7 +66,7 @@ For example, if you **Alt+Click** the bridge of a small 2-lane road to set its s
 
 Press **Esc** or switch to any other tool when you're finished.
 
-> The speed icons will disappear, unless you enabled persistent [[overlays]].
+> The speed icons will disappear, unless you enabled persistent [[Overlays]].
 
 # FAQ
 
