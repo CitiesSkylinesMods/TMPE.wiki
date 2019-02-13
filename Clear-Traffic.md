@@ -4,7 +4,7 @@ Use this to remove all vehicles, or specific vehicles.
 
 ### Clear all traffic
 
-Click **Clear Traffic** on the [[toolbar]]:
+Click **Clear Traffic** on the [[Toolbar]]:
 
 (todo: image)
 
@@ -25,7 +25,7 @@ And then:
 # FAQ
 
 **Does this affect frame rate or cause lag?**
-> Temporarily. There might be some temporary lag if large numbers of vehicles need to respawn (lots of work for path finder).
+> Temporarily. There might be some lag if large numbers of vehicles need to respawn (lots of work for pathfinder).
 
 **[Which vehicles are affected?](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/35)**
 > These are removed:
