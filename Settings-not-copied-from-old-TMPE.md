@@ -2,7 +2,7 @@
 
 After installing or updating the mod:
 
-* Mod [[settings]] from older version are not showing
+* Mod [[settings]] from older version are not showing, and/or...
 * Road and/or rail customisations (speed, lanes, etc) are not showing
 
 # Cause
