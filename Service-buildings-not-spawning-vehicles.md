@@ -25,8 +25,9 @@ There are many possible causes for this, including:
 First, check game settings, mods and assets:
 
 * Check your [service budgets](https://skylines.paradoxwikis.com/Economy#Budget):
-    * Try setting a budget of 100% (for day and night) and see if that helps
     * A budget lower than 100% will reduce the number of vehicles that can spawn from service buildings
+    * If you use [Total Autobudget](https://steamcommunity.com/sharedfiles/filedetails/?id=1541897355) mod, turn it off - it always reduces budget until there's only spare vehicle in service buildings
+    * Try setting a budget of 100% (for day and night) and see if that helps
 * Check configuration of any mods that limit, restrict or control service vehicle spawning
     > Common mods that can restrict vehicle spawning:
     > * [Advanced Vehicle Options (**AVO**)](https://steamcommunity.com/sharedfiles/filedetails/?id=1548831935) ([older version](https://steamcommunity.com/sharedfiles/filedetails/?id=442167376))
