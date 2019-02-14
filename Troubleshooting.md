@@ -28,6 +28,7 @@ If you encounter these problems, please [[Report a bug]] to help us track down t
 
 ### Service vehicles
 
+* [[Hearses not spawning]]
 * [[Service buildings not spawning vehicles]]
 
 ### General routing issues
