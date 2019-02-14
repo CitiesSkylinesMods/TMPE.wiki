@@ -1,8 +1,8 @@
-# Symptom
-
 > Before you start:
 > * Problems with hearses? Try [[Hearses not spawning]] first.
 > * Problems with busses? See: [[Troubleshooting]] (there's a section on public transport)
+
+# Symptom
 
 One or more of the following may be happening:
 
