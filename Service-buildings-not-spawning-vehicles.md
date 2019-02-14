@@ -37,6 +37,8 @@ First, check game settings, mods and assets:
 * If you use vehicle assets from the workshop, check they are still subscribed and working
     * Sometimes asset creator deletes their asset and it will disappear from the game
 * There is a bug with [Industries DLC](https://store.steampowered.com/app/715194/Cities_Skylines__Industries/) vehicles; they don't have right vehicle categories (see AVO link above for details). If you disable them without suitable replacements, your industry will suffer.
+* Make sure your service buildings, and any buildings its vehicles must reach, are within 2 units (small zoning squares) of a road; if they are further away, they will not connect to the road.
+* Install the [Watch It](https://steamcommunity.com/sharedfiles/filedetails/?id=1643902284) mod, and check that you have not reached any game limits
 
 Still not working? Let's check TM:PE settings and customisations:
 
