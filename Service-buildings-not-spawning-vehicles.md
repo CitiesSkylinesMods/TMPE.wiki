@@ -1,12 +1,14 @@
 # Symptom
 
+> Before you start:
+> * Problems with hearses? Try [[Hearses not spawning]] first.
+> * Problems with busses? See: [[Troubleshooting]] (there's a section on public transport)
+
 One or more of the following may be happening:
 
 * One or more services are not spawning vehicles
 * Service vehicles spawn, but quickly disappear (despawn)
 * Service buildings spawn only a few vehicles, but never reach their full capacity
-
-> Problems with busses? See: [[Troubleshooting]]
 
 # Cause
 
