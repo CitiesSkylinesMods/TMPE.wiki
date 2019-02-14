@@ -1,27 +1,51 @@
-In [[Policies and Restrictions]] settings, set **Vehicle restrictions aggression** to **Low**.
+# Symptom
 
-> Remember to reset the value after testing ;)
+One or more of the following may be happening:
 
-Does that solve the problem?
+* One or more services are not spawning vehicles
+* Service vehicles spawn, but quickly disappear (despawn)
+* Service buildings spawn only a few vehicles, but never reach their full capacity
 
-### Yes
+> Problems with busses? See: [[Troubleshooting]]
 
-* Check your [[speed limits]] - if the whole route is really slow it could stop vehicles using it
-* Make sure there aren't any [[vehicle restrictions]] blocking the desired route
+# Cause
 
-Problem solved?
+There are many possible causes for this, including:
 
-### No
+* Bad road configuration
+* Insufficient service budget
+* Vehicle management mods doing strange things
+* Missing workshop assets
+* Bad road customisation (particularly vehicle restrictions)
 
-* Check your budget for the service
-    * Lower budget = fewer vehicles available per building
-    * Set budget to 100% or higher and see if that helps
-* Mods that control which vehicles can spawn might cause problems, especially if a vehicle asset has been removed from the workshop
-    * Check which vehicles are selected for the service building or transport route
-    * If you are using a service limiter (eg. District Service Limit) check that the settings are still valid, for example does the district still exist?
-    * Make sure the vehicle asset still exists (use [Advanced Vehicle Options](https://steamcommunity.com/sharedfiles/filedetails/?id=1548831935) (AVO) mod to see which vehicles you have installed)
-    * Note that there's a bug with Industries DLC vehicles; they don't have right vehicle categories (see AVO link above for details). If you disable them without suitable replacements, your industry will suffer.
-* Check your [[lane connectors]] allow the required route
-* If you use [[timed traffic lights]], make sure they have 'green time' for the required route
+# Solution
 
-If you're still having problems, please ask for assistance on the mods' Steam workshop page.
+First, check game settings, mods and assets:
+
+* Check your [service budgets](https://skylines.paradoxwikis.com/Economy#Budget):
+    * Try setting a budget of 100% (for day and night) and see if that helps
+    * A budget lower than 100% will reduce the number of vehicles that can spawn from service buildings
+* Check the settings/configuration of any mods that limit, restrict or control service vehicle spawning
+    > Common mods that can restrict vehicle spawning:
+    > * [Advanced Vehicle Options (AVO)](https://steamcommunity.com/sharedfiles/filedetails/?id=1548831935) ([older version](https://steamcommunity.com/sharedfiles/filedetails/?id=442167376))
+    > * [District Service Limit 3](https://steamcommunity.com/sharedfiles/filedetails/?id=1181352643) (check district still exists)
+    > * [Service Vehicles Manager 2](https://steamcommunity.com/sharedfiles/filedetails/?id=1632320836)
+    > * [Service Vehicle Selector 2](https://steamcommunity.com/sharedfiles/filedetails/?id=934994075)
+* If you use vehicle assets from the workshop, check they are still subscribed and working
+    * Sometimes asset creator deletes their asset and it will disappear from the game
+    * There is a bug with [Industries DLC](https://store.steampowered.com/app/715194/Cities_Skylines__Industries/) vehicles; they don't have right vehicle categories (see AVO link above for details). If you disable them without suitable replacements, your industry will suffer.
+
+Still not working? Let's check TM:PE settings and customisations:
+
+* In [[Policies and Restrictions]] settings, disable **Ban private cars and trucks on bus lanes**
+    > If that solves the problem, [please let us know](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/85)
+* In [[Policies and Restrictions]] settings, set **[[Vehicle restriction aggression]]** to **Low**
+    * If that fixed it, your [[Vehicle Restrictions]] and/or [[Speed Limits]] are the problem
+* Check your [[Lane Connectors]] and [[Lane Arrows]] - can vehicles reach their destinations?
+* Likewise, check any [[Traffic Lights]] - do they have 'green time' for the required route?
+
+# Fixed?
+
+If not, please let us know: [[Report a Bug]]
+
+Something else? See: [[Troubleshooting]]
