@@ -25,7 +25,7 @@ First, check game settings, mods and assets:
 * Check your [service budgets](https://skylines.paradoxwikis.com/Economy#Budget):
     * Try setting a budget of 100% (for day and night) and see if that helps
     * A budget lower than 100% will reduce the number of vehicles that can spawn from service buildings
-* Check the settings/configuration of any mods that limit, restrict or control service vehicle spawning
+* Check configuration of any mods that limit, restrict or control service vehicle spawning
     > Common mods that can restrict vehicle spawning:
     > * [Advanced Vehicle Options (AVO)](https://steamcommunity.com/sharedfiles/filedetails/?id=1548831935) ([older version](https://steamcommunity.com/sharedfiles/filedetails/?id=442167376))
     > * [District Service Limit 3](https://steamcommunity.com/sharedfiles/filedetails/?id=1181352643) (check district still exists)
@@ -38,7 +38,7 @@ First, check game settings, mods and assets:
 Still not working? Let's check TM:PE settings and customisations:
 
 * In [[Policies and Restrictions]] settings, disable **Ban private cars and trucks on bus lanes**
-    > If that solves the problem, [please let us know](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/85)
+    * If that fixed it, [please let us know](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/85)
 * In [[Policies and Restrictions]] settings, set **[[Vehicle restriction aggression]]** to **Low**
     * If that fixed it, your [[Vehicle Restrictions]] and/or [[Speed Limits]] are the problem
 * Check your [[Lane Connectors]] and [[Lane Arrows]] - can vehicles reach their destinations?
