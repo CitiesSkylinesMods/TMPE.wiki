@@ -29,13 +29,14 @@ First, check game settings, mods and assets:
     * A budget lower than 100% will reduce the number of vehicles that can spawn from service buildings
 * Check configuration of any mods that limit, restrict or control service vehicle spawning
     > Common mods that can restrict vehicle spawning:
-    > * [Advanced Vehicle Options (AVO)](https://steamcommunity.com/sharedfiles/filedetails/?id=1548831935) ([older version](https://steamcommunity.com/sharedfiles/filedetails/?id=442167376))
+    > * [Advanced Vehicle Options (**AVO**)](https://steamcommunity.com/sharedfiles/filedetails/?id=1548831935) ([older version](https://steamcommunity.com/sharedfiles/filedetails/?id=442167376))
     > * [District Service Limit 3](https://steamcommunity.com/sharedfiles/filedetails/?id=1181352643) (check district still exists)
     > * [Service Vehicles Manager 2](https://steamcommunity.com/sharedfiles/filedetails/?id=1632320836)
     > * [Service Vehicle Selector 2](https://steamcommunity.com/sharedfiles/filedetails/?id=934994075)
+* Make sure the service has at least one vehicle it can spawn
 * If you use vehicle assets from the workshop, check they are still subscribed and working
     * Sometimes asset creator deletes their asset and it will disappear from the game
-    * There is a bug with [Industries DLC](https://store.steampowered.com/app/715194/Cities_Skylines__Industries/) vehicles; they don't have right vehicle categories (see AVO link above for details). If you disable them without suitable replacements, your industry will suffer.
+* There is a bug with [Industries DLC](https://store.steampowered.com/app/715194/Cities_Skylines__Industries/) vehicles; they don't have right vehicle categories (see AVO link above for details). If you disable them without suitable replacements, your industry will suffer.
 
 Still not working? Let's check TM:PE settings and customisations:
 
