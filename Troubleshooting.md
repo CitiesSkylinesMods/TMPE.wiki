@@ -13,6 +13,10 @@ If you encounter these problems, please [[Report a bug]] to help us track down t
 * [[Broken Road Assets]]
 * [[Broken Vehicle Assets]]
 
+### Errors
+
+* [[Simulation error: Array index is out of range]]
+
 ### Settings
 
 * [[Settings not copied from old TMPE]]
