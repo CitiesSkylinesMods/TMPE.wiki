@@ -34,6 +34,8 @@ If you encounter these problems, please [[Report a bug]] to help us track down t
 
 ### General routing issues
 
+* [[Industry resources collection and delivery issues]]
+* [[Bulldozing road causes vehicles to despawn nearby]]
 * [[Vehicles driving over medians]]
 
 ### Vehicle assets
