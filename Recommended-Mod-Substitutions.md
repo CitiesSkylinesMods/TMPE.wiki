@@ -7,7 +7,7 @@ The newer mods are faster, better supported, have more features, and, most impor
 # [Traffic Manager: President Edition]() (new version)
 
 * [Traffic Manager: President Edition]() (old version)
-* [No On-Street Parking](https://steamcommunity.com/workshop/filedetails/?id=600733054) (Use [[Parking Restrictions]])
+* [No On-Street Parking](https://steamcommunity.com/workshop/filedetails/?id=600733054) (use [[Parking Restrictions]] instead)
 * See also: [[Incompatible Mods]]
 
 # [Watch It!](https://steamcommunity.com/sharedfiles/filedetails/?id=1643902284)
