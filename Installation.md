@@ -11,15 +11,15 @@ See [[Incompatible mods]] for details.
 ### 2. Subscribe the TM:PE mod
 
 * Go to the [Steam Workshop page for this mod](https://steamcommunity.com/sharedfiles/filedetails/?id=1637663252)
-* Click the "Subscribe" button
-* Wait until the mod has finished downloading
+* Click **Subscribe**
+* Wait until it downloads
 
 ### 3. Enable & Configure the mod
 
 * Launch the game
-* From the main menu, choose **Content Manager*
+* At the main menu, choose **Content Manager*
 * Select **Mods** in the side panel
-* Find **TM:PE** mod in the list
+* Find **TM:PE** in the list
 * Enable it
 
 You're now ready to start a game! Use the [[Toolbar]] to customise your roads.
