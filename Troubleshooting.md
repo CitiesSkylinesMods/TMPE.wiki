@@ -1,8 +1,13 @@
 Solutions to some common problems are listed below.
 
-### Bugs we are investigating
+### Known bugs
 
-If you encounter these problems, please [[Report a bug]] to help us track down the problem.
+We have replicated the following bugs and have temporary workarounds:
+
+* [[Industry resources collection and delivery issues]]
+* [[Bulldozing road causes vehicles to despawn nearby]]
+
+We have not yet been able to replicate the following bugs, and are seeking more feedback from users:
 
 * Changing roads (adding junctions, upgrading, etc) breaks nearby bus routes
 * Service vehicles despawning shortly after leaving service building
@@ -34,8 +39,6 @@ If you encounter these problems, please [[Report a bug]] to help us track down t
 
 ### General routing issues
 
-* [[Industry resources collection and delivery issues]]
-* [[Bulldozing road causes vehicles to despawn nearby]]
 * [[Vehicles driving over medians]]
 
 ### Vehicle assets
