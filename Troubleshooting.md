@@ -7,9 +7,10 @@ If you encounter these problems, please [[Report a bug]] to help us track down t
 * Changing roads (adding junctions, upgrading, etc) breaks nearby bus routes
 * Service vehicles despawning shortly after leaving service building
 
-### Broken stuff
+### Mods and Assets
 
 * [[Incompatible Mods]]
+* [[Recommended Mod Substitutions]]
 * [[Broken Road Assets]]
 * [[Broken Vehicle Assets]]
 
