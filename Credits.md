@@ -53,6 +53,7 @@ Junctions:
 * Lane Change
 * Turn on Red
 * Pedestrian Crossing
+* Turn on Red - [FireController1847](https://github.com/FireController1847)
 
 Priority:
 
