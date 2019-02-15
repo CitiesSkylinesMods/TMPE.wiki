@@ -6,6 +6,8 @@ TM:PE updates the pathfinder and various AIs; any other mod that changes the sam
 
 See [[Incompatible mods]] for details.
 
+> We also have a list of [[Recommended Mod Substitutions]] that helps you choose more recent alternatives for older mods.
+
 ### 2. Subscribe the TM:PE mod
 
 * Go to the [Steam Workshop page for this mod](https://steamcommunity.com/sharedfiles/filedetails/?id=1637663252)
