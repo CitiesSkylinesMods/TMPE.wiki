@@ -22,7 +22,7 @@ The newer mods are faster, better supported, have more features, and, most impor
 
 * [No More Purple Pollution](https://steamcommunity.com/sharedfiles/filedetails/?id=407270433)
 * [No Radioactive Desert and More!](https://steamcommunity.com/sharedfiles/filedetails/?id=666425898)
-* [Hide Border Line and Asset Editor Grid(https://steamcommunity.com/sharedfiles/filedetails/?id=553319260)
+* [Hide Border Line and Asset Editor Grid](https://steamcommunity.com/sharedfiles/filedetails/?id=553319260)
 * [Remove Decoration Sprites ("Grass" and "Rocks")](https://steamcommunity.com/sharedfiles/filedetails/?id=547533304)
 * [Remove Dirt (Trees and Props)](https://steamcommunity.com/sharedfiles/filedetails/?id=548149310)
 * [Clouds & Fog Toggler](https://steamcommunity.com/sharedfiles/filedetails/?id=523824395)
