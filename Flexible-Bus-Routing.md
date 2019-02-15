@@ -42,7 +42,7 @@ Each node provides additional lane changing opportunities for your busses.
 * [[Lane Connector]]
 * [[Junction Restrictions]]
 
-[[Advanced]]:
+Advanced:
 
 * [[Bus Lane Restrictions]]
 * [[Vehicle Restriction Aggression]]
