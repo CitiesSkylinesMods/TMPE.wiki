@@ -7,15 +7,7 @@ The newer mods are faster, better supported, have more features, and, most impor
 
 # [Traffic Manager: President Edition](https://steamcommunity.com/sharedfiles/filedetails/?id=1637663252) (new version)
 
-> See also: [[Incompatible Mods]]
-
-* [Traffic Manager: President Edition](https://steamcommunity.com/sharedfiles/filedetails/?id=583429740) (old version)
-* [Traffic Manager + Improved AI](http://steamcommunity.com/sharedfiles/filedetails/?id=498363759)
-* [Traffic++](https://steamcommunity.com/sharedfiles/filedetails/?id=409184143) and [Traffic++ V2](https://steamcommunity.com/sharedfiles/filedetails/?id=626024868)
-* [No Despawn Mod](http://steamcommunity.com/sharedfiles/filedetails/?id=407335588) (use [[Toggle Despawn]] tool in TM:PE)
-* [No On-Street Parking](https://steamcommunity.com/workshop/filedetails/?id=600733054) (use [[Parking Restrictions]] instead)
-* [RightTurnNoStop](https://steamcommunity.com/sharedfiles/filedetails/?id=1628112268) - this mod has been merged in to TM:PE
-* [AdvancedJunctionRule](https://steamcommunity.com/sharedfiles/filedetails/?id=1647686914) - the features of this mod are being merged in to TM:PE
+See: [[Incompatible Mods]] (this also lists mods that TM:PE completely replaces)
 
 # [Watch It!](https://steamcommunity.com/sharedfiles/filedetails/?id=1643902284)
 
