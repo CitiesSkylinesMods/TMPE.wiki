@@ -1,4 +1,6 @@
-TM:PE includes the functionality of, and completely replaces, the following mods:
+TM:PE completely replaces the following mods:
+
+> Unsubscribe any mods on this list before using TM:PE.
 
 * [Traffic Manager: President Edition](https://steamcommunity.com/sharedfiles/filedetails/?id=583429740) (this is the old version of the mod)
 * [Traffic Manager + Improved AI](http://steamcommunity.com/sharedfiles/filedetails/?id=498363759)
@@ -10,6 +12,8 @@ TM:PE includes the functionality of, and completely replaces, the following mods
 * [RightTurnNoStop](https://steamcommunity.com/sharedfiles/filedetails/?id=1628112268) (use [[Junction Restrictions]] in TM:PE)
 
 The following mods conflict with TM:PE:
+
+> Unsubscribe any mods on this list before using TM:PE.
 
 * [Central Services Dispatcher](https://steamcommunity.com/sharedfiles/filedetails/?id=512341354) - modifies pathfinder and AIs
 * Enhanced Garbage Truck AI (all versions) - overwrites AIs
