@@ -1,19 +1,24 @@
 **TM:PE completely replaces the following mods:**
 
-> Unsubscribe any mods on this list before using TM:PE.
+> Unsubscribe all mods on this list before using TM:PE.
 
-* [Traffic Manager: President Edition](https://steamcommunity.com/sharedfiles/filedetails/?id=583429740) (this is the old version of the mod)
+* [Traffic Manager: President Edition](https://steamcommunity.com/sharedfiles/filedetails/?id=583429740) (old version)
+* [Traffic Manager: President Edition](https://steamcommunity.com/sharedfiles/filedetails/?id=1581695572) (old version)
+* [Traffic Manager: President Edition ALPHA/DEBUG](https://steamcommunity.com/sharedfiles/filedetails/?id=1348361731) (old version)
 * [Traffic Manager + Improved AI](http://steamcommunity.com/sharedfiles/filedetails/?id=498363759)
+* [Traffic Manager + Improved AI (Japanese Ver.)](https://steamcommunity.com/sharedfiles/filedetails/?id=563720449)
 * Any older versions of Traffic Manager
 * Transit Addon Mod (TAM)
 * [Traffic++](https://steamcommunity.com/sharedfiles/filedetails/?id=409184143) and [Traffic++ V2](https://steamcommunity.com/sharedfiles/filedetails/?id=626024868)
 * [No Despawn Mod](http://steamcommunity.com/sharedfiles/filedetails/?id=407335588) (use [[Toggle Despawn]] tool in TM:PE)
 * [No On-Street Parking](https://steamcommunity.com/workshop/filedetails/?id=600733054) (use [[Parking Restrictions]] tool in TM:PE)
 * [RightTurnNoStop](https://steamcommunity.com/sharedfiles/filedetails/?id=1628112268) (use [[Junction Restrictions]] in TM:PE)
+* [Advanced Congestion Report](https://steamcommunity.com/sharedfiles/filedetails/?id=1651036644)
+* [Toggle Traffic Lights](https://steamcommunity.com/sharedfiles/filedetails/?id=411833858)
 
 **The following mods conflict with TM:PE:**
 
-> Unsubscribe any mods on this list before using TM:PE.
+> Unsubscribe all mods on this list before using TM:PE.
 
 * [Central Services Dispatcher](https://steamcommunity.com/sharedfiles/filedetails/?id=512341354) - modifies pathfinder and AIs
 * Enhanced Garbage Truck AI (all versions) - overwrites AIs
