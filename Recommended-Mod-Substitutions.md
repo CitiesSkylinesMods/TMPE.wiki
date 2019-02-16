@@ -96,3 +96,9 @@ The newer mods are faster, better supported, have more features, and, most impor
 * [No Pillars](https://steamcommunity.com/sharedfiles/filedetails/?id=463845891)
 * [Street Light Replacer](https://steamcommunity.com/sharedfiles/filedetails/?id=547126602)
 * [Tree Replacer](https://steamcommunity.com/sharedfiles/filedetails/?id=423934526)
+
+# [Extra Landscaping Tools](https://steamcommunity.com/sharedfiles/filedetails/?id=502750307)
+
+* [Terraform Tool](https://steamcommunity.com/sharedfiles/filedetails/?id=411095553)
+* [Tree Brush](https://steamcommunity.com/sharedfiles/filedetails/?id=406723376)
+* [TreeBrush](https://steamcommunity.com/sharedfiles/filedetails/?id=423964385)
