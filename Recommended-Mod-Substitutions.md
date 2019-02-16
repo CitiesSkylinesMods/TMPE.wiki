@@ -2,7 +2,8 @@ Use this list to substitute older mods for more recent alternatives.
 
 The newer mods are faster, better supported, have more features, and, most importantly, more reliable!
 
-> The heading is the newer mod, the list is the mods it replaces. Fully unsubscribe any mods on the list if you choose to use the mod in the heading.
+> The headings are links to the newer mods, the lists are mods they replace.
+> Remember to unsubscribe any mods you don't use, and always restart Cities: Skylines app before loading a save.
 
 # [Traffic Manager: President Edition](https://steamcommunity.com/sharedfiles/filedetails/?id=1637663252) (new version)
 
