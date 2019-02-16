@@ -18,10 +18,11 @@ The newer mods are faster, better supported, have more features, and, most impor
 
 # [Watch It!](https://steamcommunity.com/sharedfiles/filedetails/?id=1643902284)
 
+> If you want more customisation options, and don't need the "Limits" display, you could try [Stats](https://steamcommunity.com/sharedfiles/filedetails/?id=1410077595) mod instead of Watch It.
+
 * [City Vitals Watch](https://steamcommunity.com/sharedfiles/filedetails/?id=410151616)
 * [Show Limits](https://steamcommunity.com/sharedfiles/filedetails/?id=494094728)
 * [Show More Limits](https://steamcommunity.com/sharedfiles/filedetails/?id=531738447)
-* [Stats](https://steamcommunity.com/sharedfiles/filedetails/?id=1410077595)
 
 # [Hide It!](https://steamcommunity.com/sharedfiles/filedetails/?id=1591417160)
 
