@@ -6,7 +6,7 @@ You get this error in your log file:
 
 # Cause
 
-This is caused by the [AdvancedJunctionRule]() mod.
+This is caused by the [AdvancedJunctionRule](https://steamcommunity.com/sharedfiles/filedetails/?id=1647686914) mod.
 
 # Solution
 
