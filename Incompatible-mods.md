@@ -7,7 +7,6 @@
 * [Traffic Manager: President Edition ALPHA/DEBUG](https://steamcommunity.com/sharedfiles/filedetails/?id=1348361731) (old version)
 * [Traffic Manager + Improved AI](http://steamcommunity.com/sharedfiles/filedetails/?id=498363759)
 * [Traffic Manager + Improved AI (Japanese Ver.)](https://steamcommunity.com/sharedfiles/filedetails/?id=563720449)
-* Any older versions of Traffic Manager
 * Transit Addon Mod (TAM)
 * [Traffic++](https://steamcommunity.com/sharedfiles/filedetails/?id=409184143) and [Traffic++ V2](https://steamcommunity.com/sharedfiles/filedetails/?id=626024868)
 * [No Despawn Mod](http://steamcommunity.com/sharedfiles/filedetails/?id=407335588) (use [[Toggle Despawn]] tool in TM:PE)
