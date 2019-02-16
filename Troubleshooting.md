@@ -40,6 +40,7 @@ We have not yet been able to replicate the following bugs, and are seeking more 
 ### General routing issues
 
 * [[Vehicles driving over medians]]
+* [[Traffic on highways not behaving properly]]
 
 ### Vehicle assets
 
