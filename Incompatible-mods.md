@@ -23,7 +23,6 @@
 * [Central Services Dispatcher](https://steamcommunity.com/sharedfiles/filedetails/?id=512341354) - modifies pathfinder and AIs
 * [City Drive](http://steamcommunity.com/sharedfiles/filedetails/?id=844180955) - breaks
 * [CSL Service Reserve](https://steamcommunity.com/sharedfiles/filedetails/?id=529979180) - overwrites AIs
-* [AdvancedJunctionRule](https://steamcommunity.com/sharedfiles/filedetails/?id=1647686914) - the features of this mod are being merged in to TM:PE
 * [Enhance Hearse AI (Fixed for v1.4+)](https://steamcommunity.com/sharedfiles/filedetails/?id=583556014)
 * [\[ARIS\] Enhanced Hearse AI](https://steamcommunity.com/sharedfiles/filedetails/?id=433249875)
 * [Enhanced Garbage Truck AI (Fixed for v1.4+)](https://steamcommunity.com/sharedfiles/filedetails/?id=583552152)
