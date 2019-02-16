@@ -21,6 +21,7 @@ We have not yet been able to replicate the following bugs, and are seeking more 
 
 ### Errors
 
+* [[FileNotFoundException: Could not load file or assembly 'TrafficManager']]
 * [[Simulation error: Array index is out of range]]
 
 ### Settings
