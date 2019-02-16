@@ -91,10 +91,11 @@ The newer mods are faster, better supported, have more features, and, most impor
 
 > Use both "Fine Road" mods together (they integrate really well with each other and the game)
 
+* [Road Anarchy](https://steamcommunity.com/sharedfiles/filedetails/?id=418556522)
 * [Road Anarchy v2](https://steamcommunity.com/sharedfiles/filedetails/?id=954034590)
 * [TCO1 - Fine Road Anarchy 2018](https://steamcommunity.com/sharedfiles/filedetails/?id=1362508329)
 * [Advanced Road Anarchy](https://steamcommunity.com/sharedfiles/filedetails/?id=433567230)
-* [Fine Road Anarchy](https://steamcommunity.com/sharedfiles/filedetails/?id=1436255148)
+* [Fine Road Anarchy](https://steamcommunity.com/sharedfiles/filedetails/?id=1436255148) (outdated version)
 * [Sharp Junction Angles](https://steamcommunity.com/sharedfiles/filedetails/?id=553184329)
 
 # [Network Skins](https://steamcommunity.com/sharedfiles/filedetails/?id=543722850)
