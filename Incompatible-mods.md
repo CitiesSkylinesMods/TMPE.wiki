@@ -11,6 +11,7 @@ TM:PE includes the functionality of, and completely replaces, the following mods
 
 The following mods conflict with TM:PE:
 
+* [Central Services Dispatcher](https://steamcommunity.com/sharedfiles/filedetails/?id=512341354) - modifies pathfinder and AIs
 * Enhanced Garbage Truck AI (all versions) - overwrites AIs
 * Enhanced Hearse AI (all versions) - overwrites AIs
 * Any of the **ARIS** mods (all versions) - lots of bugs
