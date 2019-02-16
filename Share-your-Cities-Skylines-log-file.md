@@ -6,7 +6,7 @@ First, locate your log file...
 
 > ```<SteamFolder>\SteamApps\common\Cities_Skylines\Cities_Data\output_log.txt```
 
-Note: The ```<SteamFolder>``` is usually at ```C:\Program Files (x86)\Steam```.
+Note: The ```<SteamFolder>``` is _usually_ found at ```C:\Program Files (x86)\Steam```.
 
 **Apple Mac:**
 
