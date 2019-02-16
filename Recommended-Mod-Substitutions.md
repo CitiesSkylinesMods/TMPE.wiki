@@ -95,6 +95,7 @@ The newer mods are faster, better supported, have more features, and, most impor
 * [TCO1 - Fine Road Anarchy 2018](https://steamcommunity.com/sharedfiles/filedetails/?id=1362508329)
 * [Advanced Road Anarchy](https://steamcommunity.com/sharedfiles/filedetails/?id=433567230)
 * [Fine Road Anarchy](https://steamcommunity.com/sharedfiles/filedetails/?id=1436255148)
+* [Sharp Junction Angles](https://steamcommunity.com/sharedfiles/filedetails/?id=553184329)
 
 # [Network Skins](https://steamcommunity.com/sharedfiles/filedetails/?id=543722850)
 
