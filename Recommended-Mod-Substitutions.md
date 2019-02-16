@@ -4,10 +4,12 @@ The newer mods are faster, better supported, have more features, and, most impor
 
 > The heading is the newer mod, the list is the mods it replaces. Fully unsubscribe any mods on the list if you choose to use the mod in the heading.
 
-# [Traffic Manager: President Edition]() (new version)
+# [Traffic Manager: President Edition](https://steamcommunity.com/sharedfiles/filedetails/?id=1637663252) (new version)
 
-* [Traffic Manager: President Edition]() (old version)
+* [Traffic Manager: President Edition](https://steamcommunity.com/sharedfiles/filedetails/?id=583429740) (old version)
 * [No On-Street Parking](https://steamcommunity.com/workshop/filedetails/?id=600733054) (use [[Parking Restrictions]] instead)
+* [RightTurnNoStop](https://steamcommunity.com/sharedfiles/filedetails/?id=1628112268) - this mod has been merged in to TM:PE
+* [AdvancedJunctionRule](https://steamcommunity.com/sharedfiles/filedetails/?id=1647686914) - the features of this mod are being merged in to TM:PE
 * See also: [[Incompatible Mods]]
 
 # [Watch It!](https://steamcommunity.com/sharedfiles/filedetails/?id=1643902284)
