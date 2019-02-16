@@ -32,7 +32,7 @@ See also: [[Settings]]
 > Save games should still work after unsubscribing the mod:
 > * As with all mods, we suggest making backup of your city just to be sure :)
 > * After unsubscribing, remember to completely exit the game to clear away any modded code
-> * If you encounter problems, please [[Report a Bug]] with a link to your save game
+> * If you encounter problems, see: [[Troubleshooting]]
 
 **Does it reduce framerate or cause lag?**
 > Yes, some of its features can cause fps drop or lag, and it will be worse on large cities. The documentation page for each feature includes an FAQ with more specific details.  
