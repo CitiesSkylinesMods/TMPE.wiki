@@ -1,4 +1,4 @@
-TM:PE completely replaces the following mods:
+**TM:PE completely replaces the following mods:**
 
 > Unsubscribe any mods on this list before using TM:PE.
 
@@ -11,7 +11,7 @@ TM:PE completely replaces the following mods:
 * [No On-Street Parking](https://steamcommunity.com/workshop/filedetails/?id=600733054) (use [[Parking Restrictions]] tool in TM:PE)
 * [RightTurnNoStop](https://steamcommunity.com/sharedfiles/filedetails/?id=1628112268) (use [[Junction Restrictions]] in TM:PE)
 
-The following mods conflict with TM:PE:
+**The following mods conflict with TM:PE:**
 
 > Unsubscribe any mods on this list before using TM:PE.
 
