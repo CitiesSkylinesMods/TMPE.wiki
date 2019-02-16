@@ -106,3 +106,8 @@ The newer mods are faster, better supported, have more features, and, most impor
 * [Terraform Tool](https://steamcommunity.com/sharedfiles/filedetails/?id=411095553)
 * [Tree Brush](https://steamcommunity.com/sharedfiles/filedetails/?id=406723376)
 * [TreeBrush](https://steamcommunity.com/sharedfiles/filedetails/?id=423964385)
+
+# [Advanced Stop Selection](https://steamcommunity.com/sharedfiles/filedetails/?id=1394468624)
+
+* [Multi-track Station Enabler](https://steamcommunity.com/sharedfiles/filedetails/?id=442957897)
+* [Multi-track Station Enabler 1.2.0](https://steamcommunity.com/sharedfiles/filedetails/?id=532863263)
