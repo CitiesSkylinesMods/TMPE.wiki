@@ -1,0 +1,1 @@
+> This section is going to take a while to port across from old docs. For now see [old docs](https://tmpe.viathinksoft.com/wiki/index.php?title=Global_configuration)
