@@ -4,20 +4,16 @@
 
 # Cause
 
-This is a bug in TM:PE:
+This is a bug in TM:PE versions 1.10.15 and earlier:
 
 * [#86](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/86): Delete a road and vehicles despawn rather than reroute
 
-We have been able to reproduce the error and are investigating how to fix it.
+# Solution
 
-# Workaround
-
-There is currently no way to prevent this from happening, however it only affects nearby vehicles and the issue subsides after a short amount of time.
-
-* Wait for a minute or two and traffic will start behaving normally again
+Upgrade the mod to 1.10.16 or later.
 
 # Fixed?
 
-If cars keep despawning after a few minutes have passed, please let us know: [[Report a Bug]]
+If not, please let us know: [[Report a Bug]]
 
 Other problems? See: [[Troubleshooting]]
