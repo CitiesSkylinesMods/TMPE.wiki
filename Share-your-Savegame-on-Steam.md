@@ -1,15 +1,17 @@
+### Why we need the savegame
+
 We can investigate and fix bugs faster if we can replicate them - the easiest way to achieve that is with a savegame.
 
 > You can keep your mods enabled when sharing; the more closely we can replicate your game setup the more chance we have of recreating the bug you are seeing.
 
-## Uploading a savegame to Steam
+### Uploading a savegame to Steam
 
 * From **Main Menu**, choose [**Content Manager**](https://skylines.paradoxwikis.com/Content_Manager)
 * Select the **Savegames** and locate your savegame in the list
 * Click the **Share** button, and follow the onscreen instructions
 * Exit Cities: Skylines
 
-## Getting the savegame URL
+### Getting the savegame URL
 
 Find your savegame in the Steam Workshop:
 
