@@ -1,3 +1,7 @@
+### Why we need the log file
+
+The log file contains detailed information about any errors that have occurred, and that helps us determine where to look in the code as a starting point in our bug-fixing investigations.
+
 ### Log file locations
 
 First, locate your log file...
