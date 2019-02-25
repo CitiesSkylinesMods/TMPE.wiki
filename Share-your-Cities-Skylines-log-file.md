@@ -26,8 +26,8 @@ Where are you contacting us?
 
 **On Steam**
 
-Log files are too big for Steam, so you'll have to upload the file somewhere else (Google Docs, or some other file sharing site) and send us a link.
+Log files are too big for Steam, so you'll have to upload the file somewhere else (Google Drive, or some other file sharing site) and send us a link.
 
 **On GitHub (Issues tab)**
 
-Just drag and drop your log file in to your error report or comment. Wait for it to upload, then click the green button (**Submit new issue** or **Comment**).
+Just drag and drop your log file in to the text box in an issue ticket. Wait for it to upload, then click the green button (**Submit new issue**, if you're creating a new issue, or **Comment**, if you're posting to existing issue).
