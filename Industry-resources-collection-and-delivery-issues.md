@@ -1,9 +1,10 @@
 # Symptom
 
-One or both of these issues may occur:
+One or more of these issues may occur:
 
 * Trucks aren't collecting raw resources from extraction buildings
 * Trucks aren't delivering raw resources to production buildings
+* Trucks aren't spawning from industry buildings (including storage and warehouses)
 
 # Cause
 
@@ -15,7 +16,7 @@ The issue is caused by the **Ban private cars and trucks on bus lanes** option i
 
 We have been able to reproduce the error and are investigating how to fix it.
 
-The mod [Adjustable Business Consumption](https://steamcommunity.com/sharedfiles/filedetails/?id=1108715012) can also cause problems with trucks not spawning from industry storage.
+The mod [Adjustable Business Consumption](https://steamcommunity.com/sharedfiles/filedetails/?id=1108715012) has also been determined to cause problems with industry (regardless of whether you use TM:PE), in particular it can prevent trucks spawning from storage and warehouse buildings.
 
 # Workaround
 
