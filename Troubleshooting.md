@@ -15,6 +15,7 @@ We have not yet been able to replicate the following bugs, and are seeking more 
 ### Mods and Assets
 
 * [[Incompatible Mods]]
+* [All known broken and outdated mods](https://docs.google.com/spreadsheets/d/1mVFkj_7ij4FLzKs2QJaONNmb9Z-SRqUeG6xFGqEX1ew/htmlview)
 * [[Recommended Mod Substitutions]]
 * [[Broken Road Assets]]
 * [[Broken Vehicle Assets]]
@@ -47,3 +48,7 @@ We have not yet been able to replicate the following bugs, and are seeking more 
 
 * [[Vehicle LODs are flashing]]
 * [[Shiny Black Vehicle LODs]]
+
+### Other
+
+* [[Traffic lights turning white]]
