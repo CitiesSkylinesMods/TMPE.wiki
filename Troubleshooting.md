@@ -52,4 +52,4 @@ We have not yet been able to replicate the following bugs, and are seeking more 
 ### Other
 
 * [[Traffic lights turning white]]
-* [[Zoning not appearing on roads]]
+* [[Zoning not working on roads]]
