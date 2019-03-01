@@ -1,0 +1,41 @@
+# Symptom
+
+One or more of the following symptoms may occur:
+
+* Zoning works on some roads, but not others
+* When adding new roads, zoning isn't appearing
+* Zoning isn't being updated when I alter my roads
+
+# Cause
+
+There are numerous causes for this issue:
+
+* Some roads do not create zoning by design (eg. highways)
+* Mods can disable zoning
+
+# Solutions
+
+First, check if it's specific to certain roads - if some types of roads create zoning, but others do not, then it's likely that one of your roads does not create zoning. Just use a different type of road.
+
+> **Asset Creators:** For details of how to set zoning in the asset editor, see: [CSL Modding Info](https://cslmodding.info/asset/network/)
+
+The following mods are broken or obsolete - unsubscribe them:
+
+* [Toggle Zoning](https://steamcommunity.com/sharedfiles/filedetails/?id=415782697)
+* [Disable Zone Check](https://steamcommunity.com/sharedfiles/filedetails/?id=821539759) - use [Plop the Growables](https://steamcommunity.com/sharedfiles/filedetails/?id=924884948) instead
+* [Road Assistant](https://steamcommunity.com/sharedfiles/filedetails/?id=417926819)
+
+The following mods can alter zoning on new or existing roads - check their settings and make sure you've not accidentally left them in "no zoning" mode:
+
+* [Advanced Road Anarchy (Updated for 1.11)](https://steamcommunity.com/sharedfiles/filedetails/?id=433567230) - turn it off and rebuild the road to see if that fixes problem
+* [Fine Road Anarchy](https://steamcommunity.com/sharedfiles/filedetails/?id=802066100) - when clipping is disabled, new roads won't update existing zones
+* [Grid be Gone](https://steamcommunity.com/sharedfiles/filedetails/?id=1540147921) - check you've not hidden the grid!
+* [Network Extensions 2](https://steamcommunity.com/sharedfiles/filedetails/?id=812125426) - disable the zoning feature in mod options; or make sure you're not using the keyboard shortcut by accident
+* [No Pillars (v1.1+ compatible)](https://steamcommunity.com/sharedfiles/filedetails/?id=463845891) - check zoning is enabled
+* [Zoning toolset (toggle+upgrade tool)](https://steamcommunity.com/sharedfiles/filedetails/?id=592076973)
+
+# Fixed?
+
+If not, please check through your other mods and also check their workshop pages to see if other users have raised issues.
+
+Other problems? See: [[Troubleshooting]]
