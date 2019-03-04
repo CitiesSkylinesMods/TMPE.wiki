@@ -8,7 +8,7 @@ There are many causes: Mods that disable deathcare, mods that restrict which veh
 
 # Solution
 
-> Try these things first, and if they don't work, there's a link later on the page with more things to try.
+> Try these things first, and if they don't work, there's a link in the **Fixed?** section below with more things to try.
 
 * Check that you don't have any mods which prevent deaths:
     * [Pollution, Death, and Garbage Remover](https://steamcommunity.com/sharedfiles/filedetails/?id=769744928)
