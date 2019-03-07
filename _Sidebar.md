@@ -12,8 +12,8 @@
     * [[Maintenance]]
 * [[Troubleshooting]]
     * **[[Report a Bug]]**
-    * [Share Savegame](./Share-your-Savegame-on-Steam.md)
-    * [Share Log file](./Share-your-Cities-Skylines-log-file.md)
+    * [Share Savegame](./Share-your-Savegame-on-Steam)
+    * [Share Log file](./Share-your-Cities-Skylines-log-file)
 
 ### [[Toolbar]]:
 
