@@ -30,7 +30,7 @@ First, check game settings, mods and assets:
     * Try setting a budget of 100% (for day and night) and see if that helps
 * Check configuration of any mods that limit, restrict or control service vehicle spawning
     > Common mods that can restrict vehicle spawning:
-    > * [Advanced Vehicle Options (**AVO**)](https://steamcommunity.com/sharedfiles/filedetails/?id=1548831935) ([older version](https://steamcommunity.com/sharedfiles/filedetails/?id=442167376))
+    > * [Advanced Vehicle Options (**AVO**)](https://steamcommunity.com/sharedfiles/filedetails/?id=1548831935) ([older version](https://steamcommunity.com/sharedfiles/filedetails/?id=442167376)) - also, make sure you don't have _two_ versions of AVO installed at the same time; choose one and unsubscribe the other.
     > * [District Service Limit 3](https://steamcommunity.com/sharedfiles/filedetails/?id=1181352643) (check district still exists)
     > * [Service Vehicles Manager 2](https://steamcommunity.com/sharedfiles/filedetails/?id=1632320836)
     > * [Service Vehicle Selector 2](https://steamcommunity.com/sharedfiles/filedetails/?id=934994075)
