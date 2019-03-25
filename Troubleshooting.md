@@ -19,6 +19,7 @@ We have not yet been able to replicate the following bugs, and are seeking more 
 * [[Recommended Mod Substitutions]]
 * [[Broken Road Assets]]
 * [[Broken Vehicle Assets]]
+* [[Broken Building Assets]]
 
 ### Errors
 
