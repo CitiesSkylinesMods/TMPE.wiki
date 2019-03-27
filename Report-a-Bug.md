@@ -11,6 +11,8 @@ Also, please **[[Share your Cities Skylines log file]]** - this provides full de
 
 You can report bugs on our [**Steam Workshop Page**](https://steamcommunity.com/sharedfiles/filedetails/?id=1637663252) or the [**Github Issues tab**](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/new).
 
+> Screenshots depicting the problem (or pointing to where it occurs) are also helpful. See how to screenshot on [Windows 10](https://www.howtogeek.com/226280/how-to-take-screenshots-in-windows-10/), [Mac OS](https://support.apple.com/en-gb/HT201361), [Linux](https://itsfoss.com/take-screenshot-linux/).
+
 ### Please be patient
 
 We are all volunteers doing this for free in our spare time. It might take a while for us to respond, and we can't guarantee that we'll be able to fix every bug, but we'll do our best.
