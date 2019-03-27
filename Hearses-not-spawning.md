@@ -13,6 +13,7 @@ There are many causes: Mods that disable deathcare, mods that restrict which veh
 * Check that you don't have any mods which prevent deaths:
     * [Pollution, Death, and Garbage Remover](https://steamcommunity.com/sharedfiles/filedetails/?id=769744928)
     * [No Deathcare](https://steamcommunity.com/sharedfiles/filedetails/?id=803074771)
+* Make sure your cemeteries are not full; if they are you'll have to empty them in to a crematorium
 
 # Fixed?
 
