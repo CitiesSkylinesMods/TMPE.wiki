@@ -35,11 +35,10 @@ We have not yet been able to replicate the following bugs, and are seeking more 
 * [[Cims not using public transport]]
 * [[Busses are using weird routes]]
 
-### Service & Industry vehicles
+### Services & Industry
 
+* [[Vehicles not spawning]]
 * [[Hearses not spawning]]
-* [[Service buildings not spawning vehicles]]
-* Trucks not spawning? Probably same reason as [[Service buildings not spawning vehicles]].
 
 ### General routing issues
 
