@@ -2,9 +2,12 @@
 
 One or more of the following symptoms may occur:
 
+* No zoning squares next to roads
 * Zoning works on some roads, but not others
 * When adding new roads, zoning isn't appearing
 * Zoning isn't being updated when I alter my roads
+
+These issues will prevent you from zoning (residential, industry, commercial, office) or placing certain buildings that need to snap to a road.
 
 # Cause
 
