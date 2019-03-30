@@ -18,7 +18,7 @@ There are numerous causes for this issue:
 
 # Solutions
 
-First, check if it's specific to certain roads - if some types of roads create zoning, but others do not, then it's likely that one of your roads does not create zoning. Just use a different type of road.
+First, check if it's specific to certain roads - if some types of roads create zoning, but others do not, then it's likely that one of your roads does not create zoning. For example, highways do not create zoning. Just use a different type of road.
 
 > **Asset Creators:** For details of how to set zoning in the asset editor, see: [CSL Modding Info](https://cslmodding.info/asset/network/)
 
