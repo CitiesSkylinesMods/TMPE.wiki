@@ -52,8 +52,8 @@ Still not working? Let's check game settings, mods and assets:
     * Delivery Van
     * Livestock Truck with Trailer
     * Do not deactivate these vehicles from spawning, as your own placed industries will never spawn any vehicle. The community needs to develop alternate vehicles with correct vehicle service, so that these vehicles can be replaced in future.
-* Make sure your service buildings, and any buildings its vehicles must reach, are within 2 units (small zoning squares) of a road; if they are further away, they will not connect to the road.
-* Install the [Watch It](https://steamcommunity.com/sharedfiles/filedetails/?id=1643902284) mod, and check that you have not reached any game limits
+* Make sure your buildings are within 2 units (small zoning squares) of a road; if they are further away, they will not connect to the road.
+* Install the [Watch It](https://steamcommunity.com/sharedfiles/filedetails/?id=1643902284) mod, enable the limits display in its settings, and check that you have not reached any game limits.
 
 # Fixed?
 
