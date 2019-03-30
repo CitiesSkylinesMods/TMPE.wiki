@@ -6,9 +6,9 @@
 
 One or more of the following may be happening:
 
-* One or more services are not spawning vehicles
-* Service vehicles spawn, but quickly disappear (despawn)
-* Service buildings spawn only a few vehicles, but never reach their full capacity
+* One or more buildings are not spawning vehicles
+* Vehicles spawn, but quickly disappear (despawn)
+* Buildings spawn only a few vehicles, but never reach their full capacity
 
 # Cause
 
@@ -22,7 +22,7 @@ There are many possible causes for this, including:
 
 # Solution
 
-Let's check TM:PE settings and customisations:
+Check your TM:PE settings and customisations:
 
 * In [[Policies and Restrictions]] settings, disable **Ban private cars and trucks on bus lanes**
     * If that fixed it, [please let us know](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/85)
@@ -31,7 +31,7 @@ Let's check TM:PE settings and customisations:
 * Check your [[Lane Connectors]] and [[Lane Arrows]] - can vehicles reach their destinations? ([example](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/256))
 * Likewise, check any [[Traffic Lights]] - do they have 'green time' for the required route?
 
-Still not working? Let's check game settings, mods and assets:
+Still not working? Check budgets, mods and assets:
 
 * Check your [service budgets](https://skylines.paradoxwikis.com/Economy#Budget):
     * A budget lower than 100% will reduce the number of vehicles that can spawn from service buildings
