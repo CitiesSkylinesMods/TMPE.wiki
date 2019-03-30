@@ -41,7 +41,7 @@ The following mods can alter zoning on new or existing roads - check their setti
 
 Note: If a mod has disabled zoning, and you then alter a zoned road (eg. upgrade, reverse lane direction, or tweak it with Move It! mod, create a junction with a new road), it will lose its existing zoning and it's only later that you notice the buildings have despawned.
 
-> Tip: If you just don't like seeing the zoning squares, use the Grid be Gone mod to hide them rather than disabling zoning.
+> **Tip:** If you just don't like seeing the zoning squares, use the Grid be Gone mod to hide them rather than disabling zoning.
 
 # Fixed?
 
