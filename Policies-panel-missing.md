@@ -12,7 +12,7 @@ This is a bug in the base game, it's not caused by TMPE. However, seeing as you 
 
 You can either:
 
-* Install Loading Screen Mod - it will try to fix the issue; or
+* Install [Loading Screen Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=667342976) - it will try to fix the issue; or
 * Build a metro and connect some metro track to it; or
 * Build some new ploppable buildings; or
 * Temporarily switch to a different language in game settings, then back to your language.
