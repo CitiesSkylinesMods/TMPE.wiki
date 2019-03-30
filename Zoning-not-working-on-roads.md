@@ -39,7 +39,9 @@ The following mods can alter zoning on new or existing roads - check their setti
 * [No Pillars (v1.1+ compatible)](https://steamcommunity.com/sharedfiles/filedetails/?id=463845891) - check zoning is enabled
 * [Zoning toolset (toggle+upgrade tool)](https://steamcommunity.com/sharedfiles/filedetails/?id=592076973)
 
-Note: If a mod has disabled zoning, and you then alter a zoned road (eg. upgrade, reverse lane direction, or tweak it with Move It! mod), it will lose its zoning and it's only later that you notice the buildings have despawned.
+Note: If a mod has disabled zoning, and you then alter a zoned road (eg. upgrade, reverse lane direction, or tweak it with Move It! mod, create a junction with a new road), it will lose its existing zoning and it's only later that you notice the buildings have despawned.
+
+> Tip: If you just don't like seeing the zoning squares, use the Grid be Gone mod to hide them rather than disabling zoning.
 
 # Fixed?
 
