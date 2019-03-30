@@ -17,6 +17,6 @@ There are many causes: Mods that disable deathcare, mods that restrict which veh
 
 # Fixed?
 
-If not, try some extra steps: [[Service buildings not spawning vehicles]]
+If not, try some extra steps: [[Vehicles not spawning]]
 
 Other problems? See: [[Troubleshooting]]
