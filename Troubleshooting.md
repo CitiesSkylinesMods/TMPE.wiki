@@ -44,6 +44,7 @@ We have not yet been able to replicate the following bugs, and are seeking more 
 
 * [[Vehicles driving over medians]]
 * [[Traffic on highways not behaving properly]]
+* [[Tracked vehicles not spawning]] (trains, metros, monorails, trams...)
 
 ### Vehicle assets
 
