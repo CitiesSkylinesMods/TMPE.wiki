@@ -5,6 +5,8 @@ These issues can affect trains, metros, monorails, trams, or any other tracked n
 * Unable to create routes between stations ([example](https://steamcommunity.com/app/255710/discussions/0/1768134097428152371/))
 * Vehicles not spawning on to routes
 
+In the case of trains, please note that intercity trains (from out of town) might still use broken tracks that local trains are unable to use. So don't assume the tracks are working just because intercity trains use them, they could still be broken for local trains.
+
 # Causes
 
 * Bend angles too sharp
