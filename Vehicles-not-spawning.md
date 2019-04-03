@@ -9,6 +9,7 @@ One or more of the following may be happening:
 * One or more buildings are not spawning vehicles
 * Vehicles spawn, but quickly disappear (despawn)
 * Buildings spawn only a few vehicles, but never reach their full capacity
+* Vehicle count on building info panel flickers between 0 and 1
 
 # Cause
 
@@ -31,12 +32,24 @@ Check your TM:PE settings and customisations:
 * Check your [[Lane Connectors]] and [[Lane Arrows]] - can vehicles reach their destinations? ([example](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/256))
 * Likewise, check any [[Traffic Lights]] - do they have 'green time' for the required route?
 
+Still not working? Check road connections:
+
+* Make sure there is a direct road connection between source and destination
+    * Check for things like 1-way roads that might limit available routes
+* Check [city and district policies](https://skylines.paradoxwikis.com/Policies):
+    * 'Combustion Engine Ban' - only electric vehicles can use the roads
+    * 'Heavy Traffic Ban' - prevents cargo from using roads
+    * 'Old Town' - only local residents and businesses can use the roads
+    * If a policy blocks a route, build a bypass road to provide affected vehicles with an alternate route
+
 Still not working? Check budgets, mods and assets:
 
 * Check your [service budgets](https://skylines.paradoxwikis.com/Economy#Budget):
     * A budget lower than 100% will reduce the number of vehicles that can spawn from service buildings
     * If you use [Total Autobudget](https://steamcommunity.com/sharedfiles/filedetails/?id=1541897355) mod, turn it off - it always reduces budget until there's only spare vehicle in service buildings
     * Try setting a budget of 100% (for day and night) and see if that helps
+* Check employment level of affected buildings
+    * Are there enough workers? If not check education requirements are met.
 * Check configuration of any mods that limit, restrict or control vehicle spawning, such as:
     * [Advanced Vehicle Options (**AVO**)](https://steamcommunity.com/sharedfiles/filedetails/?id=1548831935) ([older version](https://steamcommunity.com/sharedfiles/filedetails/?id=442167376)) - only use one of the AVO mods, unsubscribe the other
     * [District Service Limit 3](https://steamcommunity.com/sharedfiles/filedetails/?id=1181352643) - check district still exists
