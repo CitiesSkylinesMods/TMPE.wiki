@@ -36,6 +36,9 @@ Still not working? Check road connections:
 
 * Make sure there is a direct road connection between source and destination
     * Check for things like 1-way roads that might limit available routes
+    * Check for breaks in the road (especially if using the "Move It!" mod)
+    * Make sure there are no excessively sharp bends in the road (especially if using anarchy mods)
+    * Tip: Try drawing a bus route from source to destination to see if the route is viable
 * Check [city and district policies](https://skylines.paradoxwikis.com/Policies):
     * 'Combustion Engine Ban' - only electric vehicles can use the roads
     * 'Heavy Traffic Ban' - prevents cargo from using roads
