@@ -6,6 +6,7 @@ One or more of the following symptoms may occur:
 * Zoning works on some roads, but not others
 * When adding new roads, zoning isn't appearing
 * Zoning isn't being updated when I alter my roads
+* When I upgrade, move or change my roads, zoning disappears
 
 These issues will prevent you from zoning (residential, industry, commercial, office) or placing certain buildings that need to snap to a road.
 
@@ -41,7 +42,7 @@ The following mods can alter zoning on new or existing roads - check their setti
 
 Note: If a mod has disabled zoning, and you then alter a zoned road (eg. upgrade, reverse lane direction, or tweak it with Move It! mod, create a junction with a new road), it will lose its existing zoning and it's only later that you notice the buildings have despawned.
 
-> **Tip:** If you just don't like seeing the zoning squares, use the Grid be Gone mod to hide them rather than disabling zoning.
+> **Tip:** If you just don't like seeing the zoning squares, use the **Grid be Gone** mod to hide them rather than disabling zoning.
 
 # Fixed?
 
