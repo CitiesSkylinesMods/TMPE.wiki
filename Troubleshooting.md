@@ -8,8 +8,7 @@ We have replicated the following bugs and have temporary workarounds:
 
 We have not yet been able to replicate the following bugs, and are seeking more feedback from users:
 
-* Changing roads (adding junctions, upgrading, etc) breaks nearby bus routes
-* Service vehicles despawning shortly after leaving service building
+* [#244](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/244): Changing roads (adding junctions, upgrading, etc) breaks nearby bus routes
 
 ### Mods and Assets
 
