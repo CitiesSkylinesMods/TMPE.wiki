@@ -1,3 +1,5 @@
+> # Note: This bug is fixed by 10.18 release - if you still have this problem, please let us know!
+
 # Symptom
 
 One or more of these issues may occur:
