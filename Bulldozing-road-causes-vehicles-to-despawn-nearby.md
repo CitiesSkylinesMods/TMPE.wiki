@@ -1,3 +1,5 @@
+> # Note: This bug is fixed by 10.18 release - if you still have this problem, please let us know!
+
 # Symptom
 
 * When I bulldoze a road, cars that were just about to drive on to it despawn instead of finding a different route
