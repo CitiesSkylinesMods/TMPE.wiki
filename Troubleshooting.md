@@ -4,7 +4,6 @@ Solutions to some common problems are listed below.
 
 We have replicated the following bugs and have temporary workarounds:
 
-* [[Industry resources collection and delivery issues]]
 * [[Bulldozing road causes vehicles to despawn nearby]]
 
 We have not yet been able to replicate the following bugs, and are seeking more feedback from users:
@@ -56,3 +55,9 @@ We have not yet been able to replicate the following bugs, and are seeking more 
 * [[Policies panel missing]]
 * [[Traffic lights turning white]]
 * [[Zoning not working on roads]]
+
+### Recently Fixed Bugs
+
+These issues were caused by bugs in TM:PE which we now believe to be fixed:
+
+* [[Industry resources collection and delivery issues]]
