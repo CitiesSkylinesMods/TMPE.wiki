@@ -4,7 +4,7 @@ Solutions to some common problems are listed below.
 
 We have replicated the following bugs and have temporary workarounds:
 
-* [[Bulldozing road causes vehicles to despawn nearby]]
+* None at present (see recently fixed bugs at bottom of this page)
 
 We have not yet been able to replicate the following bugs, and are seeking more feedback from users:
 
@@ -61,3 +61,4 @@ We have not yet been able to replicate the following bugs, and are seeking more 
 These issues were caused by bugs in TM:PE which we now believe to be fixed:
 
 * [[Industry resources collection and delivery issues]]
+* [[Bulldozing road causes vehicles to despawn nearby]]
