@@ -9,15 +9,17 @@ One or more of the following may occur:
 
 # Causes
 
-These symptoms are usually caused by incorrect mod settings, or not realising that highway traffic doesn't update until new vehicles spawn.
-
-# Solution
-
+> Note:
+>  
 > **For performance reasons, changes to highways do not update existing vehicles. Only vehicles spawned after the change will be aware of it.**
 > 
 > The **Customisations come in to effect immediately** option in [[General]] settings **does not apply to highways!**
 >  
 > You have to wait for newly spawned vehicles to see the effect of changes. You can use [[Clear Traffic]] tool to remove old vehicles.
+
+These symptoms are usually caused by incorrect mod settings, or not realising that highway traffic doesn't update until new vehicles spawn.
+
+# Solution
 
 If traffic is not using all lanes:
 
