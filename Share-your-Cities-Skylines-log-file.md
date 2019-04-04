@@ -28,6 +28,10 @@ Where are you contacting us?
 
 Log files are too big for Steam, so you'll have to upload the file somewhere else (Google Drive, or some other file sharing site) and send us a link.
 
+**In Discourse Chat**
+
+Either drag the file in to chat window to attach it, or post a link. Remember to state in the chat what it's regarding otherwise it's just random log file we have no idea what for lol.
+
 **On GitHub**
 
 Just drag and drop your log file in to the text box in your issue ticket. Wait for it to upload, then click the green button (**Submit new issue**, if you're creating a new issue, or **Comment**, if you're posting to existing issue).
