@@ -14,7 +14,7 @@ To help us find and fix the bug, please:
 
 Bugs can be reported in following places:
 
-* **Steam Workshop Page** - either [Stable](https://steamcommunity.com/sharedfiles/filedetails/?id=583429740) or [Labs](https://steamcommunity.com/sharedfiles/filedetails/?id=1637663252)
+* **Steam Workshop Page** - on either the [Stable](https://steamcommunity.com/sharedfiles/filedetails/?id=583429740) or [Labs](https://steamcommunity.com/sharedfiles/filedetails/?id=1637663252) (not both!)
     * If you haven't already done so, provide concise details about the problem
 * [**Github Issues tab**](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/new)
     * Please provide as much info as you can to help us understand the problem and reproduce it
