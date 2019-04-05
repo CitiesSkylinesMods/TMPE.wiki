@@ -59,7 +59,13 @@ It may take a while to subscribe everything.
 
 **Do NOT** click **Enable All** otherwise you will be in for a world of pain.
 
-Note that the Auto-Mod Enabler will have enabled all the mods that you just subscribed (but not any that you already had beforehand).
+### Check the mods
+
+Note that the Auto-Mod Enabler will have enabled all the mods that you just subscribed, but not any that you already had beforehand.
+
+Look through the mods list and disable anything that's not essential (eye candy stuff, sound effects, etc). The fewer mods you have enabled the better.
+
+Note: If the player had supplied their log file, you can find a list of mods they were using in that - but it doesn't say if they were enabled or not.
 
 ### Loading Screen Mod
 
@@ -69,15 +75,9 @@ In LSM mod options screen:
 * Enable **Load used assets**
 * Optional: Enable **Save assets report**
 
-This will ensure that only assets used by the savegame get loaded, whether they are currently enabled or not, and not all the other assets from your personal subscription addiction.
+This will ensure that only assets used by the savegame get loaded, whether they are currently enabled or not, and not all the other assets from your personal subscription addiction. This greatly reduces the amount of stuff that gets loaded.
 
 Remember to revert back to whatever options you previously had after testing.
-
-### Mods
-
-Look through the mods list and disable anything that's not essential (eye candy stuff, sound effects, etc). The fewer mods you have enabled the better.
-
-Note: If the player had supplied their log file, you can find a list of mods they were using in that - but it doesn't say if they were enabled or not.
 
 ### Attempt to load the save
 
