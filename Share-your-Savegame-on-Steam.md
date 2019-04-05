@@ -31,3 +31,12 @@ It will look something like this:
 > ```https://steamcommunity.com/sharedfiles/filedetails/?id=1564441481```
 
 Send us your URL and we'll be able to load your savegame and hopefully reproduce the error you were having.
+
+### Where to post the URL
+
+Post the link wherever it was you were discussing the problem (usually a Steam discussion topic or comments section).
+
+For TM:PE users only:
+
+* If you're communicating via Discord please also include a brief description of the problem as well (we see lots of files and it gets difficult to keep track of what issue they relate to).
+* If you're attaching to a GitHub issue, ensure the issue contains a description of the problem.
