@@ -16,11 +16,10 @@ Bugs can be reported in following places:
 * **Steam Workshop** - on either the [**Stable**](https://steamcommunity.com/sharedfiles/filedetails/?id=583429740) or [**Labs**](https://steamcommunity.com/sharedfiles/filedetails/?id=1637663252) page (not both!)
     * If you haven't already done so, provide concise details about the problem
 * [**Github Issues tab**](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/new)
+    * This is where we keep track of everything so it saves a lot of time if you use GitHub :)
     * Please provide as much info as you can to help us understand the problem
 * [**Discord chat**](https://discord.gg/faKUnST) in the **#Issues** section
     * Please include a comment summarising what the problem is
-
-We do all bug tracking on GitHub so if you can report bugs there it saves us a lot of time :)
 
 ### Please be patient
 
