@@ -5,13 +5,21 @@
 
 ### Create a bug report
 
-If possible, please **[[Share your Savegame on Steam]]** - this helps us recreate the problem you were having.
+To help us find and fix the bug, please:
 
-Also, please **[[Share your Cities Skylines log file]]** - this provides full details about any errors that occurred.
+* **[[Share your Savegame on Steam]]** - this helps us recreate the problem you were having
+* **[[Share your Cities Skylines log file]]** - this provides full details about any errors that occurred
 
-You can report bugs on our [**Steam Workshop Page**](https://steamcommunity.com/sharedfiles/filedetails/?id=1637663252) or the [**Github Issues tab**](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/new).
+> Screenshots depicting the problem or illustrating where it occurs are also very helpful. See how to screenshot on [Windows 10](https://www.howtogeek.com/226280/how-to-take-screenshots-in-windows-10/), [Mac OS](https://support.apple.com/en-gb/HT201361), [Linux](https://itsfoss.com/take-screenshot-linux/).
 
-> Screenshots depicting the problem (or pointing to where it occurs) are also helpful. See how to screenshot on [Windows 10](https://www.howtogeek.com/226280/how-to-take-screenshots-in-windows-10/), [Mac OS](https://support.apple.com/en-gb/HT201361), [Linux](https://itsfoss.com/take-screenshot-linux/).
+Bugs can be reported in following places:
+
+* **Steam Workshop Page** - either [Stable](https://steamcommunity.com/sharedfiles/filedetails/?id=583429740) or [Labs](https://steamcommunity.com/sharedfiles/filedetails/?id=1637663252)
+    * If you haven't already done so, provide concise details about the problem
+* [**Github Issues tab**](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/new)
+    * Please provide as much info as you can to help us understand the problem and reproduce it
+* [**Discord chat**](https://discord.gg/faKUnST) in the **#Issues** section
+    * Please include a comment summarising what the problem is
 
 ### Please be patient
 
