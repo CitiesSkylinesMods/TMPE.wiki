@@ -41,5 +41,5 @@ Post the link wherever it was you were discussing the problem (usually a Steam d
 For TM:PE users only:
 
 * If it relates to an existing **GitHub** issue, ensure the issue contains a description of the problem.
-    * To create a new issue, see: [[Report a bug]] for how to do that.
+    * To create a new issue, see: [[Report a bug]]
 * If you're communicating via **Discord** please also include a brief description of the problem as well (we answer lots of support queries and it's difficult to remember who's posting what and why they are posting it).
