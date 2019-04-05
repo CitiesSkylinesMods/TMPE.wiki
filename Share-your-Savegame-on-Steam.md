@@ -1,3 +1,5 @@
+> TM:PE support team: See [[Tips for working with savegames]]
+
 ### Why we need the savegame
 
 We can investigate and fix bugs faster if we can replicate them - the easiest way to achieve that is with a savegame shared to the workshop (and the URL to its page in the workshop).
