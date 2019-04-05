@@ -43,3 +43,5 @@ Alternatively, you can send it to us any of these ways:
 * **Discord**: Drag-drop the file in the **# Issues** chat room
 * **Steam**: Paste a URL to the file on our workshop page
 * **GitHub Issue**: Create a new issue and choose the **Translations** option
+
+We always credit contributors in our release notes. We will use whatever username you are using when you send us the file - if you want a different name using, for example your Steam username, please let us know.
