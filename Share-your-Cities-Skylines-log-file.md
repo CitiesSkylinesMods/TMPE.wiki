@@ -26,7 +26,7 @@ Where are you contacting us?
 
 **On Steam**
 
-Log files are too big for Steam, so you'll have to upload the file somewhere else (Google Drive, or some other file sharing site) and send us a link.
+Log files are too big for Steam, so you'll have to upload the file somewhere else (Google Drive, or some other file sharing site) and post the link in a comment.
 
 **In Discourse Chat**
 
