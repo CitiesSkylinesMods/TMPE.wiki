@@ -4,21 +4,32 @@ This guide contains a few tips for dealing with that.
 
 > Note: If you have more than one computer capable of running C:SL, check out the "Using shared Steam account" section at bottom of this guide - it's way easier. Also, I envy you.
 
+## Using shared Steam account
+
+This is by far the easiest way to test saves, but you need a spare gaming rig to do it.
+
+* Set up a new Steam account on the other computer
+* Family Share with your main account
+* Install C:SL on the new account (free, due to family share)
+* You now have a clean C:SL to test on 🎉 
+
+This way you can subscribe the save, subscribe to all its used assets and mods, enable all of them and not worry about your existing mods and assets getting in the way. Afterwards, you can just "Unsubscribe All" from the second account to clear it back to vanilla ready for next session of savegame testing.
+
+> For info on how to subscribe the save and it's assets/mods, see the "Using your own Steam account" section below.
+
+Assuming the computer can handle it, you should be able to load the save without too much pain.
+
+For huge saves, with loads of assets/mods, you might need to increase page file depending on how much RAM the computer has.
+
 ## Using your own Steam account
 
-This is the most common situation that most of us will have, but it's also the most painful to deal with :(
+If you only have one computer, well, things are more difficult. :(
 
-### Creating restore points
+### Create restore points
 
 Use [Asset & Mods Configuration](https://steamcommunity.com/sharedfiles/filedetails/?id=661393399) mod to save a list of your current mods and assets prior to starting.
 
 You can later restore to that point (I don't think it unsubscribes stuff, but it will at least disable anything you had to enable for testing).
-
-### Disable your existing mods
-
-Other than essentials, it's a good idea to disable as many of your existing mods as possible.
-
-You can create another restore point after doing this to avoid having to do this again in future.
 
 ### Install auto-mod enabler
 
@@ -28,9 +39,9 @@ Enable it.
 
 ### Subscribe and enable the save
 
-When users [[Share savegame]] with us, they will provide a URL to that save game.
+When users [share their savegame](./Share-your-Savegame-on-Steam) with us, they will provide a URL to that save game.
 
-You can subscribe in either of the following ways (ordered from easiest to hardest):
+To subscribe you can do one of the following:
 
 * **Web Browser:** Just go to the URL and click **Subscribe** (this requires your browser to be logged in to Steam, obviously)
 * **Steam Overlay:** Launch C:SL, then from main menu:
@@ -56,7 +67,7 @@ In LSM mod options screen:
 
 * Disable **Load enabled assets**
 * Enable **Load used assets**
-* Enable **Save assets report...**
+* Optional: Enable **Save assets report**
 
 This will ensure that only assets used by the savegame get loaded, whether they are currently enabled or not, and not all the other assets from your personal subscription addiction.
 
@@ -66,24 +77,13 @@ Remember to revert back to whatever options you previously had after testing.
 
 Look through the mods list and disable anything that's not essential (eye candy stuff, sound effects, etc). The fewer mods you have enabled the better.
 
-Note: If the player had supplied their log file, you can find a list of mods they were using in that - but it doesn't say if they are enabled or not.
+Note: If the player had supplied their log file, you can find a list of mods they were using in that - but it doesn't say if they were enabled or not.
 
 ### Attempt to load the save
 
 Load the save game and see what happens. If it fails, you'll have to wade through your log file (I suggest creating a shortcut link to the file so you can easily open it from your desktop).
 
 There's no easy way to deal with the issues that crop up, you just have to keep trying different things until it works.
-
-## Using shared Steam account
-
-If you have another decent computer to test on, you can create a shared Steam account to bypass all the cruft listed above.
-
-* Set up a new Steam account on the other computer
-* Family Share with your main account
-* Install C:SL on the new account
-* You now have a clean C:SL to test on
-
-This way you can subscribe the save, enable everything and not worry about your existing mods and assets getting in the way. Afterwards, you can just "Unsubscribe All" from the second account to clear it back to vanilla ready for next session of savegame testing.
 
 ## Attaching debugger
 
