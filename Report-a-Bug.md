@@ -9,8 +9,8 @@ To help us find and fix the bug, please:
 
 * **[[Share your Savegame on Steam]]** - this helps us recreate the problem you were having
 * **[[Share your Cities Skylines log file]]** - this provides full details about any errors that occurred
-
-> Screenshots depicting the problem or illustrating where it occurs are also very helpful. See how to screenshot on [Windows 10](https://www.howtogeek.com/226280/how-to-take-screenshots-in-windows-10/), [Mac OS](https://support.apple.com/en-gb/HT201361), [Linux](https://itsfoss.com/take-screenshot-linux/).
+* Optional: Screenshots depicting the problem or illustrating where it occurs are also very helpful.
+    * See how to screenshot on [Windows 10](https://www.howtogeek.com/226280/how-to-take-screenshots-in-windows-10/), [Mac OS](https://support.apple.com/en-gb/HT201361), [Linux](https://itsfoss.com/take-screenshot-linux/).
 
 Bugs can be reported in following places:
 
