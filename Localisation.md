@@ -26,17 +26,17 @@ Do not change the key, only the value.
 
 When a language is selected in TM:PE, the mod looks for the key in the text file and, if found, it grabs whatever is after the first space on that same line (that is the value) and shows that to the user.
 
-## Updating an existing translation
+## Updating an existing file
 
 If you need to update an existing translation, to correct a mistake or complete missing translations, just edit the existing file.
 
-## Creating a new language file
+## Creating a new file
 
 Use the `lang_template.txt` as a template - copy it and then rename it as specified above (for example `lang_ja.txt`) with the appropriate ISO 639-1 language id. Once that is done, just edit the values as necessary.
 
-## Sending us your language files
+## Sending us your file(s)
 
-If you are familiar with **GitHub**, send us a Pull Request. _This is our preferred way of getting language files._
+If you are familiar with **GitHub**, send us a Pull Request to the `krzychu124 / master` branch. _This is our preferred way of getting language files._
 
 Alternatively, you can send it to us any of these ways:
 
