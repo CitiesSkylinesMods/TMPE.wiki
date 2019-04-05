@@ -1,1 +1,45 @@
-todo
+We are hugely appreciative of anyone who can help us with translations.
+
+## Where to find the localisation files
+
+Localization `.txt` files are located in the [/TLM/TLM/Resources](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/tree/master/TLM/TLM/Resources) folder.
+
+Filenames for translations (except for English) have the format `lang_[id].txt` where `id` is the [ISO 639-1 code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) associated with your language.
+
+Note: If there are dialects you can specify those too; for example: `lang_zh-tw.txt` is language `zh` and dialect `tw`.
+
+## File format
+
+Take a look at some of the existing files for reference; they use key-value pairs where the key and the value is separated by a space, like this:
+
+```
+Switch_traffic_lights 信号の付け外し
+Add_priority_signs 優先関係標識の追加
+Manual_traffic_lights 信号の手動切替
+```
+
+In the sample above, `Switch_traffic_lights` is a key, and `信号の付け外し` is the value (translation).
+
+Remember there must be a space character between the key and the value.
+
+Do not change the key, only the value.
+
+When a language is selected in TM:PE, the mod looks for the key in the text file and, if found, it grabs whatever is after the first space on that same line (that is the value) and shows that to the user.
+
+## Updating an existing translation
+
+If you need to update an existing translation, to correct a mistake or complete missing translations, just edit the existing file.
+
+## Creating a new language file
+
+Use the `lang_template.txt` as a template - copy it and then rename it as specified above (for example `lang_ja.txt`) with the appropriate ISO 639-1 language id. Once that is done, just edit the values as necessary.
+
+## Sending us your language files
+
+If you are familiar with **GitHub**, send us a Pull Request. _This is our preferred way of getting language files._
+
+Alternatively, you can send it to us any of these ways:
+
+* **Discord**: Drag-drop the file in the **# Issues** chat room
+* **Steam**: Paste a URL to the file on our workshop page
+* **GitHub Issue**: Create a new issue and choose the **Translations** option
