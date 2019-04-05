@@ -51,6 +51,7 @@ We have not yet been able to replicate the following bugs, and are seeking more 
 
 ### Other
 
+* [[Toll Booths not working]]
 * [[Policies panel missing]]
 * [[Traffic lights turning white]]
 * [[Zoning not working on roads]]
