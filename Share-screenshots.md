@@ -10,7 +10,7 @@ If you've not taken screenshots before, here's some guides for different operati
 * [Mac OS](https://support.apple.com/en-gb/HT201361)
 * [Linux](https://itsfoss.com/take-screenshot-linux/)
 
-You can also take screenshots using Steam and share them to your Steam profile:
+You can also take screenshots using **Steam** and share them to your profile:
 
 * This requires Steam Overlay to be enabled
     * Mac users: Don't do it - it causes all sorts of problems
