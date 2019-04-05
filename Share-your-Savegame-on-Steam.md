@@ -4,7 +4,7 @@
 
 We can investigate and fix bugs faster if we can replicate them - the easiest way to achieve that is with a savegame shared to the workshop (and the URL to its page in the workshop).
 
-> You can keep your mods enabled when sharing; the more closely we can replicate your game setup the more chance we have of recreating the bug you are seeing.
+You can keep your mods enabled when sharing; the more closely we can replicate your game setup the more chance we have of recreating the bug you are seeing.
 
 ### Uploading a savegame to Steam
 
