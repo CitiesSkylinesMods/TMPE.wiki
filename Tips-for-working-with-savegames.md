@@ -33,6 +33,8 @@ This save tracks all the mods and assets you had at the time it was created. Tha
 
 Note: If you have a bunch of disabled assets/mods, you can use the [Mods Listing](https://steamcommunity.com/sharedfiles/filedetails/?id=588691634) mod - it lets you save details about what was enabled/disabled and then restore those states later.
 
+At a later date, if you add more mods assets you can open the "RESTORE" and just save it again - it will update with all the additional mods/assets you have at that time.
+
 ### Nuke your subscriptions
 
 Unsubscribe all your subscriptions:
