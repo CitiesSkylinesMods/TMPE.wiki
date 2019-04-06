@@ -11,7 +11,7 @@ There are currently two known variants of this symptom. You can determine which 
 If error occurs _while game is loading_, look for:
 
 * `at WG_PopOnly.CommercialBuildingAIMod ...`
-* or something similar starting with `WG_`
+* or something similar starting with `at WG_`
 
 ### Symptom 2:
 
@@ -19,7 +19,7 @@ If error occurs _while in-game, or immediately after loading a save_, look for:
 
 * `at PassengerTrainAI.SimulationStep ...`
 * or `at PassengerTrainAI.StartPathFind ...`
-* or something similar starting with `PassengerTrainAI`
+* or something similar starting with `at PassengerTrainAI`
 
 ### Different symptom?
 
