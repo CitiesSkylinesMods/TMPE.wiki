@@ -1,7 +1,11 @@
 ### Before you start
 
 * Check the **[[Troubleshooting]]** guide, which contains solutions to common problems.
-* You can also view lists of [**known bugs**](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues?q=is%3Aissue+is%3Aopen+label%3Abug), [**external issues**](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues?utf8=%E2%9C%93&q=is%3Aissue+label%3AEXTERNAL+) (bugs caused by other mods), [**closed issues**](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues?q=is%3Aissue+is%3Aclosed) or [**all open issues**](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues).
+* You can also view lists of:
+    * [**known bugs**](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues?q=is%3Aissue+is%3Aopen+label%3Abug)
+    * [**external issues**](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues?utf8=%E2%9C%93&q=is%3Aissue+label%3AEXTERNAL+) (bugs caused by other mods)
+    * [**resolved issues**](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues?q=is%3Aissue+is%3Aclosed)
+    * [**all open issues**](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues).
 
 ### Create a bug report
 
