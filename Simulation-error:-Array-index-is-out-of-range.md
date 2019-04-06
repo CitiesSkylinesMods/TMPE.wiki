@@ -18,7 +18,8 @@ If error occurs _while game is loading_, look for:
 If error occurs _while in-game, or immediately after loading a save_, look for:
 
 * `at PassengerTrainAI.SimulationStep ...`
-* `at PassengerTrainAI.StartPathFind ...`
+* or `at PassengerTrainAI.StartPathFind ...`
+* or something similar starting with `PassengerTrainAI`
 
 ### Different symptom?
 
