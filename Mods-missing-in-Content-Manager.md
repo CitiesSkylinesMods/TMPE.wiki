@@ -1,6 +1,6 @@
 # Symptom
 
-In Content Manger -> Mods, there are no mods listed
+In **Content Manger > Mods**, there are no mods listed
 
 # Cause
 
@@ -10,7 +10,7 @@ Probably a temporary workshop error or UI glitch
 
 Try these things in this order:
 
-* In Content Manager -> Mods, press **F5** to refresh the page - this often solves the issue.
+* In **Content Manager > Mods**, press **F5** to refresh the page - this often solves the issue.
 * Check you don't have the `--noWorkshop` or `--disableMods` [launch parameters](https://steamcommunity.com/sharedfiles/filedetails/?id=466981085)
 * [Refresh Steam Files](https://support.steampowered.com/kb_article.php?ref=3134-TIAL-4638) then [Verify Game Cache](https://support.steampowered.com/kb_article.php?ref=2037-QEUH-3335)
 
