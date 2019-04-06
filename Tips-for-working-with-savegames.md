@@ -25,65 +25,68 @@ For huge saves, with loads of assets/mods, you might need to increase page file 
 
 If you only have one computer, well, things are more difficult. :(
 
-### Create restore points
+### Create a "RESTORE" save game
 
-Use [Asset & Mods Configuration](https://steamcommunity.com/sharedfiles/filedetails/?id=661393399) mod to save a list of your current mods and assets prior to starting.
+Start a new game, and save it with name "RESTORE" (or similar).
 
-You can later restore to that point (I don't think it unsubscribes stuff, but it will at least disable anything you had to enable for testing).
+This save tracks all the mods and assets you had at the time it was created. That means you can use it to get them back later.
 
-### Install auto-mod enabler
+### Nuke your subscriptions
 
-If you haven't already done so, subscribe to the [Auto-Enable Mods](https://steamcommunity.com/sharedfiles/filedetails/?id=903285221) mod.
+Unsubscribe all your subscriptions:
 
-Enable it.
+* Go to Steam Workshop
+* In right sidebar, hover over **Your Files** drop-down and choose **Subscribed Items**
+* Click the **Unsubscribe From All** button
 
-### Subscribe and enable the save
+Your game is now vanilla.
+
+### Subscribe the savegame
 
 When users [share their savegame](./Share-your-Savegame-on-Steam) with us, they will provide a URL to that save game.
 
 To subscribe you can do one of the following:
 
-* **Web Browser:** Just go to the URL and click **Subscribe** (this requires your browser to be logged in to Steam, obviously)
+* **Web Browser:** (Recommended) Just go to the URL and click **Subscribe**
+    * This requires your browser to be logged in to Steam, obviously
 * **Steam Overlay:** Launch C:SL, then from main menu:
     * Press **Shift + Tab** to display Steam Overlay
     * Click the "Workshop" link near the top
     * It opens as a web page and you can enter the URL at the top
-* **Steam Desktop:** Post a comment somewhere (preferably somewhere out of the way; definitely not on the TMPE workshop page) with the URL, click it to go to the asset and then subscribe. Delete the URL comment afterwards.
 
-### Bulk subscribing mods & assets
+### Install auto-mod enabler
 
-* Go in to Content Manager -> Save Games
-* Find the subscribed save and click the **Subscribe All** button next to it
+* Subscribe [Auto-Enable Mods](https://steamcommunity.com/sharedfiles/filedetails/?id=903285221) mod.
+* Enable it.
 
-It may take a while to subscribe everything.
+### Subscribe and enable its assets
 
-**Do NOT** click **Enable All** otherwise you will be in for a world of pain.
+* Go in to Content Manager > Savegames
+* Find the savegame and click **Subscribe All**
+* Wait for like 5 years or something
 
-### Check the mods
-
-Note that the Auto-Mod Enabler will have enabled all the mods that you just subscribed, but not any that you already had beforehand.
-
-Look through the mods list and disable anything that's not essential (eye candy stuff, sound effects, etc). The fewer mods you have enabled the better.
-
-Note: If the player had supplied their log file, you can find a list of mods they were using in that - but it doesn't say if they were enabled or not.
+The mod auto enabler should automatically enable any mods that get subscribed.
 
 ### Loading Screen Mod
 
-In LSM mod options screen:
+* Subscribe Loading Screen Mod
+* Enable it
+* Set its options:
+    * Disable **Load enabled assets**
+    * Enable **Load used assets**
+    * Optional: Enable **Save assets report**
 
-* Disable **Load enabled assets**
-* Enable **Load used assets**
-* Optional: Enable **Save assets report**
+This helps minimise the number of assets that get processed when loading the save.
 
-This will ensure that only assets used by the savegame get loaded, whether they are currently enabled or not, and not all the other assets from your personal subscription addiction. This greatly reduces the amount of stuff that gets loaded.
-
-Remember to revert back to whatever options you previously had after testing.
-
-### Attempt to load the save
+### Endure save game testing
 
 Load the save game and see what happens. If it fails, you'll have to wade through your log file (I suggest creating a shortcut link to the file so you can easily open it from your desktop).
 
 There's no easy way to deal with the issues that crop up, you just have to keep trying different things until it works.
+
+### Reverting back
+
+Just repeat the entire process only this time with your own "RESTORE" savegame.
 
 ## Attaching debugger
 
