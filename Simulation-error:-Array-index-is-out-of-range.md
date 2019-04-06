@@ -57,6 +57,8 @@ For background information, see [Issue #82](https://github.com/krzychu124/Cities
 
 ### Symptom 2:
 
+> Note: Do NOT just unsubscribe MOM, as that will cause loads of other errors.
+
 * Exit to desktop
 * Launch Cities: Skylines again
 * Load a savegame that was created before you encountered the error
