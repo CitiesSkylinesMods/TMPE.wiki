@@ -4,6 +4,7 @@
 
 * [[Installation]]
     * [[Incompatible mods]]
+    * [[Supported Networks]]
 * [[Settings]]
     * [[General]]
     * [[Gameplay]]
