@@ -24,6 +24,7 @@ We have not yet been able to replicate the following bugs, and are seeking more 
 
 * [[FileNotFoundException: Could not load file or assembly 'TrafficManager']]
 * [[Simulation error: Array index is out of range]]
+* [[Simulation error: Object reference not set]]
 
 ### Settings
 
