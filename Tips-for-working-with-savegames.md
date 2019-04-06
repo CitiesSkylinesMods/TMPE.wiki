@@ -31,6 +31,8 @@ Start a new game, and save it with name "RESTORE" (or similar).
 
 This save tracks all the mods and assets you had at the time it was created. That means you can use it to get them back later.
 
+Note: If you have a bunch of disabled assets/mods, you can use the [Mods Listing](https://steamcommunity.com/sharedfiles/filedetails/?id=588691634) mod - it lets you save details about what was enabled/disabled and then restore those states later.
+
 ### Nuke your subscriptions
 
 Unsubscribe all your subscriptions:
@@ -65,7 +67,16 @@ To subscribe you can do one of the following:
 * Find the savegame and click **Subscribe All**
 * Wait for like 5 years or something
 
-The mod auto enabler should automatically enable any mods that get subscribed.
+### Disable useless mods
+
+The mod auto enabler should automatically enable any mods that get subscribed in the previous step.
+
+From a testing perspective, some will not be required (disable them to reduce load time):
+
+* Aesthetic / eye candy mods
+* Radio stations / sound effects
+
+You should also ask the player what mods they had enabled. The issue here is that their savegame tracks _all mods_ that were subscribed, not the mods that were enabled. They might have a bunch of disabled mods that would conflict with their enabled mods.
 
 ### Loading Screen Mod
 
