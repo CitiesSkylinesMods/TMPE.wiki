@@ -8,13 +8,14 @@ There are currently two known variants of this symptom. You can determine which 
 
 ### Symptom 1:
 
-If you see the `Simulation error` _while game is loading_, look for:
+If error occurs _while game is loading_, look for:
 
 * `at WG_PopOnly.CommercialBuildingAIMod ...`
+* or something similar starting with `WG_`
 
 ### Symptom 2:
 
-If you see the `Simulation error` _while in-game, or immediately after loading a save_, look for:
+If error occurs _while in-game, or immediately after loading a save_, look for:
 
 * `at PassengerTrainAI.SimulationStep ...`
 * `at PassengerTrainAI.StartPathFind ...`
