@@ -13,6 +13,8 @@ Both of these must be true:
 
 # Cause
 
+This is a bug in the game itself, not TM:PE.
+
 This problem occurs when your savegame includes a road asset which is no longer available, usually a result of one of the following:
 
 * You unsubscribed a road asset
