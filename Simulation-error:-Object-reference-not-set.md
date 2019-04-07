@@ -25,7 +25,7 @@ If you want to keep the road, re-subscribe the asset or mod from the workshop.
 
 If the workshop item no longer exists, or you don't want to re-subscribe it, there are a few things you can do to try and revive your savegame:
 
-* Subscribe and enable the [**Safenets**](https://steamcommunity.com/sharedfiles/filedetails/?id=1620588636) mod
+* Subscribe and enable the **[Safenets](https://steamcommunity.com/sharedfiles/filedetails/?id=1620588636)** mod
     * This adds better error checking to the load cycle and tries to recover from the error
     * It is not guaranteed to work, but it is worth trying as it can quickly revive your savegame
 * If still available, re-subscribe the workshop item, enable it and then load your save
