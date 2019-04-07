@@ -117,7 +117,7 @@ Supported features:
 
 > By "workshop networks" we mean any road, rail, metro, tram or monorail, or any specialised networks derived from them, that you have subscribed to in the Steam Workshop either as an asset or a mod containing the assets.
 
-You must take great care when disabling or unsubscribing those workshop items, because doing so can break any savegames or assets that contain the removed networks (obviously, because those saves or assets can no longer find the road they used).
+You must take great care when disabling or unsubscribing those workshop items, because doing so can break any savegames or assets that contain the removed networks (obviously, because those saves or assets can no longer find the network they need).
 
 The correct procedure is to remove the roads from any savegames or assets prior to disabling or unsubscribing the workshop item containing those roads.
 
