@@ -115,7 +115,7 @@ Supported features:
 
 ### Important note about workshop networks
 
-By "workshop networks" we mean any road, rail, metro, tram or monorail, or any specialised networks derived from them, that you have subscribed to in the Steam Workshop either as an asset or a mod containing the assets.
+> By "workshop networks" we mean any road, rail, metro, tram or monorail, or any specialised networks derived from them, that you have subscribed to in the Steam Workshop either as an asset or a mod containing the assets.
 
 You must take great care when disabling or unsubscribing those workshop items, because doing so can break any savegames or assets that contain the removed networks (obviously, because those saves or assets can no longer find the road they used).
 
