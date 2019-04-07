@@ -19,7 +19,8 @@ There are many possible causes for this, including:
 * Insufficient service budget
 * Vehicle management mods doing strange things
 * Missing workshop assets
-* Bad road customisation (particularly vehicle restrictions)
+* Stuck vehicles (rare but devastating)
+* Vehicle limit (16384 maximum) reached
 
 # Solution
 
@@ -31,6 +32,8 @@ Check your TM:PE settings and customisations:
     * If that fixed it, your [[Vehicle Restrictions]] and/or [[Speed Limits]] are the problem
 * Check your [[Lane Connectors]] and [[Lane Arrows]] - can vehicles reach their destinations? ([example](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/256))
 * Likewise, check any [[Traffic Lights]] - do they have 'green time' for the required route?
+* Try using the **[[Clear Traffic]]** tool, and also the **Despawn... buttons** found in **[[Maintenance]]** settings.
+    * Clearing all the traffic, parked cars, etc., will get rid of any 'stuck vehicles' that might be eating up your vehicle limits
 
 Still not working? Check road connections:
 
