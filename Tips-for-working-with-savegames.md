@@ -69,6 +69,8 @@ To subscribe you can do one of the following:
 * Find the savegame and click **Subscribe All**
 * Wait for like 5 years or something
 
+Note that if there's a huge number of assets, it's unlikely they'll all get subscribed in one go (there seems to be something like 2.5k limit to how many it will do at once) - so you'll likely need several attempts to get all the assets downloaded.
+
 ### Disable useless mods
 
 The mod auto enabler should automatically enable any mods that get subscribed in the previous step.
