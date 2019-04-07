@@ -7,9 +7,9 @@ Both of these must be true:
 * On reviewing your [log file](./Share-your-Cities-Skylines-log-file), the stack trace mentions:
     * `RoadBaseAI.CanEnableTrafficLights`
 
-> ⚠️ _If `RoadBaseAI.CanEnableTrafficLights` isn't mentioned in the log file, this guide does not apply._
+> ⚠️ _`RoadBaseAI.CanEnableTrafficLights` not in log file? Try:_
 >  
-> See also: [[Broken Building Assets]]
+> * [[Broken Building Assets]]
 
 # Cause
 
