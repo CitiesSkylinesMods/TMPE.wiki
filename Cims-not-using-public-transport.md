@@ -1,29 +1,33 @@
-In [[Policies and Restrictions]] settings, set **Vehicle restrictions aggression** to **Low**.
+# Symptoms
 
-> Remember to reset the value after testing ;)
+* Cims aren't using public transport
 
-Does that solve the problem?
+# Cause
 
-### Yes
+This can be caused by:
 
-* Make sure there aren't any [[vehicle restrictions]] blocking the transport routes
+* Vehicle restrictions
+* TM:PE mod settings
+* Lane connections
+* Timed traffic lights
+* Other mods
 
-Problem solved?
+# Solution
 
-### No
-
-Other mods can affect public transport use:
-
-* If you use [Ticket Price Customizer](https://steamcommunity.com/sharedfiles/filedetails/?id=1393820309) mod, disable it to see what happens
-    * If public transport usage improves, the ticket prices might be too high
-* If you use any **Rebalance** mods, such as [Citizen Lifecycle Rebalance](https://steamcommunity.com/sharedfiles/filedetails/?id=654707599), disable them to see what happens
-    * If public transport usage improves, either leave the mod(s) disabled or alter their settings
-
-Traffic customisations can cause problems:
-
-* Busses can only change one lane per node
-    * See: [[Flexible Bus Routing]]
-* Ensure [[lane connectors]] allow access to the required lanes
+* In [[Policies and Restrictions]] settings, set **Vehicle restrictions aggression** to **Low**
+    * Fixed? Check if [[vehicle restrictions]] aren't blocking routes
+* Check other mods...
+    * If you use [Ticket Price Customizer](https://steamcommunity.com/sharedfiles/filedetails/?id=1393820309) mod, disable it to see what happens
+        * If public transport usage improves, the ticket prices might be too high
+    * If you use any **Rebalance** mods, such as [Citizen Lifecycle Rebalance](https://steamcommunity.com/sharedfiles/filedetails/?id=654707599), disable them to see what happens
+        * If public transport usage improves, either leave the mod(s) disabled or alter their settings
+* By default, busses can only change one lane per node
+    * You can enable [[Flexible Bus Routing]]
+* Ensure [[lane connectors]] allows access to the required lanes
 * If you use [[timed traffic lights]], make sure they have 'green time' for the required route
 
-If you're still having problems, please ask for assistance on the mods' Steam workshop page
+# Fixed?
+
+If not, please [[Report a bug]]
+
+Something else? See: [[Troubleshooting]]
