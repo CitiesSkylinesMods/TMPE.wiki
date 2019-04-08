@@ -74,6 +74,10 @@ Still not working? Check budgets, mods and assets:
     * Do not deactivate these vehicles from spawning, as your own placed industries will never spawn any vehicle. The community needs to develop alternate vehicles with correct vehicle service, so that these vehicles can be replaced in future.
 * Some custom "unique factories" will have specialist vehicles that also need subscribing - check the "Required Items" on the details page of the asset.
 * Install the [Watch It](https://steamcommunity.com/sharedfiles/filedetails/?id=1643902284) mod, enable the limits display in its settings, and check that you have not reached any game limits.
+    * You can use [Hide It](https://steamcommunity.com/sharedfiles/filedetails/?id=1591417160) mod to remove animals, props and other things to free up room
+    * You can increase vehicle capacities using [Advanced Vehicle Options](https://steamcommunity.com/sharedfiles/filedetails/?id=1548831935) to reduce the number of vehicles required to service your city; don't go crazy because too large capacity will confuse the AIs
+    * To quickly reduce number of industry vehicles, use [Rebalanced Industries](https://steamcommunity.com/sharedfiles/filedetails/?id=1562650024) mod
+    * To quickly reduce number of cargo trucks, trains, and ships, use Cargo Hold Fix mod ([beta version available](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/170#issuecomment-480652332))
 
 # Fixed?
 
