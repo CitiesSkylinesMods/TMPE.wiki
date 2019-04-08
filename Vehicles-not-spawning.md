@@ -1,6 +1,6 @@
 > Before you start:
 > * Problems with hearses? Try [[Hearses not spawning]] first.
-> * Problems with busses? See: [[Troubleshooting]] (there's a section on public transport)
+> * Problems with busses? See: [Public Transport](./Troubleshooting#public-transport)
 
 # Symptom
 
