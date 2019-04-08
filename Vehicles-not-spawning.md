@@ -48,6 +48,7 @@ Still not working? Check road connections:
     * 'Old Town' - only local residents and businesses can use the roads
     * If a policy blocks a route, build a bypass road to provide affected vehicles with an alternate route
 * Make sure your buildings are within 2 units (small zoning squares) of a road; if they are further away, they will not connect to the road.
+* If you have Natural Disasters DLC, check for flooded or destroyed roads, collapsed or burning biuldings, etc.
 
 Still not working? Check budgets, mods and assets:
 
