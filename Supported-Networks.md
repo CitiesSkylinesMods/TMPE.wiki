@@ -24,7 +24,7 @@ Also works on:
 * Special roads, such as:
     * Invisible roads
     * Pedestrian roads (use vehicle restrictions to make them even better!)
-    * CSUR (and similar projects; some features might not be available on nodeless roads)
+    * [CSUR](https://steamcommunity.com/workshop/filedetails/?id=1423096565) (and similar projects; some features might not be available on nodeless roads)
     * [Solar Highway](https://steamcommunity.com/sharedfiles/filedetails/?id=1615328614)
     * [Air Roads](https://steamcommunity.com/sharedfiles/filedetails/?id=1537917051)
 
