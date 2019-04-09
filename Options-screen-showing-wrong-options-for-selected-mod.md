@@ -16,6 +16,7 @@ You can either:
 
 * Unsubscribe the Vanilla Trees Remover mod (recommended), or
 * Use [Sort Mod Settings](https://steamcommunity.com/sharedfiles/filedetails/?id=973512634) mod - this will _sometimes_ fix the Symptom listed above
+    * It probably won't fix the other symptoms though (mods list blank, and missing content from options screens of other mods)
 
 # Fixed?
 
