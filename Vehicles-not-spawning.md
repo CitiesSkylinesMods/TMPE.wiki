@@ -41,11 +41,11 @@ There are many possible causes for this, including:
 * If you have reached the limit, you could try some of the following:
     * TM:PE users: Use the **[[Clear Traffic]]** tool, and also the **Despawn... buttons** found in **[[Maintenance]]** settings.
         * Clearing all the traffic, parked cars, etc., will get rid of any 'stuck vehicles' that might be eating up your vehicle limits
-    * Use [Hide It](https://steamcommunity.com/sharedfiles/filedetails/?id=1591417160) or [Remove All Animals](https://steamcommunity.com/sharedfiles/filedetails/?id=1706704781) mods to despawn animals to free up space for vehicles
-    * Increase vehicle capacities using [Advanced Vehicle Options](https://steamcommunity.com/sharedfiles/filedetails/?id=1548831935). Don't go crazy - AIs get confused if the capacity is too big.
+    * Use [Hide It](https://steamcommunity.com/sharedfiles/filedetails/?id=1591417160) or [Remove All Animals](https://steamcommunity.com/sharedfiles/filedetails/?id=1706704781) mods to despawn animals to free up space for citizen instances
     * Use [Rebalanced Industries](https://steamcommunity.com/sharedfiles/filedetails/?id=1562650024) mod to reduce industry vehicles.
     * To quickly reduce number of cargo trucks, trains, and ships, use Cargo Hold Fix mod ([beta version available](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/170#issuecomment-480652332))
     * Use experimental [Crazy Tourist Fix](https://steamcommunity.com/sharedfiles/filedetails/?id=1706337219) to enable tourists to escape your city
+    * Increase vehicle capacities using [Advanced Vehicle Options](https://steamcommunity.com/sharedfiles/filedetails/?id=1548831935). Don't go crazy - AIs get confused if the capacity is too big.
 
 **Still not working? Check road connections:**
 
