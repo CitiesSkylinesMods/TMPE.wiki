@@ -16,6 +16,7 @@ We have not yet been able to replicate the following bugs, and are seeking more 
 * [[Recommended Mod Substitutions]]
 * Broken Assets: [Roads](./Broken-Road-Assets), [Vehicles](./Broken-Vehicle-Assets), [Buildings](./Broken-Building-Assets)
 * [[Mods missing in Content Manager]] (also applicable to assets)
+* [[Mod options screen not showing properly]]
 
 ### Errors
 
