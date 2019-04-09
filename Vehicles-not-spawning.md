@@ -10,7 +10,7 @@ One or more of the following may be happening:
 * Vehicles spawn, but quickly disappear (despawn)
 * Buildings spawn only a few vehicles, but never reach their full capacity
 * Vehicle count on building info panel flickers between 0 and 1
-* Industry trucks not spawning
+* Industry trucks not spawning _(you've hit the vehicle limit!)_
 
 # Cause
 
@@ -21,20 +21,31 @@ There are many possible causes for this, including:
 * Vehicle management mods doing strange things
 * Missing workshop assets
 * Stuck vehicles (rare but devastating)
-* Vehicle limit (16384 maximum) reached
+* Vehicle limit (16384 maximum) reached - this can also be due to "stuck vehicles"
 
 # Solution
 
-Check your TM:PE settings and customisations:
+TM:PE users, try these first:
 
 * In [[Policies and Restrictions]] settings, disable **Ban private cars and trucks on bus lanes**
-    * If that fixed it, [please let us know](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/85)
+    * If that fixed it, please [[Report a bug]] (Ref: #85)
 * In [[Policies and Restrictions]] settings, set **[[Vehicle restriction aggression]]** to **Low**
     * If that fixed it, your [[Vehicle Restrictions]] and/or [[Speed Limits]] are the problem
 * Check your [[Lane Connectors]] and [[Lane Arrows]] - can vehicles reach their destinations? ([example](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/256))
 * Likewise, check any [[Traffic Lights]] - do they have 'green time' for the required route?
-* Try using the **[[Clear Traffic]]** tool, and also the **Despawn... buttons** found in **[[Maintenance]]** settings.
-    * Clearing all the traffic, parked cars, etc., will get rid of any 'stuck vehicles' that might be eating up your vehicle limits
+
+Still not working? Check vehicle and citizen limits
+
+* Install the [Watch It](https://steamcommunity.com/sharedfiles/filedetails/?id=1643902284) mod, enable the limits display in its settings, and check that you have not reached any game limits.
+* If you have reached the limit, you could try some of the following:
+    * TM:PE users: Use the **[[Clear Traffic]]** tool, and also the **Despawn... buttons** found in **[[Maintenance]]** settings.
+        * Clearing all the traffic, parked cars, etc., will get rid of any 'stuck vehicles' that might be eating up your vehicle limits
+    * Use [Hide It](https://steamcommunity.com/sharedfiles/filedetails/?id=1591417160) or [Remove All Animals](https://steamcommunity.com/sharedfiles/filedetails/?id=1706704781) mods to despawn animals to free up space for vehicles
+    * Increase vehicle capacities using [Advanced Vehicle Options](https://steamcommunity.com/sharedfiles/filedetails/?id=1548831935). Don't go crazy - AIs get confused if the capacity is too big.
+    * Use [Rebalanced Industries](https://steamcommunity.com/sharedfiles/filedetails/?id=1562650024) mod to reduce industry vehicles.
+    * To quickly reduce number of cargo trucks, trains, and ships, use Cargo Hold Fix mod ([beta version available](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/170#issuecomment-480652332))
+    * Use experimental [Crazy Tourist Fix](https://steamcommunity.com/sharedfiles/filedetails/?id=1706337219) to enable tourists to escape your city
+
 
 Still not working? Check road connections:
 
@@ -75,11 +86,6 @@ Still not working? Check budgets, mods and assets:
     * Livestock Truck with Trailer
     * Do not deactivate these vehicles from spawning, as your own placed industries will never spawn any vehicle. The community needs to develop alternate vehicles with correct vehicle service, so that these vehicles can be replaced in future.
 * Some custom "unique factories" will have specialist vehicles that also need subscribing - check the "Required Items" on the details page of the asset.
-* Install the [Watch It](https://steamcommunity.com/sharedfiles/filedetails/?id=1643902284) mod, enable the limits display in its settings, and check that you have not reached any game limits.
-    * You can use [Hide It](https://steamcommunity.com/sharedfiles/filedetails/?id=1591417160) mod to remove animals, props and other things to free up room
-    * You can increase vehicle capacities using [Advanced Vehicle Options](https://steamcommunity.com/sharedfiles/filedetails/?id=1548831935) to reduce the number of vehicles required to service your city; don't go crazy because too large capacity will confuse the AIs
-    * To quickly reduce number of industry vehicles, use [Rebalanced Industries](https://steamcommunity.com/sharedfiles/filedetails/?id=1562650024) mod
-    * To quickly reduce number of cargo trucks, trains, and ships, use Cargo Hold Fix mod ([beta version available](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/170#issuecomment-480652332))
 
 # Fixed?
 
