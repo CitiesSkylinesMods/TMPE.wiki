@@ -18,4 +18,4 @@ Unsubscribe whichever CNL Blank Road Name mod you are using.
 
 If not, ask for advice in the Steam forums as it might be some other mod (not TM:PE).
 
-Other issues? See: [[Troublehsooting]]
+Other issues? See: [[Troubleshooting]]
