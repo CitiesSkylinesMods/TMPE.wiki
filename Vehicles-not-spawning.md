@@ -51,18 +51,21 @@ There are many possible causes for this, including:
 
 **Still not working? Check road connections:**
 
-* Make sure there is a direct road connection between source and destination
+* **Ensure direct road connection between source and destination:**
     * Check for things like 1-way roads that might limit available routes
     * Check for breaks in the road (especially if using the "Move It!" mod)
     * Make sure there are no excessively sharp bends in the road (especially if using anarchy mods)
     * Tip: Try drawing a bus route from source to destination to see if the route is viable
-* Check [city and district policies](https://skylines.paradoxwikis.com/Policies):
+* **Check [city and district policies](https://skylines.paradoxwikis.com/Policies):**
     * 'Combustion Engine Ban' - only electric vehicles can use the roads
     * 'Heavy Traffic Ban' - prevents cargo from using roads
     * 'Old Town' - only local residents and businesses can use the roads
     * If a policy blocks a route, build a bypass road to provide affected vehicles with an alternate route
-* Make sure your buildings are within 2 units (small zoning squares) of a road; if they are further away, they will not connect to the road.
-* If you have Natural Disasters DLC, check for flooded or destroyed roads, collapsed or burning biuldings, etc.
+* **Ensure buildings are within 2 units (small zoning squares) of a road:**
+    * if they are further away, they will not connect to the road.
+* **If you have Natural Disasters DLC:**
+    * Check for flooded or destroyed roads, collapsed or burning biuldings, etc.
+    * These will block roads to most or all traffic (eg. floods block all traffic; fires block some traffic)
 
 **Still not working? Check budgets, mods and assets:**
 
