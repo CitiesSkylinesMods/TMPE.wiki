@@ -38,14 +38,16 @@ There are many possible causes for this, including:
 
 * Install the **[Watch It](https://steamcommunity.com/sharedfiles/filedetails/?id=1643902284)** mod, enable the limits display in its settings, and check that you have not reached any game limits.
     * Note: Don't use [Show Limits](https://steamcommunity.com/sharedfiles/filedetails/?id=494094728) or [Show More Limits](https://steamcommunity.com/sharedfiles/filedetails/?id=531738447) mods; they are missing lots of limits from the current version of the game.
-* If you have reached the limit, you could try some of the following:
-    * TM:PE users: Use the **[[Clear Traffic]]** tool, and also the **Despawn... buttons** found in **[[Maintenance]]** settings.
-        * Clearing all the traffic, parked cars, etc., will get rid of any 'stuck vehicles' that might be eating up your vehicle limits
+* **Vehicle limit reached?**
+    * TM:PE users: Use the **[[Clear Traffic]]** tool, and also the **Despawn... buttons** found in **[[Maintenance]]** settings. This will eradicate any "stuck vehicles".
+    * Use [Rebalanced Industries](https://steamcommunity.com/sharedfiles/filedetails/?id=1562650024) mod to reduce amount of industry traffic, especially in farms and forestry areas.
+    * Use Cargo Hold Fix mod ([beta version available](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/170#issuecomment-480652332)) to ensure cargo vehicles are more fully filled with cargo.
+    * Use [Advanced Vehicle Options](https://steamcommunity.com/sharedfiles/filedetails/?id=1548831935) to increase capacity of vehicles. Don't go crazy - AIs get confused if the capacity is too big.
+    * Use [Crazy Tourist Fix](https://steamcommunity.com/sharedfiles/filedetails/?id=1706337219) mod prevent tourists getting stuck in your city.
+* **Citizen limit reached?**
     * Use [Hide It](https://steamcommunity.com/sharedfiles/filedetails/?id=1591417160) or [Remove All Animals](https://steamcommunity.com/sharedfiles/filedetails/?id=1706704781) mods to despawn animals to free up space for citizen instances
-    * Use [Rebalanced Industries](https://steamcommunity.com/sharedfiles/filedetails/?id=1562650024) mod to reduce industry vehicles.
-    * To quickly reduce number of cargo trucks, trains, and ships, use Cargo Hold Fix mod ([beta version available](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/170#issuecomment-480652332))
-    * Use experimental [Crazy Tourist Fix](https://steamcommunity.com/sharedfiles/filedetails/?id=1706337219) to enable tourists to escape your city
-    * Increase vehicle capacities using [Advanced Vehicle Options](https://steamcommunity.com/sharedfiles/filedetails/?id=1548831935). Don't go crazy - AIs get confused if the capacity is too big.
+    * Use [Rebalanced Industries](https://steamcommunity.com/sharedfiles/filedetails/?id=1562650024) mod to reduce number of outdoor workers in industry areas.
+    * Use [Crazy Tourist Fix](https://steamcommunity.com/sharedfiles/filedetails/?id=1706337219) mod prevent tourists getting stuck in your city.
 
 **Still not working? Check road connections:**
 
