@@ -69,28 +69,30 @@ There are many possible causes for this, including:
 
 **Still not working? Check budgets, mods and assets:**
 
-* Check your [service budgets](https://skylines.paradoxwikis.com/Economy#Budget):
+* **Check [service budgets](https://skylines.paradoxwikis.com/Economy#Budget):**
     * A budget lower than 100% will reduce the number of vehicles that can spawn from service buildings
     * If you use [Total Autobudget](https://steamcommunity.com/sharedfiles/filedetails/?id=1541897355) mod, turn it off - it always reduces budget until there's only spare vehicle in service buildings
     * Try setting a budget of 100% (for day and night) and see if that helps
-* Check employment level of affected buildings
-    * Are there enough workers? If not check education requirements are met.
-* Check configuration of any mods that limit, restrict or control vehicle spawning, such as:
+* **Check building workers:**
+    * Not enough workers? Ensure you have sufficient education services for your city size.
+* **Mods that limit, restrict or control spawning:**
     * [Advanced Vehicle Options (**AVO**)](https://steamcommunity.com/sharedfiles/filedetails/?id=1548831935) ([older version](https://steamcommunity.com/sharedfiles/filedetails/?id=442167376)) - only use one of the AVO mods, unsubscribe the other
     * [District Service Limit 3](https://steamcommunity.com/sharedfiles/filedetails/?id=1181352643) - check district still exists
     * [Service Vehicles Manager 2](https://steamcommunity.com/sharedfiles/filedetails/?id=1632320836)
     * [Service Vehicle Selector 2](https://steamcommunity.com/sharedfiles/filedetails/?id=934994075)
-* Make sure the industry or service has at least one vehicle it can spawn:
+* **Check vehicle assets are available:**
     * If you use vehicle assets from the workshop, check they are still subscribed and working
     * Sometimes asset creator deletes their asset and it will disappear from the game
     * If you skip vanilla vehicles using Loading Screen Mod, ensure you have workshop alternatives subscribed
-* Some [Industries DLC](https://store.steampowered.com/app/715194/Cities_Skylines__Industries/) vehicles (farming and mining in particular) don't have a dedicated service assignment:
-    * Delivery Truck
-    * Delivery Truck with Trailer
-    * Delivery Van
-    * Livestock Truck with Trailer
+* **[Industries DLC](https://store.steampowered.com/app/715194/Cities_Skylines__Industries/) vehicles don't have a dedicated service assignment:**
+    * This applies mainly to farming and mining industry vehicles of following types:
+        * Delivery Truck
+        * Delivery Truck with Trailer
+        * Delivery Van
+        * Livestock Truck with Trailer
     * Do not deactivate these vehicles from spawning, as your own placed industries will never spawn any vehicle. The community needs to develop alternate vehicles with correct vehicle service, so that these vehicles can be replaced in future.
-* Some custom "unique factories" will have specialist vehicles that also need subscribing - check the "Required Items" on the details page of the asset.
+* **Custom "unique factories" might require specific vehicle assets:**
+    * Check the "Required Items" on the details page of the asset.
 
 # Fixed?
 
