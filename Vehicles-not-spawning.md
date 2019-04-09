@@ -37,7 +37,7 @@ There are many possible causes for this, including:
 **Still not working? Check vehicle and citizen limits:**
 
 * Install the **[Watch It](https://steamcommunity.com/sharedfiles/filedetails/?id=1643902284)** mod, enable the limits display in its settings, and check that you have not reached any game limits.
-    * Note: Don't use [Show Limits](https://steamcommunity.com/sharedfiles/filedetails/?id=494094728) and [Show More Limits](https://steamcommunity.com/sharedfiles/filedetails/?id=531738447) - they are missing lots of limits from the current version of the game.
+    * Note: Don't use [Show Limits](https://steamcommunity.com/sharedfiles/filedetails/?id=494094728) or [Show More Limits](https://steamcommunity.com/sharedfiles/filedetails/?id=531738447) mods; they are missing lots of limits from the current version of the game.
 * If you have reached the limit, you could try some of the following:
     * TM:PE users: Use the **[[Clear Traffic]]** tool, and also the **Despawn... buttons** found in **[[Maintenance]]** settings.
         * Clearing all the traffic, parked cars, etc., will get rid of any 'stuck vehicles' that might be eating up your vehicle limits
