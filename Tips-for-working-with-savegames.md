@@ -27,9 +27,9 @@ If you only have one computer, well, things are more difficult. :(
 
 Start a new game, and save it with name "RESTORE" (or similar).
 
-This save tracks all the mods and assets you had at the time it was created. That means you can use it to get them back later.
+This save keeps a record of all **enabled** mods and assets you had at the time it was created. That means you can use it to get them back later.
 
-Note: If you have a bunch of disabled assets/mods, you can use the [Mods Listing](https://steamcommunity.com/sharedfiles/filedetails/?id=588691634) mod - it lets you save details about what was enabled/disabled and then restore those states later.
+Note: If you have a bunch of disabled assets/mods, the [Mods Listing](https://steamcommunity.com/sharedfiles/filedetails/?id=588691634) or [Assets and Mods Configuration](https://steamcommunity.com/sharedfiles/filedetails/?id=661393399) mods might be of use.
 
 At a later date, if you add more mods assets you can open the "RESTORE" and just save it again - it will update with all the additional mods/assets you have at that time.
 
