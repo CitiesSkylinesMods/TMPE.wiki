@@ -9,6 +9,7 @@
 This is a bug in TM:PE versions 1.10.17 and earlier:
 
 * [#86](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/86): Delete a road and vehicles despawn rather than reroute
+* [#218](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/218): Deleting, upgrading, or otherwise updating a road makes vehicles despawn instead of recalculating their route
 
 # Solution
 
