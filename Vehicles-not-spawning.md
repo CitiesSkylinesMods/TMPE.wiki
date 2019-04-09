@@ -2,7 +2,7 @@
 > * Problems with hearses? Try [[Hearses not spawning]] first.
 > * Problems with busses? See: [Public Transport](./Troubleshooting#public-transport)
 
-# Symptom
+# Symptoms
 
 One or more of the following may be happening:
 
@@ -12,7 +12,7 @@ One or more of the following may be happening:
 * Vehicle count on building info panel flickers between 0 and 1
 * Industry trucks not spawning _(you've hit the vehicle limit!)_
 
-# Cause
+# Causes
 
 There are many possible causes for this, including:
 
@@ -23,7 +23,7 @@ There are many possible causes for this, including:
 * Stuck vehicles (rare but devastating)
 * Vehicle limit (16384 maximum) reached - this can also be due to "stuck vehicles"
 
-# Solution
+# Solutions
 
 **TM:PE users, try these first:**
 
@@ -45,7 +45,6 @@ There are many possible causes for this, including:
     * Use [Rebalanced Industries](https://steamcommunity.com/sharedfiles/filedetails/?id=1562650024) mod to reduce industry vehicles.
     * To quickly reduce number of cargo trucks, trains, and ships, use Cargo Hold Fix mod ([beta version available](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/170#issuecomment-480652332))
     * Use experimental [Crazy Tourist Fix](https://steamcommunity.com/sharedfiles/filedetails/?id=1706337219) to enable tourists to escape your city
-
 
 **Still not working? Check road connections:**
 
