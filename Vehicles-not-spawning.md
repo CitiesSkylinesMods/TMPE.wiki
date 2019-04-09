@@ -45,7 +45,7 @@ There are many possible causes for this, including:
     * Use [Advanced Vehicle Options](https://steamcommunity.com/sharedfiles/filedetails/?id=1548831935) to increase capacity of vehicles. Don't go crazy - AIs get confused if the capacity is too big.
     * Use [Crazy Tourist Fix](https://steamcommunity.com/sharedfiles/filedetails/?id=1706337219) mod prevent tourists getting stuck in your city.
 * **Citizen limit reached?**
-    * Use [Hide It](https://steamcommunity.com/sharedfiles/filedetails/?id=1591417160) or [Remove All Animals](https://steamcommunity.com/sharedfiles/filedetails/?id=1706704781) mods to despawn animals to free up space for citizen instances
+    * Use [Hide It](https://steamcommunity.com/sharedfiles/filedetails/?id=1591417160) or [Remove All Animals](https://steamcommunity.com/sharedfiles/filedetails/?id=1706704781) mods to despawn animals (which count towards citizen limit)
     * Use [Rebalanced Industries](https://steamcommunity.com/sharedfiles/filedetails/?id=1562650024) mod to reduce number of outdoor workers in industry areas.
     * Use [Crazy Tourist Fix](https://steamcommunity.com/sharedfiles/filedetails/?id=1706337219) mod prevent tourists getting stuck in your city.
 
