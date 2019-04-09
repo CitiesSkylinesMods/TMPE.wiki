@@ -9,11 +9,15 @@ In **Content Manger > Mods**:
 
 # Cause
 
-Probably a temporary workshop error or UI glitch
+This bug is _not_ caused by TM:PE.
+
+It is likely a temporary workshop error or problem with another mod.
 
 # Solution
 
-Try these things in this order:
+If you use the [Vanilla Tree Remover](https://steamcommunity.com/sharedfiles/filedetails/?id=877950833) mod, try disabling it then restart the game.
+
+Otherwise, try these things in this order:
 
 * In **Content Manager > Mods**, press **F5** to refresh the page - this often solves the issue.
 * Check you don't have the `--noWorkshop` or `--disableMods` [launch parameters](https://steamcommunity.com/sharedfiles/filedetails/?id=466981085)
