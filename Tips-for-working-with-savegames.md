@@ -2,8 +2,6 @@ Working with large savegames can be problematic, as they can contain dozens of m
 
 This guide contains a few tips for dealing with that.
 
-> Note: If you have more than one computer capable of running C:SL, check out the "Using shared Steam account" section at bottom of this guide - it's way easier. Also, I envy you.
-
 ## Using shared Steam account
 
 This is by far the easiest way to test saves, but you need a spare gaming rig to do it.
