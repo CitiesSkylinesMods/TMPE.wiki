@@ -15,6 +15,7 @@ These issues will prevent you from zoning (residential, industry, commercial, of
 There are numerous causes for this issue:
 
 * Some roads do not create zoning by design (eg. highways)
+* Placing super-long stretches of road can break zoning
 * Mods can disable zoning
 
 # Solutions
@@ -22,6 +23,8 @@ There are numerous causes for this issue:
 First, check if it's specific to certain roads - if some types of roads create zoning, but others do not, then it's likely that one of your roads does not create zoning. For example, highways do not create zoning. Just use a different type of road.
 
 > **Asset Creators:** For details of how to set zoning in the asset editor, see: [CSL Modding Info](https://cslmodding.info/asset/network/)
+
+If you place huge long stretches of road in a single action, sometimes the zoning won't work. The solution to this is to rebuild the road in small chunks (say 5-10 segments at a time); you will see instantly if the zoning returns. Otherwise it's not road length problem.
 
 The following mods are broken or obsolete - unsubscribe them:
 
@@ -34,6 +37,7 @@ The following mods are broken or obsolete - unsubscribe them:
 * [Toggle Zoning](https://steamcommunity.com/sharedfiles/filedetails/?id=415782697)
 * [Disable Zone Check](https://steamcommunity.com/sharedfiles/filedetails/?id=821539759) - use [Plop the Growables](https://steamcommunity.com/sharedfiles/filedetails/?id=924884948) instead
 * [Road Assistant](https://steamcommunity.com/sharedfiles/filedetails/?id=417926819)
+* [Mark-a-Route](https://steamcommunity.com/sharedfiles/filedetails/?id=1548749050) (and any older versions) - reported to break zoning
 
 The following mods can alter zoning on new or existing roads - check their settings and make sure you've not accidentally left them in "no zoning" mode:
 
