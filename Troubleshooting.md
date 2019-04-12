@@ -37,6 +37,7 @@ We have not yet been able to replicate the following bugs, and are seeking more 
 
 * [[Cims not using public transport]]
 * [[Busses are using weird routes]]
+* [[Transport vehicles taking too long to load]]
 
 ### Services & Industry
 
