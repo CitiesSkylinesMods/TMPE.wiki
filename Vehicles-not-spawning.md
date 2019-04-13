@@ -1,11 +1,3 @@
-> Before you start:
->  
-> * Hearses? Try [[Hearses not spawning]] first.
-> * Busses? Try [[Busses not spawning from depots]] first.
-> * Trains, trams, metro, monorail? Try [[Tracked vehicles not routing or spawning]] first.
->  
-> If those don't help, try the things listed below.
-
 # Symptoms
 
 One or more of the following may be happening:
@@ -103,6 +95,12 @@ Install the **[Watch It](https://steamcommunity.com/sharedfiles/filedetails/?id=
 
 # Fixed?
 
-If not, please let us know: [[Report a Bug]]
+If not, do any of the following apply?
+
+* [[Hearses not spawning]]
+* [[Busses not spawning from depots]]
+* [[Tracked vehicles not routing or spawning]]
+
+Still not fixed? Please let us know: [[Report a bug]]
 
 Something else? See: [[Troubleshooting]]
