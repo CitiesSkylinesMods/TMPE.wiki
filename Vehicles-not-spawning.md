@@ -18,6 +18,7 @@ There are many possible causes for this, including:
 * Missing workshop assets
 * Stuck vehicles (rare but devastating)
 * Vehicle limit (16384 maximum) reached - this can also be due to "stuck vehicles"
+* Sharp bends or broken roads
 
 # Solutions
 
@@ -54,6 +55,9 @@ Install the **[Watch It](https://steamcommunity.com/sharedfiles/filedetails/?id=
     * Check for breaks in the road (especially if using the "Move It!" mod)
     * Make sure there are no excessively sharp bends in the road (especially if using anarchy mods)
     * Tip: Try drawing a bus route from source to destination to see if the route is viable
+        * If it's not the road might be broken, or one-way section blocking traffic?
+        * Check for sharp bends, or segments that aren't properly connected
+        * Consider just rebuilding the road from scratch wit smooth curves
 * **Check [city and district policies](https://skylines.paradoxwikis.com/Policies):**
     * 'Combustion Engine Ban' - only electric vehicles can use the roads
     * 'Heavy Traffic Ban' - prevents cargo from using roads
