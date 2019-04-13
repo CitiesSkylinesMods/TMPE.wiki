@@ -35,6 +35,6 @@
 
 You should also check the [online lists of broken and incompatible mods](https://docs.google.com/spreadsheets/d/1mVFkj_7ij4FLzKs2QJaONNmb9Z-SRqUeG6xFGqEX1ew/htmlview#); unsubscribe any that cause problems.
 
-Please let us know if you discover any more that aren't listed.
-
 > We also have a list of [[Recommended Mod Substitutions]] that helps you choose more recent alternatives for older mods.
+
+Please let us know if you discover any more that aren't listed.
