@@ -16,6 +16,9 @@ Disable or unsubscribe [Building Themes](https://steamcommunity.com/sharedfiles/
 
 # Fixed?
 
-If not, try these additional steps: [[Vehicles not spawning]]
+If not, try:
+
+* [[Tracked vehicles not routing or spawning]] -- specific to trains, trams, metro, monorail
+* [[Vehicles not spawning]] -- applicable to all vehicle types
 
 Something else? See: [[Troubleshooting]]
