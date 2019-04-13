@@ -83,9 +83,9 @@ Install the **[Watch It](https://steamcommunity.com/sharedfiles/filedetails/?id=
     * Not enough workers? Ensure you have sufficient education services for your city size.
 * **Mods that limit, restrict or control spawning:**
     * [Advanced Vehicle Options (**AVO**)](https://steamcommunity.com/sharedfiles/filedetails/?id=1548831935) ([older version](https://steamcommunity.com/sharedfiles/filedetails/?id=442167376)) - only use one of the AVO mods, unsubscribe the other
-    * [District Service Limit 3](https://steamcommunity.com/sharedfiles/filedetails/?id=1181352643) - check district still exists
-    * [Service Vehicles Manager 2](https://steamcommunity.com/sharedfiles/filedetails/?id=1632320836)
-    * [Service Vehicle Selector 2](https://steamcommunity.com/sharedfiles/filedetails/?id=934994075)
+    * [District Service Limit 3](https://steamcommunity.com/sharedfiles/filedetails/?id=1181352643) - check districts
+    * [Service Vehicles Manager 2](https://steamcommunity.com/sharedfiles/filedetails/?id=1632320836) - check vehicles
+    * [Service Vehicle Selector 2](https://steamcommunity.com/sharedfiles/filedetails/?id=934994075) - check vehicles
 * **Check vehicle assets are available:**
     * If you use vehicle assets from the workshop, check they are still subscribed and working
     * Sometimes asset creator deletes their asset and it will disappear from the game
