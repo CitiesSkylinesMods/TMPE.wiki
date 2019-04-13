@@ -32,6 +32,6 @@ Trains (Passenger and Cargo):
 
 # Fixed?
 
-If not, please let us know: [[Report a bug]]
+If not, try: [[Vehicles not spawning]]
 
 Other issues? See: [[Troubleshooting]]
