@@ -2,7 +2,6 @@
 
 > Unsubscribe all mods on this list before using TM:PE.
 
-* [Traffic Manager: President Edition](https://steamcommunity.com/sharedfiles/filedetails/?id=583429740) (old version)
 * [Traffic Manager: President Edition](https://steamcommunity.com/sharedfiles/filedetails/?id=1581695572) (old version)
 * [Traffic Manager: President Edition ALPHA/DEBUG](https://steamcommunity.com/sharedfiles/filedetails/?id=1348361731) (old version)
 * [Traffic Manager + Improved AI](http://steamcommunity.com/sharedfiles/filedetails/?id=498363759)
