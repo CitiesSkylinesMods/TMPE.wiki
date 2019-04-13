@@ -22,7 +22,6 @@
 * [Roads United Core+](https://steamcommunity.com/sharedfiles/filedetails/?id=726005715) - marked as game-breaking in workshop, also breaks toll booths
 * [Toggle Traffic Lights](https://steamcommunity.com/sharedfiles/filedetails/?id=411833858) - does weird things to TM:PE traffic lights and intersections
 * [Sharp Junction Angles](https://steamcommunity.com/sharedfiles/filedetails/?id=553184329) and [Advanced Road Anarchy](https://steamcommunity.com/sharedfiles/filedetails/?id=433567230) - cause phantom nodes and segments, angles that are too sharp, etc
-    * Try [Fine Road Tool](https://steamcommunity.com/sharedfiles/filedetails/?id=651322972) and [Fine Road Anarchy](https://steamcommunity.com/sharedfiles/filedetails/?id=802066100) (both mods together) instead
 * [Central Services Dispatcher](https://steamcommunity.com/sharedfiles/filedetails/?id=512341354) - modifies pathfinder and AIs
 * [City Drive](http://steamcommunity.com/sharedfiles/filedetails/?id=844180955) - overwrites same game code as TM:PE
 * [CSL Service Reserve](https://steamcommunity.com/sharedfiles/filedetails/?id=529979180) - overwrites same AIs as TM:PE
