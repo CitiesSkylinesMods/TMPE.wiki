@@ -12,7 +12,6 @@
 * [No Despawn Mod](http://steamcommunity.com/sharedfiles/filedetails/?id=407335588) (use [[Toggle Despawn]] tool in TM:PE)
 * [No On-Street Parking](https://steamcommunity.com/workshop/filedetails/?id=600733054) (use [[Parking Restrictions]] tool in TM:PE)
 * [RightTurnNoStop](https://steamcommunity.com/sharedfiles/filedetails/?id=1628112268) (use [[Junction Restrictions]] in TM:PE)
-* [Toggle Traffic Lights](https://steamcommunity.com/sharedfiles/filedetails/?id=411833858)
 * Transit Addon Mod (TAM)
 
 **The following mods conflict with TM:PE:**
