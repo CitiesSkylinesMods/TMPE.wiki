@@ -6,7 +6,7 @@
 
 ### [[Vehicle LODs are flashing]]:
 
-> **Users:** If you still want to use the vehicle, you could try an extreme option: [Disable LODs!](https://steamcommunity.com/sharedfiles/filedetails/?id=561888259)  
+> **Users:** If you still want to use the vehicle, you could try an extreme option: [Disable LODs!](https://steamcommunity.com/sharedfiles/filedetails/?id=1680642819)  
 >  
 > **Asset creators:** Fix your LODs! Specifically the [**Illumination** (```_i```) and/or **Color** (```_c```) maps](https://cslmodding.info/asset/vehicle/).
 
@@ -15,7 +15,7 @@
 
 ### Distorted LODs
 
-> If you still want to use the vehicle, you could try an extreme option: [Disable LODs!](https://steamcommunity.com/sharedfiles/filedetails/?id=561888259)  
+> If you still want to use the vehicle, you could try an extreme option: [Disable LODs!](https://steamcommunity.com/sharedfiles/filedetails/?id=1680642819)  
 
 * [NS Mercedes Sprinter Ambulance](https://steamcommunity.com/sharedfiles/filedetails/?id=447824501)
 
