@@ -1,8 +1,8 @@
 > Before you start:
 >  
-> * Problems with hearses? Try [[Hearses not spawning]] first.
-> * Problems with busses? Try [[Busses not spawning from depots]] first.
-> * Problems with trains, trams, metro, monorail? Try [[Tracked vehicles not routing or spawning]] first.
+> * Hearses? Try [[Hearses not spawning]] first.
+> * Busses? Try [[Busses not spawning from depots]] first.
+> * Trains, trams, metro, monorail? Try [[Tracked vehicles not routing or spawning]] first.
 >  
 > If those don't help, try the things listed below.
 
