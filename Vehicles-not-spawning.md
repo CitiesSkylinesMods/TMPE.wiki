@@ -50,6 +50,8 @@ Install the **[Watch It](https://steamcommunity.com/sharedfiles/filedetails/?id=
 
 **Still not working? Check road connections:**
 
+> Note: You can skip this section if your problem is relating to tracked vehicles (train, tram, monorail, metro)
+
 * **Ensure direct road connection between source and destination:**
     * Check for things like 1-way roads that might limit available routes
     * Check for breaks in the road (especially if using the "Move It!" mod)
