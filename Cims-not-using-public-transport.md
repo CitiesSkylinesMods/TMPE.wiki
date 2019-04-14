@@ -26,7 +26,7 @@ This can be caused by:
 * Ensure [[lane connectors]] allows access to the required lanes
 * If you use [[timed traffic lights]], make sure they have 'green time' for the required route
 
-Using Metro Overhaul Mod (MOM)? Make sure your stations are not longer than 192 meters.
+Using Metro Overhaul Mod (MOM)? Make sure your metro stations are not longer than 192 meters.
 
 # Fixed?
 
