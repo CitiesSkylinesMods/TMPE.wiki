@@ -54,7 +54,7 @@ Install the **[Watch It](https://steamcommunity.com/sharedfiles/filedetails/?id=
 
 * **Ensure direct road connection between source and destination:**
     * Check for things like 1-way roads that might limit available routes
-    * Check for breaks in the road (especially if using the "Move It!" mod)
+    * Check for breaks in the road (especially if using mods like "Move It!" or similar)
     * Make sure there are no excessively sharp bends in the road (especially if using anarchy mods)
     * Tip: Try drawing a bus route from source to destination to see if the route is viable
         * If it's not the road might be broken, or one-way section blocking traffic?
