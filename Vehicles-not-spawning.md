@@ -22,7 +22,7 @@ There are many possible causes for this, including:
 
 # Solutions
 
-**TM:PE users, try these first:**
+**TM:PE users: Try these first...**
 
 * In [[Policies and Restrictions]] settings, disable **Ban private cars and trucks on bus lanes**
     * If that fixed it, please [[Report a bug]] (Ref: #85)
