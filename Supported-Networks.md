@@ -115,18 +115,8 @@ Supported features:
 
 ### Important note about workshop networks
 
-> By "workshop networks" we mean any road, rail, metro, tram or monorail, or any specialised networks derived from them, that you have subscribed to in the Steam Workshop either as an asset or a mod containing the assets.
+> By "workshop networks" we mean any road, rail, metro, tram or monorail, or any specialised networks derived from them, that you have subscribed to in the Steam Workshop either as an _asset_ or a _mod containing the assets_.
 
 You must take great care when disabling or unsubscribing those workshop items, because doing so can break any savegames or assets that contain the removed networks (obviously, because those saves or assets can no longer find the network they need).
 
-The correct procedure is to remove the roads from any savegames or assets prior to disabling or unsubscribing the workshop item containing those roads.
-
-If you are using **Metro Overhaul Mod**, you can use the **Ghost Mode** to achieve this (see [MOM description page](https://steamcommunity.com/sharedfiles/filedetails/?id=816260433) for details).
-
-There is also a [**Road Removal Tool**](https://steamcommunity.com/sharedfiles/filedetails/?id=1243740191) which can automatically replace or remove all networks for one or more of the following mods:
-
-* Network Extensions 2
-* New Roads for Network Extensions
-* Metro Overhaul Mod
-
-If you forget to remove the networks prior to disabling or removing a workshop asset, and get errors as a result, a quick way to recover is to re-subscribe and/or enable the workshop item again - you can then load the savegame or asset and remove the network (or replace with some other suitable network), and afterwards remove the workshop item containing the network.
+For the correct removal procedure, see: [[How to remove workshop networks]].
