@@ -28,6 +28,7 @@ Trains (Passenger and Cargo):
 
 * Ensure you have a [Metropolitan Depot](https://steamcommunity.com/sharedfiles/filedetails/?id=816325876) building that's powered, watered and connected to both road and metro.
 * Every metro station needs to be connected to the Depot so that trains from the Depot can reach the station.
+* Ensure metro station is shorter than 192 meters long.
 * Ensure no sharp bends, they are particularly problematic with metro tracks!
 
 # Fixed?
