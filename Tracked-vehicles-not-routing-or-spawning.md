@@ -18,11 +18,17 @@ In the case of trains, please note that intercity trains (from out of town) migh
 
 ### Sharp angles / gaps in tracks:
 
-This issue mostly affects train, metro and monorail. Trams are much more forgiving.
+This issue mostly affects **train**, **metro** and **monorail**. Trams are much more forgiving.
 
 The easiest solution is to rebuild your tracks between the stations, using two-way tracks (not one-way), ensuring each segment correctly joins to the next (no gaps) and taking care to ensure bends are gradual and smooth (not sharp).
 
 Note that if you use the 'straight track' tool when drawing tracks, it has a habit of creating sharp "angular" bends, which is bad for any kind of tracked vehicle. What you want is gradual, smooth curved bends. Either use the 'curved track' tool to draw your tracks, or use the [Move It!](https://steamcommunity.com/sharedfiles/filedetails/?id=1619685021) mod's curve snapping feature ([youtube tutorial](https://www.youtube.com/watch?v=pte_uz-3khg)).
+
+### Trams
+
+Make sure all your tram routes have a connection to the Tram Depot (especially if you see a "not connected" notification over the tram depot).
+
+The depot will keep trying to reach the broken line, preventing it from delivering trams to the other lines.
 
 ### Trains (Passenger and Cargo):
 
