@@ -59,7 +59,7 @@ Install the **[Watch It](https://steamcommunity.com/sharedfiles/filedetails/?id=
     * Tip: Try drawing a bus route from source to destination to see if the route is viable
         * If it's not the road might be broken, or one-way section blocking traffic?
         * Check for sharp bends, or segments that aren't properly connected
-        * Consider just rebuilding the road from scratch wit smooth curves
+        * Consider just rebuilding the road from scratch with smooth curves
 * **Check [city and district policies](https://skylines.paradoxwikis.com/Policies):**
     * 'Combustion Engine Ban' - only electric vehicles can use the roads
     * 'Heavy Traffic Ban' - prevents cargo from using roads
