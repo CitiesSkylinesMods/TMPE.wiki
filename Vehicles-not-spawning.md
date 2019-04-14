@@ -6,7 +6,7 @@ One or more of the following may be happening:
 * Vehicles spawn, but quickly disappear (despawn)
 * Buildings spawn only a few vehicles, but never reach their full capacity
 * Vehicle count on building info panel flickers between 0 and 1
-* Industry trucks not spawning _(you've hit the vehicle limit!)_
+* Industry trucks not spawning _(first casualty of hitting the vehicle limit!)_
 
 # Causes
 
