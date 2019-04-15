@@ -23,7 +23,7 @@ If error occurs _while in-game, or immediately after loading a save_, look for:
 
 ### Different symptom?
 
-If none of the symptoms above apply, then it's something we've not seen before; please [[Report a bug]] and we'll investigate.
+If none of the symptoms above apply, then it's something we've not seen before; please [[Report a bug]] (TM:PE users only, please - we can't help debug other mods, sorry) and we'll investigate.
 
 # Causes
 
