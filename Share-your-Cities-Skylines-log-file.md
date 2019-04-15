@@ -8,15 +8,21 @@ First, locate your log file...
 
 **Windows:**
 
+The file is called **`output_log.txt`** and can be found at:
+
 > ```<SteamFolder>\SteamApps\common\Cities_Skylines\Cities_Data\output_log.txt```
 
 Note: The ```<SteamFolder>``` is _usually_ found at ```C:\Program Files (x86)\Steam```.
 
 **Apple Mac:**
 
+The file is called **`Player.log`** and can be found at:
+
 > ```Users/<username>/Library/Logs/Unity/Player.log```
 
 **Linux:**
+
+The file is called **`Player.log`** and can be found at:
 
 > ```~/.config/unity3d/Colossal Order/Cities: Skylines/Player.log```
 
