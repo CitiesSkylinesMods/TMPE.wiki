@@ -19,6 +19,7 @@ We have not yet been able to replicate the following bugs, and are seeking more 
 
 ### Content manager
 
+* [[Subscribed mod not showing in game]]
 * [[Mods missing in Content Manager]] (also applicable to assets)
 * [[Options screen showing wrong options for selected mod]]
 * [[Mod options screen not showing properly]]
