@@ -64,6 +64,7 @@ We have not yet been able to replicate the following bugs, and are seeking more 
 * [[Policies panel missing]]
 * [[Traffic lights turning white]]
 * [[Zoning not working on roads]]
+* [[Road names distorted]]
 
 ### Recently Fixed Bugs
 
