@@ -41,12 +41,12 @@ We have not yet been able to replicate the following bugs, and are seeking more 
 * [[Cims not using public transport]]
 * [[Busses are using weird routes]]
 * [[Transport vehicles stuck on boarding]]
-* [[Busses not spawning from depots]] -- might also be applicable to trams, metro, etc.
-* [[Tracked vehicles not routing or spawning]] -- trains, metros, monorails, trams...
 
-### Services & Industry
+### Vehicles not spawning
 
-* [[Vehicles not spawning]] - also applicable for **public transport** vehicles
+* [[Busses not spawning from depots]] -- might also be applicable to tracked vehicles
+* [[Tracked vehicles not routing or spawning]] -- trains, metros, monorails, trams
+* [[Vehicles not spawning]] -- also applicable for **public transport** vehicles
 
 ### General routing issues
 
