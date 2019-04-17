@@ -76,10 +76,15 @@ Install the **[Watch It](https://steamcommunity.com/sharedfiles/filedetails/?id=
 
 * **Check [service budgets](https://skylines.paradoxwikis.com/Economy#Budget):**
     * A budget lower than 100% will reduce the number of vehicles that can spawn from service buildings
-    * If you use [Total Autobudget](https://steamcommunity.com/sharedfiles/filedetails/?id=1541897355) mod, turn it off - it always reduces budget until there's only spare vehicle in service buildings
+    * If you use [Total Autobudget](https://steamcommunity.com/sharedfiles/filedetails/?id=1541897355) mod, turn it off - it always reduces budget until there's only one spare vehicle in service buildings
     * Try setting a budget of 100% (for day and night) and see if that helps
 * **Check building workers:**
     * Not enough workers? Ensure you have sufficient education services for your city size.
+* **Check building capacity:**
+    * Most service buildings have a capacity - once they are full, they won't spawn more vehicles until they start to empty
+    * Some buildings, like cemeteries and garbage dumps must be manually emptied (button on their building info panel)
+    * Even buildings like recycling plants and crematoriums can fill up if demand is too high
+    * If all your buildings are full, you need more buildings or much higher budgets.
 * **Mods that limit, restrict or control spawning:**
     * [Advanced Vehicle Options (**AVO**)](https://steamcommunity.com/sharedfiles/filedetails/?id=1548831935) ([older version](https://steamcommunity.com/sharedfiles/filedetails/?id=442167376)) - only use one of the AVO mods, unsubscribe the other
     * [District Service Limit 3](https://steamcommunity.com/sharedfiles/filedetails/?id=1181352643) - check districts
