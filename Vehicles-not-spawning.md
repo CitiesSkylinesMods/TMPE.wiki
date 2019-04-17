@@ -62,7 +62,7 @@ Install the **[Watch It](https://steamcommunity.com/sharedfiles/filedetails/?id=
         * Consider just rebuilding the road from scratch with smooth curves
 * **Check [city and district policies](https://skylines.paradoxwikis.com/Policies):**
     * '**Helicopter Priority**' - helicopters will be used instead of road vehicles
-        * Your fire stations, hospitals, police stations will assume helicopters are dealing with the problem
+        * Fire stations, hospitals, police stations assume helicopters are dealing with it
         * ...even if you don't have helicopter depots!
         * Check you have enough helicopters in the depots
     * '**Combustion Engine Ban**' - only electric vehicles can use the roads
