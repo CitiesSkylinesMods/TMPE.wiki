@@ -15,6 +15,7 @@ We have not yet been able to replicate the following bugs, and are seeking more 
 * [[Incompatible Mods]] (see also: [Database of mod incompatibilities](https://docs.google.com/spreadsheets/d/1mVFkj_7ij4FLzKs2QJaONNmb9Z-SRqUeG6xFGqEX1ew/htmlview))
 * [[Recommended Mod Substitutions]]
 * Broken Assets: [Roads](./Broken-Road-Assets), [Vehicles](./Broken-Vehicle-Assets), [Buildings](./Broken-Building-Assets)
+    * [[Notes for asset creators]], [[Vanilla capacities]]
 * [[How to remove workshop networks]] -- Roads, tracks, Metro Overhaul, Network Extensions, etc.
 
 ### Content manager
