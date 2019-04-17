@@ -61,9 +61,13 @@ Install the **[Watch It](https://steamcommunity.com/sharedfiles/filedetails/?id=
         * Check for sharp bends, or segments that aren't properly connected
         * Consider just rebuilding the road from scratch with smooth curves
 * **Check [city and district policies](https://skylines.paradoxwikis.com/Policies):**
-    * 'Combustion Engine Ban' - only electric vehicles can use the roads
-    * 'Heavy Traffic Ban' - prevents cargo from using roads
-    * 'Old Town' - only local residents and businesses can use the roads
+    * '**Helicopter Priority**' - helicopters will be used instead of road vehicles
+        * Your fire stations, hospitals, police stations will assume helicopters are dealing with the problem
+        * ...even if you don't have helicopter depots!
+        * Check you have enough helicopters in the depots
+    * '**Combustion Engine Ban**' - only electric vehicles can use the roads
+    * '**Heavy Traffic Ban**' - prevents cargo from using roads
+    * '**Old Town**' - only local residents and businesses can use the roads
     * If a policy blocks a route, build a bypass road to provide affected vehicles with an alternate route
 * **Ensure buildings are within 2 units (small zoning squares) of a road:**
     * If they are further away, they will not connect to the road.
