@@ -10,7 +10,7 @@ Did you enable it?
 
 * Choose **Content Manager** from the Main Menu
 * Select **Mods** section in sidebar
-* Enter **TM:PE** in the search box at top of list
+* Enter **TM:PE** (or the name of the mod you want to enable) in the search box at top of list
 * Enable the **TM:PE** mod
 
 # Fixed?
