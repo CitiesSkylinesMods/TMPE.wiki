@@ -47,7 +47,6 @@ We have not yet been able to replicate the following bugs, and are seeking more 
 ### Services & Industry
 
 * [[Vehicles not spawning]] - also applicable for **public transport** vehicles
-* [[Hearses not spawning]]
 
 ### General routing issues
 
