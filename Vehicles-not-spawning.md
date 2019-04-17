@@ -101,9 +101,10 @@ Install the **[Watch It](https://steamcommunity.com/sharedfiles/filedetails/?id=
 * **Check vehicle capacities:**
     * If you use workshop vehicles, check that they don't have stupidly large capacities
     * If the capacity is much greater than vanilla vehicles, it will confuse the AI, for example:
-    * > Your hearse has capacity of 10, and the city has 100 dead people.  
+      > Your hearse has capacity of 10, and the city has 100 dead people.  
       > The game will spawn 10 hearses and each will visit 10 different buildings.  
       > If your hearse has capacity of 100, the game will spawn one hearse and it will have to visit 100 buildings.
+    * See: [[Vanilla capacities]]
 * **[Industries DLC](https://store.steampowered.com/app/715194/Cities_Skylines__Industries/) vehicles don't have a dedicated service assignment:**
     * This applies mainly to farming and mining industry vehicles of following types:
         * Delivery Truck
