@@ -2,6 +2,12 @@
 
 A great source of information for asset creators: https://cslmodding.info/
 
+## Vehicle capacities
+
+Do not make vehicles with stupidly large capacities. They should be in the same 'ball park' as [[Vanilla capacities]].
+
+For example, say you have a hearse with a capacity of 10 (vanilla) and there are 100 dead people: The AI will send out 10 hearses, and each will visit 10 buildings. Now, imagine a hearse with capacity 100: The game sends out 1 hearse, and it has to visit 100 buildings.
+
 ## Flashing Vehicle LODs
 
 This is a common problem with vehicle assets, and people often ask if it's TM:PE that's causing the problem.
