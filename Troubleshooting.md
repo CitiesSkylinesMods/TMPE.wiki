@@ -46,7 +46,7 @@ We have not yet been able to replicate the following bugs, and are seeking more 
 
 * [[Busses not spawning from depots]] -- might also be applicable to tracked vehicles
 * [[Tracked vehicles not routing or spawning]] -- trains, metros, monorails, trams
-* [[Vehicles not spawning]] -- also applicable for **public transport** vehicles
+* [[Vehicles not spawning]] -- industry, services, public transport
 
 ### General routing issues
 
