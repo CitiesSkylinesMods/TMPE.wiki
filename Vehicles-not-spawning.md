@@ -22,7 +22,7 @@ There are many possible causes for this, including:
 
 # Solutions
 
-**TM:PE users: Try these first...**
+### TM:PE users: Try these first...
 
 * In [[Policies and Restrictions]] settings, disable **Ban private cars and trucks on bus lanes**
     * If that fixed it, please [[Report a bug]] (Ref: #85)
@@ -31,7 +31,7 @@ There are many possible causes for this, including:
 * Check your [[Lane Connectors]] and [[Lane Arrows]] - can vehicles reach their destinations? ([example](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/256))
 * Likewise, check any [[Traffic Lights]] - do they have 'green time' for the required route?
 
-**Still not working? Check vehicle and citizen limits:**
+### Still not working? Check vehicle and citizen limits:
 
 Install the **[Watch It](https://steamcommunity.com/sharedfiles/filedetails/?id=1643902284)** mod, enable the limits display in its settings. Then, in-game, click the limits button to show all the game limits. In particular, the vehicle and citizen limits can stop vehicles spawning.
 
@@ -48,7 +48,7 @@ Install the **[Watch It](https://steamcommunity.com/sharedfiles/filedetails/?id=
     * Use [Rebalanced Industries](https://steamcommunity.com/sharedfiles/filedetails/?id=1562650024) mod to reduce number of outdoor workers in industry areas.
     * Use [Crazy Tourist Fix](https://steamcommunity.com/sharedfiles/filedetails/?id=1706337219) mod prevent tourists getting stuck in your city.
 
-**Still not working? Check road connections and city/district policies:**
+### Still not working? Check road connections and city/district policies:
 
 > Note: You can skip this section if your problem is relating to tracked vehicles (train, tram, monorail, metro)
 
@@ -76,7 +76,7 @@ Install the **[Watch It](https://steamcommunity.com/sharedfiles/filedetails/?id=
     * Check for flooded or destroyed roads, collapsed or burning buildings, etc.
     * These will block roads to most or all traffic (eg. floods block all traffic; fires block some traffic)
 
-**Still not working? Check budgets, mods and assets:**
+### Still not working? Check budgets, mods and assets:
 
 * **Check [service budgets](https://skylines.paradoxwikis.com/Economy#Budget):**
     * A budget lower than 100% will reduce the number of vehicles that can spawn from service buildings
@@ -98,6 +98,12 @@ Install the **[Watch It](https://steamcommunity.com/sharedfiles/filedetails/?id=
     * If you use vehicle assets from the workshop, check they are still subscribed and working
     * Sometimes asset creator deletes their asset and it will disappear from the game
     * If you skip vanilla vehicles using Loading Screen Mod, ensure you have workshop alternatives subscribed
+* **Check vehicle capacities:**
+    * If you use workshop vehicles, check that they don't have stupidly large capacities
+    * If the capacity is much greater than vanilla vehicles, it will confuse the AI, for example:
+    * > Your hearse has capacity of 10, and the city has 100 dead people.  
+      > The game will spawn 10 hearses and each will visit 10 different buildings.  
+      > If your hearse has capacity of 100, the game will spawn one hearse and it will have to visit 100 buildings.
 * **[Industries DLC](https://store.steampowered.com/app/715194/Cities_Skylines__Industries/) vehicles don't have a dedicated service assignment:**
     * This applies mainly to farming and mining industry vehicles of following types:
         * Delivery Truck
@@ -107,6 +113,12 @@ Install the **[Watch It](https://steamcommunity.com/sharedfiles/filedetails/?id=
     * Do not deactivate these vehicles from spawning, as your own placed industries will never spawn any vehicle. The community needs to develop alternate vehicles with correct vehicle service, so that these vehicles can be replaced in future.
 * **Custom "unique factories" might require specific vehicle assets:**
     * Check the "Required Items" on the details page of the asset.
+
+### Specific to hearses:
+
+* Check that you don't have any mods which prevent deaths:
+    * [Pollution, Death, and Garbage Remover](https://steamcommunity.com/sharedfiles/filedetails/?id=769744928)
+    * [No Deathcare](https://steamcommunity.com/sharedfiles/filedetails/?id=803074771)
 
 # Fixed?
 
