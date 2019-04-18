@@ -10,7 +10,7 @@ Note: If there are dialects you can specify those too; for example: `lang_zh-tw.
 
 ## File format
 
-Take a look at some of the existing files for reference; they use key-value pairs where the key and the value is separated by a space, like this:
+Take a look at some of the existing files for reference; they use `key value` pairs where the `key` and the `value` are separated by a space, like this:
 
 ```
 Switch_traffic_lights 信号の付け外し
@@ -18,13 +18,15 @@ Add_priority_signs 優先関係標識の追加
 Manual_traffic_lights 信号の手動切替
 ```
 
-In the sample above, `Switch_traffic_lights` is a key, and `信号の付け外し` is the value (translation).
+In the sample above, `Switch_traffic_lights` is a `key`, and `信号の付け外し` is its `value` (translation).
 
-Remember there must be a space character between the key and the value.
+Important:
 
-Do not change the key, only the value.
+* The `key` must be separated from the `value` by a space character
+* Only the `value` (translation) should be changed, do not change the `key`
+* Each `key value` pair must be on a single line in the file
 
-When a language is selected in TM:PE, the mod looks for the key in the text file and, if found, it grabs whatever is after the first space on that same line (that is the value) and shows that to the user.
+When a language is selected in TM:PE, the mod looks for the `key` in the text file and, if found, it grabs whatever is after the first space on that same line (the `value`) and shows that to the user.
 
 ### Updating an existing file
 
