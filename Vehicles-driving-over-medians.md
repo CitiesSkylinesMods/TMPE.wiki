@@ -7,17 +7,19 @@
 
 # Cause
 
-This is mostly caused by a bug in the vanilla game, where it ignores some settings of the road.
+This issue is not caused by TM:PE.
 
-In some cases it can also be caused by broken road assets.
+The vanilla game has no concept of medians at junctions, which is why highways were implemented two separate one-way roads.
 
-> **Asset authors:** The [**```NetInfo.m_CanCrossLane```**](https://cslmodding.info/asset/network/) does not prevent vehicles crossing medians; it's primarily designed for small roads and determines whether vehicles can cross lanes in the opposite direction to reach a destination:
-> * ```true```: Allow vehicles to cross on-coming traffic
-> * ```false```: Vehicles unable to cross on-coming traffic  
+TM:PE provides features that allow you to gain more control over where vehicles can go, so you can work around this issue of the base game.
+
+> **Asset authors:** The [**```NetInfo.m_CanCrossLane```**](https://cslmodding.info/asset/network/) does not prevent vehicles crossing medians; it's primarily designed for small roads (with no medians) and determines whether vehicles can cross lanes of oncoming traffic to reach a destination:
+> * ```true```: Allowed
+> * ```false```: Disallowed  
 
 # Solution
 
-* First, unsubscribe any [[Broken Road Assets]]
+* First, unsubscribe any [[Broken Road Assets]] - these will cause issues no matter what you do
 * Use [[Lane Connectors]] or [[Lane Arrows]] to precisely control where vehicles can go
     * The **Straight Ahead** feature  of the lane connector is often useful for this
 
