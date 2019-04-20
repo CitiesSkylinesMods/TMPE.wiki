@@ -26,15 +26,13 @@ Note that if you use the 'straight track' tool when drawing tracks, it has a hab
 
 ### Trams
 
-Make sure all your tram routes have a connection to the Tram Depot (especially if you see a "not connected" notification over the tram depot).
-
-The depot will keep trying to reach the broken line, preventing it from delivering trams to the other lines.
+* Make sure all your tram routes have a connection to the Tram Depot (especially if you see a "not connected" notification over the tram depot).
+* The depot will keep trying to reach the broken line, preventing it from delivering trams to the other lines.
 
 ### Trains (Passenger and Cargo):
 
-* Check your [[Vehicle Restrictions]] - if you ban certain trains from a section of track, is there an alternate route for them?
-* Some station assets don't have spawn points, try the [Spawn Points Fix](https://steamcommunity.com/sharedfiles/filedetails/?id=820157360) mod
-
+* TM:PE users: Check your [[Vehicle Restrictions]] - if you ban certain trains from a section of track, is there an alternate route for them?
+* Some station assets don't have spawn points, fix that with the [**Spawn Points Fix**](https://steamcommunity.com/sharedfiles/filedetails/?id=820157360) mod
 
 ### Metro with [Metro Overhaul Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=816260433):
 
