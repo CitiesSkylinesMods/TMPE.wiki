@@ -2,8 +2,8 @@
 
 One of the following occurs:
 
-1. The mod options screen is blank
-2. Items on the mod options screen are all overlapped
+1. The mod options screen is blank, or options for a different mod appear on it
+2. Items on the mod options screen are overlapping
 
 # Causes
 
@@ -12,8 +12,8 @@ One of the following occurs:
 
 # Solutions
 
-1. Disable the [Vanilla Tree Remover](https://steamcommunity.com/sharedfiles/filedetails/?id=877950833) mod and restart the game
-2. Sometimes restarting the game helps, but not always. We are working on a fix for this bug.
+1. Disable or unsubscribe the [Vanilla Tree Remover](https://steamcommunity.com/sharedfiles/filedetails/?id=877950833) mod and restart the game
+2. Sometimes restarting the game helps, but not always. This bug will be fixed in the TM:PE 10.19 release.
 
 # Fixed?
 
