@@ -33,6 +33,8 @@ This can be caused by:
     * [Metro Overhaul Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=816260433) (MOM)?
         * Make sure your metro stations are less than 192 meters long
         * If they are longer it seems to break something in the MOM AIs
+* Some stations don't have spawn points:
+    * Try the [Spawn Points Fix](https://steamcommunity.com/sharedfiles/filedetails/?id=820157360) mod
 
 # Fixed?
 
