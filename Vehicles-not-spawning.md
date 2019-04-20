@@ -131,7 +131,6 @@ Install the **[Watch It](https://steamcommunity.com/sharedfiles/filedetails/?id=
 
 If not, do any of the following apply?
 
-* [[Hearses not spawning]]
 * [[Busses not spawning from depots]]
 * [[Tracked vehicles not routing or spawning]]
 
