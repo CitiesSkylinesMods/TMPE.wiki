@@ -18,7 +18,7 @@ Disable or unsubscribe [Building Themes](https://steamcommunity.com/sharedfiles/
 
 If not, try:
 
-* [[Tracked vehicles not routing or spawning]] -- specific to trains, trams, metro, monorail
+* [[Tracked vehicles not routing or spawning]] -- the notes on sharp angles can apply to busses
 * [[Vehicles not spawning]] -- applicable to all vehicle types
 
 Something else? See: [[Troubleshooting]]
