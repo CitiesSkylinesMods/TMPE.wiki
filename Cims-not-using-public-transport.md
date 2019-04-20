@@ -23,6 +23,8 @@ This can be caused by:
     * Highways and some other roads don't have pedestrian pavements
     * For buildings, such as transport hubs or ferries, etc., remember they need to be within 2 zoning squares of a road to connect to the road
     * TM:PE only: In [[Policies and Restrictions]] settings, set **Vehicle restrictions aggression** to **Low** - if that works, your vehicle restrictions are causing the problem.
+* Some stations don't have spawn points:
+    * Try the [Spawn Points Fix](https://steamcommunity.com/sharedfiles/filedetails/?id=820157360) mod
 * Check mods:
     * [Ticket Price Customizer](https://steamcommunity.com/sharedfiles/filedetails/?id=1393820309) mod?
         * Disable it to see what happens
@@ -33,8 +35,6 @@ This can be caused by:
     * [Metro Overhaul Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=816260433) (MOM)?
         * Make sure your metro stations are less than 192 meters long
         * If they are longer it seems to break something in the MOM AIs
-* Some stations don't have spawn points:
-    * Try the [Spawn Points Fix](https://steamcommunity.com/sharedfiles/filedetails/?id=820157360) mod
 
 # Fixed?
 
