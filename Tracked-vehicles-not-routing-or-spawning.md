@@ -33,6 +33,8 @@ The depot will keep trying to reach the broken line, preventing it from deliveri
 ### Trains (Passenger and Cargo):
 
 * Check your [[Vehicle Restrictions]] - if you ban certain trains from a section of track, is there an alternate route for them?
+* Some station assets don't have spawn points, try the [Spawn Points Fix](https://steamcommunity.com/sharedfiles/filedetails/?id=820157360) mod
+
 
 ### Metro with [Metro Overhaul Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=816260433):
 
