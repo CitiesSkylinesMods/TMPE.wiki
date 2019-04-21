@@ -99,8 +99,8 @@ There are some other issues to check if none of the above has worked:
     * Click a house and then click the routes icon in its info panel - you'll see if anyone is en route to the house
 * Make sure the game isn't paused (yes, this literally happened)
 * Check your outside connections are actually outside connections:
-    * Subscribe [Hide It!]() mod, enable it and in its settings turn off the clouds and fog so you can see the edge of the map
-        * If [Hide It!]() doesn't work for some reason, try [Clouds and Fog Toggler]() - it causes fps drop but might work more reliably depending on what other mods you use.
+    * Subscribe [Hide It!](https://steamcommunity.com/sharedfiles/filedetails/?id=1591417160) mod, enable it and in its settings turn off the clouds and fog so you can see the edge of the map
+        * If Hide It! doesn't work for some reason, try [Clouds and Fog Toggler](https://steamcommunity.com/sharedfiles/filedetails/?id=523824395) - it causes fps drop but might work more reliably depending on what other mods you use.
     * Check that each outside connection has a little green arrow in the cyan/blue area outside the map
         * If not, it's not a functional outside connection!
 * Try different maps:
