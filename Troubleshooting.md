@@ -18,12 +18,13 @@ We have not yet been able to replicate the following bugs, and are seeking more 
     * [[Notes for asset creators]], [[Vanilla capacities]]
 * [[How to remove workshop networks]] -- Roads, tracks, Metro Overhaul, Network Extensions, etc.
 
-### Content manager
+### Content manager / Mod Options
 
 * [[Subscribed mod not showing in game]]
 * [[Mods missing in Content Manager]] (also applicable to assets)
 * [[Options screen showing wrong options for selected mod]]
 * [[Mod options screen not showing properly]]
+* [[Settings not copied from old TMPE]]
 
 ### Errors
 
@@ -31,10 +32,6 @@ We have not yet been able to replicate the following bugs, and are seeking more 
 * [[Simulation error: Array index is out of range]]
 * [[Simulation error: Object reference not set]]
 * [[System.ArgumentNullException: '' with 1 arguments]]
-
-### Settings
-
-* [[Settings not copied from old TMPE]]
 
 ### Public transport
 
@@ -60,6 +57,7 @@ We have not yet been able to replicate the following bugs, and are seeking more 
 
 ### Other
 
+* [[Population stuck at 0]]
 * [[Toll Booths not working]]
 * [[Policies panel missing]]
 * [[Traffic lights turning white]]
