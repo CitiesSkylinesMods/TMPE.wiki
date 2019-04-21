@@ -25,6 +25,8 @@ This can be caused by:
     * TM:PE only: In [[Policies and Restrictions]] settings, set **Vehicle restrictions aggression** to **Low** - if that works, your vehicle restrictions are causing the problem.
 * Some stations don't have spawn points:
     * Try the [Spawn Points Fix](https://steamcommunity.com/sharedfiles/filedetails/?id=820157360) mod
+* Metro Overhaul Mod:
+    * Metro station should be _smaller_ than 192 meters long (try 144m to see if that works).
 * Check mods:
     * [Ticket Price Customizer](https://steamcommunity.com/sharedfiles/filedetails/?id=1393820309) mod?
         * Disable it to see what happens
