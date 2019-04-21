@@ -63,6 +63,9 @@ Common issues with trains include:
     * Activate the track building tool and you'll see white arrows on any one-way tracks - replace them with 2-way tracks
 5. Make sure you're using passenger train stations
     * Not cargo stations!
+6. If using a multi-platform station:
+    * Connect tracks to each platform
+    * Outside connections tend to choose a specific platform and won't use other platforms
 
 ### Passenger Ships
 
