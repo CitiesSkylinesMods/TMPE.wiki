@@ -109,6 +109,19 @@ There are some other issues to check if none of the above has worked:
     * They might not work straight away if the AIs didn't detect them
     * Save the game, exit to desktop, then reload
 
+### Mods
+
+* If you have any of the following mods, disable them, exit to desktop, and then try starting a new map:
+    * [Adjustable Demand](https://steamcommunity.com/sharedfiles/filedetails/?id=405941263)
+    * [Adjustable Demand v2](https://steamcommunity.com/sharedfiles/filedetails/?id=412168106)
+    * [Configure Outside Connections' Limits](https://steamcommunity.com/sharedfiles/filedetails/?id=734025380)
+    * [Demand Master](https://steamcommunity.com/sharedfiles/filedetails/?id=409776678)
+    * [Infinite Demand](https://steamcommunity.com/sharedfiles/filedetails/?id=1522785644)
+    * [Local Only Transport Stations](https://steamcommunity.com/sharedfiles/filedetails/?id=638786709)
+    * [More Demands Configurable](https://steamcommunity.com/sharedfiles/filedetails/?id=767788339)
+    * [More Outside Interaction](https://steamcommunity.com/sharedfiles/filedetails/?id=1706703944)
+    * [Super Demand](https://steamcommunity.com/sharedfiles/filedetails/?id=406102887)
+
 # Fixed?
 
 If not, consult the internet, maybe there are some other solutions we didn't mention above.
