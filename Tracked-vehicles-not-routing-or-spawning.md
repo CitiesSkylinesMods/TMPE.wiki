@@ -38,7 +38,7 @@ Note that if you use the 'straight track' tool when drawing tracks, it has a hab
 
 * Ensure you have a [Metropolitan Depot](https://steamcommunity.com/sharedfiles/filedetails/?id=816325876) building that's powered, watered and connected to both road and metro.
 * Every metro station needs to be connected to the Depot so that trains from the Depot can reach the station.
-* Metro station should be _smaller_ than 192 meters long.
+* Metro station should be _smaller_ than 192 meters long (try 144m to see if that works).
 * Ensure no sharp bends, they are particularly problematic with metro tracks!
 
 # Fixed?
