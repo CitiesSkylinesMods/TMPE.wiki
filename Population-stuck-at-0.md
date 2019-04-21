@@ -12,6 +12,17 @@ There can be multiple causes, including:
 
 # Solution
 
+### Basic requirements
+
+Make sure you have:
+
+* Zoned residential areas
+* Water supply to the houses, and sewage outlet too
+* Electricity
+* Ideally some services like police, ambulance and fire
+
+### Valid connection types
+
 Make sure there is at least one of the following outside connections allowing residents to enter your city:
 
 * Highway
@@ -21,12 +32,7 @@ Make sure there is at least one of the following outside connections allowing re
 
 Those things obviously need connecting to your city by road.
 
-You also need:
-
-* Zoned residential areas
-* Water supply to the houses, and sewage outlet too
-* Electricity
-* Ideally some services like police, ambulance and fire
+Note that local transport types, such as ferries, monorail and metro only work inside your city, they won't bring people in from outside.
 
 ### Highways
 
