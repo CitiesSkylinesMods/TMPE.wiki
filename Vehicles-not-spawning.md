@@ -89,18 +89,24 @@ Install the **[Watch It](https://steamcommunity.com/sharedfiles/filedetails/?id=
     * Some buildings, like cemeteries and garbage dumps must be manually emptied (button on their building info panel)
     * Even buildings like recycling plants and crematoriums can fill up if demand is too high
     * If all your buildings are full, you need more buildings or much higher budgets.
-* **Mods that limit, restrict or control spawning:**
-    * [Advanced Vehicle Options (**AVO**)](https://steamcommunity.com/sharedfiles/filedetails/?id=1548831935) ([older version](https://steamcommunity.com/sharedfiles/filedetails/?id=442167376)) - check vehicles
-        * There are two versions of AVO - only use one, unsubscribe the other
-        * In AVO mod options, _disable_ the "Disable warning at map loading" option
-    * [District Service Limit 3](https://steamcommunity.com/sharedfiles/filedetails/?id=1181352643) - check districts
-    * [Service Vehicles Manager 2](https://steamcommunity.com/sharedfiles/filedetails/?id=1632320836) - check vehicles
-    * [Service Vehicle Selector 2](https://steamcommunity.com/sharedfiles/filedetails/?id=934994075) - check vehicles
 * **Check vehicle assets are available:**
     * If you use vehicle assets from the workshop, check they are still subscribed and working
     * Sometimes asset creator deletes their asset and it will disappear from the game
     * If you skip vanilla vehicles using Loading Screen Mod, ensure you have workshop alternatives subscribed
+* **Mods that limit, restrict or control spawning:**
+    * [Advanced Vehicle Options (**AVO**)](https://steamcommunity.com/sharedfiles/filedetails/?id=1548831935) ([older version](https://steamcommunity.com/sharedfiles/filedetails/?id=442167376)):
+        * There are two versions of AVO - only use one, _unsubscribe_ the other
+        * In AVO mod options, _turn off_ the "Disable warning at map loading" option
+        * Ensure the enabled vehicles are still available
+    * [District Service Limit 3](https://steamcommunity.com/sharedfiles/filedetails/?id=1181352643) (DSL3):
+        * Check districts still exist
+        * For each service building, check it can reach its districts by road
+        * In DLS3 mod options, _turn off_ all options except the first one ("Service buildings...") and, optionally, the last one ("Display...)
+        * If you want cims to shop locally, etc., use the [Real Time](https://steamcommunity.com/sharedfiles/filedetails/?id=1420955187) mod.
+    * [Service Vehicles Manager 2](https://steamcommunity.com/sharedfiles/filedetails/?id=1632320836) or [Service Vehicle Selector 2](https://steamcommunity.com/sharedfiles/filedetails/?id=934994075):
+        * Ensure chosen vehicles are still available
 * **Check vehicle capacities:**
+    * You can use the Advanced Vehicle Options (AVO) mod to check capacities
     * If you use workshop vehicles, check that they don't have stupidly large capacities
     * If the capacity is much greater than vanilla vehicles, it will confuse the AI, for example:
       > Your hearse has capacity of 10, and the city has 100 dead people.  
