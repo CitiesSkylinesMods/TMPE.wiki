@@ -2,7 +2,7 @@
 
 # Symptoms
 
-The games' policies panel won't open, either from the button on the toolbar or the button on the district info panel.
+* When accessing city or district policies, the tabbed panel that contains the policies does not appear
 
 # Cause
 
