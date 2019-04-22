@@ -90,7 +90,9 @@ Install the **[Watch It](https://steamcommunity.com/sharedfiles/filedetails/?id=
     * Even buildings like recycling plants and crematoriums can fill up if demand is too high
     * If all your buildings are full, you need more buildings or much higher budgets.
 * **Mods that limit, restrict or control spawning:**
-    * [Advanced Vehicle Options (**AVO**)](https://steamcommunity.com/sharedfiles/filedetails/?id=1548831935) ([older version](https://steamcommunity.com/sharedfiles/filedetails/?id=442167376)) - only use one of the AVO mods, unsubscribe the other
+    * [Advanced Vehicle Options (**AVO**)](https://steamcommunity.com/sharedfiles/filedetails/?id=1548831935) ([older version](https://steamcommunity.com/sharedfiles/filedetails/?id=442167376)) - check vehicles
+        * There are two versions of AVO - only use one, unsubscribe the other
+        * In AVO mod options, _disable_ the "Disable warning at map loading" option
     * [District Service Limit 3](https://steamcommunity.com/sharedfiles/filedetails/?id=1181352643) - check districts
     * [Service Vehicles Manager 2](https://steamcommunity.com/sharedfiles/filedetails/?id=1632320836) - check vehicles
     * [Service Vehicle Selector 2](https://steamcommunity.com/sharedfiles/filedetails/?id=934994075) - check vehicles
@@ -102,8 +104,8 @@ Install the **[Watch It](https://steamcommunity.com/sharedfiles/filedetails/?id=
     * If you use workshop vehicles, check that they don't have stupidly large capacities
     * If the capacity is much greater than vanilla vehicles, it will confuse the AI, for example:
       > Your hearse has capacity of 10, and the city has 100 dead people.  
-      > The game will spawn 10 hearses and each will visit 10 different buildings.  
-      > If your hearse has capacity of 100, the game will spawn one hearse and it will have to visit 100 buildings.
+      > The game will spawn 10 hearses and each will visit 10 different buildings (Good!).  
+      > If your hearse has capacity of 100, the game will spawn one hearse and it will have to visit 100 buildings (Bad!).
     * See: [[Vanilla capacities]]
 * **[Industries DLC](https://store.steampowered.com/app/715194/Cities_Skylines__Industries/) vehicles don't have a dedicated service assignment:**
     * This applies mainly to farming and mining industry vehicles of following types:
