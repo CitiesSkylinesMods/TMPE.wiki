@@ -1,4 +1,4 @@
-> Note: This issue relates to the vanilla game [city and district policies](https://skylines.paradoxwikis.com/Policies), not the TMPE [[Policies and Restrictions]] settings.
+> Note: This issue relates to the vanilla game [city and district policies](https://skylines.paradoxwikis.com/Policies), _not_ the TMPE [[Policies and Restrictions]] settings.
 
 # Symptoms
 
@@ -6,7 +6,9 @@ The games' policies panel won't open, either from the button on the toolbar or t
 
 # Cause
 
-This is a bug in the base game, it's not caused by TMPE. However, seeing as you are here...
+This issue is _not_ caused by TM:PE.
+
+It is a long-standing bug in the vanilla game.
 
 # Solution
 
