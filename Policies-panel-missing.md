@@ -12,9 +12,9 @@ It is a long-standing bug in the vanilla game.
 
 # Solution
 
-You can either:
+These things can revive the policies panel:
 
-* Install [Loading Screen Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=667342976) - it will try to fix the issue; or
+* Install [Loading Screen Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=667342976) - it will try to fix the issue automatically; or
 * Build a metro and connect some metro track to it; or
 * Build some new ploppable buildings; or
 * Temporarily switch to a different language in game settings, then back to your language.
