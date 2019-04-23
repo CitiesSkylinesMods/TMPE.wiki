@@ -82,6 +82,12 @@ Common issues with ships include:
     * Not cargo harbours
     * Not ferries (ferries only do local traffic, not outside traffic)
 
+### Aircraft
+
+1. When placing airports, they need to be near an air route.
+2. If an air route outside connection is showing "no power" or "no water" notification ([example](https://steamcommunity.com/app/255710/discussions/0/2605804632895237772/)):
+    * Disable [Ploppable RICO](https://steamcommunity.com/sharedfiles/filedetails/?id=586012417) mod
+
 ### TM:PE Users
 
 * Check your [[Vehicle Restrictions]]:
