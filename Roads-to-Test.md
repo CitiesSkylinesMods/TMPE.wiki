@@ -38,6 +38,7 @@ The list below has been compiled by contributors of TM:PE & NeXT2.
 * [🌿🚙🚙🌿](https://steamcommunity.com/sharedfiles/filedetails/?id=1683326237)
 * [➖🚙2🚷🚌2➖💡➖🚌2🚷🚙2➖](https://steamcommunity.com/sharedfiles/filedetails/?id=1563428928)
 * [⬆️: ➖🚙2(💡🌳)🚙2➖](https://steamcommunity.com/sharedfiles/filedetails/?id=1614020040)
+* [⬆️: 💡🚙🚌➖](https://steamcommunity.com/sharedfiles/filedetails/?id=1518295774)
 
 # See also
 
