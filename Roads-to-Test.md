@@ -1,5 +1,7 @@
 There are some weird and wonderful roads out there, and they need testing to make sure the mod is compatible with them.
 
+> This is a work-in-progress, if you know of more weird roads [please let us know](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/new)!
+
 # Pictograms
 
 Pictograms are used to describe road features. Note that we only describe the ground-level, elevated/bridge/slope/tunnel will often have different design.
@@ -19,6 +21,9 @@ Pictograms are used to describe road features. Note that we only describe the gr
 
 * [⬆️: ➖🚙2(💡🌳)🚙2➖](https://steamcommunity.com/sharedfiles/filedetails/?id=1614020040)
 * [⬆️: 💡🚙🚌➖](https://steamcommunity.com/sharedfiles/filedetails/?id=1518295774)
+* [⬆️: ➖💡🚙3🚷](https://steamcommunity.com/sharedfiles/filedetails/?id=1719918737)
+* [⬆️: 🚷🚙2🚲➖](https://steamcommunity.com/sharedfiles/filedetails/?id=1616351545)
+* [➖🚲🚙🔃🚙🚲➖](https://steamcommunity.com/sharedfiles/filedetails/?id=1603990096)
 * [(🌱💡)🚙6🌳🚙2🌳🚙6(💡🌱)](https://steamcommunity.com/sharedfiles/filedetails/?id=1651145890)
 * [➖🚲💡🚌🚙4🚌🌳➖🚋💡🚋➖🌳🚌🚙4🚌💡🚲➖](https://steamcommunity.com/sharedfiles/filedetails/?id=1270405359)
 * [➖🚲💡🚌🚙4🚌🌳(💡🌳)🌳🚌🚙4🚌💡🚲➖](https://steamcommunity.com/sharedfiles/filedetails/?id=1270401985)
@@ -31,6 +36,9 @@ Pictograms are used to describe road features. Note that we only describe the gr
 * [➖(💡🌳)🚲🚙2🚷🚙🚙🚷🚙2🚲(💡🌳)➖](https://steamcommunity.com/sharedfiles/filedetails/?id=1531602611) CSUR
 * [➖🚲🚙🌱🚙3(🌱💡)🚙3🌱🚙🚲➖](https://steamcommunity.com/sharedfiles/filedetails/?id=1624645471) CSUR (junction medians)
 * [➖🌱(💡🌳)🌱🚲🚙2🌳🚙🚋➖🚋🚙🌳🚙2🚲🌱(💡🌳)🌱➖](https://steamcommunity.com/sharedfiles/filedetails/?id=1281685974)
+* [➖🚙2🚌💡➖](https://steamcommunity.com/sharedfiles/filedetails/?id=1718765943) Asymetric
+* [➖🚲🚲➖](https://steamcommunity.com/sharedfiles/filedetails/?id=1713563944)
+* [➖💡(🚊🚙)(🚊🚙)➖](https://steamcommunity.com/sharedfiles/filedetails/?id=1500474055) Trains on roads!
 
 # See also
 
