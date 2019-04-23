@@ -4,27 +4,16 @@ There are some weird and wonderful roads out there, and they need testing to mak
 
 We've creating a naming convention for the roads (rather than using asset names) so you can quickly see what they consist of.
 
-Sidewalks/Medians:
-
-* ➖ = Pavement (pedestrians can use)
-* 🚷 = Concrete (pedestrian banned)
-* 💡 = Street lights
-* 🐾 = Dirt
-* 🌱 = Grass
-* 🌳 = Trees
-* 🌿 = Mixed vegetation (eg. multiple types of trees/shrubs)
-* (💡🌳) = Multiple stuff on the same "lane"
-
-Vehicle lanes:
-
-* ⬆️: = 1-way (all road vehicles travel in same direction)
-* 🚲 = Bicycle lane
-* 🅿️ = Parking lane
-* 🔃 = Turning lane / bi-directional lane
-* 🚙 = Normal road lane (🚙2 indicates number of adjacent lanes in same direction)
-* 🚌 = Bus lane
-* 🚋 = Tram lane
-* 🚝 = Monorail
+| |Sidewalks/Medians| |Vehicle lanes|
+| -: | :- | -: | :- |
+|➖|Pavement (pedestrians allowed)|⬆️:|1-way road|
+|🚷|Concrete (pedestrian banned)|🚲|Bicycle|
+|💡|Street lights|🅿️|Parking|
+|🐾|Dirt|🔃|Turning / Bi-directional|
+|🌱|Grass|🚙|Road|
+|🌳|Trees|🚌|Bus|
+|🌿|Mixed vegetation|🚋|Tram|
+|(💡🌳)|Multiple stuff on the same "lane"|🚝|Monorail|
 
 # The roads
 
