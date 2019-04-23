@@ -6,8 +6,8 @@ Pictograms are used to describe road features. Note that we only describe the gr
 
 | |Sidewalks/Medians| |Vehicle lanes|
 | -: | :- | -: | :- |
-|➖|Pavement (pedestrians allowed)|⬆️:|1-way road|
-|🚷|Concrete (pedestrian banned)|🚲|Bicycle|
+|➖|Pavement (pedestrians)|⬆️:|1-way road|
+|🚷|Concrete (no pedestrians)|🚲|Bicycle|
 |💡|Street lights|🅿️|Parking|
 |🐾|Dirt|🔃|Turning / Bi-directional|
 |🌱|Grass|🚙|Road (🚙2 = num lanes)|
