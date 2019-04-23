@@ -10,10 +10,10 @@ Pictograms are used to describe road features. Note that we only describe the gr
 |🚷|Concrete (pedestrian banned)|🚲|Bicycle|
 |💡|Street lights|🅿️|Parking|
 |🐾|Dirt|🔃|Turning / Bi-directional|
-|🌱|Grass|🚙|Road|
+|🌱|Grass|🚙|Road (🚙2 = num lanes)|
 |🌳|Trees|🚌|Bus|
 |🌿|Mixed vegetation|🚋|Tram|
-|(💡🌳)|Multiple stuff on the same "lane"|🚝|Monorail|
+|(💡🌳)|Multiple stuff in same "lane"|🚝|Monorail|
 
 # Roads
 
