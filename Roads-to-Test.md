@@ -44,4 +44,4 @@ Pictograms are used to describe road features. Note that we only describe the gr
 
 # See also
 
-* [[Broken Road Assets]]
+* [[Broken Road Assets]] - these seem to cause problems for vanilla game and also TM:PE
