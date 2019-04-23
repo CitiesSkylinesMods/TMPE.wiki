@@ -7,7 +7,7 @@ Pictograms are used to describe road features. Note that we only describe the gr
 | |Sidewalks/Medians| |Vehicle lanes|
 | -: | :- | -: | :- |
 |➖|Pavement (pedestrians)|⬆️:|1-way road|
-|🚷|Concrete (no pedestrians)|🚲|Bicycle|
+|🚷|Concrete / Barrier|🚲|Bicycle|
 |💡|Street lights|🅿️|Parking|
 |🐾|Dirt|🔃|Turning / Bi-directional|
 |🌱|Grass|🚙|Road (🚙2 = num lanes)|
@@ -28,6 +28,8 @@ Pictograms are used to describe road features. Note that we only describe the gr
 * [➖🚙2🚷🚌2➖💡➖🚌2🚷🚙2➖](https://steamcommunity.com/sharedfiles/filedetails/?id=1563428928)
 * [🌳🚲🚙(🌱💡)🚙4🌱🚙4(💡🌱)🚙🚲🌳](https://steamcommunity.com/sharedfiles/filedetails/?id=1627127171) CSUR
 * [🌳🚲🚙2(🌱💡)🚙3(🌱💡)🚙3(🌱💡)🚙2🚲🌳](https://steamcommunity.com/sharedfiles/filedetails/?id=1565832628) CSUR
+* [➖(💡🌳)🚲🚙2🚷🚙🚙🚷🚙2🚲(💡🌳)➖](https://steamcommunity.com/sharedfiles/filedetails/?id=1531602611) CSUR
+* [➖🚲🚙🌱🚙3(🌱💡)🚙3🌱🚙🚲➖](https://steamcommunity.com/sharedfiles/filedetails/?id=1624645471) CSUR (junction medians)
 * [➖🌱(💡🌳)🌱🚲🚙2🌳🚙🚋➖🚋🚙🌳🚙2🚲🌱(💡🌳)🌱➖](https://steamcommunity.com/sharedfiles/filedetails/?id=1281685974)
 
 # See also
