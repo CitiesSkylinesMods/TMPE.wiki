@@ -19,6 +19,8 @@ Pictograms are used to describe road features. Note that we only describe the gr
 
 # Roads
 
+> Click any of the pictograms below to see the asset in the Steam Workshop...
+
 * [⬆️: ➖🚙2(💡🌳)🚙2➖](https://steamcommunity.com/sharedfiles/filedetails/?id=1614020040)
 * [⬆️: 💡🚙🚌➖](https://steamcommunity.com/sharedfiles/filedetails/?id=1518295774)
 * [⬆️: ➖💡🚙3🚷](https://steamcommunity.com/sharedfiles/filedetails/?id=1719918737)
