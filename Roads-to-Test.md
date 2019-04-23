@@ -1,8 +1,8 @@
 There are some weird and wonderful roads out there, and they need testing to make sure the mod is compatible with them.
 
-# Naming
+# Pictograms
 
-We've creating a naming convention for the roads (rather than using asset names) so you can quickly see what they consist of.
+Pictograms are used to describe road features. Note that we only describe the ground-level, elevated/bridge/slope/tunnel will often have different design.
 
 | |Sidewalks/Medians| |Vehicle lanes|
 | -: | :- | -: | :- |
@@ -15,10 +15,10 @@ We've creating a naming convention for the roads (rather than using asset names)
 |🌿|Mixed vegetation|🚋|Tram|
 |(💡🌳)|Multiple stuff on the same "lane"|🚝|Monorail|
 
-# The roads
+# Roads
 
-The list below has been compiled by contributors of TM:PE & NeXT2.
-
+* [⬆️: ➖🚙2(💡🌳)🚙2➖](https://steamcommunity.com/sharedfiles/filedetails/?id=1614020040)
+* [⬆️: 💡🚙🚌➖](https://steamcommunity.com/sharedfiles/filedetails/?id=1518295774)
 * [(🌱💡)🚙6🌳🚙2🌳🚙6(💡🌱)](https://steamcommunity.com/sharedfiles/filedetails/?id=1651145890)
 * [➖🚲💡🚌🚙4🚌🌳➖🚋💡🚋➖🌳🚌🚙4🚌💡🚲➖](https://steamcommunity.com/sharedfiles/filedetails/?id=1270405359)
 * [➖🚲💡🚌🚙4🚌🌳(💡🌳)🌳🚌🚙4🚌💡🚲➖](https://steamcommunity.com/sharedfiles/filedetails/?id=1270401985)
@@ -26,8 +26,9 @@ The list below has been compiled by contributors of TM:PE & NeXT2.
 * [➖🅿️🚙2(💡🌿)🚙2🅿️➖](https://steamcommunity.com/sharedfiles/filedetails/?id=1365320221)
 * [🌿🚙🚙🌿](https://steamcommunity.com/sharedfiles/filedetails/?id=1683326237)
 * [➖🚙2🚷🚌2➖💡➖🚌2🚷🚙2➖](https://steamcommunity.com/sharedfiles/filedetails/?id=1563428928)
-* [⬆️: ➖🚙2(💡🌳)🚙2➖](https://steamcommunity.com/sharedfiles/filedetails/?id=1614020040)
-* [⬆️: 💡🚙🚌➖](https://steamcommunity.com/sharedfiles/filedetails/?id=1518295774)
+* [🌳🚲🚙(🌱💡)🚙4🌱🚙4(💡🌱)🚙🚲🌳](https://steamcommunity.com/sharedfiles/filedetails/?id=1627127171) CSUR
+* [🌳🚲🚙2(🌱💡)🚙3(🌱💡)🚙3(🌱💡)🚙2🚲🌳](https://steamcommunity.com/sharedfiles/filedetails/?id=1565832628) CSUR
+* [➖🌱(💡🌳)🌱🚲🚙2🌳🚙🚋➖🚋🚙🌳🚙2🚲🌱(💡🌳)🌱➖](https://steamcommunity.com/sharedfiles/filedetails/?id=1281685974)
 
 # See also
 
