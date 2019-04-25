@@ -1,7 +1,5 @@
 > Cars changing lanes at toll booths? See: [Issue #225](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/225)
 
-_Huge thanks to **SirKroitz** and **FireController1847** for [tracking down the source of this bug](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/269)!_
-
 # Symptoms
 
 Usually all these symptoms appear together:
@@ -18,15 +16,15 @@ This is caused by other mods, even when you aren't using TM:PE.
 
 # Solutions
 
-We believe this issue is caused by one or both of the following mods:
+> Huge thanks to **SirKroitz** and **FireController1847** for [tracking down the source of this bug](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/269)!
+
+Try disabling these mods, then restart Cities: Skylines, and see if that resolves the issue:
 
 * [Roads United Core+](https://steamcommunity.com/sharedfiles/filedetails/?id=726005715)
     * Note: We haven't had any reports about the issue being caused by `Roads United Core 2.0` but it is also a likely cause of the bug
     * It might be limited to [this US Roads skin](https://steamcommunity.com/sharedfiles/filedetails/?id=726004927)
     * If so, the same issue might apply to other skins as well
 * [Road Options (Road Colors Changer ++)](https://steamcommunity.com/sharedfiles/filedetails/?id=932192868)
-
-Try disabling these mods, then restart Cities: Skylines, and see if that resolves the issue.
 
 # Fixed?
 
