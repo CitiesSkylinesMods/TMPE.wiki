@@ -31,6 +31,7 @@ We have not yet been able to replicate the following bugs, and are seeking more 
 ### Errors
 
 * [[FileNotFoundException: Could not load file or assembly 'TrafficManager']]
+* [[System.Reflection.TargetInvocationException: ... TMPE.log is denined]]
 * [[Simulation error: Array index is out of range]]
 * [[Simulation error: Object reference not set]]
 * [[System.ArgumentNullException: '' with 1 arguments]]
