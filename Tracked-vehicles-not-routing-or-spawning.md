@@ -1,6 +1,6 @@
 # Symptoms
 
-These issues can affect trains, metros, monorails, trams, or any other tracked network:
+These issues can affect trains, metros, monorails, trams, or any other tracked network (and sometimes bus routes too):
 
 * Unable to create routes between stations ([example](https://steamcommunity.com/app/255710/discussions/0/1768134097428152371/))
 * Vehicles not spawning on to routes
@@ -11,18 +11,21 @@ These issues can affect trains, metros, monorails, trams, or any other tracked n
 
 * Bend angles too sharp
 * Gaps in tracks (often caused by mods that move or alter tracks or terrain)
+* Track segments too short
 * One-way tracks (select the track in the build menu and you'll see arrows on any existing one-way tracks)
 * Missing depot connection (Trams, and also metros if using Metro Overhaul Mod)
 
 # Solutions
 
-### Sharp angles / gaps in tracks:
+### Sharp angles / gaps in tracks / tiny segments:
 
-This issue mostly affects **train**, **metro** and **monorail**. Trams are much more forgiving.
+This issue mostly affects **train**, **metro** and **monorail**. Trams are much more forgiving, but can sometimes still be affected. On rare occasions, busses are also affected.
 
 The easiest solution is to rebuild your tracks between the stations, using two-way tracks (not one-way), ensuring each segment correctly joins to the next (no gaps) and taking care to ensure bends are gradual and smooth (not sharp).
 
 Note that if you use the 'straight track' tool when drawing tracks, it has a habit of creating sharp "angular" bends, which is bad for any kind of tracked vehicle. What you want is gradual, smooth curved bends. Either use the 'curved track' tool to draw your tracks, or use the [Move It!](https://steamcommunity.com/sharedfiles/filedetails/?id=1619685021) mod's curve snapping feature ([youtube tutorial](https://www.youtube.com/watch?v=pte_uz-3khg)).
+
+Where possible, try and avoid tiny segments, particularly if using mods such as [Tiny Segments](https://steamcommunity.com/sharedfiles/filedetails/?id=1586027591), [Move It!](https://steamcommunity.com/sharedfiles/filedetails/?id=1619685021), or various anarchy mods.
 
 ### Trams
 
