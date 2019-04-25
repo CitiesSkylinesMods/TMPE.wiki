@@ -26,7 +26,7 @@ We believe this issue is caused by one or both of the following mods:
     * If so, the same issue might apply to other skins as well
 * [Road Options (Road Colors Changer ++)](https://steamcommunity.com/sharedfiles/filedetails/?id=932192868)
 
-Try disabling these mods and see if that resolves the issue.
+Try disabling these mods, then restart Cities: Skylines, and see if that resolves the issue.
 
 # Fixed?
 
