@@ -1,6 +1,7 @@
 # Symptom
 
 * Mod is subscribed, but not showing in game
+* Other mods are working properly
 
 # Cause
 
@@ -10,8 +11,8 @@ Did you enable it?
 
 * Choose **Content Manager** from the Main Menu
 * Select **Mods** section in sidebar
-* Enter **TM:PE** (or the name of the mod you want to enable) in the search box at top of list
-* Enable the **TM:PE** mod
+* Enter the name of the mod you want to enable (for example: TM:PE) in the search box at top of list
+* Enable the mod (the silver circle should have a blue dot in it)
 
 # Fixed?
 
