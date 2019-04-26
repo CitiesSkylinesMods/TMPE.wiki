@@ -2,19 +2,24 @@
 
 ### Getting Started:
 
-* [[Installation]]
-    * [[Incompatible mods]]
-    * [[Supported Networks]]
-* [[Settings]]
-    * [[General]]
-    * [[Gameplay]]
-    * [[Policies and Restrictions]]
-    * [[Overlays]]
-    * [[Maintenance]]
-* [[Troubleshooting]]
-    * **[[Report a Bug]]**
-    * [Share Savegame](./Share-your-Savegame-on-Steam)
-    * [Share Log file](./Share-your-Cities-Skylines-log-file)
+### [[Installation]]
+
+* [[Incompatible mods]]
+* [[Supported Networks]]
+
+### [[Troubleshooting]]
+
+* **[[Report a Bug]]**
+* [Share Savegame](./Share-your-Savegame-on-Steam)
+* [Share Log file](./Share-your-Cities-Skylines-log-file)
+
+### [[Settings]]
+
+* [[General]]
+* [[Gameplay]]
+* [[Policies and Restrictions]]
+* [[Overlays]]
+* [[Maintenance]]
 
 ### [[Toolbar]]:
 
