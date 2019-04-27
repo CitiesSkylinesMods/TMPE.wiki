@@ -94,19 +94,19 @@ If you want to limit coverage of service buildings, use these mods instead:
 > * Some [city & district policies](https://skylines.paradoxwikis.com/Policies) add vehicle restrictions...
 
 **Which city/district policies cause vehicle restrictions?**
-> * Bike ban on sidewalks:
+> * **Bike ban on sidewalks:**
 >     * Cyclists can no longer use sidewalks; they can only use dedicated cycle lanes/paths
-> * Combustion engine ban:
+> * **Combustion engine ban:**
 >     * Non-electric cars are banned unless the area is their source or destination
-> * Encourage biking:
+> * **Encourage biking:**
 >     * Cims living in the area prefer cycling
-> * Electric cars:
+> * **Electric cars:**
 >     * Cims living in area switch to Electric Vehicles
-> * Heavy traffic ban:
+> * **Heavy traffic ban:**
 >     * Cargo trucks cannot drive in the area
 >     * Does not affect highway roads
 >     * Policy is ignored if set at city level
-> * Old town:
+> * **Old town:**
 >     * Only residents and businesses can drive in the area
 
 **Pedestrian and cycle paths don't show icons**
