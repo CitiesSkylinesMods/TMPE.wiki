@@ -54,7 +54,7 @@ This tool is designed to provide fine tuning of traffic restrictions, for exampl
 * Make passenger trains choose a different rail track
 * Stop trucks cargo using inner lane of highways
 * Prevent cars and trucks from using bus lanes
-    > It's better to use [[Bus lane restrictions]] setting to achieve this
+    > It's better to use [[Bus Lane Restrictions]] to achieve this
 
 Remember to provide alternate routes for vehicles, otherwise they might not be able to reach their destination.
 
