@@ -1,6 +1,6 @@
 Text changes:
 
-* [[Localisation]]
+* [[Localisation]] (translations)
 * [[Documentation]]
 
 Code changes:
