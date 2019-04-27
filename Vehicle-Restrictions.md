@@ -1,15 +1,6 @@
-Use this tool to apply surgical vehicle restrictions to your roads and rails.
+Use this tool to discourage certain categories of vehicle from using specific roads or tracks.
 
-> **Important:**
->  
-> This tool is not designed to constrain service coverage. If you want to limit where service vehicles respond, try:
-> * [Service Radius Adjuster](https://steamcommunity.com/sharedfiles/filedetails/?id=785237088) or [Customize It!](https://steamcommunity.com/sharedfiles/filedetails/?id=1369729955):
->     > Control how far vehicles will travel from a specific service building
-> * [District Service Limit 3.0](https://steamcommunity.com/sharedfiles/filedetails/?id=1181352643) (or similar):
->     > Only set the first option in its mod options  
->     > The other options cause gameplay issues and conflicts with mods like Real Time
-> * [Real Time](https://steamcommunity.com/sharedfiles/filedetails/?id=1420955187):
->     > Lets you control where cims shop, etc.
+> It is not designed to limit service coverage (see Notes section below for more details).
 
 ### Activate
 
@@ -57,9 +48,26 @@ Press **Esc** or switch to any other tool when you're finished.
 
 # Notes
 
-If you want to prevent a certain type of vehicle from using a road between two junctions, there's no need to set the restriction on each segment of that road - just apply the restrictions to the segments next to the junctions. This reduces the amount of data required to control which vehicles can access that road.
+Here's how it works under the hood:
+
+* Restriction = pathfinding penalty
+* [[Vehicle Restriction Aggression]] determines the magnitude of the penalty
+* Penalties are cumulative for a route
+* Pathfinder tries to avoid incurring penalties
+* Pathfinder will reject route if penalty is too high
+    > This prevents vehicle spawning (or, if already spawned, the vehicle will despawn)
 
 Remember to provide alternate routes for vehicles, otherwise they might not be able to reach their destination.
+
+If you want to limit coverage of service buildings, use these mods instead:
+
+* [Service Radius Adjuster](https://steamcommunity.com/sharedfiles/filedetails/?id=785237088) or [Customize It!](https://steamcommunity.com/sharedfiles/filedetails/?id=1369729955):
+    * Control the travel distance a building will service
+* [District Service Limit 3.0](https://steamcommunity.com/sharedfiles/filedetails/?id=1181352643) (or similar):
+    * Control which districts a building will service
+    * Important: Only enable the first option in its mod settings; the others are game breaking
+* [Real Time](https://steamcommunity.com/sharedfiles/filedetails/?id=1420955187):
+    * Lets you control where cims shop, etc.
 
 # FAQ
 
