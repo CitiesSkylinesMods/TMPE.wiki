@@ -1,6 +1,6 @@
 Use this tool to discourage certain categories of vehicle from using specific roads or tracks.
 
-> It is not designed to limit service coverage (see [Service Coverage](./Vehicle-Restrictions#service-coverage)).
+> It is _not_ designed to limit service coverage (see [Service Coverage](./Vehicle-Restrictions#service-coverage)).
 
 ### Activate
 
