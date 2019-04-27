@@ -40,6 +40,8 @@ The following types apply to **train** tracks (including those at **level crossi
 
 **Shift+Click** to change restrictions on all segments between two junctions.
 
+> If you want new restrictions to take immediate effect, enable **Customisations come in to effect immediately** in [[General]] settings.
+
 ### Deactivate
 
 Press **Esc** or switch to any other tool when you're finished.
@@ -57,6 +59,8 @@ This tool is designed to provide fine tuning of traffic restrictions, for exampl
     > It's better to use [[Bus Lane Restrictions]] to achieve this
 
 Remember to provide alternate routes for vehicles, otherwise they might not be able to reach their destination.
+
+* [[Reckless Drivers]] ignore vehicle restrictions
 
 ### How it works
 
@@ -83,11 +87,6 @@ If you want to limit coverage of service buildings, use these mods instead:
 
 **Does it affect framerate or cause lag?**
 > Yes, a little; it adds extra work for the pathfinder especially if you use the feature extensively. If that's a problem, you can disable the feature in [[Maintenance]] settings.
-
-**Why are my restrictions being ignored?**
-> * [[Reckless Drivers]] ignore vehicle restrictions.
-> * By default, restrictions only affect vehicles spawned after the restriction was defined. If you want existing vehicles to be updated, enable **Customisations come in to effect immediately** in [[General]] settings.
-> * Restrictions are implemented as a 'pathfinding cost'; if a vehicle has no other route to a destination, it will ignore the restrictions. For more information see: [[Vehicle Restriction Aggression]].
 
 **Some traffic is unexpectedly avoiding my roads**
 > * Check [[lane arrows]], [[lane connectors]], [[traffic lights]], [[speed restrictions]], and [[settings]], all of which affect vehicle route pathfinding.
