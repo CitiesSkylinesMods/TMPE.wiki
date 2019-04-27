@@ -1,4 +1,15 @@
-Use this tool to restrict which vehicle types can use your roads and rails.
+Use this tool to apply surgical vehicle restrictions to your roads and rails.
+
+> **Important:**
+>  
+> This tool is not designed to constrain service coverage. If you want to limit where service vehicles respond, try:
+> * [Service Radius Adjuster](https://steamcommunity.com/sharedfiles/filedetails/?id=785237088) or [Customize It!](https://steamcommunity.com/sharedfiles/filedetails/?id=1369729955):
+>     > Control how far vehicles will travel from a specific service building
+> * [District Service Limit 3.0](https://steamcommunity.com/sharedfiles/filedetails/?id=1181352643) (or similar):
+>     > Only set the first option in its mod options
+>     > The other options cause gameplay issues and conflicts with mods like Real Time
+> * [Real Time](https://steamcommunity.com/sharedfiles/filedetails/?id=1420955187):
+>     > Lets you control where cims shop, etc.
 
 ### Activate
 
