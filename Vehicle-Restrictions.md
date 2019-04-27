@@ -68,7 +68,7 @@ Remember to provide alternate routes for vehicles, otherwise they might not be a
 * [[Vehicle Restriction Aggression]] sets penalty magnitude
 * Penalties are cumulative for a route
 * Pathfinder tries to avoid incurring penalties
-* Pathfinder will reject route if penalty is too high
+* If penalty is too high, and no alternative routes, the route is cancelled
     > This prevents vehicle spawning (or, if already spawned, the vehicle will despawn)
 
 ### Service Coverage
