@@ -62,4 +62,10 @@
 * Files:
     * [[Global Configuration]]
     * [[TMPE.log]]
+
+### For Creators:
+
+* [CSL Modding Info](https://cslmodding.info)
 * [[Notes for Asset Creators]]
+* [[Vanilla Capacities]]
+* [[Contributing]] to TMPE
