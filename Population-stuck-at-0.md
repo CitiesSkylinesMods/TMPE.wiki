@@ -127,13 +127,12 @@ There are some other issues to check if none of the above has worked:
         * If Hide It! doesn't work for some reason, try [Clouds and Fog Toggler](https://steamcommunity.com/sharedfiles/filedetails/?id=523824395) - it causes fps drop but might work more reliably depending on what other mods you use.
     * Check that each outside connection has a little green arrow in the cyan/blue area outside the map
         * If not, it's not a functional outside connection!
-(https://steamcommunity.com/sharedfiles/filedetails/?id=1689984220) mod.
-* Try different maps:
-    * Some maps from the workshop are broken, and there's not much you can do to fix them
 * If you created your own outside connections:
     * Road: Only highway roads can be used; for other types you need [Any Road Outside Connections](https://steamcommunity.com/sharedfiles/filedetails/?id=883332136) mod
     * New connections might not work if the AIs didn't detect them
     * Save the game, exit to desktop, then reload will sometimes fix it
+* Try different maps:
+    * Some maps from the workshop are broken, and there's not much you can do to fix them
 
 # Fixed?
 
