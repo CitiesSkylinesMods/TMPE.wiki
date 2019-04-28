@@ -103,6 +103,7 @@ Common issues with ships include:
 ### Mods
 
 * If you have any of the following mods, disable them, exit to desktop, and then try starting a new map:
+    * Unlock All (any version, including the one that comes with the base game)
     * [Adjustable Demand](https://steamcommunity.com/sharedfiles/filedetails/?id=405941263)
     * [Adjustable Demand v2](https://steamcommunity.com/sharedfiles/filedetails/?id=412168106)
     * [Configure Outside Connections' Limits](https://steamcommunity.com/sharedfiles/filedetails/?id=734025380)
@@ -126,6 +127,7 @@ There are some other issues to check if none of the above has worked:
         * If Hide It! doesn't work for some reason, try [Clouds and Fog Toggler](https://steamcommunity.com/sharedfiles/filedetails/?id=523824395) - it causes fps drop but might work more reliably depending on what other mods you use.
     * Check that each outside connection has a little green arrow in the cyan/blue area outside the map
         * If not, it's not a functional outside connection!
+    * If you see a "no power" or "no water" notification over the green arrow, disable [Electric Roads](https://steamcommunity.com/sharedfiles/filedetails/?id=1689984220) mod.
 * Try different maps:
     * Some maps from the workshop are broken, and there's not much you can do to fix them
 * If you created your own outside connections:
