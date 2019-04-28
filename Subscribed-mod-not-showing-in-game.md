@@ -3,6 +3,8 @@
 * Mod is subscribed, but not showing in game
 * Other mods are working properly
 
+> If none of your mods are showing, it's a different problem: [[Mods missing in Content Manager]]
+
 # Cause
 
 Did you enable it?
