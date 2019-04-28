@@ -20,7 +20,7 @@ If you use the [Vanilla Tree Remover](https://steamcommunity.com/sharedfiles/fil
 Otherwise, try these things in this order:
 
 * In **Content Manager > Mods**, press **F5** to refresh the page - this often solves the issue.
-* Check you don't have the `--noWorkshop` or `--disableMods` [launch parameters](https://steamcommunity.com/sharedfiles/filedetails/?id=466981085)
+* Remove the `--noWorkshop` or `--disableMods` [launch parameters](https://steamcommunity.com/sharedfiles/filedetails/?id=466981085)
 * Exit the game and reload, that sometimes fixes it...
     * Depending on Steam settings (or server issues), subscribed items might not download while the game is running
     * Disabling mods such as [Less Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=812107110), [Skip Intro](https://steamcommunity.com/sharedfiles/filedetails/?id=1665106193) or [NoIntro](https://steamcommunity.com/sharedfiles/filedetails/?id=1675213439) might also help in rare cases
