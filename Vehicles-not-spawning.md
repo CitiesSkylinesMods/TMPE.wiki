@@ -101,6 +101,9 @@ Install the **[Watch It](https://steamcommunity.com/sharedfiles/filedetails/?id=
     * [District Service Limit 3](https://steamcommunity.com/sharedfiles/filedetails/?id=1181352643) (DSL3):
         * Check districts still exist
         * For each service building, check it can reach its districts by road
+        * Remember that service buildings still have a distance limit
+        * If the only available building is out of range of a location that needs serving, no vehicle will spawn
+        * Use [Customize It!](https://steamcommunity.com/sharedfiles/filedetails/?id=1369729955) mod and look for a property containing the word "Radius" - increase the value if necessary.
         * In DLS3 mod options, _turn off_ all options except the first one ("Service buildings...") and, optionally, the last one ("Display...)
         * If you want cims to shop locally, etc., use the [Real Time](https://steamcommunity.com/sharedfiles/filedetails/?id=1420955187) mod.
     * [Service Vehicles Manager 2](https://steamcommunity.com/sharedfiles/filedetails/?id=1632320836) or [Service Vehicle Selector 2](https://steamcommunity.com/sharedfiles/filedetails/?id=934994075):
