@@ -15,10 +15,8 @@ It is likely a temporary workshop error or problem with another mod.
 
 # Solution
 
-If you use the [Vanilla Tree Remover](https://steamcommunity.com/sharedfiles/filedetails/?id=877950833) mod, try disabling it then restart the game.
-
-Otherwise, try these things in this order:
-
+* You need Steam to be in **online mode** for mods to work; they disappear in [offline mode](https://support.steampowered.com/kb_article.php?ref=3160-agcb-2555)
+* If you use the [Vanilla Tree Remover](https://steamcommunity.com/sharedfiles/filedetails/?id=877950833) mod, try disabling it, then restart the game.
 * In **Content Manager > Mods**, press **F5** to refresh the page - this often solves the issue.
 * Remove the `--noWorkshop` or `--disableMods` [launch parameters](https://steamcommunity.com/sharedfiles/filedetails/?id=466981085)
 * Exit the game and reload, that sometimes fixes it...
