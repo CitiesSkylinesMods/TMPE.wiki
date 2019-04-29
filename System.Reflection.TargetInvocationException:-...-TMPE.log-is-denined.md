@@ -25,17 +25,7 @@ System.UnauthorizedAccessException: Access to the path "...\Steam\steamapps\comm
 
 # Solution
 
-> Thanks to FireController for this solution!
-
-1. Backup your save games
-   * Usually found at `C:\Users\<your_username>\AppData\Local\Colossal Order\Cities_Skylines\Saves`
-   * Alternatively, you can save them to [Steam Cloud](https://steamcommunity.com/app/255710/discussions/0/405693392924366177)
-2. Reinstall Steam desktop
-3. Follow this guide: [Moving a Steam Installation and Games](https://support.steampowered.com/kb_article.php?ref=7418-YUBN-8129)
-    * This will ensure you properly move Steam and Games to a new drive
-    * Simply copying stuff over won't work, you have to do the correct procedure linked above
-4. Reinstall Cities: Skylines
-    * Restore your savegames
+See: [[How to move the game to a different disk drive]]
 
 # Fixed?
 
