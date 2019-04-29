@@ -29,7 +29,8 @@ Try each of these in turn; if it starts working you can stop.
     * Disabling mods such as [Less Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=812107110), [Skip Intro](https://steamcommunity.com/sharedfiles/filedetails/?id=1665106193) or [NoIntro](https://steamcommunity.com/sharedfiles/filedetails/?id=1675213439) might also help in rare cases
 * [Change Download Region](https://support.steampowered.com/kb_article.php?ref=9498-WPDF-3220) - sometimes the nearest Steam server glitches
 * [Refresh Steam Files](https://support.steampowered.com/kb_article.php?ref=3134-TIAL-4638) then [Verify Game Cache](https://support.steampowered.com/kb_article.php?ref=2037-QEUH-3335)
-* Make sure there are no files in the folder `...\Colossal Order\Cities_Skylines\Addons\ColorCorrections` (broken LUTs can cause content manager to fail)
+* Make sure there are no files in the folder `...\Colossal Order\Cities_Skylines\Addons\ColorCorrections`
+    * Broken LUTs can cause content manager to fail
 
 # Fixed?
 
