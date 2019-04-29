@@ -78,6 +78,7 @@ Install the **[Watch It](https://steamcommunity.com/sharedfiles/filedetails/?id=
 
 ### Still not working? Check budgets, mods and assets:
 
+* Remove any [[Broken Vehicle Assets]] and [[Broken Road Assets]]
 * **Check [service budgets](https://skylines.paradoxwikis.com/Economy#Budget):**
     * A budget lower than 100% will reduce the number of vehicles that can spawn from service buildings
     * If you use [Total Autobudget](https://steamcommunity.com/sharedfiles/filedetails/?id=1541897355) mod, turn it off - it always reduces budget until there's only one spare vehicle in service buildings
