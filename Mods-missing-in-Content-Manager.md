@@ -18,7 +18,7 @@ It is likely a temporary workshop error or problem with another mod.
 Try each of these in turn; if it starts working you can stop.
 
 * You need Steam to be in **online mode** for mods to work; they disappear in [offline mode](https://support.steampowered.com/kb_article.php?ref=3160-agcb-2555)
-* In Steam Workshop, navigate to these two mods and **make sure you are NOT subscribed to them**:
+* In Steam Workshop, **make sure you are * NOT * subscribed** to these two mods:
     * [Improved Assets Panel](http://steamcommunity.com/sharedfiles/filedetails/?id=417430545)
     * [Improved Mods Panel](http://steamcommunity.com/sharedfiles/filedetails/?id=416033610)
 * In **Content Manager > Mods**, press **F5** to refresh the page - this often solves the issue.
