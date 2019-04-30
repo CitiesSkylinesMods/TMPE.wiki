@@ -103,7 +103,6 @@ Common issues with ships include:
 ### Mods
 
 * If you have any of the following mods, disable them, exit to desktop, and then try starting a new map:
-    * Unlock All (any version, including the one that comes with the base game)
     * [Adjustable Demand](https://steamcommunity.com/sharedfiles/filedetails/?id=405941263)
     * [Adjustable Demand v2](https://steamcommunity.com/sharedfiles/filedetails/?id=412168106)
     * [Configure Outside Connections' Limits](https://steamcommunity.com/sharedfiles/filedetails/?id=734025380)
