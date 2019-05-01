@@ -4,7 +4,7 @@ You will see this error on-screen - either while a savegame is loading, or in-ga
 
 * `Simulation error: Array index is out of range.`
 
-There are currently two known variants of this symptom. You can determine which one you have by searching for the above error message in your [**log file**](./Share-your-Cities-Skylines-log-file) and then checking what is on the next line...
+There are currently three known variants of this symptom. You can determine which one you have by searching for the above error message in your [**log file**](./Share-your-Cities-Skylines-log-file) and then checking what is on the next line...
 
 ### Symptom 1:
 
