@@ -26,7 +26,7 @@ If error occurs _while in-game, or immediately after loading a save_, look for:
 If the error occurs in-game, look for:
 
 * `at TransportLine.GetNextStop ...`
-* `at BusAI.ArriveAtTarget ...`
+* followed by `at BusAI.ArriveAtTarget ...`
 
 ### Different symptom?
 
