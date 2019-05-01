@@ -46,11 +46,15 @@ For background information, see [Issue #268](https://github.com/krzychu124/Citie
 
 ### Symptom 2
 
-This appears to be caused by the [Metro Overhaul Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=816260433) and you will likely also see this in the detailed error message that appears in the log file:
+This appears to be caused by the [Metro Overhaul Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=816260433).
 
-* `  at TrafficManager.Custom.AI.CustomTrainAI.CustomSimulationStep`
+It appears that MOM is not correctly handling deletion of metro assets or routes (we don't know enough about MOM to say for sure).
 
-While `TrafficManager` is mentioned in the extended error message, it's not the cause of the error - just part of the symptoms. It appears that MOM is not correctly handling deletion of metro assets or routes (we don't know enough about MOM to say for sure), and that error in MOM also causes an error in TM:PE.
+> Your log file might also include something like this:
+>  
+> * `  at TrafficManager.Custom.AI.CustomTrainAI.CustomSimulationStep`
+>  
+> While `TrafficManager` is mentioned in the extended error message, it's not the cause of the error -  it's affected by the error. 
 
 For background information, see [Issue #82](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/82).
 
