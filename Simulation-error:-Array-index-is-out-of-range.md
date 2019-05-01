@@ -72,7 +72,9 @@ For background information, see [this topic](https://steamcommunity.com/app/2557
 
 ### Symptom 2:
 
-> Note: Do NOT just unsubscribe MOM, as that will cause loads of other errors.
+> Do NOT just unsubscribe MOM, as that will cause loads of other errors. The bullet points below suggest a way to recover from the error without unsubscribing.
+>  
+> However, if you want to unsubscribe MOM, do it properly - see: [[How to remove workshop networks]]. Note that this probably won't fix the error.
 
 * Exit to desktop
 * Launch Cities: Skylines again
