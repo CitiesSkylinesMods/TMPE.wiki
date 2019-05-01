@@ -18,7 +18,7 @@ We have not yet been able to replicate the following bugs, and are seeking more 
     * Broken: [Roads](./Broken-Road-Assets), [Vehicles](./Broken-Vehicle-Assets), [Buildings](./Broken-Building-Assets), [Props](./Broken-Prop-Assets)
     * Vehicles: [[Vehicle LODs are flashing]], [[Shiny Black Vehicle LODs]], [[Vanilla capacities]]
     * [[Notes for asset creators]]
-* [[How to remove workshop networks]] -- Roads, tracks, Metro Overhaul, Network Extensions, etc.
+* [[How to remove workshop networks]] -- Roads, tracks, MOM, NEXT, etc.
 
 ### Content manager / Mod Options
 
