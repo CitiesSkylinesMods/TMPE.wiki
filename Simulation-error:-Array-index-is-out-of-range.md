@@ -21,6 +21,13 @@ If error occurs _while in-game, or immediately after loading a save_, look for:
 * or `at PassengerTrainAI.StartPathFind ...`
 * or something similar starting with `at PassengerTrainAI`
 
+### Symptom 3:
+
+If the error occurs in-game, look for:
+
+* `at TransportLine.GetNextStop ...`
+* `at BusAI.ArriveAtTarget ...`
+
 ### Different symptom?
 
 If none of the symptoms above apply, then it's something we've not seen before; please [[Report a bug]] (TM:PE users only, please - we can't help debug other mods, sorry) and we'll investigate.
@@ -33,6 +40,8 @@ The symptoms described above are caused by other mods, not TM:PE...
 
 This is caused by the [WG Configurable Population Modifiers](https://steamcommunity.com/sharedfiles/filedetails/?id=652921941) mod, or one of the other WG population mods.
 
+> Note: Mod author states this issue has since been resolved.
+
 For background information, see [Issue #268](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/268).
 
 ### Symptom 2
@@ -44,6 +53,12 @@ This appears to be caused by the [Metro Overhaul Mod](https://steamcommunity.com
 While `TrafficManager` is mentioned in the extended error message, it's not the cause of the error - just part of the symptoms. It appears that MOM is not correctly handling deletion of metro assets or routes (we don't know enough about MOM to say for sure), and that error in MOM also causes an error in TM:PE.
 
 For background information, see [Issue #82](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/82).
+
+### Symptom 3
+
+This appears to be caused by [Transport Lines Manager](https://steamcommunity.com/sharedfiles/filedetails/?id=1312767991) mod.
+
+For background information, see [this topic](https://steamcommunity.com/app/255710/discussions/0/1333474229067283692/).
 
 # Solutions
 
@@ -62,6 +77,11 @@ For background information, see [Issue #82](https://github.com/krzychu124/Cities
 * Exit to desktop
 * Launch Cities: Skylines again
 * Load a savegame that was created before you encountered the error
+
+### Symptom 3:
+
+* Unsubscribe TLM mod
+* Exit to desktop, then relaunch the game
 
 # Fixed?
 
