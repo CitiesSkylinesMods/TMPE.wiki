@@ -43,29 +43,30 @@ We have not yet been able to replicate the following bugs, and are seeking more 
 * [[Busses are using weird routes]]
 * [[Transport vehicles stuck on boarding]]
 
-### Vehicles not spawning
+### Cims or Vehicles not spawning
 
+* [[Population stuck at 0]]
 * [[Busses not spawning from depots]] -- might also be applicable to tracked vehicles
 * [[Tracked vehicles not routing or spawning]] -- trains, metros, monorails, trams
 * [[Vehicles not spawning]] -- industry, services, public transport
 
-### General routing issues
+### Roads
 
-* [[Vehicles driving over medians]]
-* [[Traffic on highways not behaving properly]]
-
-### Other
-
-* [[Population stuck at 0]]
 * [[Toll Booths not working]]
-* [[Policies panel missing]]
-* [[Traffic lights turning white]]
+* [[Traffic on highways not behaving properly]]
 * [[Zoning not working on roads]]
+* [[Vehicles driving over medians]]
+
+### UI (User Interface)
+
+* [[Interface text missing]]
+* [[Policies panel missing]]
 * [[Road names distorted]]
+* [[Traffic lights turning white]]
 
 ### Recently Fixed Bugs
 
-These issues were caused by bugs in TM:PE which we now believe to be fixed:
+These issues were caused by TM:PE and have recently been fixed:
 
 * [[Industry resources collection and delivery issues]]
 * [[Bulldozing road causes vehicles to despawn nearby]]
