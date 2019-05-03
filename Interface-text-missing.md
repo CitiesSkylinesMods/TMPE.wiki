@@ -4,7 +4,7 @@
 
 # Cause
 
-* Missing fonts
+* [#301](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/301): Missing fonts
 
 # Solution
 
