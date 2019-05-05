@@ -27,22 +27,22 @@ If it's still not loading, you might be missing some 'Required Items' that are n
 
 > If you see this, look for an asset name on the preceding lines in the log file then check its workshop page
 > ```
-NullReferenceException: Object reference not set to an instance of an object
-at PrefabCollection`1[NetInfo] ...
-```
+> NullReferenceException: Object reference not set to an instance of an object
+> at PrefabCollection`1[NetInfo] ...
+> ```
 
 > If you see something like this, the number before the asset name is the workshop id:
 > ```
-Custom Assets: 800515680.Lindblum International Airport_Data: NetInfo missing
-  at BuildingInfo.InitializePrefab () [0x00000] in <filename unknown>:0 
-```
+> Custom Assets: 800515680.Lindblum International Airport_Data: NetInfo missing
+>   at BuildingInfo.InitializePrefab () [0x00000] in <filename unknown>:0
+> ```
 > In the example above, you could navigate to https://steamcommunity.com/sharedfiles/filedetails/?id=800515680 to view the workshop page
 
 > If you see this, it's not a problem and you can ignore it:
 > ```
-Custom Assets: 1213488864.Pedestrian Slope2: Duplicate prefab name
-  at PrefabCollection`1[NetInfo].InitializePrefabImpl
-```
+> Custom Assets: 1213488864.Pedestrian Slope2: Duplicate prefab name
+>   at PrefabCollection`1[NetInfo].InitializePrefabImpl
+> ```
 > LSM detects and removes duplicates to reduce RAM consumption so this is actually a good thing.
 
 If the game loads, you must eradicate any remaining unwanted workshop networks.
