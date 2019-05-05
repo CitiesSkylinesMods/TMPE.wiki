@@ -2,7 +2,7 @@
 
 # Symptom
 
-You disable or unsubscribe a workshop network, or, worse, it is deleted from Steam Workshop, and your save starts breaking.
+You disable or unsubscribe a workshop network, or it is deleted from Steam Workshop (which also deletes it from your game), and your save starts breaking.
 
 # Cause
 
