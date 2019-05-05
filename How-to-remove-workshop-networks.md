@@ -16,9 +16,6 @@ You have to eradicate the unwanted workshop networks from your save before you u
 
 * Subscribe and enable [Loading Screen Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=667342976) (LSM) and _enable its reporting options_ in the mod options.
    * When you load a save, LSM will report which assets are missing in its report.
-* Subscribe [Safenets](https://steamcommunity.com/sharedfiles/filedetails/?id=1620588636) mod which will try and recover from some of the most common errors caused by missing workshop networks.
-    * Specifically, it tries to fix: [[Simulation error: Object reference not set]] (the `RoadBaseAI.CanEnableTrafficLights` error)
-* Subscribe and enable [Save our Saves](https://steamcommunity.com/sharedfiles/filedetails/?id=529129546) which will try and fix some other errors
 * Try loading your game...
 
 If the game fails to load, look in the LSM report to see what road / rail / etc. assets are missing - find them in the workshop and resubscribe them. Then try loading your game again.
@@ -44,6 +41,12 @@ If it's still not loading, you might be missing some 'Required Items' that are n
 >   at PrefabCollection`1[NetInfo].InitializePrefabImpl
 > ```
 > LSM detects and removes duplicates to reduce RAM consumption so this is actually a good thing.
+
+Still not loading? Do these extra steps:
+
+* Subscribe [Safenets](https://steamcommunity.com/sharedfiles/filedetails/?id=1620588636) mod which will try and recover from some of the most common errors caused by missing workshop networks.
+    * Specifically, it tries to fix: [[Simulation error: Object reference not set]] (the `RoadBaseAI.CanEnableTrafficLights` error)
+* Subscribe and enable [Save our Saves](https://steamcommunity.com/sharedfiles/filedetails/?id=529129546) which will try and fix some other errors
 
 If the game loads, you must eradicate any remaining unwanted workshop networks.
 
