@@ -2,21 +2,60 @@
 
 # Symptom
 
-You disable or unsubscribe a workshop network, or it is deleted from Steam Workshop (which also deletes it from your game), and your save starts breaking.
+* After unsubscribing a workshop network, save games no longer load
 
 # Cause
 
-The game does not handle missing workshop networks - at all - in save games (and sometimes even in assets). It just breaks. This is something that should be fixed by CO, but it's clear by now they are not going to do that.
+The game breaks when trying to load a save with missing networks.
 
-These issues are _not_ caused by TM:PE (TM:PE does not contain network assets).
-
-_There is a specific process to follow before you can safely remove the workshop network._
+> The same happens with missing cims and vehicle assets too. You can use similar process to the solution below for dealing with those.
 
 # Solution
 
-* Load the savegame
-    * Resubscribe and enable the missing network(s).
-    * If the workshop networks used no longer exist (eg. author deleted them from workshop), try the [Safenets](https://steamcommunity.com/sharedfiles/filedetails/?id=1620588636) mod which will attempt to revive your save.
+You have to eradicate the unwanted workshop networks from your save before you unsubscribe them...
+
+* Subscribe [Loading Screen Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=667342976) (LSM) and _enable its reporting options_ in the mod options. When you load a save, LSM will report which assets are missing in its report.
+* Subscribe [Safenets](https://steamcommunity.com/sharedfiles/filedetails/?id=1620588636)mod which will try and recover from some of the most common errors caused by missing workshop networks.
+    * Specifically, it tries to fix: [[Simulation error: Object reference not set]] (the `RoadBaseAI.CanEnableTrafficLights` error)
+* Try loading your game...
+
+If the game fails to load, look in the LSM report to see what road / rail / etc. assets are missing - find them in the workshop and resubscribe them. Then try loading your game again.
+
+If it's still not loading, you might be missing some 'Required Items' that are necessary for your other mods/assets to work. The required items are listed in the sidebar on workshop mod and asset pages. To work out which workshop mod or asset might be affected, look in your [log file](./Share-your-Cities-Skylines-log-fil) for `netinfo` errors like the following:
+
+> If you see this, look for an asset name on the preceding lines in the log file then check its workshop page
+> ```
+NullReferenceException: Object reference not set to an instance of an object
+at PrefabCollection`1[NetInfo] ...
+```
+
+> If you see something like this, the number before the asset name is the workshop id:
+> ```
+Custom Assets: 800515680.Lindblum International Airport_Data: NetInfo missing
+  at BuildingInfo.InitializePrefab () [0x00000] in <filename unknown>:0 
+```
+> In the example above, you could navigate to https://steamcommunity.com/sharedfiles/filedetails/?id=800515680 to view the workshop page
+
+> If you see this, it's not a problem and you can ignore it (LSM detects and skips duplicate prefabs to reduce RAM consumption):
+> ```
+Custom Assets: 1213488864.Pedestrian Slope2: Duplicate prefab name
+  at PrefabCollection`1[NetInfo].InitializePrefabImpl
+```
+
+If the game loads, you have to eradicate any remaining unwanted workshop networks, then save under a new file name (don't overwrite the original save), and then you can safely unsubscribe the unwanted workshop networks.
+
+You can use the [Road Removal Tool](https://steamcommunity.com/sharedfiles/filedetails/?id=1243740191)
+
+It will try and replace the roads with comparable vanilla roads, thus minimising the damage to your city. It can help you remove the following mods:
+
+* Network Extensions 2
+    - adds huge number of networks, but you can get most of them as normal workshop assets
+    - known to cause huge lag when loading save games
+* New Roads for Network Extensions
+    - this mod known to cause [[Zoning not working on roads]] error
+* Metro Overhaul Mod
+    - remember to use the **Ghost Mode** (see [mod description](https://steamcommunity.com/sharedfiles/filedetails/?id=816260433))
+
 * Eradicate all instances of the networks from the mod/asset you wish to unsubscribe
     * There are **Useful Mods** that help you do this; see list at bottom of page
 * Save the game _under a new name!_
@@ -32,29 +71,9 @@ _There is a specific process to follow before you can safely remove the workshop
 
 ## Useful mods
 
-### 1. [Road Removal Tool](https://steamcommunity.com/sharedfiles/filedetails/?id=1243740191)
-
-It will try and replace the roads with comparable vanilla roads, thus minimising the damage to your city. It can help you remove the following mods:
-
-* Network Extensions 2
-    - adds huge number of networks, but you can get most of them as normal workshop assets
-    - known to cause huge lag when loading save games
-* New Roads for Network Extensions
-    - this mod known to cause [[Zoning not working on roads]] error
-* Metro Overhaul Mod
-    - remember to use the **Ghost Mode** (see [mod description](https://steamcommunity.com/sharedfiles/filedetails/?id=816260433))
-
-### 2. [Safenets](https://steamcommunity.com/sharedfiles/filedetails/?id=1620588636)
-
-This mod helps fix some causes of the [[Simulation error: Object reference not set]] error that can result from broken or removed workshop networks.
-
 ### 3. [Save our Saves](https://steamcommunity.com/sharedfiles/filedetails/?id=529129546)
 
 This mod can fix some errors and might possibly revive a savegame. It is probably not compatible with Loading Screen Mod, although that's just a guess. Speaking of which...
-
-### 4. [Loading Screen Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=667342976)
-
-This can generate reports of missing assets (you need to enable the reporting in its mod options). It is a good way to find out if you are missing workshop networks, particularly those from the "Roads" asset category in the workshop (which include tracked networks such as tram and train). It also outputs some decent information in to log files which can help you track down missing workshop networks from mods.
 
 # Fixed?
 
