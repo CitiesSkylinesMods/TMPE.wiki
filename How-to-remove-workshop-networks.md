@@ -38,11 +38,12 @@ Custom Assets: 800515680.Lindblum International Airport_Data: NetInfo missing
 ```
 > In the example above, you could navigate to https://steamcommunity.com/sharedfiles/filedetails/?id=800515680 to view the workshop page
 
-> If you see this, it's not a problem and you can ignore it (LSM detects and skips duplicate prefabs to reduce RAM consumption):
+> If you see this, it's not a problem and you can ignore it:
 > ```
 Custom Assets: 1213488864.Pedestrian Slope2: Duplicate prefab name
   at PrefabCollection`1[NetInfo].InitializePrefabImpl
 ```
+> LSM detects and removes duplicates to reduce RAM consumption so this is actually a good thing.
 
 If the game loads, you must eradicate any remaining unwanted workshop networks.
 
