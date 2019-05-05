@@ -68,6 +68,8 @@ For background information, see [this topic](https://steamcommunity.com/app/2557
 
 ### Symptom 1:
 
+> Make sure you are using the latest version of the WG mod - this bug should now be fixed.
+
 * Disable or unsubscribe [WG Configurable Population Modifiers](https://steamcommunity.com/sharedfiles/filedetails/?id=652921941)
     * If you aren't using that mod, but are using another WG population mod, disable or unsubscribe that instead
 * Exit to desktop
