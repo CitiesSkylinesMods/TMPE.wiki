@@ -15,17 +15,17 @@ _There is a specific process to follow before you can safely remove the workshop
 # Solution
 
 * Load the savegame
-    * You need the problem workshop networks subscribed _and_ enabled to be able to load the gamne.
-    * If the workshop networks used no longer exist (eg. author deleted them from workshop), you are basically screwed.
+    * Resubscribe and enable the missing network(s).
+    * If the workshop networks used no longer exist (eg. author deleted them from workshop), try the [Safenets](https://steamcommunity.com/sharedfiles/filedetails/?id=1620588636) mod which will attempt to revive your save.
 * Eradicate all instances of the networks from the mod/asset you wish to unsubscribe
     * There are **Useful Mods** that help you do this; see list at bottom of page
 * Save the game _under a new name!_
     * You want to keep the old save unchanged just in case things go wrong
 * Exit to Main Menu
-    * Note: If you use the [Electric Roads](https://steamcommunity.com/sharedfiles/filedetails/?id=1689984220) mod, the game will exit to desktop rather than to main menu
-* Disable the network assets/mods in Content Manager
+    > If you are using [Electric Roads](https://steamcommunity.com/sharedfiles/filedetails/?id=1689984220) mod, the game will exit to desktop rather than to main menu
+* Disable or unsubscribe the unwanted network assets/mods in Content Manager
 * Exit to desktop
-    * DO NOT SKIP THIS STEP EVER!!!
+    > Always do this after changing your mods!
 * Re-launch Cities.exe
 * Load the new save to see if it is working
    * If not, you failed to eradicate all instances of the networks in those assets/mods
@@ -58,6 +58,6 @@ This can generate reports of missing assets (you need to enable the reporting in
 
 # Fixed?
 
-If not, your save is probably lost.
+If not, your save is probably lost. You should complain to Collossal Order / Paradox as this issue really needs dealing with in the base game already.
 
 Other issues? See: [[Troubleshooting]]
