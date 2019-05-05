@@ -14,9 +14,11 @@ The game breaks when trying to load a save with missing networks.
 
 You have to eradicate the unwanted workshop networks from your save before you unsubscribe them...
 
-* Subscribe [Loading Screen Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=667342976) (LSM) and _enable its reporting options_ in the mod options. When you load a save, LSM will report which assets are missing in its report.
-* Subscribe [Safenets](https://steamcommunity.com/sharedfiles/filedetails/?id=1620588636)mod which will try and recover from some of the most common errors caused by missing workshop networks.
+* Subscribe and enable [Loading Screen Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=667342976) (LSM) and _enable its reporting options_ in the mod options.
+   * When you load a save, LSM will report which assets are missing in its report.
+* Subscribe [Safenets](https://steamcommunity.com/sharedfiles/filedetails/?id=1620588636) mod which will try and recover from some of the most common errors caused by missing workshop networks.
     * Specifically, it tries to fix: [[Simulation error: Object reference not set]] (the `RoadBaseAI.CanEnableTrafficLights` error)
+* Subscribe and enable [Save our Saves](https://steamcommunity.com/sharedfiles/filedetails/?id=529129546) which will try and fix some other errors
 * Try loading your game...
 
 If the game fails to load, look in the LSM report to see what road / rail / etc. assets are missing - find them in the workshop and resubscribe them. Then try loading your game again.
@@ -42,11 +44,9 @@ Custom Assets: 1213488864.Pedestrian Slope2: Duplicate prefab name
   at PrefabCollection`1[NetInfo].InitializePrefabImpl
 ```
 
-If the game loads, you have to eradicate any remaining unwanted workshop networks, then save under a new file name (don't overwrite the original save), and then you can safely unsubscribe the unwanted workshop networks.
+If the game loads, you must eradicate any remaining unwanted workshop networks.
 
-You can use the [Road Removal Tool](https://steamcommunity.com/sharedfiles/filedetails/?id=1243740191)
-
-It will try and replace the roads with comparable vanilla roads, thus minimising the damage to your city. It can help you remove the following mods:
+You can use the [Road Removal Tool](https://steamcommunity.com/sharedfiles/filedetails/?id=1243740191) to quickly replace roads of the following mods with similar vanilla roads:
 
 * Network Extensions 2
     - adds huge number of networks, but you can get most of them as normal workshop assets
@@ -56,24 +56,13 @@ It will try and replace the roads with comparable vanilla roads, thus minimising
 * Metro Overhaul Mod
     - remember to use the **Ghost Mode** (see [mod description](https://steamcommunity.com/sharedfiles/filedetails/?id=816260433))
 
-* Eradicate all instances of the networks from the mod/asset you wish to unsubscribe
-    * There are **Useful Mods** that help you do this; see list at bottom of page
-* Save the game _under a new name!_
-    * You want to keep the old save unchanged just in case things go wrong
-* Exit to Main Menu
-    > If you are using [Electric Roads](https://steamcommunity.com/sharedfiles/filedetails/?id=1689984220) mod, the game will exit to desktop rather than to main menu
-* Disable or unsubscribe the unwanted network assets/mods in Content Manager
-* Exit to desktop
-    > Always do this after changing your mods!
-* Re-launch Cities.exe
-* Load the new save to see if it is working
-   * If not, you failed to eradicate all instances of the networks in those assets/mods
+Once the workshop networks are removed from the map, save under a new name (don't overwrite the original save) and exit to main menu.
 
-## Useful mods
+> Note: If exiting to main menu takes you back to desktop, it's likely due to [Electric Roads](https://steamcommunity.com/sharedfiles/filedetails/?id=1689984220) mod.
 
-### 3. [Save our Saves](https://steamcommunity.com/sharedfiles/filedetails/?id=529129546)
+Now, go in to Content Manager and unsubscribe the unwanted workshop networks (under Assets or Mods section in Content Manager).
 
-This mod can fix some errors and might possibly revive a savegame. It is probably not compatible with Loading Screen Mod, although that's just a guess. Speaking of which...
+Next, exit the game to desktop to flush out any lingering mod code or settings. Then relaunch the game.
 
 # Fixed?
 
