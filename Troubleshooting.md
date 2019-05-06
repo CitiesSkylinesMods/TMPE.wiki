@@ -43,12 +43,13 @@ We have not yet been able to replicate the following bugs, and are seeking more 
 * [[Busses are using weird routes]]
 * [[Transport vehicles stuck on boarding]]
 
-### Cims or Vehicles not spawning
+### Cims and/or Vehicles
 
 * [[Population stuck at 0]]
 * [[Busses not spawning from depots]] -- might also be applicable to tracked vehicles
 * [[Tracked vehicles not routing or spawning]] -- trains, metros, monorails, trams
 * [[Vehicles not spawning]] -- industry, services, public transport
+* [[How do I turn off dummy traffic]] -- the 'fake' traffic that just drives in and out of city
 
 ### Roads
 
