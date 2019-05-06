@@ -52,6 +52,7 @@ We have not yet been able to replicate the following bugs, and are seeking more 
 
 ### Roads
 
+* [[Cars driving through red traffic lights]]
 * [[Toll Booths not working]]
 * [[Traffic on highways not behaving properly]]
 * [[Zoning not working on roads]]
