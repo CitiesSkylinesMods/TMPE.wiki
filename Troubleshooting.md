@@ -40,22 +40,22 @@ We have not yet been able to replicate the following bugs, and are seeking more 
 
 ### Public transport
 
-* [[Cims not using public transport]]
 * [[Busses are using weird routes]]
+* [[Cims not using public transport]]
 * [[Transport vehicles stuck on boarding]]
 
-### Cims and/or Vehicles
+### Cims / Vehicles / Outside connections
 
+* [[Busses not spawning from depots]] -- may also be applicable for tracked vehicles
+* [[How do I turn off dummy traffic]] -- the 'fake' traffic that just drives in and out of city
+* [[Outside connections not working]]
 * [[Population stuck at 0]]
-* [[Busses not spawning from depots]] -- might also be applicable to tracked vehicles
 * [[Tracked vehicles not routing or spawning]] -- trains, metros, monorails, trams
 * [[Vehicles not spawning]] -- industry, services, public transport
-* [[How do I turn off dummy traffic]] -- the 'fake' traffic that just drives in and out of city
 
 ### Roads
 
 * [[Cars driving through red traffic lights]]
-* [[Outside connections not working]]
 * [[Toll Booths not working]]
 * [[Traffic on highways not behaving properly]]
 * [[Vehicles driving over medians]]
