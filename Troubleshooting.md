@@ -12,13 +12,13 @@ We have not yet been able to replicate the following bugs, and are seeking more 
 
 ### Mods and Assets
 
-* [[Incompatible Mods]] (see also: [Database of mod incompatibilities](https://docs.google.com/spreadsheets/d/1mVFkj_7ij4FLzKs2QJaONNmb9Z-SRqUeG6xFGqEX1ew/htmlview))
-* [[Recommended Mod Substitutions]]
+* [[How to remove workshop networks]] -- Roads, tracks, MOM, NEXT, etc.
+* Mods:
+    * [[Incompatible Mods]] (see also: [Database of mod incompatibilities](https://docs.google.com/spreadsheets/d/1mVFkj_7ij4FLzKs2QJaONNmb9Z-SRqUeG6xFGqEX1ew/htmlview), [[Recommended Mod Substitutions]])
 * Assets:
     * Broken: [Roads](./Broken-Road-Assets), [Vehicles](./Broken-Vehicle-Assets), [Buildings](./Broken-Building-Assets), [Props](./Broken-Prop-Assets)
-    * Vehicles: [[Vehicle LODs are flashing]], [[Shiny Black Vehicle LODs]], [[Vanilla capacities]]
-    * [[Notes for asset creators]]
-* [[How to remove workshop networks]] -- Roads, tracks, MOM, NEXT, etc.
+    * Vehicles: [[Vehicle LODs are flashing]], [[Shiny Black Vehicle LODs]]
+    * [[Notes for asset creators]], [[Vanilla capacities]]
 
 ### Content manager / Mod Options
 
@@ -62,7 +62,7 @@ We have not yet been able to replicate the following bugs, and are seeking more 
 
 ### UI (User Interface)
 
-* [[Interface text missing]]
+* [[Interface text missing]] (usually on the timed traffic lights panel)
 * [[Policies panel missing]]
 * [[Road names distorted]]
 * [[Traffic lights turning white]]
