@@ -54,10 +54,11 @@ We have not yet been able to replicate the following bugs, and are seeking more 
 ### Roads
 
 * [[Cars driving through red traffic lights]]
+* [[Outside connections not working]]
 * [[Toll Booths not working]]
 * [[Traffic on highways not behaving properly]]
-* [[Zoning not working on roads]]
 * [[Vehicles driving over medians]]
+* [[Zoning not working on roads]]
 
 ### UI (User Interface)
 
