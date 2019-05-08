@@ -36,6 +36,9 @@ There are a vast number of things that can break outside connections...
 * Too many connections:
     * Each type of connection (road, rail, aircraft, ships) has a limit on how many connections of that type can exist
     * Use [Unlimited Outside Connections](https://steamcommunity.com/sharedfiles/filedetails/?id=497033453) to overcome that limitation
+* Did you create your own connections?
+    * If so, it sometimes takes a while for the game to start using them
+    * Sometimes you might need to save, quit to desktop, then reload for changes to take effect
 
 ### General station / port / hub issues
 
