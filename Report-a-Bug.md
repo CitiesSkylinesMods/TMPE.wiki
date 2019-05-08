@@ -26,3 +26,8 @@ Bugs can be reported in following places:
 ### Please be patient
 
 We are all volunteers doing this for free in our spare time. It might take a while for us to respond, and we can't guarantee that we'll be able to fix every bug, but we'll do our best.
+
+### Things we won't support
+
+* Pirated version of game
+* Old version of game or mods
