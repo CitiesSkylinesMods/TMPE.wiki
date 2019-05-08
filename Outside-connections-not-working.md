@@ -51,7 +51,7 @@ There are a vast number of things that can break outside connections...
     * Stations must contain spawn points to function correctly
     * Use [Spawn Points Fix](https://steamcommunity.com/sharedfiles/filedetails/?id=820157360) to repair
 * Passenger stations:
-    * Click the station, and on the info panel you'll see an **Outside Connections** option
+    * Click the station, and on the info panel you'll see an **Inter-city** option
     * If you want inter-city vehicles to use that station, you must enable the option
 
 > New users should be aware that there are two types of station, passenger and cargo, which can only receive passengers or cargo respectively.
