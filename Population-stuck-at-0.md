@@ -35,18 +35,26 @@ Those things obviously need connecting to your city by road.
 
 Note that local transport types, such as ferries, monorail and metro only work inside your city, they won't bring people in from outside.
 
+### Outside connection bugs
+
+1. If an outside connection is showing "no power" or "no water" notification ([example](https://steamcommunity.com/app/255710/discussions/0/2605804632895237772/)):
+    * This can happen on any type of outside connection
+    * Disable [Ploppable RICO](https://steamcommunity.com/sharedfiles/filedetails/?id=586012417) mod
+2. If the outside connection isn't showing green arrows, it's not a functional outside connection:
+    * For road connections, only highway roads can be used (use [Any Road Outside Connections](https://steamcommunity.com/sharedfiles/filedetails/?id=883332136) to overcome that limitation)
+    * Ferry routes are not usable as outside connections (use ship routes instead)
+    * There are limits on the number of outside connections (use [Unlimited Outside Connections](https://steamcommunity.com/sharedfiles/filedetails/?id=497033453) to overcome that limitation)
+
 ### Highways
 
 There are two common issues with highways:
 
-1. The connection to your city is broken:
+1. The connection between highway and your city roads is broken:
     * Most highways are two separate one-way roads; and incoming and an outgoing road
     * Make sure _both_ connect to your city road network
     * If in doubt, connect the two highway roads with a bit of 2-way road and see if that helps
     * Check you don't have one-way roads going the wrong way
-2. The map uses non-highway roads for outside connections:
-    * You will need the [Any Road Outside Connections](https://steamcommunity.com/sharedfiles/filedetails/?id=883332136) mod for those roads to work
-    * If there are lots of road outside connections, you might also need the [Unlimited Outside Connections](https://steamcommunity.com/sharedfiles/filedetails/?id=497033453) mod
+2. Non-highway roads used for outside connections (see section on **outside connection bugs** above) 
 
 ### Trains
 
@@ -54,6 +62,7 @@ Common issues with trains include:
 
 1. Stations must allow inter-city traffic
     * Click the station and on it's info panel and enable the Outside Connections option
+    * If that option is not enabled, outside trains cannot stop at the station
 2. The track should have an outside connection at both ends
     * This isn't strictly required, however having each end of train track be an outside connection seems to improve chances of trains appearing
 3. Some workshop station assets are broken
@@ -67,6 +76,7 @@ Common issues with trains include:
 6. If using a multi-platform station:
     * Connect tracks to each platform
     * Outside connections tend to choose a specific platform and won't use other platforms
+    * Once you see which platform is being used for outside connections, you can bulldoze the other tracks if desired
 
 ### Passenger Ships
 
@@ -85,8 +95,7 @@ Common issues with ships include:
 ### Aircraft
 
 1. When placing airports, they need to be near an air route.
-2. If an air route outside connection is showing "no power" or "no water" notification ([example](https://steamcommunity.com/app/255710/discussions/0/2605804632895237772/)):
-    * Disable [Ploppable RICO](https://steamcommunity.com/sharedfiles/filedetails/?id=586012417) mod
+2. If you've built your own airport roads (runways and taxiways), check them carefully - any error will break the Aircraft AI
 
 ### TM:PE Users
 
