@@ -34,7 +34,9 @@ If none of the symptoms above apply, then it's something we've not seen before; 
 
 # Causes
 
-The symptoms described above are caused by other mods, not TM:PE...
+The symptoms described above are caused by other mods, not TM:PE.
+
+> Jump to **Solutions** section below if you just want the fixes.
 
 ### Symptom 1
 
