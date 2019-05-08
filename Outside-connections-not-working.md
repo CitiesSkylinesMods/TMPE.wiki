@@ -11,7 +11,7 @@
     * Inter-city trains not spawning
     * Inter-city trains not stopping at stations
 
-> If you came here looking for ways to make highway traffic behave more naturally, try: [[Traffic on highways not behaving properly]]
+> If you came here looking for ways to make highway traffic behave more naturally / correctly, try: [[Traffic on highways not behaving properly]]
 
 # Causes
 
