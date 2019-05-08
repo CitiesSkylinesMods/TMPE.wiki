@@ -78,13 +78,24 @@ For background information, see [this topic](https://steamcommunity.com/app/2557
 
 ### Symptom 2:
 
-> Do NOT just unsubscribe MOM, as that will cause loads of other errors. The bullet points below suggest a way to recover from the error without unsubscribing.
->  
-> However, if you want to unsubscribe MOM, do it properly - see: [[How to remove workshop networks]]. Note that this probably won't fix the error.
+> Do NOT just unsubscribe MOM, as that will cause loads of other errors. The bullet points below suggest a way to recover from the error without unsubscribing. However, if you want to unsubscribe MOM, do it properly - see: [[How to remove workshop networks]]. Note that unsubscribing probably won't fix the error.
+
+First, try this:
+
+* Enable **Ghost Mode** in MOM mod options
+* Load the save that has the problem
+    * All MOM stuff will be disabled due to Ghost Mode
+* Save the game under new name
+* Exit to desktop
+* Re-launch the game and load the newly created save
+
+If that doesn't work:
 
 * Exit to desktop
 * Launch Cities: Skylines again
-* Load a savegame that was created before you encountered the error
+* Load a savegame that was created _before_ you encountered the error
+
+If it still doesn't work, you'll have to ask the developers of MOM mod for help.
 
 ### Symptom 3:
 
