@@ -20,6 +20,8 @@ So please try and keep vehicle capacities similar to the vanilla vehicles...
 
 ### Capacities
 
+For anything not listed here, you can usually work it out using [Advanced Vehicle Options](https://steamcommunity.com/sharedfiles/filedetails/?id=1548831935) mod, or, for buildings, [Customize It!](https://steamcommunity.com/sharedfiles/filedetails/?id=1369729955) mod.
+
 > `p/c` means "per carriage"
 
 |Vehicle Type|Vanilla Capacity|
