@@ -65,14 +65,12 @@ This can be caused by:
 
 ### Other mods
 
+Some mods change public transport preferences of cims, either directly or based on transport cost, for example:
+
 * [Ticket Price Customizer](https://steamcommunity.com/sharedfiles/filedetails/?id=1393820309) mod?
-    * Disable it to see what happens
-    * If public transport usage improves, the ticket prices might be too high
-* **Rebalance** mods:
-    * Some mods change the public transport preferences of cims
-    > Example: [Resident Travel Rebalance](https://steamcommunity.com/sharedfiles/filedetails/?id=541673195)
-    * Disable them to see what happens
-    * If public transport usage improves, either leave the mod(s) disabled or alter their settings (they often define how likely cims are to use Public Transport)
+* [Resident Travel Rebalance](https://steamcommunity.com/sharedfiles/filedetails/?id=541673195)
+
+Try disabling mods like that, exit to desktop and then reload the game to see what happens.
 
 # Fixed?
 
