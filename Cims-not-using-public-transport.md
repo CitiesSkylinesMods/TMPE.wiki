@@ -69,7 +69,8 @@ This can be caused by:
     * Disable it to see what happens
     * If public transport usage improves, the ticket prices might be too high
 * **Rebalance** mods:
-    * Some mods [like these](https://steamcommunity.com/profiles/76561198055516404/myworkshopfiles/?appid=255710) change the public transport preferences of cims
+    * Some mods change the public transport preferences of cims
+    > Example: [Resident Travel Rebalance](https://steamcommunity.com/sharedfiles/filedetails/?id=541673195)
     * Disable them to see what happens
     * If public transport usage improves, either leave the mod(s) disabled or alter their settings (they often define how likely cims are to use Public Transport)
 
