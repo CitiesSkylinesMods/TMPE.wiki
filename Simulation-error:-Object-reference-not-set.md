@@ -7,9 +7,7 @@ Both of these must be true:
 * On reviewing your [log file](./Share-your-Cities-Skylines-log-file), the stack trace mentions:
     * `RoadBaseAI.CanEnableTrafficLights`
 
-> ⚠️ _`RoadBaseAI.CanEnableTrafficLights` not in log file? Try:_
->  
-> * [[Broken Building Assets]]
+> `RoadBaseAI.CanEnableTrafficLights` not in log file? Try: [[Object reference not set to an instance of an object]]
 
 # Cause
 
@@ -23,11 +21,8 @@ This problem occurs when your savegame includes a road asset which is no longer 
 
 # Solution
 
-It depends on whether you wanted that road anymore...
-
-If you want to keep the road, re-subscribe the asset or mod from the workshop.
-
-Otherwise, see: [[How to remove workshop networks]] - you must use this correct procedure to avoid save game breaking.
+* Quick fix: Subscribe and enable [Safenets]() mod
+* Otherwise, see: [[How to remove workshop networks]]
 
 # Fixed?
 
