@@ -50,7 +50,7 @@ Log files are too big for Steam, so you'll have to upload the file somewhere els
 
 **In Discourse Chat**
 
-Either drag the file in to chat window to attach it, or post a link. Remember to state in the chat what it's regarding otherwise it's just random log file we have no idea what for lol.
+Either drag the file in to chat window to attach it. Remember to state in the chat what it's regarding otherwise it's just random log file we have no idea what for lol.
 
 **On GitHub**
 
