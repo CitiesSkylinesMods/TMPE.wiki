@@ -44,6 +44,8 @@ Another cause of the error is Ploppabe RICO buildings that include content that 
 
 # Fixed?
 
-If not, please ask for help in [Steam discussion forums](https://steamcommunity.com/app/255710/discussions/). If we see any topics about this issue in there we try and investigate if we have time and will update this guide accordingly.
+If TM:PE is causing the error, please let us know: [[Report a bug]]
+
+Otherwise, ask for help in [Steam discussion forums](https://steamcommunity.com/app/255710/discussions/). If we see any topics about this issue in there we try and investigate _if we have time_ and will update this guide accordingly.
 
 Other issues? See: [[Troubleshooting]]
