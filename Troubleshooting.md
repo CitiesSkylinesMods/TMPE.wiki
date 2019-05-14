@@ -34,6 +34,7 @@ We have not yet been able to replicate the following bugs, and are seeking more 
 * [[Customisations or settings lost]]
 * [[FileNotFoundException: Could not load file or assembly 'TrafficManager']]
 * [[GetColors(): format not supported System.NotImplementedException]]
+* [[Object reference not set to an instance of an object]]
 * [[Simulation error: Array index is out of range]]
 * [[Simulation error: Object reference not set]]
 * [[System.ArgumentNullException: '' with 1 arguments]]
