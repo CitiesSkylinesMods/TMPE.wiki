@@ -9,7 +9,7 @@ One or both of the following occurs:
 
 There are three known causes of these issues (note: Solutions are described later on the page)...
 
-### If regularly not saving:
+### A: If regularly not saving:
 
 This is usually due to having two or more versions of TM:PE subscribed at the same time, even if only one is active.
 
@@ -17,13 +17,13 @@ This is usually due to having two or more versions of TM:PE subscribed at the sa
 
 There are other causes, such as incorrectly moving Steam library to a different drive, mod conflicts, etc., however those will exhibit more obvious game stopping errors when launching the game or loading a game.
 
-### If suddenly reset:
+### B: If suddenly reset:
 
 If this happens it's usually a bug in recent TM:PE release, game update that TM:PE isn't yet compatible with, or conflict with mod you recently subscribed or the author recently updated.
 
 > Example of bug in TM:PE update: [#208](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/209) and [#209](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/209)).
 
-### If UI is empty or garbled:
+### C: If UI is empty or garbled:
 
 Interface issues can sometimes cause parts of mod options or customisations to disappear.
 
