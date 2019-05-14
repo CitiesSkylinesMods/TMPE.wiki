@@ -126,6 +126,9 @@ Install the **[Watch It](https://steamcommunity.com/sharedfiles/filedetails/?id=
     * Do not deactivate these vehicles from spawning, as your own placed industries will never spawn any vehicle. The community needs to develop alternate vehicles with correct vehicle service, so that these vehicles can be replaced in future.
 * **Custom "unique factories" might require specific vehicle assets:**
     * Check the "Required Items" on the details page of the asset.
+* **Some vehicle assets break spawning:**
+    * See list of [Broken Vehicle Assets](./Broken-Vehicle-Assets#breaks-vehicle-spawning)
+    * Unsubscribe any on that list (let is know if you find more!)
 
 ### Specific to hearses:
 
