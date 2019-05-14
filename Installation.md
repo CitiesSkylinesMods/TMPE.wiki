@@ -14,7 +14,7 @@ There are two versions of the mod being developed by the same team:
 * Click **Subscribe**
 * Wait until it downloads
 
-### 2. Enable the mod
+## 2. Enable the mod
 
 * Launch the game
 * From the main menu, choose **Content Manager**
@@ -22,7 +22,7 @@ There are two versions of the mod being developed by the same team:
 * Find **TM:PE** in the list
 * Enable it
 
-### 3. Unsubscribe incompatible mods
+## 3. Unsubscribe incompatible mods
 
 When TM:PE is first enabled, and also each time you launch Cities: Skylines app, it will scan for [[Incompatible Mods]] and display a warning if any are found.
 
