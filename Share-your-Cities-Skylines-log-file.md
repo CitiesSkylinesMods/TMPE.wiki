@@ -2,7 +2,7 @@
 
 The log file contains detailed information about any errors that have occurred, and that helps us determine where to look in the code as a starting point in our bug-fixing investigations.
 
-> If the problem you are happens every time you load the game or a save, it will help us greatly if you can do the following:
+> If the problem happens every time you load the game or a save, it will help us greatly if you can do the following before sending us the log file:
 > 1. Subscribe [Mods Listing](https://steamcommunity.com/sharedfiles/filedetails/?id=588691634) mod
 >     * This adds a human-readable list of your active mods to the log file
 >     * Without it, we have to manually check each workshop id in the log file which takes freaking ages!
