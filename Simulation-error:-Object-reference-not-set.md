@@ -7,8 +7,7 @@ Both of these must be true:
 * On reviewing your [log file](./Share-your-Cities-Skylines-log-file), the stack trace mentions:
     * `RoadBaseAI.CanEnableTrafficLights`
 
-> Is `RoadBaseAI.CanEnableTrafficLights` not in the log file?
-> * Try: [[Object reference not set to an instance of an object]]
+> Some other error? Try: [[Object reference not set to an instance of an object]]
 
 # Cause
 
