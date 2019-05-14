@@ -8,7 +8,7 @@ There are two versions of the mod being developed by the same team:
 * **[TM:PE LABS](https://steamcommunity.com/sharedfiles/filedetails/?id=1637663252)** gets much more regular updates and bug fixes, but often contains experimental features
 
 > **IMPORTANT:**  
-> Only have one version of TM:PE subscribed at a time. Due to a bug in the game engine, which we cannot fix, having two versions of the same mod causes bugs (usually things like your road customisations or mod options being lost).
+> Only have one version of TM:PE subscribed at a time. Due to a bug in the game engine, which we cannot fix, having two versions of the same mod - even if one of them is disabled - causes bugs (usually things like your road customisations or mod options being lost).
 
 * Choose the version you want by clicking the links above
 * Click **Subscribe**
