@@ -24,9 +24,9 @@ There are two versions of the mod being developed by the same team:
 
 ## 3. Unsubscribe incompatible mods
 
-When TM:PE is first enabled, and also each time you launch Cities: Skylines app, it will scan for [[Incompatible Mods]] and display a warning if any are found.
-
 > You can customise how this feature works in TM:PE [[Settings]].
+
+When TM:PE is first enabled, and also each time you launch Cities: Skylines app, it will scan for [[Incompatible Mods]] and display a warning if any are found.
 
 * If incompatible mods are found, you should unsubscribe them.
     * See [this Workshop topic](https://steamcommunity.com/workshop/filedetails/discussion/1637663252/1678063648163943780/) for latest information
