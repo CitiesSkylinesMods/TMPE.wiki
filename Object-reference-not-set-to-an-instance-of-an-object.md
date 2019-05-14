@@ -39,7 +39,7 @@ Another cause of the error is Ploppabe RICO buildings that include content that 
 3. Check if they are Ploppable RICO and if so do they mention needing DLC?
     * Sometimes they don't mention DLC but still need it
     * Most commonly it's either After Dark or Mass Transit DLCs
-    * Those we currently know of are listed in [[Broken Buildings]] (let us know if you find more!!)
+    * Those we currently know of are listed in [[Broken Building Assets]] (let us know if you find more!!)
 4. Either unsubscribe that building, or buy the DLC it needs :/ 
 
 # Fixed?
