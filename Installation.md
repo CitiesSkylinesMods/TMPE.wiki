@@ -42,8 +42,9 @@ You're now ready to start a game! Use the [[Toolbar]] to customise your roads.
 > You can safely remove TM:PE at any time, save games will still work without it
 
 **Does it reduce framerate or cause lag?**
-> Yes, some of its features can cause fps drop or lag, and it will be worse on large cities. The documentation page for each feature includes an FAQ with more specific details: 
-> * Unwanted features can be disabled in [[Settings]].  
+> Yes, some of its features can cause fps drop or lag, and it will be worse on large cities:
+> * The documentation page for each feature includes an FAQ with more specific details
+> * Unwanted features can be disabled in [[Settings]]
 > * See also: [C:SL Performance Tuning Guide](https://steamcommunity.com/sharedfiles/filedetails/?id=1637663252)
 
 # Problems?
