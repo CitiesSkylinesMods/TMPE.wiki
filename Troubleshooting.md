@@ -31,6 +31,7 @@ We have not yet been able to replicate the following bugs, and are seeking more 
 
 ### Errors
 
+* [[Customisations or settings lost]]
 * [[FileNotFoundException: Could not load file or assembly 'TrafficManager']]
 * [[GetColors(): format not supported System.NotImplementedException]]
 * [[Simulation error: Array index is out of range]]
