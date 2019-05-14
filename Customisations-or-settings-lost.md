@@ -9,7 +9,7 @@ One or both of the following occurs:
 
 There are three known causes of these issues (note: Solutions are described later on the page)...
 
-### A: If regularly not saving:
+### If regularly not saving:
 
 This is usually due to having two or more versions of TM:PE subscribed at the same time, even if only one is active.
 
@@ -17,13 +17,13 @@ This is usually due to having two or more versions of TM:PE subscribed at the sa
 
 There are other causes, such as incorrectly moving Steam library to a different drive, mod conflicts, etc., however those will exhibit more obvious game stopping errors when launching the game or loading a game.
 
-### B: If suddenly reset:
+### If suddenly reset:
 
 If this happens it's usually a bug in recent TM:PE release, game update that TM:PE isn't yet compatible with, or conflict with mod you recently subscribed or the author recently updated.
 
 > Example of bug in TM:PE update: [#208](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/209) and [#209](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/209)).
 
-### C: If UI is empty or garbled:
+### If UI is empty or garbled:
 
 Interface issues can sometimes cause parts of mod options or customisations to disappear.
 
@@ -31,13 +31,13 @@ Interface issues can sometimes cause parts of mod options or customisations to d
 
 # Solutions
 
-### A: Regularly not saving:
+### Regularly not saving:
 
 * Make sure you only have one version of TM:PE unsubscribed
     * Disabling others won't work; you _must_ fully unsubscribe them!
 * Exit to desktop, then relaunch the game (this flushes unsubscribed mod code out of RAM)
 
-### B: Suddenly reset:
+### Suddenly reset:
 
 First check for recent updates:
 
@@ -55,7 +55,7 @@ If there's nothing obvious causing the issue, it might be a game update. Game up
 
 If there was a game update, then it is likely the cause of the bug so please let us know and we'll update TM:PE to be compatible: [[Report a bug]]
 
-### C: UI is empty or garbled:
+### UI is empty or garbled:
 
 Currently known issues:
 
