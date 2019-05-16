@@ -48,7 +48,7 @@ Install the **[Watch It](https://steamcommunity.com/sharedfiles/filedetails/?id=
     * Use [Rebalanced Industries](https://steamcommunity.com/sharedfiles/filedetails/?id=1562650024) mod to reduce number of outdoor workers in industry areas.
     * Use [Crazy Tourist Fix](https://steamcommunity.com/sharedfiles/filedetails/?id=1706337219) mod prevent tourists getting stuck in your city.
 
-### Still not working? Check road connections and city/district policies:
+### Still not working? Check transport, buildings and city/district policies:
 
 > Note: You can skip this section if your problem is relating to tracked vehicles (train, tram, monorail, metro)
 
@@ -72,6 +72,11 @@ Install the **[Watch It](https://steamcommunity.com/sharedfiles/filedetails/?id=
 * **Ensure buildings are within 2 units (small zoning squares) of a road:**
     * If they are further away, they will not connect to the road.
     * That means the pathfinder won't be able to route vehicles to or from them
+* **Ensure buildings have residents / employees:**
+    * Residential buildings must have people living in them before they will spawn vehicles
+    * Industry, office and commercial must have employees before they will become fully operational
+    * Not meeting building requirements (services, etc) can cause problems
+    * Use [Show It!](https://steamcommunity.com/sharedfiles/filedetails/?id=1556715327) mod to see exactly what your buildings require
 * **If you have Natural Disasters DLC:**
     * Check for flooded or destroyed roads, collapsed or burning buildings, etc.
     * These will block roads to most or all traffic (eg. floods block all traffic; fires block some traffic)
