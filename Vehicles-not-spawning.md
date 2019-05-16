@@ -56,6 +56,7 @@ Install the **[Watch It](https://steamcommunity.com/sharedfiles/filedetails/?id=
     * Check for things like 1-way roads that might limit available routes
     * Check for breaks in the road (especially if using mods like "Move It!" or similar)
     * Make sure there are no excessively sharp bends in the road (especially if using anarchy mods)
+    * Check there aren't any really small segments (those can break vehicle AIs, particularly for busses)
     * Tip: Try drawing a bus route from source to destination to see if the route is viable
         * If it's not the road might be broken, or one-way section blocking traffic?
         * Check for sharp bends, or segments that aren't properly connected
@@ -76,6 +77,7 @@ Install the **[Watch It](https://steamcommunity.com/sharedfiles/filedetails/?id=
     * Residential buildings must have people living in them before they will spawn vehicles
     * Industry, office and commercial must have employees before they will become fully operational
     * Not meeting building requirements (services, etc) can cause problems
+    * For example, industry needs more than just transport - it needs medical, fire, etc.
     * Use [Show It!](https://steamcommunity.com/sharedfiles/filedetails/?id=1556715327) mod to see exactly what your buildings require
 * **If you have Natural Disasters DLC:**
     * Check for flooded or destroyed roads, collapsed or burning buildings, etc.
