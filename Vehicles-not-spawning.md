@@ -117,6 +117,10 @@ Install the **[Watch It](https://steamcommunity.com/sharedfiles/filedetails/?id=
       > The game will spawn 10 hearses and each will visit 10 different buildings (Good!).  
       > If your hearse has capacity of 100, the game will spawn one hearse and it will have to visit 100 buildings (Bad!).
     * See: [[Vanilla capacities]]
+* **Check vehicle speeds:**
+    * If vehicles are too fast (either defined in the asset, or altered with AVO), it confuses the game
+    * This issue particularly affects ships (example: [Red fishing boat](https://steamcommunity.com/sharedfiles/filedetails/?id=1107521505))
+    * Use AVO mod to inspect vanilla vehicles to see what speed they use, and then ensure workshop vehicles are in the same sort of speed range
 * **[Industries DLC](https://store.steampowered.com/app/715194/Cities_Skylines__Industries/) vehicles don't have a dedicated service assignment:**
     * This applies mainly to farming and mining industry vehicles of following types:
         * Delivery Truck
