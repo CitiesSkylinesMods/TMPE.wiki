@@ -2,6 +2,8 @@
 
 A great source of information for asset creators: https://cslmodding.info/
 
+The guidance below is general-purpose; it also applies to unmodded vanilla game.
+
 ## Vehicle capacities
 
 Do not make vehicles with stupidly large capacities. They should be in the same 'ball park' as [[Vanilla capacities]].
@@ -10,23 +12,27 @@ For example, say you have a hearse with a capacity of 10 (vanilla) and there are
 
 Excessively large capacities on public transport vehicles can cause them to get "stuck" in the boarding phase. This also happens in base game, but seems to be exacerbated by mods such as IPT2, TLM and potentially also TM:PE.
 
+## Vehicle speeds
+
+Likewise, don't make crazy fast vehicles as it can confuse the AIs. Try and keep their speeds similar to their vanilla vehicle counterparts.
+
+Boats in particular are very fussy about their speeds. For example, we identified a broken fishing boat (cargo ship) asset which was breaking vehicle spawning. It's speed was much too fast which, unexpectedly, causes it to stall and block shipping lanes. As an additional side effect, it was also somehow hogging the full vehicle limit of the city, even on small cities, which in turn prevented other vehicles from spawning.
+
 ## Flashing Vehicle LODs
 
 This is a common problem with vehicle assets, and people often ask if it's TM:PE that's causing the problem.
 
-It's not.
+It's not. See: [[Vehicle LODs are flashing]]
 
-See: [[Vehicle LODs are flashing]]
+## Vehicles driving over road medians
 
-## Vehicles driving over medians
+It was assumed that the ```NetInfo.m_CanCrossLanes``` setting was something to do with vehicles and road medians, however [this does not appear to be the case](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/192). That property seems to be more about small roads (no medians) and determines whether vehicles can cross oncoming traffic to reach a destination (eg. a parking space) on the other side of the road.
 
-We are investigating this issue.
+Currently the only known way to prevent vehicles crossing medians is to use TM:PE lane arrows or lane connector tools to force vehicles to stay in lane at junctions, and relay this information to end-users via screenshots depicting what it should look like ([example 1](https://steamcommunity.com/sharedfiles/filedetails/?id=1327917624), [example 2](https://steamcommunity.com/sharedfiles/filedetails/?id=1718180429)).
 
-In the vanilla game, the ```NetInfo.m_CanCrossLanes``` setting should determine whether a vehicle can cross oncoming traffic, but it [doesn't seem to work](https://github.com/VictorPhilipp/Cities-Skylines-Traffic-Manager-President-Edition/issues/196) - either in the vanilla game or TM:PE.
+We are attempting to implement something in TM:PE that will do this automatically; see: [PR #243](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/pull/243)
 
-Currently the only solution is to use TMPE lane routing (lane arrows or connectors) to prevent vehicles crossing the median ([example road description](https://steamcommunity.com/sharedfiles/filedetails/?id=1327917624)).
-
-If you know how to solve this issue, ideally in a way that works in unmodded games, please let us know!
+If you know a better way to solve this issue, ideally in a way that works in unmodded games, please let us know!
 
 ## Roads with inverted lane directions
 
