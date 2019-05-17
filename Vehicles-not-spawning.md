@@ -1,11 +1,11 @@
 # Symptoms
 
-One or more of the following may be happening:
+Any of the following:
 
-* One or more buildings are not spawning vehicles
-* Vehicles spawn, but quickly disappear (despawn)
-* Buildings spawn only a few vehicles, but never reach their full capacity
 * Vehicle count on building info panel flickers between 0 and 1
+* Vehicles spawn, but quickly disappear (despawn)
+* One or more buildings never spawn vehicles
+* Buildings spawn only a few vehicles, but never reach their full capacity
 * Industry trucks not spawning _(first casualty of hitting the vehicle limit!)_
 
 # Causes
@@ -19,6 +19,7 @@ There are many possible causes for this, including:
 * Stuck vehicles (rare but devastating)
 * Vehicle limit (16384 maximum) reached - this can also be due to "stuck vehicles"
 * Sharp bends or broken roads
+* ...
 
 # Solutions
 
@@ -28,6 +29,7 @@ There are many possible causes for this, including:
     * If that fixed it, please [[Report a bug]] (Ref: #85)
 * In [[Policies and Restrictions]] settings, set **[[Vehicle restriction aggression]]** to **Low**
     * If that fixed it, your [[Vehicle Restrictions]] and/or [[Speed Limits]] are the problem
+    * A route that's too slow or incurs too many restriction penalties will prevent routing
 * Check your [[Lane Connectors]] and [[Lane Arrows]] - can vehicles reach their destinations? ([example](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/256))
 * Likewise, check any [[Traffic Lights]] - do they have 'green time' for the required route?
 
@@ -35,7 +37,7 @@ There are many possible causes for this, including:
 
 Install the **[Watch It](https://steamcommunity.com/sharedfiles/filedetails/?id=1643902284)** mod, enable the limits display in its settings. Then, in-game, click the limits button to show all the game limits. In particular, the vehicle and citizen limits can stop vehicles spawning.
 
-> **Note:** Don't use [Show Limits](https://steamcommunity.com/sharedfiles/filedetails/?id=494094728) or [Show More Limits](https://steamcommunity.com/sharedfiles/filedetails/?id=531738447) mods; they are obsolete.
+> **Note:** Don't use [Show Limits](https://steamcommunity.com/sharedfiles/filedetails/?id=494094728) or [Show More Limits](https://steamcommunity.com/sharedfiles/filedetails/?id=531738447) mods; they are older and do not list all game limits.
 
 * **Vehicle limit reached?**
     * TM:PE users: Use the **[[Clear Traffic]]** tool, and also the **Despawn... buttons** found in **[[Maintenance]]** settings. This will eradicate any "stuck vehicles".
