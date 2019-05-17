@@ -14,9 +14,13 @@ Excessively large capacities on public transport vehicles can cause them to get 
 
 ## Vehicle speeds
 
-Likewise, don't make crazy fast vehicles as it can confuse the AIs. Try and keep their speeds similar to their vanilla vehicle counterparts.
+Likewise, don't make crazy fast or slow vehicles as it can confuse the AIs. Try and keep their speeds similar to their vanilla vehicle counterparts.
 
-Boats in particular are very fussy about their speeds. For example, we identified a broken fishing boat (cargo ship) asset which was breaking vehicle spawning. It's speed was much too fast which, unexpectedly, causes it to stall and block shipping lanes. As an additional side effect, it was also somehow hogging the full vehicle limit of the city, even on small cities, which in turn prevented other vehicles from spawning.
+Boats in particular are very fussy:
+
+* Boats that are too fast might clog shipping lanes, which in turn can somehow use up the vehicle limit and prevent other vehicles spawning (see: [Issue #317](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/317))
+* Also, if too fast, the boat can struggle to make turns as it keeps 'overshooting' where it's trying to get to; it can end up going round in circles!
+* If a boat is too slow, it can struggle against strong water currents (the grey arrows you see in water info view).
 
 ## Flashing Vehicle LODs
 
