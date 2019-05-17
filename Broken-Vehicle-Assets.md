@@ -27,7 +27,7 @@
 
 ### Breaks vehicle spawning:
 
-Note: It's possible this issue is no longer relevant, but we are listing vehicles that caused here just in case:
+This is a bug in the base game, not TM:PE. For background information, see: [Issue #317](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/317)
 
 * [Alfa Romeo 164](https://steamcommunity.com/sharedfiles/filedetails/?id=453021816)
     * Author of this asset states the problem has been fixed
