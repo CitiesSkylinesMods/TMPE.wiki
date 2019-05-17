@@ -2,7 +2,7 @@
 
 A great source of information for asset creators: https://cslmodding.info/
 
-The guidance below is general-purpose; it also applies to unmodded vanilla game.
+The guidance below, mostly about vehicles and roads, is general-purpose; it also applies to unmodded vanilla game.
 
 ## Vehicle capacities
 
