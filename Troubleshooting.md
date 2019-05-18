@@ -20,6 +20,7 @@ We have not yet been able to replicate the following bugs, and are seeking more 
     * Broken: [Roads](./Broken-Road-Assets), [Vehicles](./Broken-Vehicle-Assets), [Buildings](./Broken-Building-Assets), [Props](./Broken-Prop-Assets)
     * Vehicles: [[Vehicle LODs are flashing]], [[Shiny Black Vehicle LODs]]
     * [[Notes for asset creators]], [[Vanilla capacities]]
+* [[How to move the game to a different disk drive]]
 
 ### Content manager / Mod Options
 
