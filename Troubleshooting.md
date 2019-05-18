@@ -15,7 +15,7 @@ We have not yet been able to replicate the following bugs, and are seeking more 
 * [[How to remove workshop networks]] -- Roads, tracks, MOM, NEXT, etc.
 * Mods:
     * [[Incompatible Mods]], [Online list of broken mods](https://docs.google.com/spreadsheets/d/1mVFkj_7ij4FLzKs2QJaONNmb9Z-SRqUeG6xFGqEX1ew/htmlview)
-    * [[Recommended Mod Substitutions]])
+    * [[Recommended Mod Substitutions]]
 * Assets:
     * Broken: [Roads](./Broken-Road-Assets), [Vehicles](./Broken-Vehicle-Assets), [Buildings](./Broken-Building-Assets), [Props](./Broken-Prop-Assets)
     * Vehicles: [[Vehicle LODs are flashing]], [[Shiny Black Vehicle LODs]]
