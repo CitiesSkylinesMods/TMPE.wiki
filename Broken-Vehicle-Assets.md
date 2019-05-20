@@ -18,6 +18,7 @@
 > If you still want to use the vehicle, you could try an extreme option: [Disable LODs!](https://steamcommunity.com/sharedfiles/filedetails/?id=1680642819)  
 
 * [NS Mercedes Sprinter Ambulance](https://steamcommunity.com/sharedfiles/filedetails/?id=447824501)
+    * Working alternative: [D3S Mercedes-Benz Sprinter NLAmbulance (W906) '2006](https://steamcommunity.com/sharedfiles/filedetails/?id=454671605)
 
 ### Bloated Assets:
 
