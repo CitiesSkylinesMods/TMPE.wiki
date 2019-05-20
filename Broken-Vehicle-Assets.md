@@ -39,6 +39,8 @@ This is due to bugs in the base game, not TM:PE. For background information, see
     * Solution: Use "Advanced Vehicle Options" mod to slow it down; if that doesn't work, unsubscribe it
 * [Blue Fishing Boat](https://steamcommunity.com/sharedfiles/filedetails/?id=1107517568)
     * Same issue as the Red Fishing Boat above.
+* [Tugboat](https://steamcommunity.com/sharedfiles/filedetails/?id=1107513981)
+    * Same issue as the fishing boats above.
 * VW Golf GTI 2010
     * Asset id: 450652597 (no longer in workshop)
     * Solution: Unsubscribe it
