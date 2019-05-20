@@ -37,6 +37,8 @@ This is due to bugs in the base game, not TM:PE. For background information, see
 * [Red Fishing Boat](https://steamcommunity.com/sharedfiles/filedetails/?id=1107521505)
     * The boat is too fast, which seems to confuse the cargo ship AI. As a result, it blocks shipping lanes and somehow uses up all the available vehicle limit which in turn prevents other vehicles from spawning.
     * Solution: Use "Advanced Vehicle Options" mod to slow it down; if that doesn't work, unsubscribe it
+* [Blue Fishing Boat](https://steamcommunity.com/sharedfiles/filedetails/?id=1107517568)
+    * Same issue as the Red Fishing Boat above.
 * VW Golf GTI 2010
     * Asset id: 450652597 (no longer in workshop)
     * Solution: Unsubscribe it
