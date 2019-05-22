@@ -12,7 +12,7 @@ These can crash the game or throw up errors in-game:
 
 ## Bad asset configs
 
-These are broken but filtered out by the loading process, you might as well just unsubscribe them:
+These are broken, but filtered out by the loading process; you might as well just unsubscribe them:
 
 * [Volleyball Court](https://steamcommunity.com/workshop/filedetails/?id=971132208) - `wants to be a sub-building for itself`
 
