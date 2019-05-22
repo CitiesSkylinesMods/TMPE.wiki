@@ -26,7 +26,7 @@ Important:
 * Only the `value` (translation) should be changed, do not change the `key`
 * Each `key value` pair must be on a single line in the file
 
-Note: New lines are denoted as `\n` - you may need to change the position of these in some of the longer `TMPE_TUTORIAL_BODY_...` translations to ensure correct layout.
+Note: New lines within a `value` string are denoted with `\n` - you may need to change the position of these in some of the longer `TMPE_TUTORIAL_BODY_...` translations to ensure correct layout.
 
 When a language is selected in TM:PE, the mod looks for the `key` in the text file and, if found, it grabs whatever is after the first space on that same line (the `value`) and shows that to the user.
 
