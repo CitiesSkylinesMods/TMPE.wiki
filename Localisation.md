@@ -8,6 +8,8 @@ Filenames for translations (except for English) have the format `lang_[id].txt` 
 
 Note: If there are dialects you can specify those too; for example: `lang_zh-tw.txt` is language `zh` and dialect `tw`.
 
+The English file, which is the default language and also the template to use for other languages, is `lang.txt`.
+
 ## File format
 
 Take a look at some of the existing files for reference; they use `key value` pairs where the `key` and the `value` are separated by a space, like this:
@@ -34,9 +36,11 @@ When a language is selected in TM:PE, the mod looks for the `key` in the text fi
 
 If you need to update an existing translation, to correct a mistake or complete missing translations, just edit the existing file.
 
-### Creating a new file
+### Creating a new file (adding a new language)
 
-Use the [`lang.txt`](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/blob/master/TLM/TLM/Resources/lang.txt) as a template - copy it and then rename it as specified above (for example `lang_ja.txt`) with the appropriate [ISO 639-1 language id](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes). Once that is done, just edit the values as necessary.
+Use the [`lang.txt`](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/blob/master/TLM/TLM/Resources/lang.txt) as a template - copy it and then rename it as specified above with the appropriate [ISO 639-1 language id](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) (for example `lang_ja.txt` for Japanese).
+
+Once that is done, just edit the values as necessary.
 
 ## Sending us your file(s)
 
