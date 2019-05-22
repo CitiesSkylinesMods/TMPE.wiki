@@ -44,6 +44,7 @@ We have not yet been able to replicate the following bugs, and are seeking more 
 ### Public transport
 
 * [[Busses are using weird routes]]
+* [Problems routing tracked vehicles](./Tracked vehicles not routing or spawning) - trains, metros, trams, monorail
 * [[Cims not using public transport]]
 * [[Transport vehicles stuck on boarding]]
 
