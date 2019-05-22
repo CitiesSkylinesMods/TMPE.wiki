@@ -34,7 +34,7 @@ If you need to update an existing translation, to correct a mistake or complete 
 
 ### Creating a new file
 
-Use the `lang.txt` as a template - copy it and then rename it as specified above (for example `lang_ja.txt`) with the appropriate ISO 639-1 language id. Once that is done, just edit the values as necessary.
+Use the [`lang.txt`](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/blob/master/TLM/TLM/Resources/lang.txt) as a template - copy it and then rename it as specified above (for example `lang_ja.txt`) with the appropriate [ISO 639-1 language id](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes). Once that is done, just edit the values as necessary.
 
 ## Sending us your file(s)
 
