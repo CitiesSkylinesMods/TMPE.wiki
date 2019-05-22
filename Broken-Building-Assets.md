@@ -17,6 +17,8 @@ These are broken, but filtered out by the loading process; you might as well jus
 * [Volleyball Court](https://steamcommunity.com/workshop/filedetails/?id=971132208) - `wants to be a sub-building for itself`
 * [Chlorine Treatment Plant](https://steamcommunity.com/workshop/filedetails/?id=466760694) - `Water facility cannot have water consumption or sewage accumulation`
     * Fixed version: [Chlorine Treatment Plant](https://steamcommunity.com/sharedfiles/filedetails/?id=810730321) 
+* [Antwerp Central Station](https://steamcommunity.com/sharedfiles/filedetails/?id=480362170) and [updated version](https://steamcommunity.com/sharedfiles/filedetails/?id=489654912) - `Invalid dimensions`
+
 
 ## Minor glitches
 
