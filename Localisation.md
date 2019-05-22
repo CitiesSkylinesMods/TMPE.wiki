@@ -28,6 +28,8 @@ Important:
 
 When a language is selected in TM:PE, the mod looks for the `key` in the text file and, if found, it grabs whatever is after the first space on that same line (the `value`) and shows that to the user.
 
+Note: New lines within `value` (translations) are denoted as `\n` 
+
 ### Updating an existing file
 
 If you need to update an existing translation, to correct a mistake or complete missing translations, just edit the existing file.
