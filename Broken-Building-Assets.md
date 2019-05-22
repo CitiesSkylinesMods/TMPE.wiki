@@ -14,8 +14,7 @@ These can crash the game or throw up errors in-game:
 
 These are broken but filtered out by the loading process, you might as well just unsubscribe them:
 
-* [Volleyball Court](https://steamcommunity.com/workshop/filedetails/?id=971132208)
-    * `971132208.Volleyball Court_Data wants to be a sub-building for itself`
+* [Volleyball Court](https://steamcommunity.com/workshop/filedetails/?id=971132208) - `wants to be a sub-building for itself`
 
 ## Minor glitches
 
