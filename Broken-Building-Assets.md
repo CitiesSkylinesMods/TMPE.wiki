@@ -18,7 +18,9 @@ These are broken, but filtered out by the loading process; you might as well jus
 * [Chlorine Treatment Plant](https://steamcommunity.com/workshop/filedetails/?id=466760694) - `Water facility cannot have water consumption or sewage accumulation`
     * Fixed version: [Chlorine Treatment Plant](https://steamcommunity.com/sharedfiles/filedetails/?id=810730321) 
 * [Antwerp Central Station](https://steamcommunity.com/sharedfiles/filedetails/?id=480362170) and [updated version](https://steamcommunity.com/sharedfiles/filedetails/?id=489654912) - `Invalid dimensions`
+* [Massachusets state house](https://steamcommunity.com/sharedfiles/filedetails/?id=965492462) - `Invalid dimensions`
 
+> Yeah, I know those `Invalid dimensions` buildings could be revived with Larger Footprints mod, but that mod is obsolete. The assets need updating to unique buildings or sub-buildings.
 
 ## Minor glitches
 
