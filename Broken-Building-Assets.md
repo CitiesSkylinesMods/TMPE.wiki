@@ -1,4 +1,6 @@
-### Game breaking:
+## Game breaking
+
+These can crash the game or throw up errors in-game:
 
 * [Bumpa's Motel (Ploppable, 2x4)](https://steamcommunity.com/sharedfiles/filedetails/?id=451397681) - `BrokenAssetException` (LOD has too many vertices)
 * [Bumpa's Motel (Growable, 4x4)](https://steamcommunity.com/sharedfiles/filedetails/?id=451400763) - `System.IO.EndOfStreamException`
@@ -8,13 +10,22 @@
 * [regency_corner_restaurant](https://steamcommunity.com/sharedfiles/filedetails/?id=1122848011) - `System.FormatException`
 * [Small Hanger no Reqs](https://steamcommunity.com/sharedfiles/filedetails/?id=438937962) - `System.IO.InvalidDataException`
 
-### Minor glitches:
+## Bad asset configs
+
+These are broken but filtered out by the loading process, you might as well just unsubscribe them:
+
+* [Volleyball Court](https://steamcommunity.com/workshop/filedetails/?id=971132208)
+    * `971132208.Volleyball Court_Data wants to be a sub-building for itself`
+
+## Minor glitches
+
+These 'work' but have minor problems that you can probably live with:
 
 * [American Eclectic 8A L3 4x2](https://steamcommunity.com/sharedfiles/filedetails/?id=652166164):
     * Growable building is larger than it's defined footprint
     * If there are roads (or anything else) behind the building, its back garden will cover them when the building spawns
     * There also seems to be an issue that prevents the building levelling up (max level 3)
 
-### Other:
+## Tips
 
 * To find bloated building assets, which can reduce frame rate and cause lag, use the [Mesh Info mod](https://steamcommunity.com/sharedfiles/filedetails/?id=453956891).
