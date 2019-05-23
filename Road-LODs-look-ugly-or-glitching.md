@@ -11,7 +11,7 @@ These issues aren't caused by TM:PE, they are caused by other mods.
 
 Wrong colors can be caused by either:
 
-* Badly designed road (or other network) assets
+* Issues with road (or other network) assets
 * Loading Screen Mod sharing textures
 
 Large spikes are generally caused by badly designed road (or other network) assets.
