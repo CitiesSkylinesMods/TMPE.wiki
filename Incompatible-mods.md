@@ -1,3 +1,5 @@
+> TM:PE Support Team: See details on how to maintain the [[Incompatible Mods List]]
+
 **TM:PE completely replaces the functionality of the following mods:**
 
 > TM:PE will warn you if it detects these mods. To avoid problems, you should unsubscribe them and restart the game.
