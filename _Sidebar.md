@@ -1,4 +1,4 @@
-**Red links are broken, I'll be finishing the docs over the next week or two**
+**Red links are broken, this wiki is a work in progress**
 
 ### Getting Started:
 
