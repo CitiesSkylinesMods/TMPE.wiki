@@ -2,6 +2,7 @@ Text changes:
 
 * [[Localisation]] (translations)
 * [[Documentation]]
+* [[Incompatible Mods List]]
 
 Code changes:
 
