@@ -9,6 +9,7 @@ These options affect the user interface.
 **Language**
 
 * Defaults to same language as the game, but you can choose a different language if desired (useful if you are working on [[localisation]] updates).
+* For a list of current translations, see: [[Languages]]. To contribute translations, see: [[Localisation]].
 
 **Lock main menu position**
 
