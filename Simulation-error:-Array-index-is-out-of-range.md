@@ -58,6 +58,8 @@ For background information, see [Issue #268](https://github.com/krzychu124/Citie
 
 This appears to be caused by the [Metro Overhaul Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=816260433).
 
+> WARNING: Don't just unsubscribe it; go through procedure in the Solution section below first.
+
 It appears that MOM is not correctly handling deletion of metro assets or routes (we don't know enough about MOM to say for sure).
 
 > Your log file might also include something like this:
