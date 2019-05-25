@@ -69,6 +69,7 @@ We have not yet been able to replicate the following bugs, and are seeking more 
 ### UI (User Interface)
 
 * [[Interface text missing]] (usually on the timed traffic lights panel)
+* [[No audio]]
 * [[Policies panel missing]]
 * [[Road names distorted]]
 * [[Traffic lights turning white]]
