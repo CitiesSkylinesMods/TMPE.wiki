@@ -4,7 +4,9 @@ You will see this error on-screen - either while a savegame is loading, or in-ga
 
 * `Simulation error: Array index is out of range.`
 
-There are currently three known variants of this symptom. You can determine which one you have by searching for the above error message in your [**log file**](./Share-your-Cities-Skylines-log-file) and then checking what is on the next line...
+There are currently four known variants of this symptom. You can determine which one you have by searching for the above error message in your [**log file**](./Share-your-Cities-Skylines-log-file) and then checking what is on the next line...
+
+> Note: `...` in the text below just means "there's a bunch of other stuff after the preceding text".
 
 ### Symptom 1:
 
@@ -27,6 +29,12 @@ If the error occurs in-game, look for:
 
 * `at TransportLine.GetNextStop ...`
 * followed by `at BusAI.ArriveAtTarget ...`
+
+### Symptom 4:
+
+If the error occurs, look for:
+
+* `at WaterSimulation.LockWaterSource ...`
 
 ### Different symptom?
 
@@ -66,6 +74,13 @@ This appears to be caused by [Transport Lines Manager](https://steamcommunity.co
 
 For background information, see [this topic](https://steamcommunity.com/app/255710/discussions/0/1333474229067283692/).
 
+### Symptom 4
+
+This appears to be caused by the [Climate Control](https://steamcommunity.com/sharedfiles/filedetails/?id=629713122) mod which hasn't been updated for a long time.
+
+For background information, see [this topic](https://steamcommunity.com/app/255710/discussions/0/1649919326320915422/).
+
+
 # Solutions
 
 ### Symptom 1:
@@ -102,6 +117,11 @@ If it still doesn't work, you'll have to ask the developers of MOM mod for help.
 ### Symptom 3:
 
 * Unsubscribe TLM mod
+* Exit to desktop, then relaunch the game
+
+### Symptom 4:
+
+* Unsubscribe Climate Control mod
 * Exit to desktop, then relaunch the game
 
 # Fixed?
