@@ -1,4 +1,4 @@
-> This page is intended for TM:PE support team who maintain the incompatible mods list.
+> This page is intended for TM:PE support team who maintain the incompatible mods list.  
 > If you are an end-user (subscriber), see [[Incompatible Mods]] page instead.
 
 ## Overview
