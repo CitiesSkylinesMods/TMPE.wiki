@@ -6,9 +6,9 @@ Localization `.txt` files are located in the [/TLM/TLM/Resources](https://github
 
 Filenames for translations (except for English) have the format `lang_[id].txt` where `id` is the [ISO 639-1 code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) associated with your language.
 
-Note: If there are dialects you can specify those too; for example: `lang_zh-tw.txt` is language `zh` and dialect `tw`.
+For example, the code for Vietnamese is `vi` so the file would be `lang_vi.txt`. If there are dialects you can specify those too; for example: `lang_zh-tw.txt` is language `zh` and dialect `tw`.
 
-The English file, which is the default language and also the template to use for other languages, is `lang.txt`.
+The English file, which is the default language and also the template to use for other languages, is [`lang.txt`](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/blob/master/TLM/TLM/Resources/lang.txt). See below for details of file format and how to send us your language files.
 
 ## File format
 
@@ -51,5 +51,6 @@ Alternatively, you can send it to us any of these ways:
 * **Discord**: Drag-drop the file in the **# Issues** chat room
 * **Steam**: Paste a URL to the file on our workshop page
 * **GitHub Issue**: Create a new issue and choose the **Translations** option
+* [**Pastebin**](https://pastebin.com/), [**Gist**](https://gist.github.com/), or similar: Create a new paste and send us the URL. Make sure the site you use supports unicode and also provides access to a "Raw" (text-only) view of the file. 
 
 We always credit contributors in our release notes. We will use whatever username you are using when you send us the file - if you want a different name using, for example your Steam username, please let us know.
