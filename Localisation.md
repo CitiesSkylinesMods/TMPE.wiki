@@ -1,4 +1,4 @@
-We are hugely appreciative of anyone who can help us with translations.
+We are hugely appreciative of anyone who can help us translate TM:PE in to other [[Languages]].
 
 ## Where to find the localisation files
 
