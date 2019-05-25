@@ -1,21 +1,23 @@
+> This page is intended for TM:PE support team. End-users should use [[Incompatible Mods]] page instead.
+
 ## Overview
 
-TM:PE has a feature which allows it to detect incompatible mods when the game starts, or when TM:PE is enabled in Content Manager.
-
-The list of mods is defined in [`incompatible_mods.txt`](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/blob/master/TLM/TLM/Resources/incompatible_mods.txt).
+TM:PE has a feature which allows it to detect incompatible mods when the game starts, or when TM:PE is enabled in Content Manager, which allows users to unsubscribe them before playing the game.
 
 ## Adding a mod
 
 With hundreds of thousands of active users, adding a mod to the TM:PE incompatible mod list can cripple subscriptions to that mod. As such, every attempt should be made to avoid adding mods to the list.
 
-* Contact the mod author first, to see if the situation can be resolved
 * Create a page in the [[Troubleshooting]] guide to help users solve or work around with the issue
+* Contact the mod author, to see if the situation can be resolved
 * Try and identify alternative mods (or settings) that offer the same or similar functionality
-* If the mod conflict can't be resolved, add to the incompatible mods list
+    * Update the [[Recommended Mod Substitutions]] page
+* Only if the mod conflict can't be resolved, add to the incompatible mods list
+    * Update the [Incompatible Mod Information](https://steamcommunity.com/workshop/filedetails/discussion/1637663252/1678063648163943780/) page on Steam
 
-If the conflicts are impossible to avoid, add the mod to the list.
+## File location and format
 
-## File format
+The list of mods is defined in [`incompatible_mods.txt`](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/blob/master/TLM/TLM/Resources/incompatible_mods.txt).
 
 Entries in the `incompatible_mods.txt` file specify the workshop id and mod name, separated by a colon. For example:
 
