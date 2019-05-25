@@ -20,7 +20,7 @@ With hundreds of thousands of active users, adding a mod to the TM:PE incompatib
 
 The list of mods is defined in [`incompatible_mods.txt`](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/blob/master/TLM/TLM/Resources/incompatible_mods.txt).
 
-Entries in the `incompatible_mods.txt` file specify the workshop id and mod name, separated by a colon. For example:
+Entries in the file specify the workshop id and mod name, separated by a semicolon `;`. For example:
 
 ```
 626024868;Traffic++ V2
