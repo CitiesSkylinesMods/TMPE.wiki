@@ -1,18 +1,18 @@
 TM:PE includes translations for the following languages:
 
+* Chinese
+* Dutch
 * English
-* German
-* Spanish
 * French
+* German
 * Italian
 * Japanese
 * Korean
-* Dutch
 * Polish
 * Portuguese
 * Russian
+* Spanish
 * Taiwanese
-* Chinese
 
 The language can be changed on the [[General]] tab of the [[Settings]] screen.
 
