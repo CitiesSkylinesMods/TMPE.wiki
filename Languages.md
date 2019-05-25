@@ -14,6 +14,6 @@ TM:PE includes translations for the following languages:
 * Taiwanese
 * Chinese
 
-The language can be changed from the [[Settings]] screen.
+The language can be changed on the [[General]] tab of the [[Settings]] screen.
 
 If you would like to contribute new or updated translations, please see our [Localisation Guidelines](./Localisation).
