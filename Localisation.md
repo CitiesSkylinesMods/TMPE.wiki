@@ -1,5 +1,7 @@
 We are hugely appreciative of anyone who can help us translate TM:PE in to other [[Languages]].
 
+> TM:PE Support Team: If a new language is added, some extra steps need to be taken: [[Defining a new localisation]]
+
 ## Where to find the localisation files
 
 Localization `.txt` files are located in the [/TLM/TLM/Resources](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/tree/master/TLM/TLM/Resources) folder.
