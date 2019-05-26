@@ -1,6 +1,6 @@
 We are hugely appreciative of anyone who can help us translate TM:PE in to other [[Languages]].
 
-> TM:PE Support Team: If a new language is added, some extra steps need to be taken: [[Defining a new localisation]]
+> TM:PE Support Team: To enable a new language, see: [[Defining a new localisation]]
 
 ## Where to find the localisation files
 
