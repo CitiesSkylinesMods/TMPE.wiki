@@ -10,8 +10,7 @@ When adding a new language, the file must be embedded within the published TM:PE
 
 Common errors are:
 
-* Invalid filename (should be `lang_??.txt` where `??` is replaced with language code, eg. `es`)
-    * Sometimes a dialect is also specified, eg. `zh-tw` - that's OK too
+* Invalid filename (should be `lang_*.txt`, where `*` is language code - eg. `es` or `zh-tw`, etc.)
 * Actual line breaks within translation strings (use `\n` instead)
 * Missing space between key and value
 * Translated keys (they should all be in English)
