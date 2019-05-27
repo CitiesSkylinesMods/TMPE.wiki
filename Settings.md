@@ -1,8 +1,9 @@
 > this page is under construction
 
-Currently, settings can only be changed in-game.
+Currently, settings can only be changed in-game:
 
-* Press **Esc** to show the pause menu
+* Load an existing save game, or start a new game
+* Press **Esc** to show the Pause Menu
 * Choose **Options**
 * Choose **TM:PE** in the sidebar
 
