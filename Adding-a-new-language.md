@@ -59,8 +59,8 @@ As you can see the label should be the translated name of the language.
 ## Test it's working
 
 * Save your changes, then build the project (`Ctrl` + `Shift` + `B`). For more info, see:
-    * [[Building from Source]]
-    * [[Building from Pull Requests]]
+    * [Building from Source](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/blob/master/TLM/BUILDING_INSTRUCTIONS.md)
+    * [Building from Pull Requests](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/blob/master/TLM/PR_REVIEW_INSTRUCTIONS.md)
 * Launch C:SL and make sure the local version of the mod is enabled (unsubscribe any other versions)
 * Start a new game, and then go in to TM:PE mod options and change the language.
 * In particular, test:
