@@ -70,3 +70,5 @@ As you can see the label should be the translated name of the language.
     * Help popups (with a TM:PE tool active, click the games' `?` advisor button)
 
 If it all looks good, submit a PR (or commit to the existing PR) ready for code review.
+
+Remember to update the [[Languages]] page in the wiki after the PR is merged.
