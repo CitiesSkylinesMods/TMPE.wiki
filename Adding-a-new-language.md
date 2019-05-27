@@ -1,4 +1,4 @@
-> If you are a translator, please see: [[Localisation Guidelines]]
+> If you are a translator, please see: [[Localisation]]
 
 ## Overview
 
@@ -16,7 +16,7 @@ Common errors are:
 * Translated keys (they should all be in English)
 * Missing keys - copy them over from `lang.txt`, including the English values; they can be translated later
 
-See: [[Localisation Guidelines]] for full details.
+See: [[Localisation]] for full details.
 
 ## Embed the resource
 
