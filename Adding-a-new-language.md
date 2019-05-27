@@ -58,7 +58,9 @@ As you can see the label should be the translated name of the language.
 
 ## Test it's working
 
-* Save your changes, then build the project (`Ctrl` + `Shift` + `B`).
+* Save your changes, then build the project (`Ctrl` + `Shift` + `B`). For more info, see:
+    * [[Building from Source]]
+    * [[Building from Pull Requests]]
 * Launch C:SL and make sure the local version of the mod is enabled (unsubscribe any other versions)
 * Start a new game, and then go in to TM:PE mod options and change the language.
 * In particular, test:
