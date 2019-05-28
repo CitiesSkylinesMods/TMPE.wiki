@@ -1,7 +1,6 @@
 > # FIXED!
 > TPB has fixed the bug in the workshop, this issue should no longer occur!
-
-----
+> ----
 
 # Symptom
 
