@@ -1,3 +1,8 @@
+> # FIXED!
+> TPB has fixed the bug in the workshop, this issue should no longer occur!
+
+----
+
 # Symptom
 
 You click the options button for a mod, but it shows the options for the mod above or below instead.
