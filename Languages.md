@@ -1,6 +1,6 @@
 TM:PE includes translations for the following languages:
 
-|[Code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)|[Language](Localisation)|[Caption](Adding a new language)|
+|[Code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)|[Language](./Localisation)|[Caption](./Adding-a-new-language)|
 |:---:|:---|:---|
 |`zh`|Chinese|中文 (简体)|
 |`de`|Dutch|Nederlands|
