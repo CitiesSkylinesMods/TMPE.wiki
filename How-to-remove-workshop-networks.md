@@ -57,6 +57,7 @@ You can use the [Road Removal Tool](https://steamcommunity.com/sharedfiles/filed
     - known to cause huge lag when loading save games
 * New Roads for Network Extensions
     - this mod known to cause [[Zoning not working on roads]] error
+    - there is a [backwards compatibility](https://steamcommunity.com/sharedfiles/filedetails/?id=1737575423) mod which might be of interest (never tried it, no idea how it works...)
 * Metro Overhaul Mod
     - remember to use the **Ghost Mode** (see [mod description](https://steamcommunity.com/sharedfiles/filedetails/?id=816260433))
 
