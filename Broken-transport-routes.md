@@ -9,7 +9,22 @@ Any of the following:
 
 # Causes
 
-When your transport network (roads, rail, etc) changes, or you add/move/remove a station, the game will check any bus, tram, monorail, train and metro routes in the vicinity to see if they are still viable. If not, the game will make a "best guess" decision as to how to alter the route, for example it might route a bus (and bus stops) down a different road. Sometimes this process goes horribly wrong, or no viable alternate route can be found.
+Certain things cause the game to recalculate transport routes:
+
+* Add or bulldoze roads or tracks
+    * This includes creating new junctions, using upgrade tool to change type of road/track, etc.
+* Add or bulldoze a station
+* Using 'Move It' mod to alter buildings, roads or tracks
+* Disasters that destroy buildings, roads or tracks
+* Probably a bunch of other stuff too
+
+When any of those happen, the game will check any bus, tram, monorail, train and metro routes in the vicinity to see if they are still viable. If not, the game will make a "best guess" decision as to how to alter the route, for example it might route a bus (and bus stops) down a different road.
+
+Click the image below to see an example of the game re-routing bus lines:
+
+[![Game reroutes a bus line](http://img.youtube.com/vi/hq_of4ahRAs/0.jpg)](http://www.youtube.com/watch?v=hq_of4ahRAs)
+
+Sometimes this process goes horribly wrong, or no viable alternate route can be found.
 
 # Solutions / Workarounds
 
@@ -24,7 +39,7 @@ Usually moving the stops either side of the broken part of the route will fix th
 If a route is so horribly broken that it's beyond repair, you can delete it as follows:
 
 * Go in to the public transport info view
-* A colorful panel appears showing the different routes and their usage
+* A colorful panel appears showing the different transport types and their usage
 * Click the magnifying glass for the transport type that's got the problem
 * You get a list of routes for that transport type -> delete the broken route
 
