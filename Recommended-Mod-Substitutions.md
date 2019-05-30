@@ -5,9 +5,9 @@ The newer mods are faster, better supported, have more features, and, most impor
 > The headings are links to the newer mods, the lists are mods they replace.
 > Remember to unsubscribe any mods you don't use, and always restart Cities: Skylines app before loading a save.
 
-# [Traffic Manager: President Edition](https://steamcommunity.com/sharedfiles/filedetails/?id=1637663252) (new version)
+# [TM:PE](https://steamcommunity.com/sharedfiles/filedetails/?id=1637663252) (new version)
 
-See: [[Incompatible Mods]] (this also lists mods that TM:PE completely replaces)
+* See [[Incompatible Mods]] for a list of mods that TM:PE replaces.
 
 # [Watch It!](https://steamcommunity.com/sharedfiles/filedetails/?id=1643902284)
 
