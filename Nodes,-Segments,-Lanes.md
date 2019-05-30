@@ -26,7 +26,8 @@ Roads:
 
 * Roads between a terminal node and a junction are referred to as 'dead-ends' or 'cul-de-sacs'
 * When cars reach the dead-end, they will perform a u-turn
-* They can choose any outgoing lane at the u-turn, regardless of the lane they entered from
+* Cars can choose any outgoing lane at the u-turn, regardless of the lane they entered from
+* Pedestrians can cross the road at terminal nodes
 
 Tracks:
 
@@ -63,3 +64,83 @@ Roads:
 
 * todo: check lane change situation (and determine if current defaults are suitable or not)
 * Pedestrians can cross at these nodes by default
+    * See [[Pedestrian Crossings]] for more details
+
+Tracks:
+
+* todo
+
+### Asymetric nodes
+
+These occur where an asymmetric road changes direction:
+
+> todo: image
+
+Roads:
+
+* Vehicles in the lane that ends must merge in to the remaining lane(s)
+* Vehicles going in the other direction may choose to move in to the extra lane.
+* Pedestrian crossings are disabled by default, but can be enabled
+* U-turns are disabled by default, but can be enabled (maybe a bug?)
+
+### Transition nodes
+
+These occur when one type of road transitions to a different type of road. Generally, if there are different number of lanes, or the other road is different size, it will result in a transition node:
+
+> todo: image
+
+Transition nodes are _usually_ easy to spot due to the presence of a pedestrian crossing. However, some roads won't display the striped lines (it depends on the road being used).
+
+* Pedestrians can cross at these nodes by default
+* Vehicles can change lanes at these roads by default
+* U-turns are disabled by default, unless one of the segments is 1-way
+
+### Junction nodes
+
+Junction nodes occur at the confluence of three or more segments of road or track (not both):
+
+> todo: image
+
+Roads:
+
+* todo
+
+Tracks:
+
+* todo
+
+### Level crossing nodes
+
+Level crossing nodes are similar to junction nodes, however they only occur at ground level and must include both road and track segments:
+
+> todo: image
+
+Level crossings get a special traffic light that is combined with a barrier. Only one type of traffic can flow at a time, either the road vehicles or the tracked vehicles. When tracked vehicles are given right of way, the barriers close and road traffic must stop.
+
+## Segments
+
+Segments are pieces of road or track, joined together by nodes. Each segment has the ability to curve in one direction and each end has a node. The nodes can be different heights and, if so, the segment will be angled up or down accordingly.
+
+For a given road or rail asset, there are usually several types of segment:
+
+* Ground - this is the most common, where the segment is at ground level
+* Elevated - the segment is raised above ground a little
+* Bridge - the segment can be raised higher and span longer distances
+* Slope - the transition between ground and tunnel
+* Tunnel - the segment is underground
+
+The segment will consist of one or more lanes, either in one or both directions:
+
+* One-way - all the lanes go in the same direction
+* Two-way - there are lanes in both directions
+* Asymmetrical - like two-way, but one direction has more lanes than the other
+
+## Lanes
+
+todo
+
+## See also
+
+* [[Lane changes]]
+* [[Pedestrian Crossings]]
+* [[U-turns]]
