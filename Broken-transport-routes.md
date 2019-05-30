@@ -20,7 +20,7 @@ Certain things cause the game to recalculate transport routes:
 
 When any of those happen, the game will check any bus, tram, monorail, train and metro routes in the vicinity to see if they are still viable. If not, the game will make a "best guess" decision as to how to alter the route, for example it might route a bus (and bus stops) down a different road.
 
-Click the image below to see an example of the game re-routing bus lines:
+Click the image below to watch a youtube video of the game automatically re-routing bus lines:
 
 [![Game reroutes a bus line](http://img.youtube.com/vi/hq_of4ahRAs/0.jpg)](http://www.youtube.com/watch?v=hq_of4ahRAs)
 
