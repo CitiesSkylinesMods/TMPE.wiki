@@ -37,6 +37,7 @@ We have not yet been able to replicate the following bugs, and are seeking more 
 * [[Object reference not set to an instance of an object]]
 * [[Simulation error: Array index is out of range]]
 * [[Simulation error: Object reference not set]] (`RoadBaseAI.CanEnableTrafficLights`)
+* [[System.StackOverflowException]]
 * [[System.ArgumentNullException: '' with 1 arguments]]
 * [[System.Reflection.TargetInvocationException: ... TMPE.log is denined]]
 
