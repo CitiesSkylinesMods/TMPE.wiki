@@ -24,7 +24,7 @@ Click the image below to watch a youtube video of the game automatically re-rout
 
 [![Game reroutes a bus line](http://img.youtube.com/vi/hq_of4ahRAs/0.jpg)](http://www.youtube.com/watch?v=hq_of4ahRAs)
 
-Sometimes this process goes horribly wrong, or no viable alternate route can be found.
+Sometimes this process goes horribly wrong, or no viable alternate route can be found. In particular, if you bulldoze a road or station that contains a stop, that stop might "orphaned" which prevents makes it impossible to move for both you and the game.
 
 # Solutions / Workarounds
 
