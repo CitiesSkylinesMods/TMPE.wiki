@@ -85,7 +85,7 @@ Roads:
 
 ### Transition nodes
 
-These occur when one type of road transitions to a different type of road. Generally, if there are different number of lanes, or the other road is different size, it will result in a transition node:
+These occur when one type of road transitions to a different type of road. Generally, if there are different number of lanes, or the other road is different size or elevation, it will result in a transition node:
 
 > todo: image
 
