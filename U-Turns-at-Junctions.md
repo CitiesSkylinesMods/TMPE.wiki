@@ -1,5 +1,3 @@
-> currently under construction
-
 ## Overview
 
 U-turns occur when a road vehicle does a 180° turn at a junction in order to travel back the way it came.
