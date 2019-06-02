@@ -18,13 +18,15 @@ If you want to set the default for all junctions, use the **Vehicles may do U-tu
 
 ## Technical
 
-The vanilla game allows U-turns at **terminal nodes**. TM:PE allows you to extend that functionality to **transition nodes** and **junction nodes**.
+The vanilla game allows U-turns at **terminal nodes**. TM:PE allows you to extend that functionality to **transition nodes** and **junction nodes**:
 
-If TM:PE is presented with multiple ways to turn a vehicle round - for example driving round the block vs. U=turn at a terminal node vs. U-turn at a junction - it will favour the option with the fewest number of lane changes.
+* U-turns can only happen if there is a left-pointing (RHD) / right-pointing (LHD) lane arrow
+* Cars must be able to reach the turn lane.
+* Check whether there are sufficient lane changing points in front of the turn lane.
 
-As a U-turn is technically always `1` lane change, vehicles would always U-turn at junctions. However, this doesn't happen in real life; U-turns are cumbersome and sometimes dangerous, so drivers generally prefer a slightly longer (easier and safer) route.
+If TM:PE is presented with multiple ways to turn a vehicle round - for example driving round the block vs. U-turn at a terminal node vs. U-turn at a junction - it will favour the option with the fewest number of lane changes.
 
-To mimic this behaviour in game, TM:PE treats U-turns at transition and junction nodes as `2` lane changes; drivers will look for a nearby alternative before doing a U-turn. This is defined by the `UTurnLaneDistance` setting in [[Global Configuration]]. A lower value makes U-turns more desirable, a higher value makes them less desirable.
+As a U-turn is technically always `1` lane change, vehicles would always U-turn at junctions and transitions. However, this doesn't happen in real life; U-turns are cumbersome and sometimes dangerous, so drivers generally prefer a slightly longer (easier and safer) route. To mimic this behaviour in game, TM:PE treats U-turns at transition and junction nodes as `2` lane changes; drivers will look for a nearby alternative before doing a U-turn. This value is defined by the `UTurnLaneDistance` setting in [[Global Configuration]]. A lower value makes U-turns more desirable, a higher value makes them less desirable.
 
 # FAQ
 
