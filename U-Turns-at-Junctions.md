@@ -22,13 +22,11 @@ If you want to set the default for all junctions, use the **Vehicles may do U-tu
 
 The vanilla game allows U-turns at **terminal nodes**. TM:PE allows you to extend that functionality to **transition nodes** and **junction nodes**.
 
-If TM:PE is presented with multiple ways to turn a vehicle round, for example a u-turn vs. a cul-de-sac, it makes a decision based on the number of lane changes involved, favouring the options with the fewest lane changes.
+If TM:PE is presented with multiple ways to turn a vehicle round - for example driving round the block vs. U=turn at a terminal node vs. U-turn at a junction - it will favour the option with the fewest number of lane changes.
 
-Although U-turn is technically always `1` lane change, drivers perceive them to be generally cumbersome and sometimes dangerous. Therefore, to mimic more natural driving behaviour, TM:PE treats them as `2` lane changes when performed at transition or junction nodes.
+As a U-turn is technically always `1` lane change, vehicles would always U-turn at junctions. However, this doesn't happen in real life; U-turns are cumbersome and sometimes dangerous, so drivers generally prefer a slightly longer (easier and safer) route.
 
-The `UTurnLaneDistance` setting in [[Global Configuration]] defines the lane change count for making a U-turn, and thus how likely vehicles are to perform U-turns:
-
-* `0` - 
+To mimic this behaviour in game, TM:PE treats U-turns at transition and junction nodes as `2` lane changes; drivers will look for a nearby alternative before doing a U-turn. This is defined by the `UTurnLaneDistance` setting in [[Global Configuration]]. A lower value makes U-turns more desirable, a higher value makes them less desirable.
 
 # FAQ
 
