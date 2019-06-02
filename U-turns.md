@@ -14,6 +14,12 @@ If you want to customise individual junctions, use either the [[Junction Restric
 
 If you want to set the default for all junctions, use the **Vehicles may do U-turns at junctions** option in [[Policies and Restrictions]] [[Settings]].
 
+## Fine-tune
+
+If TM:PE is presented with multiple ways to turn a vehicle round, for example a u-turn vs. a cul-de-sac, it makes a decision based on the number of lane changes involved. To facilitate more realistic driving behaviour, TM:PE treats a U-turn as _two_ lane changes by default.
+
+You can fine-tune this behaviour using the `UTurnLaneDistance` setting in [[Global Configuration]]. The higher the value, the less attractive U-turns will be compared to alternatives. A value of 1 or less will make U-turns far more desirable.
+
 # FAQ
 
 **Does this affect frame rate or cause lag?**
