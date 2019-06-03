@@ -44,7 +44,7 @@ Where are you contacting us?
 
 **On Steam**
 
-Log files are too big for Steam, so you'll have to upload the file somewhere else (Google Drive, or some other file sharing site) and post the link in a comment.
+Log files are too big for Steam, so you'll have to upload the file somewhere else (Google Drive, DropBox, or some other file sharing site), make sure it's publicly viewable, and post the share URL in a comment.
 
 > Note: Do NOT use "Dochub" - it's shit.
 
