@@ -4,7 +4,7 @@ You will see this error on-screen - either while a savegame is loading, or in-ga
 
 * `Simulation error: Array index is out of range.`
 
-There are currently four known variants of this symptom. You can determine which one you have by searching for the above error message in your [**log file**](./Share-your-Cities-Skylines-log-file) and then checking what is on the next line...
+There are several variants, each caused by a different mod. You can determine which one you have by searching for the above error message in your [**log file**](./Share-your-Cities-Skylines-log-file) and then checking what is on the next line...
 
 > Note: `...` in the text below just means "there's a bunch of other stuff after the preceding text".
 
@@ -35,6 +35,12 @@ If the error occurs in-game, look for:
 If the error occurs, look for:
 
 * `at WaterSimulation.LockWaterSource ...`
+
+### Symptom 5:
+
+The full error in the log file will contain:
+
+* `at BuildingThemes.Detour.ZoneBlockDetour ...`
 
 ### Different symptom?
 
@@ -82,6 +88,9 @@ This appears to be caused by the [Climate Control](https://steamcommunity.com/sh
 
 For background information, see [this topic](https://steamcommunity.com/app/255710/discussions/0/1649919326320915422/).
 
+### Symptom 5:
+
+This is caused by either the Building Themes mod or a mod that alters the way zoning works (we do not yet know which mod causes it).
 
 # Solutions
 
@@ -125,6 +134,13 @@ If it still doesn't work, you'll have to ask the developers of MOM mod for help.
 
 * Unsubscribe Climate Control mod
 * Exit to desktop, then relaunch the game
+
+### Symptom 5:
+
+We do not yet have a confirmed solution to this issue, but you could try:
+
+* Disable Building Themes mod, or
+* Disable any mods that alter zoning
 
 # Fixed?
 
