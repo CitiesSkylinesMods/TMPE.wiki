@@ -55,6 +55,7 @@ We have not yet been able to replicate the following bugs, and are seeking more 
 * [[How do I turn off dummy traffic]] -- the 'fake' traffic that just drives in and out of city
 * [[Outside connections not working]]
 * [[Population stuck at 0]]
+* [[Red cars everywhere]]
 * [[Tracked vehicles not routing or spawning]] -- trains, metros, monorails, trams
 * [[Vehicles not spawning]] -- industry, services, public transport
 
