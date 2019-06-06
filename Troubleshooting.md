@@ -26,7 +26,6 @@ We have not yet been able to replicate the following bugs, and are seeking more 
 
 * [[Subscribed mod not showing in game]]
 * [[Mods missing in Content Manager]] (also applicable to assets)
-* [[Mod options screen not showing properly]]
 * [[Settings not copied from old TMPE]]
 
 ### Errors
@@ -80,6 +79,7 @@ We have not yet been able to replicate the following bugs, and are seeking more 
 
 These issues should now be fixed (if not, let us know):
 
+* [[Mod options screen not showing properly]]
 * [[Options screen showing wrong options for selected mod]]
 * [[Industry resources collection and delivery issues]]
 * [[Bulldozing road causes vehicles to despawn nearby]]
