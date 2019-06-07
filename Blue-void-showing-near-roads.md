@@ -1,6 +1,6 @@
 # Symptom
 
-* "Blue void" gaps are appearing near roads
+* "Blue void" gaps are appearing on or near roads
 
 # Cause
 
