@@ -9,10 +9,10 @@ Code changes:
 * [Building from Source](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/blob/master/TLM/BUILDING_INSTRUCTIONS.md)
 * [Building from Pull Requests](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/blob/master/TLM/PR_REVIEW_INSTRUCTIONS.md)
 * [[Attaching Debugger to Cities Skylines]]
+* [[Roads to Test]] - if major changes to code, test it works on these crazy roads
 
 Release process:
 
-* [[Roads to Test]]
 * [[Milestone]]
 * [[Readme and Changelog]]
 * [[Release Binaries]]
