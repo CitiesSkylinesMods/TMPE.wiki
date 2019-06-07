@@ -1,5 +1,5 @@
 > # FIXED!
-> These issues should no longer occur as of May 2019
+> These issues are fixed since May 2019
 
 # Symptoms
 
