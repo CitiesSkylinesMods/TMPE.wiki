@@ -13,6 +13,7 @@ Code changes:
 Release process:
 
 * [[Roads to Test]]
+* [[Milestone]]
 * [[Readme and Changelog]]
 * [[Release Binaries]]
-* [[Workshop]]
+* [[Steam Workshop]]
