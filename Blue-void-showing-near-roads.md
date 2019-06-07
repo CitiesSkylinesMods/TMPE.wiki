@@ -2,6 +2,8 @@
 
 * "Blue void" gaps are appearing on or near roads
 
+> See also: [[Road texture flickers, or terrain showing through roads]]
+
 # Cause
 
 This is _not_ caused by TM:PE.
@@ -41,8 +43,6 @@ If none of those things work, manually create your own terrain. This is most com
 * [Slope Profiles](https://steamcommunity.com/sharedfiles/filedetails/?id=1674146668) and/or [Natural Slope Profiles](https://steamcommunity.com/sharedfiles/filedetails/?id=1708707788) - these networks slope downwards making them very good at covering vertical tears
 
 Another alternative is to place rocks, trees/bushes, props or some other asset over the terrain tears to hide them.
-
-See also: [[Road texture flickers, or terrain showing through roads]]
 
 # Fixed?
 
