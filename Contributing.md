@@ -14,5 +14,5 @@ Release process:
 
 * [[Roads to Test]]
 * [[Readme and Changelog]]
-* [[Binaries]]
+* [[Release Binaries]]
 * [[Workshop]]
