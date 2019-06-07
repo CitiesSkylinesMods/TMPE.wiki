@@ -7,6 +7,8 @@ One or both of the following occurs:
 * When I rotate the map, the road texture flickers (usually at junctions)
 * Grass or other terrain artefacts are showing through roads (usually at junctions or connections between different kinds of road)
 
+> See also: [[Blue void showing near roads]]
+
 # Causes
 
 This issue is _not_ caused by TM:PE.
@@ -22,8 +24,6 @@ An alternative is to use terrain-clipping [surfaces](https://steamcommunity.com/
 ![Terrain clipping surface](https://i.imgur.com/YUM7kIv.gif)
 
 Those networks or surfaces just remove the terrain completely, which can solve the flickering problem and also remove any grass or other stuff showing through the road. You'll need to use Move It mod to precisely align and position them under your road.
-
-See also: [[Blue void showing near roads]]
 
 # Fixed?
 
