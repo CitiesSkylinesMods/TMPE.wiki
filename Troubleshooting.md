@@ -4,7 +4,11 @@ Solutions to some common problems are listed below.
 
 We have replicated the following bugs and have temporary workarounds:
 
-* None at present (see recently fixed bugs at bottom of this page)
+* [#259](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/259): "Looking for parking" infinite loop
+* [#277](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/277) (vanilla game bug): Vehicles despawning after altering nearby roads/tracks
+* [#273](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/273) (vanilla game bug): Tourists unable to leave via 2-way outside connections
+* [#225](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/225): Lane changes at toll booths
+* See also: Recently fixed bugs at bottom of the page
 
 We have not yet been able to replicate the following bugs, and are seeking more feedback from users:
 
