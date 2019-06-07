@@ -14,11 +14,13 @@ These can crash the game or throw up errors in-game:
 
 These are broken, but filtered out by the loading process; you might as well just unsubscribe them:
 
-* [Volleyball Court](https://steamcommunity.com/workshop/filedetails/?id=971132208) - `wants to be a sub-building for itself`
+* [Antwerp Central Station](https://steamcommunity.com/sharedfiles/filedetails/?id=480362170) and [updated version](https://steamcommunity.com/sharedfiles/filedetails/?id=489654912) - `Invalid dimensions`
 * [Chlorine Treatment Plant](https://steamcommunity.com/workshop/filedetails/?id=466760694) - `Water facility cannot have water consumption or sewage accumulation`
     * Fixed version: [Chlorine Treatment Plant](https://steamcommunity.com/sharedfiles/filedetails/?id=810730321) 
-* [Antwerp Central Station](https://steamcommunity.com/sharedfiles/filedetails/?id=480362170) and [updated version](https://steamcommunity.com/sharedfiles/filedetails/?id=489654912) - `Invalid dimensions`
+* [Hiraya_00](https://steamcommunity.com/sharedfiles/filedetails/?id=418205510) - `FormatException: Invalid DDS Image: failed to load`
+* [HSBC Tower](https://steamcommunity.com/sharedfiles/filedetails/?id=421304643) - `Private building cannot include roads or other net types`
 * [Massachusets state house](https://steamcommunity.com/sharedfiles/filedetails/?id=965492462) - `Invalid dimensions`
+* [Volleyball Court](https://steamcommunity.com/workshop/filedetails/?id=971132208) - `wants to be a sub-building for itself`
 
 > Yeah, I know those `Invalid dimensions` buildings could be revived with Larger Footprints mod, but that mod is obsolete. The assets need updating to unique buildings or sub-buildings.
 
