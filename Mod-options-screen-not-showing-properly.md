@@ -1,3 +1,6 @@
+> # FIXED!
+> These issues should no longer occur as of May 2019
+
 # Symptoms
 
 One of the following occurs:
