@@ -1,6 +1,6 @@
 # Symptom
 
-* "Blue void" gaps are appearing on or near roads
+* "Blue void" gaps are appearing on or near roads, paths or tracks
 
 > See also: [[Road texture flickers, or terrain showing through roads]]
 
