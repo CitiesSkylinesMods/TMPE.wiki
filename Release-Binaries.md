@@ -9,4 +9,4 @@ On the [Draft a new release](https://github.com/krzychu124/Cities-Skylines-Traff
 * **Attach binaries** = zipped binaries
     * LABS, STABLE, or both, depending on which workshop pages are getting updated
     * Remember: LABS and STABLE are _two separate builds_, one using `RELEASE LABS` and the other `RELEASE`
-* If it's a LABS-only release, tick the **This is a pre-release**
+* If it's a LABS-only release, tick **This is a pre-release**
