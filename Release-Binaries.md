@@ -1,4 +1,4 @@
-When making a new release, the binaries should be uploaded to the GitHub releases page.
+When making a new release, the binaries should be uploaded to the GitHub [Releases](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/releases) page.
 
 On the [Draft a new release](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/releases/new) screen:
 
