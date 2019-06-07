@@ -61,6 +61,7 @@ We have not yet been able to replicate the following bugs, and are seeking more 
 ### Roads
 
 * [[Cars driving through red traffic lights]]
+* [[Blue void showing near roads]]
 * [[Road LODs look ugly or glitching]]
 * [[Road texture flickers, or terrain showing through roads]]
 * [[Toll Booths not working]]
