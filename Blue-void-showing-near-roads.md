@@ -33,7 +33,7 @@ The most common solution is to use the [Move It!](https://steamcommunity.com/sha
 
 Alternatively, you can take the approach of adjusting the terrain to the network:
 
-* [Extra Landscaping Tools](https://steamcommunity.com/sharedfiles/filedetails/?id=502750307) lets you flatten or smooth the terrain around networks; for best results smooth about 1 zoning tile of terrain either side of the network
+* [Extra Landscaping Tools](https://steamcommunity.com/sharedfiles/filedetails/?id=502750307) - flatten or smooth the terrain around networks; for best results smooth about 1-2 zoning tiles of terrain either side of the network
 * [Terrain Flattener](https://steamcommunity.com/sharedfiles/filedetails/?id=1468227932) - these invisible parks just create completely flat terrain where they are placed
 * [Terrain conforming network](https://steamcommunity.com/sharedfiles/filedetails/?id=1480409620) - it's a bit like an invisible road that causes terrain to conform to its height; vehicles won't use it and, importantly, it doesn't clip the terrain underneath it and like roads it can be used on slopes
 
