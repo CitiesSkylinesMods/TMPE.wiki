@@ -62,6 +62,7 @@ We have not yet been able to replicate the following bugs, and are seeking more 
 
 * [[Cars driving through red traffic lights]]
 * [[Road LODs look ugly or glitching]]
+* [[Road texture flickers, or terrain showing through roads]]
 * [[Toll Booths not working]]
 * [[Traffic on highways not behaving properly]]
 * [[Vehicles driving over medians]]
