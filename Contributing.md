@@ -10,6 +10,9 @@ Code changes:
 * [Building from Pull Requests](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/blob/master/TLM/PR_REVIEW_INSTRUCTIONS.md)
 * [[Attaching Debugger to Cities Skylines]]
 
-Release testing:
+Release process:
 
 * [[Roads to Test]]
+* [[Readme and Changelog]]
+* [[Binaries]]
+* [[Workshop]]
