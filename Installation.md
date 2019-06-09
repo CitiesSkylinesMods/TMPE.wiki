@@ -1,5 +1,7 @@
 **Exit the game** first, then follow these steps...
 
+> Got the game via Origin? See: [[Installing on Origin]]
+
 ## 1. Subscribe the TM:PE mod
 
 There are two versions of the mod being developed by the same team:
