@@ -1,8 +1,14 @@
 > TM:PE Support Team: See details on how to maintain the [[Incompatible Mods List]]
 
-**TM:PE completely replaces the functionality of the following mods:**
+## Overview
 
-> TM:PE will warn you if it detects these mods. To avoid problems, you should unsubscribe them and restart the game.
+We take every effort to make TM:PE compatible with other mods, but due to the nature of modding it's not always possible.
+
+## Known incompatible mods
+
+TM:PE will warn you if it detects any of these mods. You should unsubscribe them, then restart the game.
+
+TM:PE completely replaces these mods:
 
 * [Traffic Manager: President Edition](https://steamcommunity.com/sharedfiles/filedetails/?id=1581695572) (old version)
 * [Traffic Manager: President Edition ALPHA/DEBUG](https://steamcommunity.com/sharedfiles/filedetails/?id=1348361731) (old version)
@@ -13,11 +19,9 @@
 * [No Despawn Mod](http://steamcommunity.com/sharedfiles/filedetails/?id=407335588) (use [[Toggle Despawn]] tool in TM:PE)
 * [No On-Street Parking](https://steamcommunity.com/workshop/filedetails/?id=600733054) (use [[Parking Restrictions]] tool in TM:PE)
 * [RightTurnNoStop](https://steamcommunity.com/sharedfiles/filedetails/?id=1628112268) (use [[Junction Restrictions]] in TM:PE)
-* Transit Addon Mod (TAM)
+* [Transit Addon Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=543703997) (obsolete, game breaking)
 
-**The following mods conflict with TM:PE:**
-
-> TM:PE will warn you if it detects these mods. To avoid problems, you should unsubscribe them and restart the game.
+The following mods conflict with TM:PE:
 
 * [Click here for full list](https://steamcommunity.com/workshop/filedetails/discussion/1637663252/1678063648163943780/) - only the most commonly disputed incompatibilities are listed below...
 * [Central Services Dispatcher](https://steamcommunity.com/sharedfiles/filedetails/?id=512341354) - modifies pathfinder and AIs
@@ -31,11 +35,16 @@
 * [Sharp Junction Angles](https://steamcommunity.com/sharedfiles/filedetails/?id=553184329) and [Advanced Road Anarchy](https://steamcommunity.com/sharedfiles/filedetails/?id=433567230) - cause phantom nodes and segments, angles that are too sharp, etc
 * [SOM - Services Optimisation Module](https://steamcommunity.com/sharedfiles/filedetails/?id=413847191) - broken
 * [Toggle Traffic Lights](https://steamcommunity.com/sharedfiles/filedetails/?id=411833858) - does weird things to TM:PE traffic lights and intersections
-* [Vanilla Trees Remover](https://steamcommunity.com/sharedfiles/filedetails/?id=877950833) - breaks mod options screen in Content Manager (mod author is aware)
-* Any mod with **Deprecated**, **Obsolete** or **Broken** in its title
 
-You should also check the [online lists of broken and incompatible mods](https://docs.google.com/spreadsheets/d/1mVFkj_7ij4FLzKs2QJaONNmb9Z-SRqUeG6xFGqEX1ew/htmlview#); unsubscribe any that cause problems.
+## Automatic detection of mod conflicts
 
-> We also have a list of [[Recommended Mod Substitutions]] that helps you choose more recent alternatives for older mods.
+In addition to the built-in list of incompatible mods, TM:PE is also able to detect mod conflicts when patching/redirecting code. It will try and identify the conflicting mod, and will warn you about potential issues.
+
+## Broken or obsolete mods
+
+While not directly a problem for TM:PE, there are lots of other broken or obsolete mods which can break the game or cause other issues.
+
+* [Google doc listing broken and incompatible mods](https://docs.google.com/spreadsheets/d/1mVFkj_7ij4FLzKs2QJaONNmb9Z-SRqUeG6xFGqEX1ew/htmlview#)
+* See [[Recommended Mod Substitutions]] to find more modern alternatives for many older mods.
 
 Please let us know if you discover any more that aren't listed.
