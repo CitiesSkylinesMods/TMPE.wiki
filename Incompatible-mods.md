@@ -23,7 +23,7 @@ TM:PE completely replaces these mods:
 
 The following mods conflict with TM:PE:
 
-* [Click here for full list](https://steamcommunity.com/workshop/filedetails/discussion/1637663252/1678063648163943780/) - only the most commonly disputed incompatibilities are listed below...
+* This is a partial list - [Click here for full list](https://steamcommunity.com/workshop/filedetails/discussion/1637663252/1678063648163943780/)
 * [Central Services Dispatcher](https://steamcommunity.com/sharedfiles/filedetails/?id=512341354) - modifies pathfinder and AIs
 * [City Drive](http://steamcommunity.com/sharedfiles/filedetails/?id=844180955) - overwrites same game code as TM:PE
 * [CSL Service Reserve](https://steamcommunity.com/sharedfiles/filedetails/?id=529979180) - overwrites same AIs as TM:PE
