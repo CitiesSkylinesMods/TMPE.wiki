@@ -24,6 +24,8 @@ There are two versions of the mod being developed by the same team:
 * Find **TM:PE** in the list
 * Enable it
 
+> Note: Currently it's not possible to set the mod options from the Content Manager; you can only set the options while in-game (Pause menu > Options > TM:PE).
+
 ## 3. Unsubscribe incompatible mods
 
 > You can customise how this feature works in TM:PE [[Settings]].
@@ -31,8 +33,8 @@ There are two versions of the mod being developed by the same team:
 When TM:PE is first enabled, and also each time you launch Cities: Skylines app, it will scan for [[Incompatible Mods]] and display a warning if any are found.
 
 * If incompatible mods are found, you should unsubscribe them.
-    * See [this Workshop topic](https://steamcommunity.com/workshop/filedetails/discussion/1637663252/1678063648163943780/) for latest information
-    * Mods which add roads/tracks need extra steps: [[How to remove workshop networks]]
+    * See [this Workshop topic](https://steamcommunity.com/workshop/filedetails/discussion/1637663252/1678063648163943780/) for latest information about why we mark some mods as incompatible and potential alternatives
+    * Removing mods which add roads or tracks must be done carefully: [[How to remove workshop networks]]
     * See also: [[Recommended mod substitutions]], [Community database of mod incompatibilities](https://docs.google.com/spreadsheets/d/1mVFkj_7ij4FLzKs2QJaONNmb9Z-SRqUeG6xFGqEX1ew/htmlview#)
 * **After unsubscribing any mods, _always_ exit to desktop and then relaunch the game to ensure they are fully removed from RAM.**
 
