@@ -13,20 +13,6 @@ This guide is for the former, the list of known incompatible mods.
 
 The [`ModsCompatibilityChecker`](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/blob/master/TLM/TLM/Util/ModsCompatibilityChecker.cs) class loads the list of known mod incompatibilities, then compares it to the users' mod subscriptions. If incompatible mod are detected the [`IncompatibleModsPanel`](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/blob/master/TLM/TLM/UI/IncompatibleModsPanel.cs) is shown.
 
-## Adding a mod to the list 
-
-With over a million subscribers, adding a mod to the TM:PE incompatible mod list can cripple subscriptions to that mod. As such, every attempt must be made to avoid adding mods to the list.
-
-* Create a page in the [[Troubleshooting]] guide to help users solve or work around with the issue
-* Contact the mod author, to see if the situation can be resolved
-* Try and identify alternative mods (or settings) that offer the same or similar functionality
-    * Update the [[Recommended Mod Substitutions]] page
-* Only if the mod conflict can't be resolved, add to the incompatible mods list (see below)
-    * Ask yourself:
-        * Does it really merit adding this mod to the list?
-        * Is it really causing a big problem for us or end users?
-    * If a mod is added to the list, also update the [Incompatible Mod Information](https://steamcommunity.com/workshop/filedetails/discussion/1637663252/1678063648163943780/) page on Steam
-
 ## File location and format
 
 The [`incompatible_mods.txt`](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/blob/master/TLM/TLM/Resources/incompatible_mods.txt) defines the known incompatible mods.
@@ -44,6 +30,20 @@ Notes:
 * The last line in the file must not be blank
 * TM:PE is only interested in the workshop id (the number before the first semi-colon on a line)
 * The mod name just helps with maintaining the file (aid human readability)
+
+## Adding a mod to the list 
+
+With over a million subscribers, adding a mod to the TM:PE incompatible mod list can cripple subscriptions to that mod. As such, every attempt must be made to avoid adding mods to the list.
+
+* Create a page in the [[Troubleshooting]] guide to help users solve or work around with the issue
+* Contact the mod author, to see if the situation can be resolved
+* Try and identify alternative mods (or settings) that offer the same or similar functionality
+    * Update the [[Recommended Mod Substitutions]] page
+* Only if the mod conflict can't be resolved, add to the incompatible mods list
+    * Ask yourself:
+        * Does it really merit adding this mod to the list?
+        * Is it really causing a big problem for us or end users?
+    * If a mod is added to the list, also update the [Incompatible Mod Information](https://steamcommunity.com/workshop/filedetails/discussion/1637663252/1678063648163943780/) page on Steam
 
 ## Removing mods from the list
 
