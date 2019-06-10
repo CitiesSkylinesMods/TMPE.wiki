@@ -23,13 +23,16 @@ You can look at [Closed Milestones] to see examples of formatting of the **Descr
 
 ```md
 * Added: _summarise new feature_ (_refs_)
-* Updated: _summarise update to existing feature_ (_refs_)
-* Improved: _summarise improvement (a partial fix)_ (_refs_)
+* Improved: _summarise improvement (a partial fix or enhancement)_ (_refs_)
 * Fixed: _summarise a bug fix_ (_refs_)
-* Translation: _summarise translation updates_ (thanks _contributor_!) (_refs_)
+* Updated: _summarise update to existing feature_ (_refs_)
+* Removed: _summarise what was removed_ (_refs_)
+* Meta: _summarise some other change, eg. build process or GitHub stuff_ (_refs_)
 ```
 
-If any change was contributed by someone not on the core TM:PE team, thank them in the release notes (see `Translation` above for an example).
+If any change was contributed by someone not on the core TM:PE team, thank them in the release notes, for example:
+
+* Updated: Whatever translation (thanks whoever) (#whatever)
 
 ## Tracking changes
 
