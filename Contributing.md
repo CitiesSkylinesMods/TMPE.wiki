@@ -4,10 +4,13 @@ Text changes:
 * [[Documentation]]
 * [[Incompatible Mods List]]
 
-Code changes:
+Compiling from source (requires Visual Studio or Rider, etc):
 
 * [Building from Source](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/blob/master/TLM/BUILDING_INSTRUCTIONS.md)
 * [Building from Pull Requests](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/blob/master/TLM/PR_REVIEW_INSTRUCTIONS.md)
+
+Testing:
+
 * [[Attaching Debugger to Cities Skylines]]
 * [[Roads to Test]] - if major changes to code, test it works on these crazy roads
 
