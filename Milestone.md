@@ -24,7 +24,7 @@ You can look at [Closed Milestones] to see examples of formatting of the **Descr
 ```md
 * Added: _summarise new feature_ (_refs_)
 * Updated: _summarise update to existing feature_ (_refs_)
-* Improved: _summarise improvement (not quite a fix)_ (_refs_)
+* Improved: _summarise improvement (a partial fix)_ (_refs_)
 * Fixed: _summarise a bug fix_ (_refs_)
 * Translation: _summarise translation updates_ (thanks _contributor_!) (_refs_)
 ```
