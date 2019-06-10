@@ -6,6 +6,7 @@
 
 * Sound settings
 * [Nemo the fish app (Nahimic 2)](https://steamcommunity.com/app/255710/discussions/0/1649919326323114881/)
+* Lots of other things - see [this discussion on Steam](https://steamcommunity.com/app/255710/discussions/0/135511027320265206/)
 
 # Solutions
 
