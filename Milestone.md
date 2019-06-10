@@ -32,7 +32,7 @@ You can look at [Closed Milestones] to see examples of formatting of the **Descr
 
 If any change was contributed by someone not on the core TM:PE team, thank them in the release notes, for example:
 
-* Updated: Whatever translation (thanks whoever) (#whatever)
+> * Updated: Whatever translation (thanks whoever) (#whatever)
 
 ## Tracking changes
 
