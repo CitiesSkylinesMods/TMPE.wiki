@@ -10,13 +10,26 @@ If it doesn't already exist, [Create New Milestone](https://github.com/krzychu12
 * **Due Date** = when a release is being published, set the date to when the files were uploaded to workshop
 * **Description** = changelog for the release, covering all notable changes
     * This is usually updated multiple times during the development/test/release cycle.
-    * You can look at Closed Milestones to see examples of formatting.
 
-The **Description** text will be copy-and-pasted to multiple other places during release (so make sure it's accurate):
+## Milestone descriptions
+
+Keep on top of the description text, because during release it gets copied to lots of other places:
 
 * [[Readme and Changelog]]
 * [[Release Binaries]] (description field)
 * [[Steam Workshop]] (mod Description page, and also the Change Notes tab)
+
+You can look at [Closed Milestones] to see examples of formatting of the **Description** field (note: you have to edit the milestone to see the markdown). In general, each entry should stat with a word that indicates the nature of the change, as applicable:
+
+```md
+* Added: _summarise new feature_ (_refs_)
+* Updated: _summarise update to existing feature_ (_refs_)
+* Improved: _summarise improvement (not quite a fix)_ (_refs_)
+* Fixed: _summarise a bug fix_ (_refs_)
+* Translation: _summarise translation updates_ (thanks _contributor_!) (_refs_)
+```
+
+If any change was contributed by someone not on the core TM:PE team, thank them in the release notes (see `Translation` above for an example).
 
 ## Tracking changes
 
