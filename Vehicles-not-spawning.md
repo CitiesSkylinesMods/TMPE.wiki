@@ -50,6 +50,8 @@ Install the **[Watch It](https://steamcommunity.com/sharedfiles/filedetails/?id=
     * Use [Rebalanced Industries](https://steamcommunity.com/sharedfiles/filedetails/?id=1562650024) mod to reduce number of outdoor workers in industry areas.
     * Use [Crazy Tourist Fix](https://steamcommunity.com/sharedfiles/filedetails/?id=1706337219) mod prevent tourists getting stuck in your city.
 
+There's also some information in [this Steam discussion](https://steamcommunity.com/app/255710/discussions/0/1638661595064078533) about vehicle limits that might be of use.
+
 ### Still not working? Check transport, buildings and city/district policies:
 
 > Note: You can skip this section if your problem is relating to tracked vehicles (train, tram, monorail, metro)
