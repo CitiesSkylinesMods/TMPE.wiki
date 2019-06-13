@@ -8,7 +8,7 @@ The contents of the log are usually mundane, just lists of the routine tasks TM:
 
 **On Windows:**
 
-> `<SteamFolder>\SteamApps\common\Cities_Skylines\Cities_Data\`
+> `<SteamFolder>\SteamApps\common\Cities_Skylines\Cities_Data\TMPE.log`
 
 Note: The `<SteamFolder>` is usually found at `C:\Program Files (x86)\Steam`.
 
