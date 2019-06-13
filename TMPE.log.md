@@ -4,7 +4,37 @@ The `TMPE.log` is an additional log file that's created when TM:PE is active.
 
 The contents of the log are usually mundane, just lists of the routine tasks TM:PE performs. However, sometimes it will contain additional information about errors that won't be listed in the [main game log file](./Share-your-Cities-Skylines-log-file).
 
-In particular, if another mod conflicts with TM:PE, details will appear in the `TMPE.log`. You'll see something like this:
+## File location
+
+**On Windows:**
+
+> `<SteamFolder>\SteamApps\common\Cities_Skylines\Cities_Data\`
+
+Note: The `<SteamFolder>` is usually found at `C:\Program Files (x86)\Steam`.
+
+**On Mac:**
+
+Navigate to:
+
+> `Users > username > Library > Application Support > Steam > steamapps > common > Cities_Skylines`
+
+Then right-click and select "Show Package Options" (Yosemite users: Choose "Open in new tab" instead). The log can then be found in the new tab:
+
+> `Contents > TMPE.log`
+
+**On Linux:**
+
+It's probably in `~/.config/unity3d/Colossal Order/Cities: Skylines/Player.log`
+
+_If not, please let us know where it is!_
+
+## Sharing
+
+To share the log file, upload it to something like Google Drive or Dropbox, make sure it's publicly accessible and send us the URL.
+
+## Identifying mod conflicts
+
+If another mod conflicts with TM:PE, details will appear in the `TMPE.log`. You'll see something like this:
 
 ```
 [Info] @ 2322974790 ThreadingExtension.OnBeforeSimulationFrame: First frame detected. Detours checked. Result: 2 missing detours
@@ -22,31 +52,3 @@ In particular, if another mod conflicts with TM:PE, details will appear in the `
 ```
 
 In the example above, another mod has altered the `ResidentAI.GetVehicleInfo` and `TouristAI.GetVehicleInfo` methods in such a way that TM:PE wasn't able to apply its own alterations to those methods.
-
-## File location
-
-**On Windows:**
-
-> `<SteamFolder>\SteamApps\common\Cities_Skylines\Cities_Data\`
-
-Note: The `<SteamFolder>` is usually found at `C:\Program Files (x86)\Steam`.
-
-**On Mac:**
-
-Navigate to:
-
-> `Users > username > Library > Application Support > Steam > steamapps > common > Cities_Skylines`
-
-Then right-click and select "Show Package Options" (Yosemite users: Choose "Open in new tab" instead). The log can then be found in:
-
-> `Contents > TMPE.log`
-
-**On Linux:**
-
-It's probably in `~/.config/unity3d/Colossal Order/Cities: Skylines/Player.log`
-
-_If not, please let us know where it is!_
-
-## Sharing
-
-To share the log file, upload it to something like Google Drive or Dropbox, make sure it's publicly accessible and send us the URL.
