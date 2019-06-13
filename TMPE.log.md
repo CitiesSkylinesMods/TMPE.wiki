@@ -18,9 +18,9 @@ Navigate to:
 
 > `Users/username/Library/Application Support/Steam/steamapps/common/Cities_Skylines`
 
-Then right-click `Cities` and choose **Show Package Options** (Yosemite users: Choose **Open in new tab** instead, then click on the new tab), then navigate to:
+Then right-click `Cities` and choose **Show Package Options** (Yosemite users: Choose **Open in new tab** instead, then click on the new tab), then you can find the log file in:
 
-> `Contents > TMPE.log`
+> `Contents/TMPE.log`
 
 **On Linux:**
 
