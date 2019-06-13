@@ -16,9 +16,9 @@ Note: The `<SteamFolder>` is usually found at `C:\Program Files (x86)\Steam`.
 
 Navigate to:
 
-> `Users > username > Library > Application Support > Steam > steamapps > common`
+> `Users/username/Library/Application Support/Steam/steamapps/common/Cities_Skylines`
 
-Then right-click `Cities_Skylines` and choose **Show Package Options** (Yosemite users: Choose **Open in new tab** instead, then click on the new tab), then navigate to:
+Then right-click `Cities` and choose **Show Package Options** (Yosemite users: Choose **Open in new tab** instead, then click on the new tab), then navigate to:
 
 > `Contents > TMPE.log`
 
