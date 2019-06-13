@@ -38,6 +38,10 @@ The file is called **`Player.log`** and can be found at:
 
 > ```~/.config/unity3d/Colossal Order/Cities: Skylines/Player.log```
 
+**TM:PE users only:**
+
+There's an additional log file you might be interested in: [[TMPE.log]]
+
 ### Sharing your log file
 
 Where are you contacting us?
