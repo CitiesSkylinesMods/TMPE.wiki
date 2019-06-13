@@ -18,9 +18,10 @@
 
 * [[General]]
 * [[Gameplay]]
-* [[Policies and Restrictions]]
+* [[Policies]]
 * [[Overlays]]
 * [[Maintenance]]
+* [Fine Tuning](./Global-Configuration)
 
 ### [[Toolbar]]:
 
@@ -61,9 +62,6 @@
 * Vehicles:
     * [[Reckless Drivers]]
     * [[Realistic Speeds]]
-* Files:
-    * [[Global Configuration]]
-    * [[TMPE.log]]
 
 ### For Creators:
 
