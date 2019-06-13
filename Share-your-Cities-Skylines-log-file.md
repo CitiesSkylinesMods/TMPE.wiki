@@ -16,7 +16,7 @@ If the problem happens every time you load the game or a save, it will help us g
 
 ### Log file locations
 
-First, locate your log file...
+Location depends on operating system...
 
 **Windows:**
 
