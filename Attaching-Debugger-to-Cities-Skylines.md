@@ -76,16 +76,6 @@ Now run the game and attach **dnSpy**:
 
 That's it, you are debugging. Now your mods are sure to be bugless :P 
 
-### Reverting
-
-If you want to return the game back to normal:
-
-* Exit the game
-* Replace the downloaded ```mono.dll`` with your backup of the original ```mono.dll```
-* Start the game
-
-I'm sure you can work out how to simplify or automate toggling between the two ```mono.dll``` files :)
-
 ### Tips
 
 * Use **Search** tab _(Ctrl+Shift+K)_ for to find class, property, field, method, etc...
@@ -98,3 +88,13 @@ I'm sure you can work out how to simplify or automate toggling between the two `
     * After sorting assemblies, it's usually the first instance of a listed file
     * Once you know which one it is, you can safely remove the other from Assembly Explorer
 * Don't rebuild your mod library with game running, otherwise you'll have to clear Assembly Explorer and open the modules again, which means the duplicates come back
+
+### Reverting
+
+If you want to return the game back to normal:
+
+* Exit the game
+* Replace the downloaded ```mono.dll`` with your backup of the original ```mono.dll```
+* Start the game
+
+I'm sure you can work out how to simplify or automate toggling between the two ```mono.dll``` files :)
