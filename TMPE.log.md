@@ -30,7 +30,7 @@ _If not, please let us know where it is!_
 
 ## Sharing
 
-To share the log file, upload it to something like Google Drive or Dropbox, make sure it's publicly accessible and send us the URL.
+See: [Sharing your log](./Share-your-Cities-Skylines-log-file#sharing-your-log-file)
 
 ## Identifying mod conflicts
 
