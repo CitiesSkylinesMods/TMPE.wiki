@@ -25,9 +25,9 @@ There are many possible causes for this, including:
 
 ### TM:PE users: Try these first...
 
-* In [[Policies and Restrictions]] settings, disable **Ban private cars and trucks on bus lanes**
+* In [[Policies]] settings, disable **Ban private cars and trucks on bus lanes**
     * If that fixed it, please [[Report a bug]] (Ref: #85)
-* In [[Policies and Restrictions]] settings, set **[[Vehicle restriction aggression]]** to **Low**
+* In [[Policies]] settings, set **[[Vehicle restriction aggression]]** to **Low**
     * If that fixed it, your [[Vehicle Restrictions]] and/or [[Speed Limits]] are the problem
     * A route that's too slow or incurs too many restriction penalties will prevent routing
 * Check your [[Lane Connectors]] and [[Lane Arrows]] - can vehicles reach their destinations? ([example](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/256))
