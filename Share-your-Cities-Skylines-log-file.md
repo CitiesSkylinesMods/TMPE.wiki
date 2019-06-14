@@ -4,7 +4,7 @@ The log file contains detailed information about any errors that have occurred, 
 
 ### Please save us some time...
 
-If the problem happens every time you load the game or a save, it will help us greatly if you can do the following before sending us the log file:
+Working out which mods you use by looking at the normal log file takes ages. If the problem happens every time you load the game or a save, it will help us greatly if you can do the following before sending us the log file:
 
 1. Subscribe [Mods Listing](https://steamcommunity.com/sharedfiles/filedetails/?id=588691634) mod
     * This adds a human-readable list of your active mods to the log file
@@ -48,7 +48,7 @@ Where are you contacting us?
 
 **On Steam**
 
-Log files are too big for Steam, so you'll have to upload the file somewhere else (Google Drive, DropBox, or some other file sharing site), make sure it's publicly viewable, and post the share URL in a comment.
+Log files are too big for Steam, so you'll have to upload the file somewhere else (use **Google Drive**, **DropBox**, or some other proper file sharing site), make sure it's publicly viewable, and post the share URL in a comment.
 
 > Do NOT put the log file on "Pastebin" (size limit is much too small for C:SL log files) or "Dochub" (very difficult and slow for us to read through).
 
