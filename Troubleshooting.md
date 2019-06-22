@@ -2,17 +2,27 @@ Solutions to some common problems are listed below.
 
 ### Known bugs
 
+> ## UPDATE (June 2019)
+> If you are seeing vehicles despawn after updating your roads or rails, it's caused by a ["vibrating nodes" bug in the base game](https://forum.paradoxplaza.com/forum/index.php?threads/cities-skylines-steam-vibrating-node-replicable-bug.1187861/).
+>  
+> We are tracking this issue here:
+>  
+> * [#277](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/277) (vanilla game bug): Vehicles despawning after altering nearby roads/tracks
+>  
+> Subscribe and enable the [Broken Nodes Detector](https://steamcommunity.com/sharedfiles/filedetails/?id=1777173984) mod. It will find and highlight the broken nodes on the map. Read the mod description page for more details.
+>  
+> Once you find a broken node, either move it (with Move It mod) or bulldoze it. Vehicles should then stop despawning. Repeat the process each time you notice the vehicle despawn problem.
+
 We have replicated the following bugs and have temporary workarounds:
 
 * [#259](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/259): "Looking for parking" infinite loop / vehicle stuck in road looking for parking
-* [#277](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/277) (vanilla game bug): Vehicles despawning after altering nearby roads/tracks
 * [#273](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/273) (vanilla game bug): Tourists unable to leave via 2-way outside connections
 * [#225](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/225): Lane changes at toll booths
 * See also: Recently fixed bugs at bottom of the page
 
 We have not yet been able to replicate the following bugs, and are seeking more feedback from users:
 
-* [#244](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/244): Changing roads (adding junctions, upgrading, etc) breaks nearby transport routes
+* [#244](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/244): Changing roads (adding junctions, upgrading, etc) breaks nearby transport routes - it's possible this is related to the "vibrating nodes" issue mentioned in the panel above.
 
 ### Mods and Assets
 
