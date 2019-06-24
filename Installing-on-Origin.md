@@ -2,6 +2,10 @@ If you own [Cities: Skylines via Origin](https://www.origin.com/gbr/en-us/store/
 
 You can get the binaries from our [Releases](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/releases) page.
 
-Note that you'll need to do manual updates when new releases are made. Also, depending on what version of the game Origin has (we assume the latest? but it might not be...) you might need older versions of the mod.
+Assuming you are running latest version of Cities: Skylines, download and unpack the most recent `.zip` from the releases page linked above. The put the `.dll` files in the following folder:
 
-As to where to install them, we have no idea currently. If you find out, please let us know!
+> `.../Cities Skylines/Files/Mods/TrafficManager`
+
+_Make sure the `.dll` files are directly in that `TrafficManager` folder._
+
+Note that you'll need to do manual updates when new releases are made. Also, depending on what version of the game Origin has (we assume the latest? but it might not be...) you might need older versions of the mod.
