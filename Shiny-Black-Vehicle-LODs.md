@@ -8,7 +8,9 @@
 
 # Cause
 
-It's important to note that the vehicles with 'shiny black' LODs aren't usually the problem assets, they are just symptoms of some other asset that is broken (and it doesn't even have to be the same type of vehicle).
+> Some users are completely unaffected by this issue. It seems to be most prevalent on older computers with weak graphics cards, but that's just a hunch. Just because other users claim an asset is working isn't a guarantee that it will work on your computer.
+
+The vehicles with 'shiny black' LODs aren't usually the problem assets; they are symptoms of some other broken asset that (and it doesn't even have to be the same type of vehicle).
 
 The problem is caused by an as-yet-unknown fault in a vehicle asset, which causes other vehicle assets to exhibit 'shiny black LODs'.
 
