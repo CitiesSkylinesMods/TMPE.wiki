@@ -32,9 +32,12 @@ If the error occurs in-game, look for:
 
 ### Symptom 4:
 
-If the error occurs, look for:
+If the error occurs, look for _either_ of these in the log file:
 
-* `at WaterSimulation.LockWaterSource ...`
+* `at WaterSimulation.LockWaterSource ...`, and/or
+* `at ImprovedPublicTransport2.Detour.VehicleManagerMod.ReleaseWaterSource`
+
+It's basically same problem, but reported from different perspectives.
 
 ### Symptom 5:
 
@@ -84,9 +87,9 @@ For background information, see [this topic](https://steamcommunity.com/app/2557
 
 ### Symptom 4
 
-This appears to be caused by the [Climate Control](https://steamcommunity.com/sharedfiles/filedetails/?id=629713122) mod which hasn't been updated for a long time.
+This appears to be caused by the [Climate Control](https://steamcommunity.com/sharedfiles/filedetails/?id=629713122) mod which hasn't been updated for a long time and now conflicts with Improved Public Transport 2.
 
-For background information, see [this topic](https://steamcommunity.com/app/255710/discussions/0/1649919326320915422/).
+For background information, see [this topic](https://steamcommunity.com/app/255710/discussions/0/1649919326320915422/) or [this topic](https://steamcommunity.com/app/255710/discussions/0/1643166649094694336/).
 
 ### Symptom 5:
 
