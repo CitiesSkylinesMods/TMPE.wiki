@@ -2,7 +2,10 @@
 
 ### [[Shiny Black Vehicle LODs]]:
 
-* [Small Boat](https://steamcommunity.com/sharedfiles/filedetails/?id=667891104)
+> We have no idea how one vehicle could cause problems with the LODs of other vehicles - if anyone finds out what root cause is, please let us know!
+
+* [Small Boat](https://steamcommunity.com/sharedfiles/filedetails/?id=667891104) - confirmed to cause issue
+* [Taurus Cargo](https://steamcommunity.com/sharedfiles/filedetails/?id=457431411)- _a possible cause of the issue_
 
 ### [[Vehicle LODs are flashing]]:
 
