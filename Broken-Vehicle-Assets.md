@@ -5,7 +5,9 @@
 > We have no idea how one vehicle could cause problems with the LODs of other vehicles - if anyone finds out what root cause is, please let us know!
 
 * [Small Boat](https://steamcommunity.com/sharedfiles/filedetails/?id=667891104) - confirmed to cause issue
-* [Taurus Cargo](https://steamcommunity.com/sharedfiles/filedetails/?id=457431411)- _a possible cause of the issue_
+* [Small Ship](https://steamcommunity.com/sharedfiles/filedetails/?id=931760630) - derived from the 'Small Boat' asset above, so possibly has the same issue
+* [Taurus Cargo](https://steamcommunity.com/sharedfiles/filedetails/?id=457431411) - some mentions of this asset causing problems, but haven't been able to 100% confirm yet
+* [BR 187 - BLS/Wascosa (8Cars)](https://steamcommunity.com/sharedfiles/filedetails/?id=1557982704) - possible cause of issue, asset author is investigating (June 2019)
 
 ### [[Vehicle LODs are flashing]]:
 
