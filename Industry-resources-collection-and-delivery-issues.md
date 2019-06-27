@@ -1,4 +1,7 @@
-> # Note: This bug is fixed by 10.18 release - if you still have this problem, please let us know!
+> Article verified: June 2019
+
+> # Fixed!  
+> This bug is fixed by 10.18 release - if you still have this problem, please let us know!
 
 # Symptom
 
@@ -14,7 +17,7 @@ This is likely a bug in TM:PE:
 
 * [#85](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/85): "Ban cars/trucks on bus lanes" causes issues with industry
 
-The issue is caused by the **Ban private cars and trucks on bus lanes** option in [[Policies and Restrictions]] settings.
+The issue is caused by the **Ban private cars and trucks on bus lanes** option in [[Policies]] settings.
 
 We have been able to reproduce the error and are investigating how to fix it.
 
@@ -26,9 +29,9 @@ If you have the Adjustable Business Consumption mod, try disabling it to see if 
 
 For the bug in TM:PE, you can work around it by doing one of the following:
 
-* In [[Policies and Restrictions]] settings, disable **Ban private cars and trucks on bus lanes** option
+* In [[Policies]] settings, disable **Ban private cars and trucks on bus lanes** option
     * This completely solves the industry problem, but cars and trucks will start using bus lanes like normal roads
-* In [[Policies and Restrictions]] settings, set **Vehicle restrictions aggression** to **Medium** or **Low**
+* In [[Policies]] settings, set **Vehicle restrictions aggression** to **Medium** or **Low**
     * This partially solves the industry problem, but with fewer cars and trucks driving on bus lanes
 
 # Fixed?
