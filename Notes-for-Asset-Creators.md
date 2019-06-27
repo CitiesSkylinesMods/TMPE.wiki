@@ -14,7 +14,7 @@ Excessively large capacities on public transport vehicles can cause them to get 
 
 ## Vehicle speeds
 
-Likewise, don't make crazy fast or slow vehicles as it can confuse the AIs. Try and keep their speeds similar to their vanilla vehicle counterparts.
+Don't make crazy fast or slow vehicles as it can confuse the AIs. Try and keep their speeds similar to their vanilla vehicle counterparts.
 
 Boats in particular are very fussy:
 
@@ -27,6 +27,8 @@ Boats in particular are very fussy:
 This is a common problem with vehicle assets, and people often ask if it's TM:PE that's causing the problem.
 
 It's not. See: [[Vehicle LODs are flashing]]
+
+Make sure your [**Illumination** (```_i```) and/or **Color** (```_c```) maps](https://cslmodding.info/asset/vehicle/) include indicators, brake lights, etc.
 
 ## Vehicles driving over road medians
 
