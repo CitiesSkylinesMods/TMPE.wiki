@@ -1,3 +1,5 @@
+> Article verified: June 2019
+
 # Symptoms
 
 These issues can affect trains, metros, monorails, trams, or any other tracked network (and sometimes bus routes too):
@@ -43,6 +45,13 @@ Where possible, try and avoid tiny segments, particularly if using mods such as 
 * Every metro station needs to be connected to the Depot so that trains from the Depot can reach the station.
 * Metro station should be _smaller_ than 192 meters long (try 144m to see if that works).
 * Ensure no sharp bends, they are particularly problematic with metro tracks!
+
+### Broken Nodes Bug
+
+There's a bug in vanilla game that can affect path finding, causing vehicles not to spawn or to despawn.
+
+* Subscribe and enable [Broken Nodes Detector](https://steamcommunity.com/sharedfiles/filedetails/?id=1777173984)
+* Read it's mod description page to learn how to use it
 
 # Fixed?
 
