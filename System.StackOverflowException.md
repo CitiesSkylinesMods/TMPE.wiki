@@ -1,3 +1,5 @@
+> Article verified: June 2019
+
 # Symptom
 
 A `System.StackOverflowException` error occurs and game might crash to desktop.
