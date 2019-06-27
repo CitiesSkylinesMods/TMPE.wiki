@@ -1,6 +1,8 @@
 > Know a broken asset that's not on the list? Please let us know!!
 
-### [[Shiny Black Vehicle LODs]]:
+### Vehicle LODs Turn Black
+
+Troubleshooting guide: [[Shiny Black Vehicle LODs]]
 
 > We have no idea how one vehicle could cause problems with the LODs of other vehicles - if anyone finds out what root cause is, please let us know!
 
@@ -9,7 +11,9 @@
 * [Taurus Cargo](https://steamcommunity.com/sharedfiles/filedetails/?id=457431411) - some mentions of this asset causing problems, but haven't been able to 100% confirm yet
 * [BR 187 - BLS/Wascosa (8Cars)](https://steamcommunity.com/sharedfiles/filedetails/?id=1557982704) - possible cause of issue, asset author is investigating (June 2019)
 
-### [[Vehicle LODs are flashing]]:
+### Vehicle LODs Flashing:
+
+Troubleshooting guide: [[Vehicle LODs are flashing]]
 
 > **Users:** If you still want to use the vehicle, you could try an extreme option: [Disable LODs!](https://steamcommunity.com/sharedfiles/filedetails/?id=1680642819)  
 >  
