@@ -1,3 +1,5 @@
+> Article verified: June 2019
+
 # Symptom
 
 * No audio from Cities: Skylines
