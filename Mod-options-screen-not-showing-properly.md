@@ -1,3 +1,5 @@
+> Article verified: June 2019
+
 > # FIXED!
 > These issues are fixed since May 2019
 
