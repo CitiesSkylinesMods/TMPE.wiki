@@ -1,3 +1,5 @@
+> Article verified: June 2019
+
 # Symptom
 
 Both of these must be true:
