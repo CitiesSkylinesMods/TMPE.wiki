@@ -1,3 +1,5 @@
+> Article verified: June 2019
+
 # Symptom
 
 One or more of the following may occur:
@@ -33,7 +35,7 @@ When using DLS, you might see traffic jams caused by vehicles all trying to use 
 
 If traffic is not behaving properly at highway junctions:
 
-* **Enable highway-specific lane merging/splitting rules** in [[Policies and Restrictions]] settings
+* **Enable highway-specific lane merging/splitting rules** in [[Policies]] settings
 
 # Fixed?
 
