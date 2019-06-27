@@ -1,3 +1,5 @@
+> Article verified: June 2019
+
 # Symptom
 
 * Cars are driving through red traffic lights
