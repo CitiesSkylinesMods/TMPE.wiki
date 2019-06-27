@@ -1,4 +1,6 @@
-> Know a broken asset that's not on the list? Please let us know!!
+> Article verified: June 2019
+
+If you know of a broken asset that's not on the list, please let us know!!
 
 ### Vehicle LODs Turn Black
 
