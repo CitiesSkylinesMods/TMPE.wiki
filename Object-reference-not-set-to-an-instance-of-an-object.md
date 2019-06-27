@@ -34,7 +34,9 @@ What we're interested in is the stuff that appears on the next few lines after t
 
 > There will be loads more causes not listed above, we'll add to the list as we find them
 
-Another cause of the error is Ploppabe RICO buildings that include content that requires a DLC you don't have. Here's how to (hopefully) work out which building causes the problem:
+There are reports that **Service Vehicles Manager** also causes the error, although we haven't seen a log file to confirm.
+
+Another cause of the error is **Ploppabe RICO** buildings that include content that requires a DLC you don't have. Here's how to (hopefully) work out which building causes the problem:
 
 1. Look at the lines _above_ the error in your log file
 2. See if there are any assets mentioned
@@ -48,6 +50,6 @@ Another cause of the error is Ploppabe RICO buildings that include content that 
 
 If TM:PE is causing the error, please let us know: [[Report a bug]]
 
-Otherwise, ask for help in [Steam discussion forums](https://steamcommunity.com/app/255710/discussions/). If we see any topics about this issue in there we try and investigate _if we have time_ and will update this guide accordingly.
+Otherwise, ask for help in [Steam discussion forums](https://steamcommunity.com/app/255710/discussions/). If we see any topics about this issue in there we try and investigate _if we have time_ and will update this guide accordingly. Remember to [share your log file](./Share-your-Cities-Skylines-log-file)!
 
 Other issues? See: [[Troubleshooting]]
