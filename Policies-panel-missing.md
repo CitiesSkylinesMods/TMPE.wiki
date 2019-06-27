@@ -1,4 +1,6 @@
-> Note: This issue relates to the vanilla game [city and district policies](https://skylines.paradoxwikis.com/Policies), _not_ the TM:PE [[Policies]] settings.
+> > Article verified: June 2019
+
+Note: This issue relates to the vanilla game [city and district policies](https://skylines.paradoxwikis.com/Policies), _not_ the TM:PE [[Policies]] settings.
 
 # Symptoms
 
