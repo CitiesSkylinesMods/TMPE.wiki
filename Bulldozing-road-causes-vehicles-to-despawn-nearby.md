@@ -1,3 +1,5 @@
+> Article verified: June 2019
+
 > # Fixed
 > This bug was fixed in TM:PE version 10.18, however there is a related bug (in vanilla game, which also affects TM:PE) - see [Issue #277](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/277) for details.
 
