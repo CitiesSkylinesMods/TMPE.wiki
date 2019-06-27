@@ -1,3 +1,5 @@
+> Article verified: June 2019
+
 # Symptom
 
 * Bus routes are taking huge detours rather than shortest route
@@ -17,14 +19,14 @@ We are investigating two possible bugs in TM:PE:
 Try these things in this order:
 
 1. Unsubscribe any roads on this list: [[Broken Road Assets]].
-2. In [[Policies and Restrictions]] settings, set **Vehicle restrictions aggression** to **Low**.
+2. In [[Policies]] settings, set **Vehicle restrictions aggression** to **Low**.
     * Did that fix it? If so, make sure there aren't any [[vehicle restrictions]] blocking the desired route
     * Note: There are other things it could have fixed, which you should also check, see: [[Vehicle Restriction Aggression]]
 3. Check the [[Speed Limits]] applied to bus lanes and adjacent normal road lanes:
     * If the normal lanes are faster, busses will prefer them
     * Try making bus lanes +10 faster than the normal road lanes
 4. Busses might need more places to change lanes in order to reach a bus lane:
-    * In [[Policies and Restrictions]] settings, enable **Busses may ignore lane arrows**
+    * In [[Policies]] settings, enable **Busses may ignore lane arrows**
     * At junctions along the route:
         * If you use [[Lane Connectors]], make sure they facilitate the required lane changes
         * If you use [[Timed Traffic Lights]], make sure they have 'green time' for the required route
