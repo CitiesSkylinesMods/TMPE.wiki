@@ -1,3 +1,5 @@
+> Article verified: June 2019
+
 # Symptom
 
 * In a new city, houses are built but nobody moves in to them
@@ -38,7 +40,7 @@ To diagnose issues with outside connections, see: [[Outside connections not work
 ### TM:PE Users
 
 * Check your [[Vehicle Restrictions]]:
-    * In [[Policies and Restrictions]] settings, set [[Vehicle Restriction Aggression]] to **Low**
+    * In [[Policies]] settings, set [[Vehicle Restriction Aggression]] to **Low**
     * If that works, you've blocked some routes with vehicle restrictions
 * Check your [[Junction Restrictions]]:
     * Did you block pedestrian crossings near a station?
