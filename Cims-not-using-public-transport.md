@@ -78,4 +78,6 @@ Try disabling mods like that, exit to desktop and then reload the game to see wh
 
 If not, and you feel it's an issue with TM:PE, please let us know: [[Report a bug]]
 
+You might have hit vehicle or citizen limits, see: [[Vehicles not spawning]]
+
 Something else? See: [[Troubleshooting]]
