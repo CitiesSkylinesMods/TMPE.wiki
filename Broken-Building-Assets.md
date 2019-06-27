@@ -1,3 +1,5 @@
+> Article verified: June 2019
+
 ## Game breaking
 
 These can crash the game or throw up errors in-game:
