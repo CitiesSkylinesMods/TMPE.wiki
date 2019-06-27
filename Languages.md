@@ -1,5 +1,7 @@
 TM:PE includes translations for the following languages:
 
+The language can be changed in [[General]] [[Settings]].
+
 |[Code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)|[Language](./Localisation)|[Caption](./General)|Coverage|
 |:---:|:---|:---|:---:|
 |`zh`|Chinese|中文 (简体)|99%|
@@ -15,7 +17,5 @@ TM:PE includes translations for the following languages:
 |`ru`|Russian|русский язык|98%|
 |`es`|Spanish|Español|72%|
 |`zh-tw`|Taiwanese|中文 (繁體)|73%|
-
-The language can be changed in [[General]] [[Settings]].
 
 If you would like to contribute new or updated translations, please see our [Localisation Guidelines](./Localisation).
