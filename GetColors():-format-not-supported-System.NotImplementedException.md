@@ -1,3 +1,5 @@
+> Article verified: June 2019
+
 # Symptom
 
 You see an error message similar to the following (either on-screen or in the log file):
