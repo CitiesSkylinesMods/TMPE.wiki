@@ -1,3 +1,5 @@
+> Article verified: June 2019
+
 Solutions to some common problems are listed below.
 
 ### Known bugs
