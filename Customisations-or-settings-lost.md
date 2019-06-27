@@ -1,3 +1,5 @@
+> Article verified: June 2019
+
 # Symptom
 
 One or both of the following occurs:
