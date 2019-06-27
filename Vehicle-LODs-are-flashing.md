@@ -1,3 +1,5 @@
+> Article verified: June 2019
+
 # Symptom
 
 > **LOD** means **Level of Detail**. When you zoom out, the game uses simplified LOD models and textures for assets (cims, buildings, vehicles, etc) to reduce graphics workload.
