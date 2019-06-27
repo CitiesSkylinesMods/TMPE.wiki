@@ -1,4 +1,6 @@
-> This guide is also applicable to the Content Manager > Assets screen too.
+> Article verified: June 2019
+
+Note: This guide is also applicable to the `Content Manager > Assets` screen too.
 
 # Symptom
 
