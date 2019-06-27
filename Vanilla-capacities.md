@@ -1,3 +1,5 @@
+> Article verified: June 2019
+
 The table below shows the capacities of various types of vehicle from the base game.
 
 ### Why is this important?
