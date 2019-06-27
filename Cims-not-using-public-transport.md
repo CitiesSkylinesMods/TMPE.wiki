@@ -1,3 +1,5 @@
+> Article verified: June 2019
+
 # Symptoms
 
 * Cims aren't using public transport
@@ -53,7 +55,7 @@ This can be caused by:
 
 ### Traffic Manager: President Edition:
 
-* In [[Policies and Restrictions]] settings, set **Vehicle restrictions aggression** to **Low** - if that works, your vehicle restrictions are causing the problem.
+* In [[Policies]] settings, set **Vehicle restrictions aggression** to **Low** - if that works, your vehicle restrictions are causing the problem.
 * Check your [[Junction Restrictions]] - in particular, disabled pedestrian crossings can sometimes [confuse the pathfinder](https://github.com/VictorPhilipp/Cities-Skylines-Traffic-Manager-President-Edition/issues/168)
 
 ### [Metro Overhaul Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=816260433) (MOM) users:
