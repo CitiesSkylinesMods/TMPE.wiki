@@ -15,9 +15,7 @@ Troubleshooting guide: [[Shiny Black Vehicle LODs]]
 
 Troubleshooting guide: [[Vehicle LODs are flashing]]
 
-> **Users:** If you still want to use the vehicle, you could try an extreme option: [Disable LODs!](https://steamcommunity.com/sharedfiles/filedetails/?id=1680642819)  
->  
-> **Asset creators:** Fix your LODs! Specifically the [**Illumination** (```_i```) and/or **Color** (```_c```) maps](https://cslmodding.info/asset/vehicle/).
+> If you still want to use the vehicle, you could try an extreme option: [Disable LODs!](https://steamcommunity.com/sharedfiles/filedetails/?id=1680642819)
 
 * [Royal Mail Van Transit](https://steamcommunity.com/sharedfiles/filedetails/?id=1549566008)
 * We'll list more as we find them
