@@ -1,3 +1,5 @@
+> Article verified: June 2019
+
 # Symptom
 
 * My city is filled with lots of red cars.
