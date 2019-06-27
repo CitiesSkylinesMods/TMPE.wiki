@@ -1,3 +1,5 @@
+> Article verified: June 2019
+
 # Symptom
 
 When zoomed out, road LODs are either:
