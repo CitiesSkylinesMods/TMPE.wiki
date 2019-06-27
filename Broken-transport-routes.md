@@ -1,3 +1,5 @@
+> Article verified: June 2019
+
 # Symptoms
 
 Any of the following:
@@ -46,6 +48,11 @@ If a route is so horribly broken that it's beyond repair, you can delete it as f
 If you have some time, click the image below for a youtube video showing how to deal with broken routes:
 
 [![Fixing routes](http://img.youtube.com/vi/V40FuyQywGs/0.jpg)](http://www.youtube.com/watch?v=V40FuyQywGs)
+
+Sometimes it's caused by a broken node (vanilla game bug):
+
+* Subscribe and enable [Broken Node Detector](https://steamcommunity.com/sharedfiles/filedetails/?id=1777173984)
+* Read mod description on the workshop page for the mod to learn how to use it
 
 # Fixed?
 
