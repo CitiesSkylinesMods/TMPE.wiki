@@ -1,3 +1,5 @@
+> Article verified: June 2019
+
 If you just copy the game to a new drive, things go horribly wrong - especially with mods.
 
 ## Correct Procedure:
