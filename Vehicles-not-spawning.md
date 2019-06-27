@@ -1,3 +1,5 @@
+> Article verified: June 2019
+
 # Symptoms
 
 Any of the following:
@@ -23,6 +25,11 @@ There are many possible causes for this, including:
 
 # Solutions
 
+### Make sure there are no broken nodes
+
+* Subscribe and enable [Broken Mods Detector](https://steamcommunity.com/sharedfiles/filedetails/?id=1777173984)
+* Read mod description page to learn how to use it
+
 ### TM:PE users: Try these first...
 
 * In [[Policies]] settings, disable **Ban private cars and trucks on bus lanes**
@@ -45,6 +52,7 @@ Install the **[Watch It](https://steamcommunity.com/sharedfiles/filedetails/?id=
     * Use [Cargo Hold Fix](https://steamcommunity.com/sharedfiles/filedetails/?id=1721492498) mod to ensure cargo vehicles are more fully filled with cargo.
     * Use [Advanced Vehicle Options](https://steamcommunity.com/sharedfiles/filedetails/?id=1548831935) to increase capacity of vehicles. Don't go crazy - AIs get confused if the capacity is too big (see: [[Vanilla Capacities]]).
     * Use [Crazy Tourist Fix](https://steamcommunity.com/sharedfiles/filedetails/?id=1759269367) mod prevent tourists getting stuck in your city.
+    * If you have a decent computer, you could try [More Vehicles Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=1764208250) which increases the vehicle limit
 * **Citizen limit reached?**
     * Use [Hide It](https://steamcommunity.com/sharedfiles/filedetails/?id=1591417160) or [Remove All Animals](https://steamcommunity.com/sharedfiles/filedetails/?id=1706704781) mods to despawn animals (which count towards citizen limit)
     * Use [Rebalanced Industries](https://steamcommunity.com/sharedfiles/filedetails/?id=1562650024) mod to reduce number of outdoor workers in industry areas.
