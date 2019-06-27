@@ -1,3 +1,6 @@
+> Article verified: June 2019  
+> TM:PE 10.21 fixes the lane changing issue mentioned below
+
 > Cars changing lanes at toll booths? See: [Issue #225](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/225)
 
 # Symptoms
