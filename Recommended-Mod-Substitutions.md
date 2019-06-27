@@ -1,3 +1,5 @@
+> Article verified: June 2019
+
 Use this list to substitute older mods for more recent alternatives.
 
 The newer mods are faster, better supported, have more features, and, most importantly, more reliable!
