@@ -1,3 +1,5 @@
+> Article verified: June 2019
+
 # Symptom
 
 > Note: This issue might also occur with trams or metros, but so far we've only heard about it with busses.
