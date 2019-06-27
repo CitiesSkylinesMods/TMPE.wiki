@@ -1,3 +1,5 @@
+> Article verified: June 2019
+
 # Symptoms
 
 * Traffic lights are turning white
