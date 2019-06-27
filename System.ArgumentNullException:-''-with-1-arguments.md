@@ -1,3 +1,5 @@
+> Article verified: June 2019
+
 # Symptom
 
 Log file (and possibly on-screen error message) shows hundreds or even thousands of repetitions of this error:
