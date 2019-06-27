@@ -1,3 +1,5 @@
+> Article verified: June 2019
+
 # Symptom
 
 * Text missing from user interface (eg. no content in timed traffic lights panel)
@@ -23,4 +25,4 @@ Alternatively, you can change the font with one of these mods:
 
 If not, please let us know: [[Report a bug]]
 
-Other issues? See: [[Troubleshooting]
+Other issues? See: [[Troubleshooting]]
