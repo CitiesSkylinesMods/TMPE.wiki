@@ -1,3 +1,5 @@
+> Article verified: June 2019
+
 # Symptoms
 
 * Outside connections not working properly; some examples:
