@@ -20,6 +20,8 @@ Using [Advanced Vehicle Options](https://steamcommunity.com/sharedfiles/filedeta
 
 If a vehicle that's exhibiting the "forever boarding" problem has an unusually high capacity, try changing it (using the AVO mod) to a lower capacity. You might need to restart the game for changes to take effect (or, if you have TM:PE installed, you can try [[Clear Traffic]] to despawn all existing vehicles).
 
+You could also try [Stops & Stations](https://steamcommunity.com/sharedfiles/filedetails/?id=1776052533) mod, which allows you to reduce the number of cims waiting at bus stops, ferry ports, train stations, etc.
+
 If problems persist, try disabling mods such as **Improved Public Transport** and/or **Real Time** to see if that helps.
 
 # Fixed?
