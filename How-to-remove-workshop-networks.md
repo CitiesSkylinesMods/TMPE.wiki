@@ -1,4 +1,6 @@
-> By "workshop networks" we mean any road, rail, metro, tram or monorail, or any specialised networks derived from them, that you have subscribed to in the Steam Workshop - either as an _asset_ or a _mod containing the assets_. These things are often awesome, and I can't imagine playing the game without them, but if you improperly remove them your saves will break.
+> Article verified: June 2019
+
+By "workshop networks" we mean any road, rail, metro, tram or monorail, or any specialised networks derived from them, that you have subscribed to in the Steam Workshop - either as an _asset_ or a _mod containing the assets_. These things are often awesome, and I can't imagine playing the game without them, but if you improperly remove them your saves will break.
 
 # Symptom
 
