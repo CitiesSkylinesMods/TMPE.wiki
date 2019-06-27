@@ -1,3 +1,5 @@
+> Article verified: June 2019
+
 # Symptom
 
 * Mod is subscribed, but not showing in game
