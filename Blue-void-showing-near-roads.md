@@ -1,3 +1,5 @@
+> Article verified: June 2019
+
 # Symptom
 
 * "Blue void" gaps are appearing on or near roads, paths or tracks
