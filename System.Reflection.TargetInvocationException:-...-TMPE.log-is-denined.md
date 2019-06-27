@@ -1,3 +1,5 @@
+> Article verified: June 2019
+
 # Symptom
 
 This issue is most common on Windows for users who have tried moving the game to a different drive:
