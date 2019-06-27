@@ -1,3 +1,5 @@
+> Article verified: June 2019
+
 > # FIXED!
 > TPB has fixed the bug in the Vanilla Trees Remover mod, this issue should no longer occur!
 
