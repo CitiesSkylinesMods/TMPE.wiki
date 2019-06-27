@@ -1,3 +1,5 @@
+> Article verified: June 2019
+
 # Symptoms
 
 You will see this error on-screen - either while a savegame is loading, or in-game:
@@ -8,12 +10,12 @@ There are several variants, each caused by a different mod. You can determine wh
 
 > Note: `...` in the text below just means "there's a bunch of other stuff after the preceding text".
 
-### Symptom 1:
+### ~~Symptom 1:~~
 
-If error occurs _while game is loading_, look for:
+~~If error occurs _while game is loading_, look for:~~
 
-* `at WG_PopOnly.CommercialBuildingAIMod ...`
-* or something similar starting with `at WG_`
+* ~~`at WG_PopOnly.CommercialBuildingAIMod ...`~~
+* ~~or something similar starting with `at WG_`~~
 
 ### Symptom 2:
 
@@ -57,11 +59,11 @@ The symptoms described above are caused by other mods, not TM:PE.
 
 ### Symptom 1
 
-This is caused by the [WG Configurable Population Modifiers](https://steamcommunity.com/sharedfiles/filedetails/?id=652921941) mod, or one of the other WG population mods.
-
 > Note: Mod author states this issue has since been resolved.
 
-For background information, see [Issue #268](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/268).
+~~This is caused by the [WG Configurable Population Modifiers](https://steamcommunity.com/sharedfiles/filedetails/?id=652921941) mod, or one of the other WG population mods.~~
+
+~~For background information, see [Issue #268](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/268).~~
 
 ### Symptom 2
 
@@ -101,11 +103,11 @@ This is caused by either the Building Themes mod or a mod that alters the way zo
 
 > Make sure you are using the latest version of the WG mod - this bug should now be fixed.
 
-* Disable or unsubscribe [WG Configurable Population Modifiers](https://steamcommunity.com/sharedfiles/filedetails/?id=652921941)
-    * If you aren't using that mod, but are using another WG population mod, disable or unsubscribe that instead
-* Exit to desktop
-* Launch Cities: Skylines again
-* Try loading your savegame again
+* ~~Disable or unsubscribe [WG Configurable Population Modifiers](https://steamcommunity.com/sharedfiles/filedetails/?id=652921941)~~
+    * ~~If you aren't using that mod, but are using another WG population mod, disable or unsubscribe that instead~~
+* ~~Exit to desktop~~
+* ~~Launch Cities: Skylines again~~
+* ~~Try loading your savegame again~~
 
 ### Symptom 2:
 
