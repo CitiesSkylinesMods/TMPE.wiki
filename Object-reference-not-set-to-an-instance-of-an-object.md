@@ -1,3 +1,5 @@
+> Article verified: June 2019
+
 # Symptoms
 
 You see an error on-screen like the following:
