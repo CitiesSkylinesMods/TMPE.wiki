@@ -1,3 +1,5 @@
+> Article verified: June 2019
+
 ## CSL Modding Info
 
 A great source of information for asset creators: https://cslmodding.info/
