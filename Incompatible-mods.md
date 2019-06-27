@@ -1,3 +1,4 @@
+> Article verified: June 2019  
 > TM:PE Support Team: See details on how to maintain the [[Incompatible Mods List]]
 
 ## Overview
