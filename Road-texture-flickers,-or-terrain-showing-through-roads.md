@@ -1,3 +1,5 @@
+> Article verified: June 2019
+
 # Symptoms
 
 > Note: These issues can also occur on pedestrian paths
