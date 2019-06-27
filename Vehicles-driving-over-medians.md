@@ -1,3 +1,5 @@
+> Article verified: June 2019
+
 > Want to stop vehicles doing u-turns at junctions? See: [[Junction Restrictions]]
 
 # Symptom
