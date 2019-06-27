@@ -30,7 +30,7 @@ Try these things in this order:
     * At junctions along the route:
         * If you use [[Lane Connectors]], make sure they facilitate the required lane changes
         * If you use [[Timed Traffic Lights]], make sure they have 'green time' for the required route
-        * In [[Junction Restrictions]], enable **Vehicles going straight on may change lanes** (you can set this as default for all junctions in [[Policies and Restrictions]] settings)
+        * In [[Junction Restrictions]], enable **Vehicles going straight on may change lanes** (you can set this as default for all junctions in [[Policies]] settings)
     * If the bus still can't reach the desired lane, see: [[Flexible Bus Routing]]
 
 # Fixed?
