@@ -2,22 +2,19 @@ Use this list to substitute older mods for more recent alternatives.
 
 The newer mods are faster, better supported, have more features, and, most importantly, more reliable!
 
-> The headings are links to the newer mods, the lists are mods they replace.
-> Remember to unsubscribe any mods you don't use, and always restart Cities: Skylines app before loading a save.
-
-# [TM:PE](https://steamcommunity.com/sharedfiles/filedetails/?id=1637663252) (new version)
-
-* See [[Incompatible Mods]] for a list of mods that TM:PE replaces.
-
 # [Watch It!](https://steamcommunity.com/sharedfiles/filedetails/?id=1643902284)
 
 > If you want more customisation options, and don't need the "Limits" display, you could try [Stats](https://steamcommunity.com/sharedfiles/filedetails/?id=1410077595) mod instead of Watch It.
+
+Replaces these older mods:
 
 * [City Vitals Watch](https://steamcommunity.com/sharedfiles/filedetails/?id=410151616)
 * [Show Limits](https://steamcommunity.com/sharedfiles/filedetails/?id=494094728)
 * [Show More Limits](https://steamcommunity.com/sharedfiles/filedetails/?id=531738447)
 
 # [Hide It!](https://steamcommunity.com/sharedfiles/filedetails/?id=1591417160)
+
+Replaces these older mods:
 
 * [No More Purple Pollution](https://steamcommunity.com/sharedfiles/filedetails/?id=407270433)
 * [No Radioactive Desert and More!](https://steamcommunity.com/sharedfiles/filedetails/?id=666425898)
@@ -48,28 +45,40 @@ The newer mods are faster, better supported, have more features, and, most impor
 
 # [Find It!](https://steamcommunity.com/sharedfiles/filedetails/?id=837734529)
 
+Replaces these older mods:
+
 * [More Beautification](https://steamcommunity.com/sharedfiles/filedetails/?id=505480567)
+* [Search Box Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=540758804)
 
 # [Move It!](https://steamcommunity.com/sharedfiles/filedetails/?id=1619685021)
+
+Replaces these older mods:
 
 * [Network Nodes Editor](https://steamcommunity.com/sharedfiles/filedetails/?id=658653260)
 
 # [Resize It!](https://steamcommunity.com/sharedfiles/filedetails/?id=1577882296)
 
+Replaces these older mods:
+
 * [Advanced Toolbar](https://steamcommunity.com/sharedfiles/filedetails/?id=563229150)
-* [More Advanced Toolbar](https://steamcommunity.com/sharedfiles/filedetails/?id=1597852915)
 * [Enhanced Build Panel](https://steamcommunity.com/sharedfiles/filedetails/?id=451906822)
+* Extended Toolbar (no longer in workshop; asset ID was 451700838)
+* [More Advanced Toolbar](https://steamcommunity.com/sharedfiles/filedetails/?id=1597852915)
 
 # [Bulldoze It!](https://steamcommunity.com/sharedfiles/filedetails/?id=1627986403)
 
-* [V10Bulldoze](https://steamcommunity.com/sharedfiles/filedetails/?id=445799544)
-* [Bulldoze Everything \*Industries Compatible\*](https://steamcommunity.com/sharedfiles/filedetails/?id=1628521230)
+Replaces these older mods:
+
 * [Automatic Bulldoze \*Industries Compatible\*](https://steamcommunity.com/sharedfiles/filedetails/?id=1507233911)
 * [Automatic Bulldoze v2](https://steamcommunity.com/sharedfiles/filedetails/?id=639486063)
 * [Automatic Bulldoze Simple Edition](https://steamcommunity.com/sharedfiles/filedetails/?id=1393966192)
+* [Bulldoze Everything \*Industries Compatible\*](https://steamcommunity.com/sharedfiles/filedetails/?id=1628521230)
 * [Moledozer](https://steamcommunity.com/sharedfiles/filedetails/?id=503147777)
+* [V10Bulldoze](https://steamcommunity.com/sharedfiles/filedetails/?id=445799544)
 
 # [Show It!](https://steamcommunity.com/sharedfiles/filedetails/?id=1556715327)
+
+Replaces these older mods:
 
 > There are loads of versions of "Extended Building Information" mod...
 
@@ -83,6 +92,8 @@ The newer mods are faster, better supported, have more features, and, most impor
 
 > Use both "Fine Road" mods together (they integrate really well with each other and the game)
 
+Replaces these older mods:
+
 * [Road Anarchy](https://steamcommunity.com/sharedfiles/filedetails/?id=418556522)
 * [Road Anarchy v2](https://steamcommunity.com/sharedfiles/filedetails/?id=954034590)
 * [TCO1 - Fine Road Anarchy 2018](https://steamcommunity.com/sharedfiles/filedetails/?id=1362508329)
@@ -92,17 +103,25 @@ The newer mods are faster, better supported, have more features, and, most impor
 
 # [Network Skins](https://steamcommunity.com/sharedfiles/filedetails/?id=543722850)
 
+> There is also a Network Skins v2, but it is still in beta test.
+
+Replaces these older mods:
+
 * [No Pillars](https://steamcommunity.com/sharedfiles/filedetails/?id=463845891)
 * [Street Light Replacer](https://steamcommunity.com/sharedfiles/filedetails/?id=547126602)
 * [Tree Replacer](https://steamcommunity.com/sharedfiles/filedetails/?id=423934526)
 
 # [Extra Landscaping Tools](https://steamcommunity.com/sharedfiles/filedetails/?id=502750307)
 
+Replaces these older mods:
+
 * [Terraform Tool](https://steamcommunity.com/sharedfiles/filedetails/?id=411095553)
 * [Tree Brush](https://steamcommunity.com/sharedfiles/filedetails/?id=406723376)
 * [TreeBrush](https://steamcommunity.com/sharedfiles/filedetails/?id=423964385)
 
 # [Advanced Stop Selection](https://steamcommunity.com/sharedfiles/filedetails/?id=1394468624)
+
+Replaces these older mods:
 
 * [Multi-track Station Enabler](https://steamcommunity.com/sharedfiles/filedetails/?id=442957897)
 * [Multi-track Station Enabler 1.2.0](https://steamcommunity.com/sharedfiles/filedetails/?id=532863263)
