@@ -1,3 +1,5 @@
+> Article verified: June 2019
+
 # Symptom
 
 * Road names are distorted / unreadable on the map
