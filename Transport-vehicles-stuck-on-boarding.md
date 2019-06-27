@@ -1,3 +1,5 @@
+> Article verified: June 2019
+
 # Symptom
 
 Users describe this issue as "forever boarding", and it mostly affects busses and trains:
