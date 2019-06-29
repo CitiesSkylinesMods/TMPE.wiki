@@ -4,14 +4,14 @@ The log file contains detailed information about any errors that have occurred, 
 
 ### Please save us some time...
 
-Working out which mods you use by looking at the normal log file takes ages. If the problem happens every time you load the game or a save, it will help us greatly if you can do the following before sending us the log file:
+Working out which mods you use by looking at the normal log file takes ages. **If the problem happens every time** you load the game or a save, it will help us greatly if you can do the following before sending us the log file:
 
 1. Subscribe [Mods Listing](https://steamcommunity.com/sharedfiles/filedetails/?id=588691634) mod
     * This adds a human-readable list of your active mods to the log file
     * Without it, we have to manually check each workshop id in the log file which takes freaking ages!
 2. Enable that mod in Content Manager > Mods
     * No need to change it's options, we only want it for that list of mods in the log file
-3. Reproduce the error
+3. **Reproduce the error** (so it gets logged)
 4. Send the log file as described below...
 
 ### Log file locations
