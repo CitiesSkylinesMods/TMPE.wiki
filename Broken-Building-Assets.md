@@ -21,7 +21,7 @@ These can crash the game or throw up errors in-game:
 
 ## Bad asset configs
 
-These are broken, but filtered out by the loading process; you might as well just unsubscribe them:
+These broken assets are usually filtered out by the loading process, but you should unsubscribe them to avoid any problems:
 
 * [Antwerp Central Station](https://steamcommunity.com/sharedfiles/filedetails/?id=480362170) and [updated version](https://steamcommunity.com/sharedfiles/filedetails/?id=489654912) - `Invalid dimensions`
 * [Chlorine Treatment Plant](https://steamcommunity.com/workshop/filedetails/?id=466760694) - `Water facility cannot have water consumption or sewage accumulation`
