@@ -2,7 +2,7 @@
 
 ## Causes flickering
 
-* Moorfield House - removed from workshop, but it's ID was 1416566861 ([more info](https://steamcommunity.com/app/255710/discussions/0/1748980761791722336/?ctp=4))
+* Moorfield House - It was a pack of houses, now removed from workshop. Steam Workshop ID was 1416566861 ([more info](https://steamcommunity.com/app/255710/discussions/0/1748980761791722336/?ctp=4))
 
 ## Game breaking
 
