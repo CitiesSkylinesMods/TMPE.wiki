@@ -10,6 +10,9 @@ These can crash the game or throw up errors in-game:
     * Asset author states that this require After Dark and also PloppableRICO.
 * [Eurocorner 11 L3 3x3](https://steamcommunity.com/sharedfiles/filedetails/?id=804986196) - `System.BadImageFormatException`
 * [regency_corner_restaurant](https://steamcommunity.com/sharedfiles/filedetails/?id=1122848011) - `System.FormatException`
+* [Sagrada Familia (2026), Barcelona, CATALUNYA - Left side (1/2)](https://steamcommunity.com/sharedfiles/filedetails/?id=479191043) - `BrokenAssetException` (LOD has too many vertices)
+* [Sagrada Familia (2026), Barcelona, CATALUNYA - Right side (2/2)](https://steamcommunity.com/sharedfiles/filedetails/?id=479191809) - `BrokenAssetException` (LOD has too many vertices)
+* [Skytree with Complex](https://steamcommunity.com/sharedfiles/filedetails/?id=1478663564) - `BrokenAssetException` (LOD has too many vertices)
 * [Small Hanger no Reqs](https://steamcommunity.com/sharedfiles/filedetails/?id=438937962) - `System.IO.InvalidDataException`
 
 ## Bad asset configs
@@ -19,9 +22,13 @@ These are broken, but filtered out by the loading process; you might as well jus
 * [Antwerp Central Station](https://steamcommunity.com/sharedfiles/filedetails/?id=480362170) and [updated version](https://steamcommunity.com/sharedfiles/filedetails/?id=489654912) - `Invalid dimensions`
 * [Chlorine Treatment Plant](https://steamcommunity.com/workshop/filedetails/?id=466760694) - `Water facility cannot have water consumption or sewage accumulation`
     * Fixed version: [Chlorine Treatment Plant](https://steamcommunity.com/sharedfiles/filedetails/?id=810730321) 
+* [Etihad Tower-Abu Dhabi](https://steamcommunity.com/sharedfiles/filedetails/?id=1494819715) - `Invalid dimensions`
+* [Guangzhou(Canton) CTF Finance Centre](https://steamcommunity.com/sharedfiles/filedetails/?id=692327582) - `Invalid dimensions`
 * [Hiraya_00](https://steamcommunity.com/sharedfiles/filedetails/?id=418205510) - `FormatException: Invalid DDS Image: failed to load`
 * [HSBC Tower](https://steamcommunity.com/sharedfiles/filedetails/?id=421304643) - `Private building cannot include roads or other net types`
 * [Massachusets state house](https://steamcommunity.com/sharedfiles/filedetails/?id=965492462) - `Invalid dimensions`
+* [Tree Foundation Owner's HQ](https://steamcommunity.com/sharedfiles/filedetails/?id=457132578) - `Private building cannot include roads or other net types`
+* [Tropical Villa](https://steamcommunity.com/sharedfiles/filedetails/?id=1543164365) - `Private building cannot include roads or other net types`
 * [Volleyball Court](https://steamcommunity.com/workshop/filedetails/?id=971132208) - `wants to be a sub-building for itself`
 
 > Yeah, I know those `Invalid dimensions` buildings could be revived with Larger Footprints mod, but that mod is obsolete. The assets need updating to unique buildings or sub-buildings.
