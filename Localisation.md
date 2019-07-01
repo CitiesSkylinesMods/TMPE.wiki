@@ -52,7 +52,7 @@ Alternatively, you can send it to us any of these ways:
 
 * **Discord**: Drag-drop the file in the **# Issues** chat room
 * **Steam**: Paste a URL to the file on our workshop page
-* **GitHub Issue**: Create a new issue and choose the **Translations** option
-* [**Pastebin**](https://pastebin.com/), [**Gist**](https://gist.github.com/), or similar: Create a new paste and send us the URL. Make sure the site you use supports unicode and also provides access to a "Raw" (text-only) view of the file. 
+* **GitHub Issue**: [Click here to create a translation issue](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/new?labels=localisation%2C+triage&template=translation-update.md)
+* [**Pastebin**](https://pastebin.com/), [**Gist**](https://gist.github.com/), or similar: Create a new paste and send us the URL. Make sure the site you use supports unicode (UTF-8 encoding) and also provides access to a "Raw" (text-only) view of the file. 
 
 We always credit contributors in our release notes. We will use whatever username you are using when you send us the file - if you want a different name using, for example your Steam username, please let us know.
