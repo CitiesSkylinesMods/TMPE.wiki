@@ -1,13 +1,15 @@
 If you own [Cities: Skylines via Origin](https://www.origin.com/gbr/en-us/store/cities-skylines/cities-skylines), you won't have Steam Workshop integration so you'll have to manually download and install the mod.
 
-You can get the binaries from our [Releases](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/releases) page.
+First, make sure you have the latest version of the game. You can do this by turning on auto-update feature in Origin:
+
+![Origin auto-update](https://user-images.githubusercontent.com/1386719/60513570-811f8280-9ccf-11e9-8f34-845aa09e0d56.png)
+
+Next, download the `TMPE<verison>.zip` file from our [Releases](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/releases) page.
 
 > Ignore the `Source code` files, those are for developers.
 
-Assuming you are running latest version of Cities: Skylines, download and unpack the most recent `TMPE<verison>.zip` from the releases page linked above, then put the `.dll` files in the following folder:
-
-> `.../Cities Skylines/Files/Mods/TrafficManager`
+Unzip the file, then put the `.dll` files in the following folder: `.../Cities Skylines/Files/Mods/TrafficManager`
 
 _Make sure the `.dll` files are directly in that `TrafficManager` folder._
 
-Note that you'll need to do manual updates when new releases are made. Also, depending on what version of the game Origin has (we assume the latest? but it might not be...) you might need older versions of the mod.
+You'll have to repeat this process each time a new version of TM:PE is released.
