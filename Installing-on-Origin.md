@@ -8,7 +8,8 @@ Next, download the `TMPE<verison>.zip` file from our [Releases](https://github.c
 
 > Ignore the `Source code` files, those are for developers.
 
-Unzip the file, then put the `.dll` files in the following folder: `.../Cities Skylines/Files/Mods/TrafficManager`
+Unzip the file, then put the `.dll` files in the following folder:  
+`.../Cities Skylines/Files/Mods/TrafficManager`
 
 _Make sure the `.dll` files are directly in that `TrafficManager` folder._
 
