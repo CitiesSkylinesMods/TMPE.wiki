@@ -31,7 +31,7 @@ What we're interested in is the stuff that appears on the next few lines after t
 * `MaZy.AutobulldozeMod`
     * Unsubscribe [Automatic Bulldoze Simple Edition](https://steamcommunity.com/sharedfiles/filedetails/?id=1393966192)
     * A better alternative is [Bulldoze It!](https://steamcommunity.com/sharedfiles/filedetails/?id=1627986403)
-* `at BuildingAI.CheckUnlocking`
+* `BuildingAI.CheckUnlocking`
     * [Seems this is caused](https://steamcommunity.com/app/255710/discussions/0/1639789306556401437/?ctp=4) by the [Ploppable RICO mod](https://steamcommunity.com/sharedfiles/filedetails/?id=586012417) or maybe building assets that require that mod (see below).
 
 **Ploppabe RICO** buildings that include content from a DLC you don't own (or have installed) can cause the error:
