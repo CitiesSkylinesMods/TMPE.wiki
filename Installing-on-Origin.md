@@ -14,4 +14,6 @@ Unzip the file, then put the `.dll` files in the following folder:
 
 _Make sure the `.dll` files are directly in that `TrafficManager` folder._
 
+Load Cities: Skylines, then from the **Main Menu** go in to **Content Manager > Mods**, find **TM:PE** and **Enable** it (you only need to do this once).
+
 You'll have to repeat this process each time a new version of TM:PE is released.
