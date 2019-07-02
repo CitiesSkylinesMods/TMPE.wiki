@@ -12,14 +12,10 @@ There are several variants, each caused by a different mod. You can determine wh
 
 ### ~~Symptom 1:~~
 
-~~If error occurs _while game is loading_, look for:~~
-
 * ~~`at WG_PopOnly.CommercialBuildingAIMod ...`~~
 * ~~or something similar starting with `at WG_`~~
 
 ### Symptom 2:
-
-If error occurs _while in-game, or immediately after loading a save_, look for:
 
 * `at PassengerTrainAI.SimulationStep ...`
 * or `at PassengerTrainAI.StartPathFind ...`
@@ -27,25 +23,21 @@ If error occurs _while in-game, or immediately after loading a save_, look for:
 
 ### Symptom 3:
 
-If the error occurs in-game, look for:
-
 * `at TransportLine.GetNextStop ...`
 * followed by `at BusAI.ArriveAtTarget ...`
 
 ### Symptom 4:
 
-If the error occurs, look for _either_ of these in the log file:
-
-* `at WaterSimulation.LockWaterSource ...`, and/or
+* `at WaterSimulation.LockWaterSource ...`, and / or
 * `at ImprovedPublicTransport2.Detour.VehicleManagerMod.ReleaseWaterSource`
-
-It's basically same problem, but reported from different perspectives.
 
 ### Symptom 5:
 
-The full error in the log file will contain:
-
 * `at BuildingThemes.Detour.ZoneBlockDetour ...`
+
+### Symptom 6:
+
+* `at BuildingAI.EnsureCitizenUnits ...`
 
 ### Different symptom?
 
@@ -61,9 +53,7 @@ The symptoms described above are caused by other mods, not TM:PE.
 
 > Note: Mod author states this issue has since been resolved.
 
-~~This is caused by the [WG Configurable Population Modifiers](https://steamcommunity.com/sharedfiles/filedetails/?id=652921941) mod, or one of the other WG population mods.~~
-
-~~For background information, see [Issue #268](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/268).~~
+~~This is caused by the [WG Configurable Population Modifiers](https://steamcommunity.com/sharedfiles/filedetails/?id=652921941) mod, or one of the other WG population mods. For background information, see [Issue #268](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/268).~~
 
 ### Symptom 2
 
@@ -71,7 +61,7 @@ This appears to be caused by the [Metro Overhaul Mod](https://steamcommunity.com
 
 > WARNING: Don't just unsubscribe it; go through procedure in the Solution section below first.
 
-It appears that MOM is not correctly handling deletion of metro assets or routes (we don't know enough about MOM to say for sure).
+It appears that MOM is not correctly handling deletion of metro assets or routes (we don't know enough about MOM to say for sure). For background information, see [Issue #82](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/82).
 
 > Your log file might also include something like this:
 >  
@@ -79,35 +69,27 @@ It appears that MOM is not correctly handling deletion of metro assets or routes
 >  
 > While `TrafficManager` is mentioned in the extended error message, it's not the cause of the error -  it's affected by the error. 
 
-For background information, see [Issue #82](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/82).
-
 ### Symptom 3
 
-This appears to be caused by [Transport Lines Manager](https://steamcommunity.com/sharedfiles/filedetails/?id=1312767991) mod.
-
-For background information, see [this topic](https://steamcommunity.com/app/255710/discussions/0/1333474229067283692/).
+This appears to be caused by [Transport Lines Manager](https://steamcommunity.com/sharedfiles/filedetails/?id=1312767991) mod. For background information, see [this topic](https://steamcommunity.com/app/255710/discussions/0/1333474229067283692/).
 
 ### Symptom 4
 
-This appears to be caused by the [Climate Control](https://steamcommunity.com/sharedfiles/filedetails/?id=629713122) mod which hasn't been updated for a long time and now conflicts with Improved Public Transport 2.
-
-For background information, see [this topic](https://steamcommunity.com/app/255710/discussions/0/1649919326320915422/) or [this topic](https://steamcommunity.com/app/255710/discussions/0/1643166649094694336/).
+This appears to be caused by the [Climate Control](https://steamcommunity.com/sharedfiles/filedetails/?id=629713122) mod which hasn't been updated for a long time and now conflicts with Improved Public Transport 2. For background information, see [this topic](https://steamcommunity.com/app/255710/discussions/0/1649919326320915422/) or [this topic](https://steamcommunity.com/app/255710/discussions/0/1643166649094694336/).
 
 ### Symptom 5:
 
 This is caused by either the Building Themes mod or a mod that alters the way zoning works (we do not yet know which mod causes it).
+
+### Symptom 6:
+
+Cause is currently unknown.
 
 # Solutions
 
 ### Symptom 1:
 
 > Make sure you are using the latest version of the WG mod - this bug should now be fixed.
-
-* ~~Disable or unsubscribe [WG Configurable Population Modifiers](https://steamcommunity.com/sharedfiles/filedetails/?id=652921941)~~
-    * ~~If you aren't using that mod, but are using another WG population mod, disable or unsubscribe that instead~~
-* ~~Exit to desktop~~
-* ~~Launch Cities: Skylines again~~
-* ~~Try loading your savegame again~~
 
 ### Symptom 2:
 
@@ -146,6 +128,10 @@ We do not yet have a confirmed solution to this issue, but you could try:
 
 * Disable Building Themes mod, or
 * Disable any mods that alter zoning
+
+### Symptom 6:
+
+No solution currently :(
 
 # Fixed?
 
