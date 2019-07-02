@@ -4,7 +4,7 @@ First, make sure you have the latest version of the game. You can do this by tur
 
 ![Origin auto-update](https://user-images.githubusercontent.com/1386719/60513570-811f8280-9ccf-11e9-8f34-845aa09e0d56.png)
 
-Next, download the `TMPE<verison>.zip` file from our [Releases](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/releases) page.
+Next, download the `TMPE<verison>.zip` file from our [Releases](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/releases) page (you might need to click **Assets** drop-down, under the list of changes, to see the files).
 
 > Ignore the `Source code` files, those are for developers.
 
