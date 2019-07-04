@@ -35,13 +35,13 @@ Tracks:
 * Any train on a dead-end track will eventually despawn
 * This also applies to monorail, tram, and metro
 
-### Seamless nodes
+### Segment/Seamless nodes
 
 The game splits long lengths of road or track in to multiple segments, where each segment is connected to the next one by a node:
 
 > todo: image
 
-> Note: It's possible for mods to create long stretches of road or track that don't get split in to segments, however this can cause problems. For example, a long stretch of road that's not split in to segments might have zoning issues.
+These segment nodes allow traffic to change lane, and for roads determine where zone block breaks can occur. They also reduce the likelihood of terrain tearing issues if the road/track is on uneven terrain.
 
 Roads:
 
