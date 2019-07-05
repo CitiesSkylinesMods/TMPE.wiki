@@ -66,3 +66,8 @@ Speeds:
 
 * 10..130 - [Roadgeek 2005 Mittelschrift - Michael D. Adams](https://www.fontspace.com/michael-d-adams/roadgeek-2005/2890/charmap)
 * 'No Limit' - [Victor Phillip](https://github.com/VictorPhilipp)
+
+Traffic lights:
+
+* Traffic light state icons by Svetlozar Valchev
+* Updated by Victor Philipp Negoescu
