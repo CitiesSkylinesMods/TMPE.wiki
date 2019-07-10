@@ -6,6 +6,10 @@ An error is shown on screen or in log file:
 
 * `ArgumentNullException: Argument cannot be null.`
 
+Additionally, in the log file, the stack trace will contain references to one or both of these:
+
+* `VehicleEffects` or `ExtraVehicleEffects`
+
 ## Cause
 
 This can be caused by the [Vehicle Effects](https://steamcommunity.com/sharedfiles/filedetails/?id=780720853) or [Extra Vehicle Effects](https://steamcommunity.com/sharedfiles/filedetails/?id=815103125) mods if they encounter invalid asset settings file.
