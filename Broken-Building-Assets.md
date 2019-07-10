@@ -12,6 +12,10 @@ These can crash the game or throw up errors in-game:
 
 * [Bumpa's Motel (Ploppable, 2x4)](https://steamcommunity.com/sharedfiles/filedetails/?id=451397681) - `BrokenAssetException` (LOD has too many vertices)
 * [Bumpa's Motel (Growable, 4x4)](https://steamcommunity.com/sharedfiles/filedetails/?id=451400763) - `System.IO.EndOfStreamException`
+* [Cemetery Block 8x8 01](https://steamcommunity.com/sharedfiles/filedetails/?id=601914510) - `BrokenAssetException` (LOD has too many vertices)
+* [Cemetery Block 8x8 02](https://steamcommunity.com/sharedfiles/filedetails/?id=601914878) - `BrokenAssetException` (LOD has too many vertices)
+* [Cemetery Block 8x8 03](https://steamcommunity.com/sharedfiles/filedetails/?id=601915213) - `BrokenAssetException` (LOD has too many vertices)
+* [Cemetery Block 8x8 04](https://steamcommunity.com/sharedfiles/filedetails/?id=601915518) - `BrokenAssetException` (LOD has too many vertices)
 * [Dump National Hotel](https://steamcommunity.com/sharedfiles/filedetails/?id=527008015) - `System.NullReferenceException`
     * Asset author states that this require After Dark and also PloppableRICO.
 * [Eurocorner 11 L3 3x3](https://steamcommunity.com/sharedfiles/filedetails/?id=804986196) - `System.BadImageFormatException`
