@@ -50,6 +50,7 @@ We have not yet been able to replicate the following bugs, and are seeking more 
 ### Errors
 
 * [[Customisations or settings lost]]
+* [[ArgumentNullException: Argument cannot be null]]
 * [[FileNotFoundException: Could not load file or assembly 'TrafficManager']]
 * [[GetColors(): format not supported System.NotImplementedException]]
 * [[Object reference not set to an instance of an object]]
