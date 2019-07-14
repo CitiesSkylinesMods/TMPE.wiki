@@ -20,6 +20,7 @@ You forgot to change driving direction when starting a new game.
 7. Exit to desktop, then relaunch Cities: Skylines
 8. You can unsubscribe Mod Tools if you no longer need it
 9. Reload the save - traffic might freak out a bit for the first few minutes
+    * If using TM:PE, check over all your road customisations to make sure they are still valid
 
 ## Solved?
 
