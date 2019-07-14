@@ -81,6 +81,7 @@ We have not yet been able to replicate the following bugs, and are seeking more 
 ### Roads
 
 * [[Cars driving through red traffic lights]]
+* [[Change which side traffic drives on]]
 * [[Blue void showing near roads]] - also applies to paths, tracks, etc.
 * [[Road LODs look ugly or glitching]] - can also cause massive "terrain spikes" on the map
 * [[Road texture flickers, or terrain showing through roads]] - also applies to paths, tracks, etc.
