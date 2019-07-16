@@ -2,7 +2,7 @@ The Public Transport info view will highlight buildings that cims are struggling
 
 Red buildings are those which are difficult to reach.
 
-## See Also
+## See also
 
 * [[Traffic Info View]]
 * [[Traffic Routes Info View]]
