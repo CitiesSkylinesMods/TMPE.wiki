@@ -17,12 +17,8 @@ Solutions to some common problems are listed below.
 
 We have replicated the following bugs and have temporary workarounds:
 
-* [#259](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/259): "Looking for parking" infinite loop / vehicle stuck in road looking for parking
-    * Scheduled to fix in next release, v10.21
 * [#273](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/273) (vanilla game bug): Tourists unable to leave via 2-way outside connections
     * Try the [Crazy Tourists Fix](https://steamcommunity.com/sharedfiles/filedetails/?id=1759269367) mod
-* [#225](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/225): Lane changes at toll booths
-    * Scheduled to fix in next release, v10.21
 * See also: Recently fixed bugs at bottom of the page
 
 We have not yet been able to replicate the following bugs, and are seeking more feedback from users:
@@ -106,3 +102,5 @@ These issues should now be fixed (if not, let us know):
 * [[Options screen showing wrong options for selected mod]]
 * [[Industry resources collection and delivery issues]]
 * [[Bulldozing road causes vehicles to despawn nearby]]
+* [#259](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/259): "Looking for parking" infinite loop / vehicle stuck in road looking for parking
+* [#225](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/225): Lane changes at toll booths
