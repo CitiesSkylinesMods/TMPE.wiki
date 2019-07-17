@@ -1,4 +1,4 @@
-> This feature is specific to [Real Time](https://steamcommunity.com/sharedfiles/filedetails/?id=1420955187) mod and does _not_ require TM:PE. We're including it here because users often confuse **Traffic Routes** (Real Time) and **Traffic** (TM:PE) info views.
+> This feature is specific to [**Real Time**](https://steamcommunity.com/sharedfiles/filedetails/?id=1420955187) mod and does _not_ require TM:PE. We're including it here because users often confuse **Traffic Routes** (Real Time) and **Traffic** (TM:PE) info views.
 
 ## Overview
 
