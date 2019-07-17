@@ -1,8 +1,22 @@
-If the [[Parking AI]] is active, the Traffic info view will show how easy it is for your cims to park for each building.
+If the [[Parking AI]] is active, the Traffic info view indicates where it's difficult to find parking.
 
-A red building means they reached the building but couldn't find any parking.
+Red buildings indicate problem areas.
+
+## How to fix
+
+* Provide more parking:
+    * On-road parking is a quick fix
+    * Place car parks nearby if you need lots of extra parking
+* Make sure there are plenty of places for cims to cross the road
+    * If they can't find a place to cross, they won't park there
+* Check that you haven't disabled on-road parking
 
 ## See also
+
+Tools:
+
+* [[Parking Restrictions]]
+* [[Junction Restrictions]]
 
 Info Views:
 
