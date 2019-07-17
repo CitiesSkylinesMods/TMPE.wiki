@@ -67,7 +67,7 @@ It appears that MOM is not correctly handling deletion of metro assets or routes
 >  
 > * `  at TrafficManager.Custom.AI.CustomTrainAI.CustomSimulationStep`
 >  
-> While `TrafficManager` is mentioned in the extended error message, it's not the cause of the error -  it's affected by the error. 
+> While `TrafficManager` is mentioned in the extended error message, it's not the cause of the error, just affected by it.
 
 ### Symptom 3
 
@@ -75,7 +75,15 @@ This appears to be caused by [Transport Lines Manager](https://steamcommunity.co
 
 ### Symptom 4
 
-This appears to be caused by the [Climate Control](https://steamcommunity.com/sharedfiles/filedetails/?id=629713122) mod which hasn't been updated for a long time and now conflicts with Improved Public Transport 2. For background information, see [this topic](https://steamcommunity.com/app/255710/discussions/0/1649919326320915422/) or [this topic](https://steamcommunity.com/app/255710/discussions/0/1643166649094694336/).
+This appears to be caused by the [Climate Control](https://steamcommunity.com/sharedfiles/filedetails/?id=629713122) mod which hasn't been updated for a long time and now conflicts with Improved Public Transport 2.
+
+> Your log file might also include something like this:
+>  
+> * `  at TrafficManager.Custom.AI.CustomCommonBuildingAI.CustomSimulationStep`
+>  
+> While `TrafficManager` is mentioned in the extended error message, it's not the cause of the error, just affected by it. 
+
+For background information, see [this topic](https://steamcommunity.com/app/255710/discussions/0/1649919326320915422/) or [this topic](https://steamcommunity.com/app/255710/discussions/0/1643166649094694336/).
 
 ### Symptom 5:
 
