@@ -1,4 +1,8 @@
+## Overview
+
 If the [[Parking AI]] is active, the Traffic info view indicates where it's difficult to find parking.
+
+> todo: image
 
 Red buildings indicate problem areas.
 
