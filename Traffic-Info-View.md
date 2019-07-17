@@ -4,7 +4,7 @@ If the [[Parking AI]] is active, the **Traffic** info view indicates where it's 
 
 > todo: image
 
-Red buildings indicate problem areas.
+Red buildings indicate places where cims struggled to find parking. Often they'll have to drive around looking for somewhere else to park and, if they can't find anywhere, they'll give up.
 
 ## How to fix
 
