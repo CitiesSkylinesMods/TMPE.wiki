@@ -1,6 +1,6 @@
 ## Overview
 
-If the [[Parking AI]] is active, the Traffic info view indicates where it's difficult to find parking.
+If the [[Parking AI]] is active, the **Traffic** info view indicates where it's difficult to find parking.
 
 > todo: image
 
