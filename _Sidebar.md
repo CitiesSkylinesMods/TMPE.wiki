@@ -46,8 +46,9 @@
     * [[Vehicle AI]]
     * [[Parking AI]]
 * Info Views:
-    * [Traffic](./Traffic-Info-View)
     * [Public Transport](./Public-Transport-Info-View)
+    * [Traffic](./Traffic-Info-View)
+    * [Traffic Routes](./Traffic-Routes-Info-View)
 * Policies:
     * [[Enter Blocked Junctions]]
     * [[Evacuation Bus Rules]]
