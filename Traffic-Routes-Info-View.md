@@ -2,7 +2,7 @@
 
 ## Overview
 
-The Traffic Routes info view shows which buildings it takes a long time for cims to reach.
+The **Traffic Routes** info view shows which buildings it takes a long time for cims to reach.
 
 ![Traffic Roues info view](https://steamuserimages-a.akamaihd.net/ugc/968724911470025976/B6E838B28E3C018C178D09963C95990A1CAE8EB4/?imw=637&imh=358&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true)
 
