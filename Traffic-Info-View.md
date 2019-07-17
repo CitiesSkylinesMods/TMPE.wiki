@@ -4,6 +4,7 @@ Red buildings indicate problem areas.
 
 ## How to fix
 
+* Good public transport reduces need to drive
 * Provide more parking:
     * On-road parking is a quick fix
     * Place car parks nearby if you need lots of extra parking
