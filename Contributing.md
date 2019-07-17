@@ -1,3 +1,7 @@
+Source code:
+
+* GitHub: [krzychu124/Cities-Skylines-Traffic-Manager-President-Edition](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition)
+
 Text changes:
 
 * [[Localisation]] (translations)
