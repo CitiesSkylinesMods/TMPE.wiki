@@ -1,4 +1,6 @@
-## ILSpy .NET browser and decompiler
+## ILSpy
+
+.NET browser and decompiler
 
 * [icsharpcode/ILSpy](https://github.com/icsharpcode/ILSpy)
 * [Standalone tool](https://github.com/icsharpcode/ILSpy/releases)
@@ -6,7 +8,7 @@
 
 ## dotPeek
 
-Similar to ILSpy.
+.NET browser and decompiler
 
 * [Standalone tool](https://www.jetbrains.com/decompiler/)
 * Rider plugin - it's bundled with Rider
