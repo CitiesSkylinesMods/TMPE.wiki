@@ -23,8 +23,10 @@ This can be caused by:
 
 ### Roads:
 
-* Highways and some other roads don't have pedestrian pavements = pedestrians can't use them
-    * There might be some alternate highways in the workshop that have pavements?
+* Roads with pavements are essential for your transit infrastructure
+    * No pavement = pedestrians can't navigate the road (or even park on it in most cases)
+* Highways and some other roads don't have pedestrian pavements
+    * There might be some workshop high way assets that have pavements?
 * Elevated roads generally do not support 'stops' on transport routes
     * [Elevated Stops Enabler](https://steamcommunity.com/sharedfiles/filedetails/?id=634913093) removes that limitation
 
@@ -32,7 +34,7 @@ This can be caused by:
 
 > Train stations, bus depots, harbours, airports, metro entrances, etc...
 
-* They must be within 2 zoning tiles of a road to connect to the road
+* Building must be within 2 zoning tiles of a road to connect to the road
 * If the road has no pavement, pedestrians can't access the building and thus won't use the transport
 * Some workshop assets are broken
     * Some are missing spawn points where cims enter and leave the building
@@ -40,11 +42,11 @@ This can be caused by:
 
 ### Vehicles
 
-* Check passenger capacity of vehicles using Advanced Vehicle Options mod, and compare with [[Vanilla Capacities]]
+* Check passenger capacity of vehicles using [Advanced Vehicle Options](https://steamcommunity.com/sharedfiles/filedetails/?id=1548831935) mod, and compare with [[Vanilla Capacities]]
 * A much larger capacity than vanilla can confuse the transport AIs and they do all sorts of weird things
     > Example: For busses and trains they'll often get "stuck" when cims try to board the vehicle
 * A smaller capacity is generally not a problem as far as we can tell, although sometimes the AI might overfill a vehicle
-    > Example: If you had a small transit van bus with a capacity of 12, the game will put up to 15 people in it - but other than things work normally
+    > Example: If you had a small transit van bus with a capacity of 12, the game will put up to 15 people in it - but it still works
 
 ### Converter mods:
 
@@ -55,7 +57,7 @@ This can be caused by:
 
 ### Traffic Manager: President Edition:
 
-* In [[Policies]] settings, set **Vehicle restrictions aggression** to **Low** - if that works, your vehicle restrictions are causing the problem.
+* In [[Policies]] settings, set **Vehicle restrictions aggression** to **Low** - if that works, your [[Vehicle restrictions]] are causing the problem.
 * Check your [[Junction Restrictions]] - in particular, disabled pedestrian crossings can sometimes [confuse the pathfinder](https://github.com/VictorPhilipp/Cities-Skylines-Traffic-Manager-President-Edition/issues/168)
 
 ### [Metro Overhaul Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=816260433) (MOM) users:
