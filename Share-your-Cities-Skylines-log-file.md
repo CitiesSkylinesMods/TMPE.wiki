@@ -4,10 +4,12 @@ The log file contains detailed information about any errors that have occurred, 
 
 ### Log file names
 
-* Game log: `output_log.txt` (Windows) or `Player.log` (Mac / Linux)
-* TM:PE: [`TMPE.log`](./TMPE.log)
+We always need the game log:
 
-If you are reporting a TM:PE problem, please share the `TMPE.log` _in addition to_ the game log. Otherwise only the game log is required.
+* `output_log.txt` (Windows)
+* `Player.log` (Mac / Linux)
+
+Reporting an issue with TM:PE? We also need your [`TMPE.log`](./TMPE.log) (click link for details of where to find it).
 
 ### Log file locations
 
