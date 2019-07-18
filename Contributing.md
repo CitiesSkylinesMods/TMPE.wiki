@@ -13,8 +13,6 @@
 
 ### Code changes
 
-TM:PE is written in C# and requires an IDE such as Visual Studio or Rider.
-
 * [[Dev Tools]]
 * [Building from Source](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/blob/master/TLM/BUILDING_INSTRUCTIONS.md)
 * [Building from Pull Requests](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/blob/master/TLM/PR_REVIEW_INSTRUCTIONS.md)
