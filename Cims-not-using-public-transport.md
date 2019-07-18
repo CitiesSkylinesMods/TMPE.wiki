@@ -60,6 +60,7 @@ This can be caused by:
 
 ### [Metro Overhaul Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=816260433) (MOM) users:
 
+* Note: MOM v9 has now been released so the suggestions below might not work any more.
 * Make sure your metro stations are _shorter_ than 192 meters long (try default 144m)
 * If they are longer it sometimes breaks the AI and cims will stop using the station
 * Check any pedestrian path connections that might be needed for the station
