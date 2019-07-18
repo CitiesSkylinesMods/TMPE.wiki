@@ -9,7 +9,7 @@ We always need the game log:
 * `output_log.txt` (Windows)
 * `Player.log` (Mac / Linux)
 
-Reporting an issue with TM:PE? We also need your [`TMPE.log`](./TMPE.log) (click link for details of where to find it).
+A problem with TM:PE? We _also_ need your `TMPE.log` (see [[TMPE.log]] for location).
 
 ### Log file locations
 
