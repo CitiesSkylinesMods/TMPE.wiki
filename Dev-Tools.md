@@ -1,3 +1,12 @@
+## IDE
+
+TM:PE is written in C# and requires an IDE such as Visual Studio or Rider.
+We use the latest language version but the solution must be built as .NET 3.5.
+
+* [Rider](https://www.jetbrains.com/rider/)
+* [Visual Studio](https://visualstudio.microsoft.com/vs/)
+* [Visual Studio Code](https://code.visualstudio.com/)
+
 ## ILSpy
 
 .NET browser and decompiler
