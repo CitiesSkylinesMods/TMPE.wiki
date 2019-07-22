@@ -31,7 +31,7 @@ There are several variants, each caused by a different mod. You can determine wh
 One or both of these appear in log:
 
 * `at WaterSimulation.LockWaterSource ...`
-* `at ImprovedPublicTransport2.Detour.VehicleManagerMod.ReleaseWaterSource`
+* `at ImprovedPublicTransport2.Detour.VehicleManagerMod.ReleaseWaterSource ...`
 
 ### Symptom 5:
 
