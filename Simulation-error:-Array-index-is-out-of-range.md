@@ -28,7 +28,9 @@ There are several variants, each caused by a different mod. You can determine wh
 
 ### Symptom 4:
 
-* `at WaterSimulation.LockWaterSource ...`, and / or
+One or both of these appear in log:
+
+* `at WaterSimulation.LockWaterSource ...`
 * `at ImprovedPublicTransport2.Detour.VehicleManagerMod.ReleaseWaterSource`
 
 ### Symptom 5:
@@ -75,15 +77,18 @@ This appears to be caused by [Transport Lines Manager](https://steamcommunity.co
 
 ### Symptom 4
 
-This appears to be caused by the [Climate Control](https://steamcommunity.com/sharedfiles/filedetails/?id=629713122) mod which hasn't been updated for a long time and now conflicts with Improved Public Transport 2.
-
 > Your log file might also include something like this:
 >  
 > * `  at TrafficManager.Custom.AI.CustomCommonBuildingAI.CustomSimulationStep`
 >  
 > While `TrafficManager` is mentioned in the extended error message, it's not the cause of the error, just affected by it. 
 
-For background information, see [this topic](https://steamcommunity.com/app/255710/discussions/0/1649919326320915422/) or [this topic](https://steamcommunity.com/app/255710/discussions/0/1643166649094694336/).
+Two known causes of this error:
+
+* [Climate Control](https://steamcommunity.com/sharedfiles/filedetails/?id=629713122) conflicts with IPT2
+    * For background information, see [this topic](https://steamcommunity.com/app/255710/discussions/0/1649919326320915422/) or [this topic](https://steamcommunity.com/app/255710/discussions/0/1643166649094694336/).
+* [More Vehicles](https://steamcommunity.com/sharedfiles/filedetails/?id=1764208250) conflicts with IPT2
+    * For background information, see [Issue #450](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/450)
 
 ### Symptom 5:
 
@@ -127,8 +132,15 @@ If it still doesn't work, you'll have to ask the developers of MOM mod for help.
 
 ### Symptom 4:
 
+If you were using Climate Control mod:
+
 * Unsubscribe Climate Control mod
 * Exit to desktop, then relaunch the game
+
+If you were using More Vehicles mod:
+
+* The save will not work without More Vehicles mod as it has already changed to the new vehicle limit
+* You'll have to unsubscribe IPT2 and any other mods that can't handle larger vehicle limit
 
 ### Symptom 5:
 
