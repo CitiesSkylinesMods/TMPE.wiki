@@ -73,6 +73,7 @@ There are some other issues to check if none of the above has worked:
 * Make sure the game isn't paused (yes, this literally happened)
 * Try different maps:
     * Some maps from the workshop are broken, and there's not much you can do to fix them
+* Check your tax rates on the budget panel - don't have them too high otherwise nobody will want to live in your city
 
 # Fixed?
 
