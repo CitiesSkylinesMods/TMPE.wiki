@@ -53,16 +53,10 @@ Drag the file in to chat window to attach it. Remember to state in the chat what
 
 Just drag and drop your log file in to the text box in your issue ticket. Wait for it to upload, then click the green button (**Submit new issue**, if you're creating a new issue, or **Comment**, if you're posting to existing issue).
 
-### Adding a list of mods to your log
+### Obtaining list of mods
 
-Working out which mods you use by looking at the normal log file is a time consuming task.
+If you use TM:PE v11-alpha3 or above, a list of mods can be found in your [`TMPE.log`](./TMPE.log) file. In the list, an asterisk (`*`) denotes enabled mods and exclamation marks (`!`) denote mods which are known to be incompatible with TM:PE.
 
-**If the problem happens every time** you load the game or a save, it will help us greatly if you can do the following before sending us the log file:
+If you want a list of mods in your main game log, subscribe and enable the [Mods Listing](https://steamcommunity.com/sharedfiles/filedetails/?id=588691634) mod.
 
-1. Subscribe [Mods Listing](https://steamcommunity.com/sharedfiles/filedetails/?id=588691634) mod
-    * This adds a human-readable list of your active mods to the log file
-    * Without it, we have to manually check each workshop id in the log file which takes freaking ages!
-2. Enable that mod in Content Manager > Mods
-    * No need to change it's options, we only want it for that list of mods in the log file
-3. **Reproduce the error** (so it gets logged)
-4. Send the log file as described above
+If you want to export a list of mods to a HTML file, you can use the [Stream It!](https://steamcommunity.com/sharedfiles/filedetails/?id=1597285962) mod.
