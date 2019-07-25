@@ -2,7 +2,7 @@
 
 The `TMPE.log` is an additional log file that's created when TM:PE is active.
 
-The contents of the log are usually mundane, just lists of the routine tasks TM:PE performs. However, sometimes it will contain additional information about errors that won't be listed in the [main game log file](./Share-your-Cities-Skylines-log-file).
+The contents of the log are usually mundane, just lists of the routine tasks TM:PE performs when starting up and shutting down. However, sometimes it will contain additional information about errors, particularly mod conflicts, that won't be listed in the [main game log file](./Share-your-Cities-Skylines-log-file).
 
 ## File location
 
