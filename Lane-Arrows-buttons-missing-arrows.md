@@ -14,7 +14,7 @@ For background information, see [this topic](https://steamcommunity.com/workshop
 
 ## Solution
 
-In Steam, remove the `-force-glcore` [launch option]().
+In Steam, remove the `-force-glcore` [launch option](https://steamcommunity.com/sharedfiles/filedetails/?id=466981085).
 
 If you still have general issues with graphics, try the following:
 
