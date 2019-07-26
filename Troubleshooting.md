@@ -81,6 +81,7 @@ We are seeking more savegames / log files to try and replicate the following bug
 ### UI (User Interface)
 
 * [[Interface text missing]] (usually on the timed traffic lights panel)
+* [[Lane Arrows buttons missing arrows]]
 * [[No audio]]
 * [[Policies panel missing]]
 * [[Road names distorted]]
