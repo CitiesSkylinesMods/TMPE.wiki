@@ -4,8 +4,7 @@ TM:PE is written in C# and requires an IDE such as Visual Studio or Rider.
 We use the latest language version but the solution must be built as .NET 3.5.
 
 * [Rider](https://www.jetbrains.com/rider/)
-* [Visual Studio](https://visualstudio.microsoft.com/vs/)
-    * You'll need [VS 2019](https://docs.microsoft.com/en-us/visualstudio/releases/2019/release-notes) or later ([why?](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/pull/463))
+* [Visual Studio](https://visualstudio.microsoft.com/vs/) - You'll need [VS 2019](https://docs.microsoft.com/en-us/visualstudio/releases/2019/release-notes) or later ([why?](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/pull/463))
 * [Visual Studio Code](https://code.visualstudio.com/)
 
 ## ILSpy
