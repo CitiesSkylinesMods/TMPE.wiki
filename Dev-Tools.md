@@ -12,7 +12,7 @@ We use the latest language version and target .NET Framework 3.5 (what C:SL uses
 
 ## ILSpy
 
-.NET browser and decompiler
+.NET browser and decompiler. Requires manual install:
 
 * [icsharpcode/ILSpy](https://github.com/icsharpcode/ILSpy)
 * [Standalone tool](https://github.com/icsharpcode/ILSpy/releases)
@@ -20,10 +20,9 @@ We use the latest language version and target .NET Framework 3.5 (what C:SL uses
 
 ## dotPeek
 
-.NET browser and decompiler
+.NET browser and decompiler. Requires manual install if not using Rider:
 
 * [Standalone tool](https://www.jetbrains.com/decompiler/)
-* Rider plugin - it's bundled with Rider
 
 ## Roslyn Clr Heap Allocation Analyzer
 
@@ -32,3 +31,9 @@ Roslyn based C# heap allocation diagnostic analyzer that can detect explicit and
 * [microsoft/RoslynClrHeapAllocationAnalyzer](https://github.com/microsoft/RoslynClrHeapAllocationAnalyzer)
 * [Rider plugin](https://plugins.jetbrains.com/plugin/9223-heap-allocations-viewer)
 * [Visual Studio plugin](https://marketplace.visualstudio.com/items?itemName=MukulSabharwal.ClrHeapAllocationAnalyzer)
+
+## ReflectionIT.Analyzer.Structs
+
+Prevents use of `in` for anything other than `readonly struct` ([why?](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/440)).
+
+* Automatically installed via NuGet.
