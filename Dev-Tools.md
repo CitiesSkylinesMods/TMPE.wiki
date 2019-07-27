@@ -1,7 +1,10 @@
 ## IDE
 
 TM:PE is written in C# and requires an IDE such as Visual Studio or Rider.
-We use the latest language version but the solution must be built as .NET 3.5.
+
+We use the latest language version and target .NET Framework 3.5 (what C:SL uses, sorry).
+
+> Due to the size of the project, we use various analysers and style guides to avoid common mistakes and ensure consistency of formatting. Your IDE should automatically install any required items and show warnings inline and when building.
 
 * [Rider](https://www.jetbrains.com/rider/) - Remember to [activate Roslyn Analyzers](https://www.jetbrains.com/help/rider/Settings_Roslyn_Analyzers.html) ([why?](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/pull/463))
 * [Visual Studio](https://visualstudio.microsoft.com/vs/) - You'll need [VS 2019](https://docs.microsoft.com/en-us/visualstudio/releases/2019/release-notes) or later ([why?](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/pull/463))
