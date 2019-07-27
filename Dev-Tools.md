@@ -26,7 +26,7 @@ We use the latest language version and target .NET Framework 3.5 (what C:SL uses
 
 ## Roslyn Clr Heap Allocation Analyzer
 
-Roslyn based C# heap allocation diagnostic analyzer that can detect explicit and many implicit allocations like boxing, display classes a.k.a closures, implicit delegate creations, etc.
+Roslyn based C# heap allocation diagnostic analyzer that can detect explicit and many implicit allocations like boxing, display classes a.k.a closures, implicit delegate creations, etc. Requires manual install:
 
 * [microsoft/RoslynClrHeapAllocationAnalyzer](https://github.com/microsoft/RoslynClrHeapAllocationAnalyzer)
 * [Rider plugin](https://plugins.jetbrains.com/plugin/9223-heap-allocations-viewer)
