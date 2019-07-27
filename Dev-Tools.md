@@ -36,4 +36,4 @@ Roslyn based C# heap allocation diagnostic analyzer that can detect explicit and
 
 Prevents use of `in` for anything other than `readonly struct` ([why?](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/440)).
 
-* Automatically installed via NuGet.
+* Automatically installed [via NuGet](https://www.nuget.org/packages/ReflectionIT.Analyzer.Structs/).
