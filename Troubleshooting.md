@@ -87,6 +87,10 @@ We are seeking more savegames / log files to try and replicate the following bug
 * [[Road names distorted]]
 * [[Traffic lights turning white]]
 
+### Miscellaneous Log File Stuff
+
+* `Look rotation viewing vector is zero` - caused by Vehicle Effects mod, doesn't seem to cause any issues but might impair performance due to log file spamming while in-game.
+
 ### Recently Fixed Bugs
 
 These issues should now be fixed (if not, let us know):
