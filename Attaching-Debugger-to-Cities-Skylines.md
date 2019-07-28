@@ -83,8 +83,10 @@ That's it, you are debugging. Now your mods are sure to be bugless :P
 
 ### Notes
 
-* I have no idea why there are duplicated libraries (some sort of protection?)
-* Only one copy of each library will have working breakpoints
+* You will see each mod's assembly at least twice in the module list. This is because of how Cities:Skylines loads the mods.
+    * There is always a single instance that is loaded in so-called reflection-only context. Its code can only be inspected, the assembly itself cannot execute. If you set any breakpoints using dnSpy inside of such an assembly, those breakpoints will never be hit.
+    * All other instances are executable instances. There will be at least one of them. Usually, you will have one read-only and one executable instance.
+* Only the executable instances of each library will have working breakpoints
     * After sorting assemblies, it's usually the first instance of a listed file
     * Once you know which one it is, you can safely remove the other from Assembly Explorer
 * Don't rebuild your mod library with game running, otherwise you'll have to clear Assembly Explorer and open the modules again, which means the duplicates come back
