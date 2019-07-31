@@ -153,22 +153,11 @@ There's also some information in [this Steam discussion](https://steamcommunity.
     * See list of [Broken Vehicle Assets](./Broken-Vehicle-Assets#breaks-vehicle-spawning)
     * Unsubscribe any on that list (let is know if you find more!)
 
-### Specific to hearses:
-
-* Check that you don't have any mods which prevent deaths:
-    * [Pollution, Death, and Garbage Remover](https://steamcommunity.com/sharedfiles/filedetails/?id=769744928)
-    * [No Deathcare](https://steamcommunity.com/sharedfiles/filedetails/?id=803074771)
-    * No deaths = no hearses.
-* If you use a Hearse AI mod:
-    * Disable it (in Content Manager)
-    * Exit to desktop, then restart the game
-    * Are things any better?
-* Hearses should have capacity of 10 or less. Any more will confuse the AIs.
-
 # Fixed?
 
 If not, do any of the following apply?
 
+* [[Hearses not spawning]] - no dead being collected
 * [[Busses not spawning from depots]]
 * [[Tracked vehicles not routing or spawning]]
 
