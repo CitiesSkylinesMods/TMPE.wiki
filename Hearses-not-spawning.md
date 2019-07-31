@@ -1,4 +1,4 @@
-> Some of the mod links on this page are broken because workshop was not working while writing it - I'll fix them soon.
+> Article verified July 2019
 
 ## Symptom
 
@@ -37,7 +37,7 @@ If there are huge numbers of dead people:
     * Once empty, you need to manually switch back to normal mode:
         * Click the "Empty" button again to turn off empty mode
         * Cemetery will start collecting dead people again
-    * You can automate this process using the [Empty It!]() mod
+    * You can automate this process using the [Empty It!](https://steamcommunity.com/sharedfiles/filedetails/?id=1661072176) mod
     * Alternatively only build crematoriums and you won't need to worry about emptying cemeteries
 * Note that crematoriums can also fill up if you send too many dead people there
     * If this happens, you'll need more cemeteries or crematoriums
@@ -51,7 +51,7 @@ If hearses aren't spawning, or despawning quickly afterwards, or there are just 
     * Are things any better?
 * Hearses should have capacity of 2-10 corpses:
     * Any more will confuse the AIs leading to big problems
-    * You can check capacity using [Advanced Vehicle Restrictions (AVO)]() mod
+    * You can check capacity using [Advanced Vehicle Restrictions (AVO)](https://steamcommunity.com/sharedfiles/filedetails/?id=1548831935) mod
     * See [[Vanilla Capacities]] for detailed explanation
     * If in doubt, unsubscribe any custom hears assets and see if that fixes problem
 * Check that you don't have any mods which prevent deaths:
@@ -65,6 +65,6 @@ If hearses aren't spawning, or despawning quickly afterwards, or there are just 
 
 ## Fixed?
 
-If not, see this guide: [[Vehicles not spawning]]
+If still problems with hearses, see this guide: [[Vehicles not spawning]]
 
 Other problems? See: [[Troubleshooting]]
