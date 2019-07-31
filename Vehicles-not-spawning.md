@@ -157,7 +157,7 @@ There's also some information in [this Steam discussion](https://steamcommunity.
 
 If not, do any of the following apply?
 
-* [[Hearses not spawning]] - no dead being collected
+* [[Hearses not spawning]]
 * [[Busses not spawning from depots]]
 * [[Tracked vehicles not routing or spawning]]
 
