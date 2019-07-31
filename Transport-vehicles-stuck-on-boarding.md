@@ -18,14 +18,29 @@ Some users also reported that mods such as **Realistic Walking Speeds** might ca
 
 # Solution
 
-Using [Advanced Vehicle Options](https://steamcommunity.com/sharedfiles/filedetails/?id=1548831935) mod, check through your transport vehicles looking for any that have significantly larger capacities than the [[Vanilla capacities]]. If a vehicle that's exhibiting the "forever boarding" problem has an unusually high capacity, try changing it (using the AVO mod) to a lower capacity. You might need to restart the game for changes to take effect (or, if you have TM:PE installed, you can try [[Clear Traffic]] to despawn all existing vehicles).
+Check vehicle capacities:
 
-You could also try [Stops & Stations](https://steamcommunity.com/sharedfiles/filedetails/?id=1776052533) mod, which allows you to reduce the number of cims waiting at bus stops, ferry ports, train stations, etc. Doing that reduces the chances of huge crowds waiting to get on a bus, for example, and that in turn reduces the likelihood of "stuck boarding" issues.
+    * Subscribe and enable [Advanced Vehicle Options (AVO)](https://steamcommunity.com/sharedfiles/filedetails/?id=1548831935) mod or the new [Customize It Extended](https://steamcommunity.com/sharedfiles/filedetails/?id=1806759255) mod
+    * Load your save and then inspect vehicle capacity of your transport vehicles
+    * Make sure vehicle capacities are similar to the [[Vanilla capacities]]
+    * You'll need to clear vehicles of that type to ensure changes take effect
+        * If using AVO mod, click the button to remove existing vehicles
+        * If you have TM:PE installed, use [[Clear Traffic]]
+        * Otherwise, save then exit to desktop, then reload
 
-If problems persist, try disabling mods that affect walking speed, game speed or public transport.
+Other things to try:
+
+* The [Stops & Stations](https://steamcommunity.com/sharedfiles/filedetails/?id=1776052533) mod reduces number of people waiting at stations and might help fix 'stuck boarding' issues
+* Disabling any mods which affect walking speed, game speed or public transport:
+    * Remember to exit to desktop first before reloading your game
+    * If you find a specific mod causes the problem, please let us know!
+* Try different vehicles - it's possible the vehicle you are using is broken
+    * We have a list of [[Broken Vehicle Assets]]
+    * If you find other broken vehicles, please let us know!
+* Try different stations to see if that helps?
 
 # Fixed?
 
-If not, consult the internet?
+As it's not a TM:PE issue, we can't offer much help. Try asking in Steam discussion forums or reddit?
 
 Other issues? See: [[Troubleshooting]]
