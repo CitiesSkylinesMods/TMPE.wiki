@@ -29,16 +29,17 @@ We are seeking more savegames / log files to try and replicate the following bug
     * [[Notes for asset creators]], [[Vanilla capacities]]
 * [[How to move the game to a different disk drive]]
 
-### Content manager / Mod Options
+### Content manager / Mod options / Settings
 
 * [[Subscribed mod not showing in game]]
 * [[Mods missing in Content Manager]] (also applicable to assets)
 * [[Settings not copied from old TMPE]]
+* [[Customisations or settings lost]] -- TM:PE road/rail settings disappearing
 
 ### Error messages
 
-* [[Customisations or settings lost]]
 * [[ArgumentNullException: Argument cannot be null]]
+* [[Could not load type 'TrafficManager.Geometry.Impl.SegmentGeometry']]
 * [[FileNotFoundException: Could not load file or assembly 'TrafficManager']]
 * [[GetColors(): format not supported System.NotImplementedException]]
 * [[Object reference not set to an instance of an object]]
