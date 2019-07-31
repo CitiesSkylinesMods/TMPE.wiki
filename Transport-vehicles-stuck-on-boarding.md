@@ -20,13 +20,13 @@ Some users also reported that mods such as **Realistic Walking Speeds** might ca
 
 Check vehicle capacities:
 
-    * Subscribe and enable [Advanced Vehicle Options (AVO)](https://steamcommunity.com/sharedfiles/filedetails/?id=1548831935) mod or the new [Customize It Extended](https://steamcommunity.com/sharedfiles/filedetails/?id=1806759255) mod
-    * Load your save and then inspect vehicle capacity of your transport vehicles
-    * Make sure vehicle capacities are similar to the [[Vanilla capacities]]
-    * You'll need to clear vehicles of that type to ensure changes take effect
-        * If using AVO mod, click the button to remove existing vehicles
-        * If you have TM:PE installed, use [[Clear Traffic]]
-        * Otherwise, save then exit to desktop, then reload
+* Subscribe and enable [Advanced Vehicle Options (AVO)](https://steamcommunity.com/sharedfiles/filedetails/?id=1548831935) mod or the new [Customize It Extended](https://steamcommunity.com/sharedfiles/filedetails/?id=1806759255) mod
+* Load your save and then inspect vehicle capacity of your transport vehicles
+* Make sure vehicle capacities are similar to the [[Vanilla capacities]]
+* You'll need to clear vehicles of that type to ensure changes take effect
+    * If using AVO mod, click the button to remove existing vehicles
+    * If you have TM:PE installed, use [[Clear Traffic]]
+    * Otherwise, save then exit to desktop, then reload
 
 Other things to try:
 
