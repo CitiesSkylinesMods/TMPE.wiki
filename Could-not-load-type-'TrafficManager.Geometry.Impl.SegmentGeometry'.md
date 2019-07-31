@@ -6,7 +6,7 @@ You see an error on-screen or in the [log file](./Share-your-Cities-Skylines-log
 
 ## Cause
 
-It's caused by Advanced Junction Rule mod which integrates with TM:PE - sometimes we update TM:PE and it breaks the integration, so the Advanced Junction Rule mod will need updating to fix that.
+It's caused by [Advanced Junction Rule](https://steamcommunity.com/sharedfiles/filedetails/?id=1647686914) mod which integrates with TM:PE - sometimes we update TM:PE and it breaks the integration, so the Advanced Junction Rule mod will need updating to fix that.
 
 ## Solution
 
