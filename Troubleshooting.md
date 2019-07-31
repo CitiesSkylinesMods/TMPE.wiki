@@ -33,8 +33,8 @@ We are seeking more savegames / log files to try and replicate the following bug
 
 * [[Subscribed mod not showing in game]]
 * [[Mods missing in Content Manager]] (also applicable to assets)
-* [[Settings not copied from old TMPE]]
-* [[Customisations or settings lost]] -- TM:PE road/rail settings disappearing
+* [[TMPE mod options lost]] (the mod options screen)
+* [[Road and Rail customisations lost]] (lane arrows, traffic lights, restrictions, etc.)
 
 ### Error messages
 
