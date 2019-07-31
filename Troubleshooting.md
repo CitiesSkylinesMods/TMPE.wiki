@@ -14,14 +14,15 @@ We have replicated the following bugs and have temporary workarounds:
 
 We are seeking more savegames / log files to try and replicate the following bug(s):
 
-* [#244](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/244): Changing roads (adding junctions, upgrading, etc) breaks nearby transport routes - it's possible this is related to the "vibrating nodes" issue mentioned in the panel above.
+* [#244](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/244): Changing roads (adding junctions, upgrading, etc) breaks nearby transport routes.
 
 ### Mods and Assets
 
 * [[How to remove workshop networks]] -- Roads, tracks, MOM, NEXT, etc.
 * Mods:
-    * [[Incompatible Mods]], [Online list of broken mods](https://docs.google.com/spreadsheets/d/1mVFkj_7ij4FLzKs2QJaONNmb9Z-SRqUeG6xFGqEX1ew/htmlview)
-    * [[Recommended Mod Substitutions]]
+    * [Mods that are incompatible with TM:PE](./Incompatible_Mods)
+    * [Online list of game breaking mods](https://docs.google.com/spreadsheets/d/1mVFkj_7ij4FLzKs2QJaONNmb9Z-SRqUeG6xFGqEX1ew/htmlview)
+    * [[Recommended Mod Substitutions]] -- our recommendations
 * Assets:
     * Broken: [Roads](./Broken-Road-Assets), [Vehicles](./Broken-Vehicle-Assets), [Buildings](./Broken-Building-Assets), [Props](./Broken-Prop-Assets)
     * Vehicles: [[Vehicle LODs are flashing]], [[Shiny Black Vehicle LODs]]
@@ -34,7 +35,7 @@ We are seeking more savegames / log files to try and replicate the following bug
 * [[Mods missing in Content Manager]] (also applicable to assets)
 * [[Settings not copied from old TMPE]]
 
-### Errors
+### Error messages
 
 * [[Customisations or settings lost]]
 * [[ArgumentNullException: Argument cannot be null]]
@@ -54,6 +55,7 @@ We are seeking more savegames / log files to try and replicate the following bug
 * [[Busses not spawning from depots]] -- may also be applicable for tracked vehicles
 * [Problems routing tracked vehicles](./Tracked-vehicles-not-routing-or-spawning) - trains, metros, trams, monorail
 * [[Cims not using public transport]]
+* [[Tracked vehicles not routing or spawning]] -- trains, metros, monorails, trams
 * [[Transport vehicles stuck on boarding]]
 
 ### Services
@@ -66,7 +68,6 @@ We are seeking more savegames / log files to try and replicate the following bug
 * [[Outside connections not working]]
 * [[Population stuck at 0]]
 * [[Red cars everywhere]]
-* [[Tracked vehicles not routing or spawning]] -- trains, metros, monorails, trams
 * [[Vehicles not spawning]] -- industry, services, public transport
 
 ### Roads
