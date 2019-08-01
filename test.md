@@ -8,13 +8,13 @@ If you haven't already done so, work through the [BUILDING_INSTRUCTIONS](./BUILD
 
 ## Cloning the PR
 
-### GitHub Desktop:
+#### GitHub Desktop:
 
 * Choose the PR from the **Current Branch** drop-down
 * If prompted, choose **Switch Branch** (don't change anything on the dialog)
 * If the panel at the top shows an option to `Pull`, click it to pull any recent commits
 
-### Git for windows:
+#### Git for windows:
 
 * You'll need the PR number (shown at end of URL in the PR online)
 * Open the inbuilt console
@@ -25,7 +25,7 @@ If you haven't already done so, work through the [BUILDING_INSTRUCTIONS](./BUILD
     * `git checkout <branch name>`
     * For example: `git checkout PR_123`
 
-### In the IDE:
+#### In the IDE:
 
 * You can also clone a PR directly within the IDE
 * Use branch switch menu - it's usually in the bottom-right corner
