@@ -7,7 +7,7 @@
 
 ### Text changes
 
-* [[Text Editors]] - do _not_ use MS Word, MS Write or MS WordPad
+* [[Text Editors]] - ⚠️ Do _not_ use rich text or word processors!
 * [[Localisation]] (translations)
 * [[Documentation]]
 * [[Incompatible Mods List]]
