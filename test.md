@@ -8,22 +8,24 @@ If you haven't already done so, work through the [BUILDING_INSTRUCTIONS](./BUILD
 
 ## Cloning the PR
 
-Github Desktop:
+### Github Desktop:
 
 * Choose the PR from the **Current Branch** drop-down
 * If prompted, choose **Switch Branch** (don't change anything on the dialog)
 * If the panel at the top shows an option to `Pull`, click it to pull any recent commits
 
-Git for windows
+### Git for windows:
 
 * You'll need the PR number (shown at end of URL in the PR online)
 * Open the inbuilt console
 * Inside project folder `\<Folder_of_cloned_repository>\TLM\`:
-    * `git fetch origin pull/<pr number>/head:<branch name>`, for example: `git fetch origin pull/123/head:PR_123` for PR #123
+    * `git fetch origin pull/<pr number>/head:<branch name>`
+    * For example: `git fetch origin pull/123/head:PR_123` for PR #123
 * Switch to new branch:
-    * `git checkout <branch name>`, for example: `git checkout PR_123`
+    * `git checkout <branch name>`
+    * For example: `git checkout PR_123`
 
-In the IDE:
+### In the IDE:
 
 * You can also clone a PR directly within the IDE
 * Use branch switch menu - it's usually in the bottom-right corner
