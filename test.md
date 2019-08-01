@@ -50,7 +50,7 @@ Large swathes of TM:PE code is called every frame. Logging needs to be performan
 * ⚠ Expensive if not wrapped in a `if (boolValue) { ... }` condition
 * ✔ Good for very long format strings with multiple complex arguments
 * ✔ As they use format string literal, it can be split multiple lines without performance penalty
-* ✔ Prevents multiple calls to `string.Format()` as opposed to multiline `$"string {interpolations}"`
+* ✔ Prevents multiple calls to `string.Format()` unlike multiline `$"string {interpolations}"`
 * 💲 The cost incurred: bulding args array (with pointers)
 * `Log._DebugFormat()` calls are removed by compiler in all `RELEASE` builds
 
