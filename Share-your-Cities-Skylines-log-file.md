@@ -41,9 +41,9 @@ Where are you contacting us?
 
 **On Steam**
 
-Log files are too big for Steam, so you'll have to upload the file somewhere else (use **Google Drive**, **DropBox**, or some other proper file sharing site), make sure it's publicly viewable, and post the share URL in a comment.
+Log files are too big for Steam, so you'll have to upload the file somewhere else (use [Google Drive](https://support.google.com/drive/answer/2494822?co=GENIE.Platform%3DDesktop&hl=en), [DropBox](https://help.dropbox.com/files-folders/share/view-only-access), [ZeroBin](https://zerobin.net/), or some other proper file sharing site), make sure it's publicly viewable, and post the share URL in a comment.
 
-> Do NOT put the log file on "Pastebin" (size limit is too small for log files) or "Dochub" (very difficult and slow to work with).
+> **Do NOT** put the log file on "Pastebin" (size limit is too small for log files) or "Dochub" (very difficult and slow to work with).
 
 **In Discourse Chat**
 
