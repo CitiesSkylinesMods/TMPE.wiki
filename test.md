@@ -1,5 +1,12 @@
 # Solution building instructions
 
+This guide explains how to:
+
+* Install required software
+* Clone the repository (source code) to your local computer
+* Build (compile) the source code to DLL files
+* Test in-game
+
 ## Install
 
 > You only need to do these steps once
