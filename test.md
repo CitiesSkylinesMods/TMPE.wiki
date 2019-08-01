@@ -58,9 +58,9 @@ Open `\TLM\TMPL.sln` in your IDE, then...
 #### In JetBrains Rider:
 
 * [Activate Roslyn Analyzers](https://www.jetbrains.com/help/rider/Settings_Roslyn_Analyzers.html) ([why?](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/pull/463))
-* At time of writing, there is no GUI for adding Reference Paths so you have to create config for every project inside from scratch:
-    * For each project, create a `<project name>.csproj.user` file
-        * For example, the `TLM` project needs a `TLM.csproj.user` file
+* At time of writing, there is no GUI for adding Reference Paths so you have to do it manually:
+    * For each project, create a `<project name>.csproj.user` file (in the folder of that project)
+        * For example, the `TLM` project needs a `TLM.csproj.user` file (in the `\TLM` folder)
     * Paste in the following code, editing the path if necessary:
 
 ```xml
