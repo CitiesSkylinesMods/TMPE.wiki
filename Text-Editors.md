@@ -1,5 +1,7 @@
 When editing text files, it's critical to use an editor that maintains _plain text_ UTF-8 format.
 
+> ⚠️ Do _not_ use a word processor as it will add all sorts of garbage to the file.
+
 Some example editors that we recommend:
 
 * [Atom](https://atom.io/) (free)
