@@ -4,12 +4,13 @@
 
 > You only need to do these steps once
 
-* Install an IDE (Integrated Development Environment):
+* Install an IDE (Integrated Development Environment), either:
     * [Visual Studio Community](https://visualstudio.microsoft.com/vs/) (free)
         * Important: [2019 version](https://docs.microsoft.com/en-us/visualstudio/releases/2019/release-notes) (or later) must be used ([why?](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/pull/463))
     * [JetBrains Rider](https://www.jetbrains.com/rider/) (paid)
-* Install a GitHub desktop client:
-    * [GitHub Desktop](https://desktop.github.com/) or [Git for Windows](https://gitforwindows.org/)
+* Install a GitHub desktop client, either:
+    * [GitHub Desktop](https://desktop.github.com/)
+    * [Git for Windows](https://gitforwindows.org/)
 
 ## Clone
 
@@ -88,7 +89,7 @@ There are several build configurations, but we mostly use just three:
    * Right-click **TLM** project in **Solution Explorer** and choose **Build**
    * Or, **Build > Build Solution** (shortcut: `F6`)
 
-#### Testing
+#### Testing:
 
 The built DLL files should be automatically copied over to the local mods folder of the game. If not, check the post-build events for the `TLM` project.
 
