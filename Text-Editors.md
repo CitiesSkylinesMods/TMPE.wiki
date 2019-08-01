@@ -1,0 +1,11 @@
+When editing text files, it's critical to use an editor that maintains _plain text_ UTF-8 format.
+
+Some example editors that we recommend:
+
+* [Atom](https://atom.io/) (free)
+* [Visual Studio Code](https://code.visualstudio.com/) (free)
+* [Sublime Text](https://www.sublimetext.com/) (paid)
+
+These can be used to edit any of the `.txt`, `.md` and `.cs` files.
+
+Note, however, they can't compile the source code to DLLs - you'll need an IDE for that, see: [[Dev Tools]]
