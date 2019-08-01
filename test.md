@@ -37,7 +37,7 @@ Large swathes of TM:PE code is called every frame. Logging needs to be performan
 
 > Note: We could probably, at some point, make the log writer run in its own thread, but haven't got round to that yet.
 
-#### Log.Info, Log.Warning, Log.Error, Log._Debug, Log._Trace:
+#### Log.Info, Log.Warning, Log.Error, Log.\_Debug, Log.\_Trace:
 
 * String is formatted at call site
 * ⚠ Expensive if multiple `$"string {interpolations}"` are used
@@ -45,7 +45,7 @@ Large swathes of TM:PE code is called every frame. Logging needs to be performan
 * ✔ Cheap if there is a const string or a very simple format call with a few args
 * `Log._Debug()` and `Log._Trace()` calls are removed by compiler in all `RELEASE` builds
 
-#### Log.InfoFormat, Log._DebugFormat, etc.:
+#### Log.InfoFormat, Log.\_DebugFormat, etc.:
 
 * Message formatted at callee site, during logging
 * ⚠ Expensive if not wrapped in a `if (boolValue) { ... }` condition
@@ -55,7 +55,7 @@ Large swathes of TM:PE code is called every frame. Logging needs to be performan
 * 💲 The cost incurred: building args array (with pointers)
 * `Log._DebugFormat()` calls are removed by compiler in all `RELEASE` builds
 
-#### Log.WarningIf, Log._DebugIf, etc:
+#### Log.WarningIf, Log.\_DebugIf, etc:
 
 * If the condition is `true`, invoke the lambda and log the string it returns
 * ⚠ Cannot capture `out` and `ref` values
