@@ -1,106 +1,153 @@
-# Attaching Debugger to Cities.exe
+# Logging in TM:PE
 
-Use this guide to attach a debugger to Cities: Skylines.
+This guide explains:
 
-> **Notes:**
-> * Attaching a debugger can significantly reduce frame rate and cause lots of lag.
-> * This has only been tested on Windows.
+* Why we use `TMPE.log`
+* How to enable predefined debug logging
+* Log methods and when to use them
 
-## Setup
+> TM:PE logging is not as simple as one would expect, [because reasons](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/349#issuecomment-512650775).
 
-> You only need to follow these steps once
+## Why `TMPE.log`?
 
-#### Download the files
+The game log (either `output_log.txt` on Windows, or `Player.log` on Mac/Linux) is generally huge and difficult to browse, so we use a dedicated `TMPE.log` to make life a bit easier for ourselves.
 
-Get these files from [`https://github.com/0xd4d/dnSpy/releases`](https://github.com/0xd4d/dnSpy/releases):
+The log file location depends on operating system:
 
-* `dnSpy-net472.zip` (or later)
-* `Unity-debugging-5.x.zip`
+* Windows: Same folder as your `output_log.txt`
+* Mac: See [Issue #379](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/379)
+* Linux: Probably in `~/.config/unity3d/Colossal Order/Cities: Skylines/TMPE.log`
 
-#### Backup `mono.dll`:
+More importantly, TM:PE has lots of ready made logging that can be turned on or off as required...
 
-* Navigate to `C:\Program Files (x86)\Steam\steamapps\common\Cities_Skylines\Cities_Data\Mono\`
-    * Change the folder if you installed game somewhere else
-* Make a backup of `mono.dll` (you could just rename it `mono-backup.dll`)
+## Log switches
 
-### Apply debug `mono.dll`:
+> TODO
 
-* Make sure the game is **not** running
-* Open `Unity-debugging-5.x.zip`:
-    * Navigate to `Unity-debugging\unity-5.6.7\win64\`
-        * You should check which version of Unity is being used - see first line of your `output_log.txt`
-    * Copy `mono.dll` to `C:\Program Files (x86)\Steam\steamapps\common\Cities_Skylines\Cities_Data\Mono\`
-* Run the game to check if it's working:
-    * If not, delete the downloaded `mono.dll` then restore the original version
-    * You'll have to scour the internet to work out what went wrong, sorry.
-* Close the game
+## Logging methods
 
-#### Add environment variables:
+We use our own logging class that provides some features tailored to the specific needs of TM:PE.
 
-* Press **Win+R** (_Run dialog appears_):
-    * Enter `sysdm.cpl`
-    * Choose **OK**
-* On the **Advanced** tab, choose **Environment Variables...**
-* The variables to add are shown below:
+The `static` logging class can be found in [`CSUtil.Commons/Log.cs`.](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/blob/master/TLM/CSUtil.Commons/Log.cs)
 
-1. > **key:** `DNSPY_UNITY_DBG`  
-   > **value:** `--debugger-agent=transport=dt_socket,server=y,address=127.0.0.1:55555,defer=y,no-hide-debugger`
-2. > **key:** `DNSPY_UNITY_DBG2`  
-   > **value:** `--debugger-agent=transport=dt_socket,server=y,address=127.0.0.1:55555,suspend=n,no-hide-debugger`
+### Performance considerations
 
-#### Unarchive `dnSpy`:
+Large swathes of TM:PE code is called every frame. Logging needs to be performant.
 
-* Extract the downloaded `dnSpy-net472.zip` to a folder
-    * It can be anywhere, eg. `dnSpy/` on your desktop
+> Note: We could probably, at some point, make the log writer run in its own thread, but haven't got round to that yet.
 
-## Debugging
+#### Log.Info, Log.Warning, Log.Error, Log._Debug, Log._Trace:
 
-> Do this each time you want to debug the game.
+* String is formatted at call site
+* ⚠ Expensive if multiple `$"string {interpolations}"` are used (like breaking into multiple lines)
+* ✔ Cheap if wrapped in an `if (booleanValue) { ... }`
+* ✔ Cheap if there is a const string or a very simple format call with a few args
+* `Log._Debug()` and `Log._Trace()` calls are removed by compiler in all `RELEASE` builds
 
-#### Launch `dnSpy`:
+#### Log.InfoFormat, Log._DebugFormat, etc.:
 
-* Run `dnSpy.exe`
-* On the left, in **Assembly Explorer**, remove any `.dll` files that are listed
-    * Tip: Select one, press **Ctrl+A** then **Delete**
+* Message formatted at callee site, during logging
+* ⚠ Expensive if not wrapped in a `if (boolValue) { ... }` condition
+* ✔ Good for very long format strings with multiple complex arguments
+* ✔ As they use format string literal, it can be split multiple lines without performance penalty
+* ✔ Prevents multiple calls to `string.Format()` as opposed to multiline `$"string {interpolations}"`
+* 💲 The cost incurred: bulding args array (with pointers)
+* `Log._DebugFormat()` calls are removed by compiler in all `RELEASE` builds
 
-#### Attach `dnSpy` to game:
+#### Log.WarningIf, Log._DebugIf, etc:
 
-* Start `Cities.exe`
-* **Alt+Tab** to **dnSpy** app
-* Press **F5** (or choose **Start**) and select:
-    * **Debug Engine:** `Unity (Connect)`
-    * **Port:** `55555`
-* Click **OK**:
-    * You should see an **orange status bar** at the bottom of application with text: `Running...`
-* From the **Debug** menu, choose **Windows -> Modules** _(Ctrl+Shift+A)_
-* You should see lots of `.dll` files and some `data-00...` entries
-* **Right-click** on any of them, select **Open All Modules**, then * Click **OK**
-    * The game may hang for few seconds
-* On the left, in **Assembly Explorer**, you should see all `.dll` files loaded in-game
-    * There will be some duplicates
-* **Right-click** on any of them, then **Sort Assemblies** to make the list easier to work with
+* If the condition is `true`, invoke the lambda and log the string it returns
+* ⚠ Cannot capture `out` and `ref` values
+* ✔ Lambda building is just as cheap as format args building
+* ✔ Actual string is formatted ONLY if the condition holds true
+* 💲 The cost incurred: Each captured value (pointer) is copied into lambda
+* `Log.DebugIf()` calls are removed by compiler in all `RELEASE` builds
 
-That's it, you are debugging. Now your mods are sure to be bugless :P 
+#### Log.NotImpl:
 
-## Reverting
+* Use to log an error if an unimplemented method is called
+* `Log.NotImpl()` calls are removed by compiler in all `RELEASE` builds
 
-If you want to return the game back to normal (and greatly improve in-game performance):
+### All builds
 
-* Exit the game
-* Replace the downloaded `mono.dll` with your backup of the original `mono.dll`
-* Start the game
+These methods are available in all builds, including `RELEASE`.
 
-I'm sure you can work out how to simplify or automate toggling between the two `mono.dll` files :)
+> :warning: Use sparingly and avoid in-game usage as it will completley tank frame rate.
 
-## Tips
+#### `Log.Info(str)`
 
-* Use **Search** tab _(Ctrl+Shift+K)_ for to find class, property, field, method, etc...
-* You can right-click a method definition then select **Analyze** to see where it's used
+Writes a simple string to the log file.
 
-## Notes
+```csharp
+Log.Info("Hello world!");
+```
 
-* I have no idea why there are duplicated libraries (some sort of protection?)
-* Only one copy of each library will have working breakpoints
-    * After sorting assemblies, it's usually the first instance of a listed file
-    * Once you know which one it is, you can safely remove the other from Assembly Explorer
-* Don't rebuild your mod library with game running, otherwise you'll have to clear Assembly Explorer and open the modules again, which means the duplicates come back
+Avoid concatenating multiple `$"string {interpolations}"` as it's very expensive; use `Log.InfoFormat()` instead.
+
+#### `Log.InfoFormat(format, args)`
+
+```csharp
+Log.InfoFormat("Some {0} {1} {3}", "string", "with", "args");
+```
+
+#### `Log.Warning(str)`
+
+Like `Log.Info()` but at warning level. Also outputs a stack trace.
+
+#### `Log.WarningFormat(format, args)`
+
+Like `Log.InfoFormat()` but at warning level. Also outputs a stack trace.
+
+#### `Log.WarningIf(switch, func)`
+
+
+
+#### `Log.Error(str)`
+
+Like `Log.Info()` but at error level. Also outputs a stack trace.
+
+#### `Log.ErrorFormat(format, args)`
+
+Like `Log.InfoFormat()` but at error level. Also outputs a stack trace.
+
+#### `Log.ErrorIf(switch, func)`
+
+Like `Log.WarningIf()` but at error level. Also ouputs a stack trace.
+
+### Debug builds only
+
+Methods prefixed with `_`, and also the `NotImpl()` method, are only available in `DEBUG` build configurations.
+
+#### `Log._Debug(str)`
+
+Like `Log.Info()` but at `Debug` level.
+
+#### `Log._DebugFormat(format, args)`
+
+Like `Log.InfoFormat()` but at `Debug` level.
+
+#### `Log._DebugIf(switch, func)`
+
+Like `Log.WarningIf()` but at `Debug` level (no stack trace).
+
+#### `Log._DebugOnlyWarning(str)`
+
+Like `Log.Warning()`.
+
+#### `Log._DebugOnlyWarningIf(switch, func)`
+
+Like `Log.WarningIf()`.
+
+#### `Log._DebugOnlyError(str)`
+
+Like `Log.Error()`.
+
+#### `Log._Trace(str)`
+
+Like `Log.Info()` but at `Trace` level.
+
+Requires both the `DEBUG` and `TRACE` defines.
+
+#### `Log.NotImpl(str)`
+
+Like `Log.DebugOnlyError()` but prefixes the string with `Not implemented:`.
