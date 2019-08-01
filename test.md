@@ -4,11 +4,11 @@ In addition to code review (via online diffs), you'll also need to build the PR 
 
 ## Before you start
 
-If you haven't already done so, work through the [BUILDING_INSTRUCTIONS](./BUILDING_INSTRUCTIONS.md) guide to ensure your enviroment is set up, configured and building properly.
+If you haven't already done so, work through the [BUILDING_INSTRUCTIONS](./BUILDING_INSTRUCTIONS.md) guide to ensure your environment is set up, configured and building properly.
 
 ## Cloning the PR
 
-### Github Desktop:
+### GitHub Desktop:
 
 * Choose the PR from the **Current Branch** drop-down
 * If prompted, choose **Switch Branch** (don't change anything on the dialog)
@@ -36,6 +36,6 @@ If you haven't already done so, work through the [BUILDING_INSTRUCTIONS](./BUILD
     * JetBrains Rider:
         * Choose **VCS** -> **Git** -> **Fetch**
 
-## Buildingh the PR
+## Building the PR
 
 See the **Build** section in [BUILDING_INSTRUCTIONS](./BUILDING_INSTRUCTIONS.md) guide
