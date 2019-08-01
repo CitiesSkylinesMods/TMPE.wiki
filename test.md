@@ -1,41 +1,97 @@
-# Reviewing a Pull Request (PR)
+# Solution building instructions
 
-In addition to code review (via online diffs), you'll also need to build the PR locally to test it in-game.
+## Install
 
-## Before you start
+> You only need to do these steps once
 
-If you haven't already done so, work through the [BUILDING_INSTRUCTIONS](./BUILDING_INSTRUCTIONS.md) guide to ensure your environment is set up, configured and building properly.
+* Install an IDE (Integrated Development Environment):
+    * Visual Studio Community (free)
+        * **2019 version (or later) must be used** ([why?](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/pull/463))
+    * JetBrains Rider (paid)
+* Install a GitHub desktop client:
+    * [GitHub Desktop](https://desktop.github.com/) or [Git for Windows](https://gitforwindows.org/)
 
-## Cloning the PR
+## Clone
+
+> You only need to do these steps once
+
+This will clone the source code to your local machine...
 
 #### GitHub Desktop:
 
-* Choose the PR from the **Current Branch** drop-down
-* If prompted, choose **Switch Branch** (don't change anything on the dialog)
-* If the panel at the top shows an option to `Pull`, click it to pull any recent commits
+* Go to [the online repository](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition)
+* Click the green **Clone or Download** button and choose **Open in Desktop**
+* Follow on-screen instructions (dependencies will be handled automatically)
 
-#### Git for windows:
+#### Git for Windows:
 
-* You'll need the PR number (shown at end of URL in the PR online)
 * Open the inbuilt console
-* Inside project folder `\<Folder_of_cloned_repository>\TLM\`:
-    * `git fetch origin pull/<pr number>/head:<branch name>`
-    * For example: `git fetch origin pull/123/head:PR_123` for PR #123
-* Switch to new branch:
-    * `git checkout <branch name>`
-    * For example: `git checkout PR_123`
+* Use `git clone https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition` clone repository locally
+* Then `cd Cities-Skylines-Traffic-Manager-President-Edition`
+* Then `git submodule update --init --recursive` to fetch dependencies
 
-#### In the IDE:
+## Environment
 
-* You can also clone a PR directly within the IDE
-* Use branch switch menu - it's usually in the bottom-right corner
-* If you don't see the PR branch, refresh branches:
-    * Visual Studio:
-        * Open **Team Explorer** (tab on the bottom of Solution Explorer panel in the sidebar)
-        * Click the blue **Refresh** icon (next to the green plug icon under the Team Explorer panel title bar)
-    * JetBrains Rider:
-        * Choose **VCS** -> **Git** -> **Fetch**
+> You only need to do these steps once
 
-## Building the PR
+Open `\TLM\TMPL.sln` in your IDE, then...
 
-See the **Build** section in [BUILDING_INSTRUCTIONS](./BUILDING_INSTRUCTIONS.md) guide
+#### In Visual Studio:
+
+* Reference paths must be added to each project that appers in the **Solution Explorer** on the right:
+    * Right-click a project, then choose **Properties**
+    * Select **Reference Paths** on the left
+    * Add folder: `C:\Program Files (x86)\Steam\steamapps\common\Cities_Skylines\Cities_Data\Managed\` (may be different folder depending on where game is installed)
+
+#### In JetBrains Rider:
+
+* [Activate Roslyn Analyzers](https://www.jetbrains.com/help/rider/Settings_Roslyn_Analyzers.html) ([why?](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/pull/463))
+* At time of writing, there is no GUI for adding Reference Paths so you have to create config for every project inside from scratch:
+    * For each project, create a `<project name>.csproj.user` file
+        * For example, the `TLM` project needs a `TLM.csproj.user` file
+    * Paste in the following code
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+    <PropertyGroup>
+        <ReferencePath>C:\Program Files (x86)\Steam\steamapps\common\Cities_Skylines\Cities_Data\Managed\</ReferencePath>
+    </PropertyGroup>
+</Project> 
+```
+    * Edit the path if necessary (if you installed game somewhere else)
+
+## Build
+
+This will compile the source code to DLL files...
+
+#### Configurations
+
+There are several build configurations, but we mostly use just three:
+
+* `DEBUG` - this build enables all kinds of debug features, including the in-game debug menu, debug overlays and debug logging
+* `RELEASE` - this build is for public releases of the `STABLE` edition of TM:PE
+* `RELEASE LABS` - this build is for the public releases of the `LABS` edition of TM:PE
+
+#### In Visual Studio:
+
+* Choose desired build configuration
+    * Use the drop-down on the toolbar (it's adjacent to `Any CPU`)
+* Then build the project:
+   * Right-click **TLM** project in **Solution Explorer** and choose **Build**
+   * Or, **Build > Build Solution** (shortcut: `Ctrl` + `Shift` + `B`)
+
+#### In JetBrains Rider:
+
+* Choose desired build configuration
+    * Use the dropdown on the actions bar (under Team menu)
+* Then build the project:
+   * Right-click **TLM** project in **Solution Explorer** and choose **Build**
+   * Or, **Build > Build Solution** (shortcut: `F6`)
+
+#### Testing
+
+The built DLL files should be automatically copied over to the local mods folder of the game. If not, check the post-build events for the `TLM` project.
+
+Once built, you should be able to test the mod in-game. Remember to enable it in **Content Manager > Mods**.
+
+If you have any problems, let us know!
