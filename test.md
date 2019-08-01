@@ -7,16 +7,20 @@ This guide explains how to:
 * Build (compile) the source code to DLL files
 * Test in-game
 
+We strongly recommend doing development work on Windows as there's much more tooling available. If you're using a Mac, set up a Boot Camp partition for Windows and use that. If you're using Linux, consult the internets.
+
 ## Install
 
 > You only need to do these steps once
 
-* Install an IDE (Integrated Development Environment), either:
+The following software is required...
+
+* IDE (Integrated Development Environment), either:
     * [Visual Studio Community](https://visualstudio.microsoft.com/vs/) (free)
         * Important: [2019 version](https://docs.microsoft.com/en-us/visualstudio/releases/2019/release-notes) (or later) must be used ([why?](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/pull/463))
     * [JetBrains Rider](https://www.jetbrains.com/rider/) (paid)
-* Install a GitHub desktop client, either:
-    * [GitHub Desktop](https://desktop.github.com/)
+* GitHub client, either:
+    * [GitHub Desktop](https://desktop.github.com/) (recommended if you are not used to working with GitHub)
     * [Git for Windows](https://gitforwindows.org/)
 
 ## Clone
@@ -72,7 +76,7 @@ Open `\TLM\TMPL.sln` in your IDE, then...
 
 This will compile the source code to DLL files...
 
-#### Configurations
+#### Configurations:
 
 There are several build configurations, but we mostly use just three:
 
@@ -98,7 +102,7 @@ There are several build configurations, but we mostly use just three:
 
 #### Testing:
 
-The built DLL files should be automatically copied over to the local mods folder of the game. If not, check the post-build events for the `TLM` project.
+The built DLL files are automatically copied over to the local mods folder of the game if the build is successful. If not, check the post-build events for the `TLM` project.
 
 Once built, you should be able to test the mod in-game. Remember to enable it in **Content Manager > Mods**.
 
