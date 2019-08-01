@@ -5,9 +5,9 @@
 > You only need to do these steps once
 
 * Install an IDE (Integrated Development Environment):
-    * Visual Studio Community (free)
-        * **2019 version (or later) must be used** ([why?](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/pull/463))
-    * JetBrains Rider (paid)
+    * [Visual Studio Community](https://visualstudio.microsoft.com/vs/) (free)
+        * Important: [2019 version](https://docs.microsoft.com/en-us/visualstudio/releases/2019/release-notes) (or later) must be used ([why?](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/pull/463))
+    * [JetBrains Rider](https://www.jetbrains.com/rider/) (paid)
 * Install a GitHub desktop client:
     * [GitHub Desktop](https://desktop.github.com/) or [Git for Windows](https://gitforwindows.org/)
 
