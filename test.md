@@ -32,7 +32,7 @@ The `static` logging class can be found in [`CSUtil.Commons/Log.cs`.](https://gi
 
 ### Performance considerations
 
-Large swathes of TM:PE code is called every frame. Logging needs to be performant.
+Large swathes of TM:PE code is called every frame. Logging needs to be performance tuned.
 
 > Note: We could probably, at some point, make the log writer run in its own thread, but haven't got round to that yet.
 
@@ -51,7 +51,7 @@ Large swathes of TM:PE code is called every frame. Logging needs to be performan
 * ✔ Good for very long format strings with multiple complex arguments
 * ✔ As they use format string literal, it can be split multiple lines without performance penalty
 * ✔ Prevents multiple calls to `string.Format()` unlike multiline `$"string {interpolations}"`
-* 💲 The cost incurred: bulding args array (with pointers)
+* 💲 The cost incurred: building args array (with pointers)
 * `Log._DebugFormat()` calls are removed by compiler in all `RELEASE` builds
 
 #### Log.WarningIf, Log._DebugIf, etc:
@@ -72,7 +72,7 @@ Large swathes of TM:PE code is called every frame. Logging needs to be performan
 
 These methods are available in all builds, including `RELEASE`.
 
-> :warning: Use sparingly and avoid in-game usage as it will completley tank frame rate.
+> :warning: Use sparingly and avoid in-game usage as they will [completely tank frame rate](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/411).
 
 #### `Log.Info(str)`
 
@@ -112,7 +112,7 @@ Like `Log.InfoFormat()` but at error level. Also outputs a stack trace.
 
 #### `Log.ErrorIf(switch, func)`
 
-Like `Log.WarningIf()` but at error level. Also ouputs a stack trace.
+Like `Log.WarningIf()` but at error level. Also outputs a stack trace.
 
 ### Debug builds only
 
