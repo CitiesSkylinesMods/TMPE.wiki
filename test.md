@@ -23,6 +23,8 @@ The following software is required...
     * [GitHub Desktop](https://desktop.github.com/) (recommended if you are not used to working with GitHub)
     * [Git for Windows](https://gitforwindows.org/)
 
+If desired, there are some [additional tools listed in the wiki](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/wiki/Dev-Tools).
+
 ## Clone
 
 > You only need to do these steps once
