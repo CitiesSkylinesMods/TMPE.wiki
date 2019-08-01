@@ -39,7 +39,7 @@ Large swathes of TM:PE code is called every frame. Logging needs to be performan
 #### Log.Info, Log.Warning, Log.Error, Log._Debug, Log._Trace:
 
 * String is formatted at call site
-* ⚠ Expensive if multiple `$"string {interpolations}"` are used (like breaking into multiple lines)
+* ⚠ Expensive if multiple `$"string {interpolations}"` are used
 * ✔ Cheap if wrapped in an `if (booleanValue) { ... }`
 * ✔ Cheap if there is a const string or a very simple format call with a few args
 * `Log._Debug()` and `Log._Trace()` calls are removed by compiler in all `RELEASE` builds
