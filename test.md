@@ -61,7 +61,8 @@ Open `\TLM\TMPL.sln` in your IDE, then...
 * At time of writing, there is no GUI for adding Reference Paths so you have to create config for every project inside from scratch:
     * For each project, create a `<project name>.csproj.user` file
         * For example, the `TLM` project needs a `TLM.csproj.user` file
-    * Paste in the following code
+    * Paste in the following code, editing the path if necessary:
+
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
@@ -70,7 +71,6 @@ Open `\TLM\TMPL.sln` in your IDE, then...
     </PropertyGroup>
 </Project> 
 ```
-    * Edit the path if necessary (if you installed game somewhere else)
 
 ## Build
 
