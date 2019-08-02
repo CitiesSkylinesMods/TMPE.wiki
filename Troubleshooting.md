@@ -92,6 +92,7 @@ We are seeking more savegames / log files to try and replicate the following bug
 * [[Policies panel missing]]
 * [[Road names distorted]]
 * [[Traffic lights turning white]]
+* [[Buttons missing in asset editor]]
 
 ### Miscellaneous Log File Stuff
 
