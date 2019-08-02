@@ -1,3 +1,5 @@
+> TM:PE does not currently run in the asset editor, although there are [plans to make it available in future](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/pull/288).
+
 ## Symptom
 
 * Toolbar buttons missing in asset editor
