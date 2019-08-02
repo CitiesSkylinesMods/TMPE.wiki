@@ -2,7 +2,7 @@
 
 ## Symptom
 
-* Toolbar buttons missing in asset editor
+* Game toolbar buttons are missing in asset editor
 
 ## Cause
 
