@@ -1,5 +1,17 @@
 > This is one cause of the [[Simulation error: Array index is out of range]] error.
 
+## Symptom
+
+You will see this error:
+
+* `Simulation error: Array index is out of range.`
+
+In the [**log file**](./Share-your-Cities-Skylines-log-file), you'll see one of the following below the error:
+
+* `at PassengerTrainAI.SimulationStep ...`
+* or `at PassengerTrainAI.StartPathFind ...`
+* or something similar starting with `at PassengerTrainAI`
+
 ## Cause
 
 This appears to be caused by the [Metro Overhaul Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=816260433).
