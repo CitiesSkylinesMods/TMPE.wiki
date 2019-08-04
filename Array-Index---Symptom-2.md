@@ -1,0 +1,42 @@
+> This is one cause of the [[Simulation error: Array index is out of range]] error.
+
+## Cause
+
+This appears to be caused by the [Metro Overhaul Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=816260433).
+
+> WARNING: Don't just unsubscribe it; go through procedure in the Solution section below first.
+
+It appears that MOM is not correctly handling deletion of metro assets or routes (we don't know enough about MOM to say for sure). For background information, see [Issue #82](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/82).
+
+> Your log file might also include something like this:
+>  
+> * `  at TrafficManager.Custom.AI.CustomTrainAI.CustomSimulationStep`
+>  
+> While `TrafficManager` is mentioned in the extended error message, it's not the cause of the error, just affected by it.
+
+## Solution
+
+> Do NOT just unsubscribe MOM, as that will cause loads of other errors. The bullet points below suggest a way to recover from the error without unsubscribing. However, if you want to unsubscribe MOM, do it properly - see: [[How to remove workshop networks]]. Note that unsubscribing probably won't fix the error.
+
+First, try this:
+
+* Enable **Ghost Mode** in MOM mod options
+* Load the save that has the problem
+    * All MOM stuff will be disabled due to Ghost Mode
+* Save the game under new name
+* Exit to desktop
+* Re-launch the game and load the newly created save
+
+If that doesn't work:
+
+* Exit to desktop
+* Launch Cities: Skylines again
+* Load a savegame that was created _before_ you encountered the error
+
+If it still doesn't work, you'll have to ask the developers of MOM mod for help.
+
+## Fixed?
+
+If not, see other causes of [[Simulation error: Array index is out of range]].
+
+Other issues? See: [[Troubleshooting]]
