@@ -4,7 +4,7 @@
 
 This appears to be caused by the [Metro Overhaul Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=816260433).
 
-> WARNING: Don't just unsubscribe it; go through procedure in the Solution section below first.
+> WARNING: Don't just unsubscribe MOM; go through procedure in the Solution section first.
 
 It appears that MOM is not correctly handling deletion of metro assets or routes (we don't know enough about MOM to say for sure). For background information, see [Issue #82](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/82).
 
