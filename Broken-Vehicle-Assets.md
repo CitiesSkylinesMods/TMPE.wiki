@@ -55,3 +55,8 @@ This is due to bugs in the base game, not TM:PE. For background information, see
     * Asset id: 450652597 (no longer in workshop)
     * Solution: Unsubscribe it
     * There is a [fixed version](https://steamcommunity.com/sharedfiles/filedetails/?id=456120777), but it's bloated and may cause lag or fps drop
+
+## Tips
+
+* The [Loading Screen Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=667342976) has an option to **Check assets for errors** which is very useful for finding broken assets!
+* To find bloated vehicle assets, which can reduce frame rate and cause lag, use the [Mesh Info mod](https://steamcommunity.com/sharedfiles/filedetails/?id=453956891).
