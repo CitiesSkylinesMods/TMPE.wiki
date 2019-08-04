@@ -21,6 +21,12 @@ There are a vast number of things that can break outside connections...
 
 # Solutions
 
+### Incompatible mods
+
+If you use any of these, unsubscribe them:
+
+* [Cargo Info](https://steamcommunity.com/sharedfiles/filedetails/?id=1072157697) - prevents vehicles spawning on highways, also causes [[Simulation error: Array index is out of range]] error. 
+
 ### General outside connection issues
 
 > You'll need to disable the edge fog to see the outside connections clearly (use [Hide It!](https://steamcommunity.com/sharedfiles/filedetails/?id=1591417160) or [Clouds and Fog Toggler](https://steamcommunity.com/sharedfiles/filedetails/?id=523824395) mod to achieve that).
