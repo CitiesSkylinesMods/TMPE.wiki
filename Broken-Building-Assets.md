@@ -55,4 +55,5 @@ These 'work' but have minor problems that you can probably live with:
 
 ## Tips
 
+* The [Loading Screen Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=667342976) has an option to **Check assets for errors** which is very useful for finding broken assets!
 * To find bloated building assets, which can reduce frame rate and cause lag, use the [Mesh Info mod](https://steamcommunity.com/sharedfiles/filedetails/?id=453956891).
