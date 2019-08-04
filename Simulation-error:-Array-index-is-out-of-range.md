@@ -8,11 +8,12 @@ You will see this error on-screen - either while a savegame is loading, or in-ga
 
 There are several variants, each caused by a different mod. You can determine which one you have by searching for the above error message in your [**log file**](./Share-your-Cities-Skylines-log-file) and then checking what is on the next line...
 
-### ~~Symptom 1:~~
+### Symptom 1:
 
 * ~~`at WG_PopOnly.CommercialBuildingAIMod ...`~~
 * ~~or something similar starting with `at WG_`~~
-* This has been fixed! Make sure you are using latest version of [WG Configurable Population Modifiers](https://steamcommunity.com/sharedfiles/filedetails/?id=652921941) mod.
+
+Symptom 1 has been fixed! Make sure you are using latest version of [WG Configurable Population Modifiers](https://steamcommunity.com/sharedfiles/filedetails/?id=652921941) mod.
 
 ### Symptom 2:
 
