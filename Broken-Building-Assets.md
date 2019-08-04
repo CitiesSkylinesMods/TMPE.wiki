@@ -51,6 +51,10 @@ These 'work' but have minor problems that you can probably live with:
     * Growable building is larger than it's defined footprint
     * If there are roads (or anything else) behind the building, its back garden will cover them when the building spawns
     * There also seems to be an issue that prevents the building levelling up (max level 3)
+* [International Finance Center GuangZhou](https://steamcommunity.com/sharedfiles/filedetails/?id=1633845925)
+    * When Loading Screen Mod is enabled, this building adversely affects other assets
+    * Most common symptom is 'black roofs' or overly dark buildings
+    * If you experience the problem, unsubscribe the asset
 
 ## Tips
 
