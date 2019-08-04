@@ -6,7 +6,7 @@ If you know of a broken asset that's not on the list, please let us know!!
 
 Troubleshooting guide: [[Shiny Black Vehicle LODs]]
 
-> We have no idea how one vehicle could cause problems with the LODs of other vehicles - if anyone finds out what root cause is, please let us know!
+> This is likely due to textures being wrong size (their dimensions _must_ be a power of two).
 
 * [Small Boat](https://steamcommunity.com/sharedfiles/filedetails/?id=667891104) - confirmed to cause issue
 * [Small Ship](https://steamcommunity.com/sharedfiles/filedetails/?id=931760630) - derived from the 'Small Boat' asset above, so possibly has the same issue
