@@ -1,9 +1,10 @@
 > Article verified: June 2019
 
-## Causes flickering
+## Graphics glitches
 
-> Note: Some vehicle assets also cause flickering, see: [[Broken Vehicle Assets]]
+> Note: Some vehicle assets cause similar problems, see: [[Broken Vehicle Assets]]
 
+* [International Finance Center GuangZhou](https://steamcommunity.com/sharedfiles/filedetails/?id=1633845925) - causes 'black roofs' and sometimes 'darkened buildings'
 * Moorfield House - It was a pack of houses, now removed from workshop. Steam Workshop ID was 1416566861 ([more info](https://steamcommunity.com/app/255710/discussions/0/1748980761791722336/?ctp=4))
 
 ## Game breaking
@@ -51,10 +52,6 @@ These 'work' but have minor problems that you can probably live with:
     * Growable building is larger than it's defined footprint
     * If there are roads (or anything else) behind the building, its back garden will cover them when the building spawns
     * There also seems to be an issue that prevents the building levelling up (max level 3)
-* [International Finance Center GuangZhou](https://steamcommunity.com/sharedfiles/filedetails/?id=1633845925)
-    * Most common symptom is 'black roofs' or overly dark buildings
-    * Different buildings will be affected depending on whether you use Loading Screen Mod or not.
-    * If you experience the problem, unsubscribe the asset
 
 ## Tips
 
