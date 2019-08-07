@@ -24,7 +24,7 @@ We are seeking more savegames / log files to try and replicate the following bug
     * [Online list of game breaking mods](https://docs.google.com/spreadsheets/d/1mVFkj_7ij4FLzKs2QJaONNmb9Z-SRqUeG6xFGqEX1ew/htmlview)
     * [[Recommended Mod Substitutions]] -- our recommendations
 * Assets:
-    * Broken: [Roads](./Broken-Road-Assets), [Vehicles](./Broken-Vehicle-Assets), [Buildings](./Broken-Building-Assets), [Props](./Broken-Prop-Assets)
+    * Broken: [Roads](./Broken-Road-Assets), [Vehicles](./Broken-Vehicle-Assets), [Buildings](./Broken-Building-Assets), [Props](./Broken-Prop-Assets), [District Styles](./Broken-District-Styles)
     * Vehicles: [[Vehicle LODs are flashing]], [[Shiny Black Vehicle LODs]]
     * [[Notes for asset creators]], [[Vanilla capacities]]
 * [[How to move the game to a different disk drive]]
@@ -71,7 +71,7 @@ We are seeking more savegames / log files to try and replicate the following bug
 * [[Red cars everywhere]]
 * [[Vehicles not spawning]] -- industry, services, public transport
 
-### Roads
+### Roads & Tracks
 
 * [[Cars driving through red traffic lights]]
 * [[Change which side traffic drives on]]
@@ -96,7 +96,7 @@ We are seeking more savegames / log files to try and replicate the following bug
 
 ### Miscellaneous Log File Stuff
 
-* `Look rotation viewing vector is zero` - caused by Vehicle Effects mod, doesn't seem to cause any issues but might impair performance due to log file spamming while in-game.
+* `Look rotation viewing vector is zero` - seems to be triggered by Vehicle Effects mod, doesn't seem to cause any issues but might impair performance due to log file spamming while in-game.
 
 ### Recently Fixed Bugs
 
