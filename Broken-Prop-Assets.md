@@ -1,5 +1,9 @@
 > Article verified: June 2019
 
+> If you haven't already done so, subscribe and enable [Loading Screen Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=667342976) - it loads maps much faster, reduces RAM consumption for better in-game performance, and fixes a load of common workshop bugs.
+
+## Broken props
+
 The following assets are broken, you should unsubscribe them:
 
 * [KL Residential Props](https://steamcommunity.com/sharedfiles/filedetails/?id=722043706) - `System.NullReferenceException`
