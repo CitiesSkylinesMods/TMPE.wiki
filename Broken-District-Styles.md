@@ -4,7 +4,7 @@ District Styles must consist entirely of growable building assets. If they conta
 
 ## Broken styles
 
-* [French Architecture Style (Paris)](https://steamcommunity.com/sharedfiles/filedetails/?id=1368078347)
+* [French Architecture Style (Paris)](https://steamcommunity.com/sharedfiles/filedetails/?id=1368078347) (via [Steam discussion](https://steamcommunity.com/app/255710/discussions/0/1639792569857064201/))
 
 ## See also
 
