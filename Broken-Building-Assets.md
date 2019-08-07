@@ -1,5 +1,7 @@
 > Article verified: June 2019
 
+> If you haven't already done so, subscribe and enable [Loading Screen Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=667342976) - it loads maps much faster, reduces RAM consumption for better in-game performance, and fixes a load of common workshop bugs.
+
 ## Graphics glitches
 
 > Note: Some vehicle assets cause similar problems, see: [[Broken Vehicle Assets]]
