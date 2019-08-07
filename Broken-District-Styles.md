@@ -1,3 +1,5 @@
+> If you haven't already done so, subscribe and enable [Loading Screen Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=667342976) - it loads maps much faster, reduces RAM consumption for better in-game performance, and fixes a load of common workshop bugs.
+
 ## Overview
 
 District Styles must consist entirely of growable building assets. If they contain a building that is not growable (eg. a unique building or a service building) it triggers a game-breaking bug which will prevent buildings (and sometimes vehicles) from spawning.
