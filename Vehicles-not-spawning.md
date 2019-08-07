@@ -64,6 +64,8 @@ There's also some information in [this Steam discussion](https://steamcommunity.
 
 > Note: You can skip this section if your problem is relating to tracked vehicles (train, tram, monorail, metro)
 
+* **Are growables also not spawning?**
+    * See: [[Broken District Styles]]
 * **Ensure direct road connection between source and destination:**
     * Check for things like 1-way roads that might limit available routes
     * Check for breaks in the road (especially if using mods like "Move It!" or similar)
