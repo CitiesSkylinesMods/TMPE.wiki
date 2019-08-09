@@ -2,7 +2,7 @@
 
 > Note: If the error is `IndexOutOfRangeException: Array index is out of range`, it might be caused by [[Broken road assets]].
 
-# Symptoms
+## Symptoms
 
 You will see this error on-screen - either while a savegame is loading, or in-game:
 
@@ -65,7 +65,7 @@ If none of the symptoms above apply, then it's something we've not seen before; 
 
 If you use More Vehicles mod please note that lots of other mods aren't compatible as they generally hard-code the vehicle limit. TM:PE version 10.21.1 or above are compatible with More Vehicles.
 
-# Fixed?
+## Fixed?
 
 If not, please post details of your error on the relevant mods' workshop page.
 
