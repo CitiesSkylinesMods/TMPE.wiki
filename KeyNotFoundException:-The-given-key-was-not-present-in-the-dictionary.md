@@ -36,7 +36,7 @@ In the [log file](./Share-your-Cities-Skylines-log-file), see if you recognise a
 -   at Klyte.ElectricRoads.Overrides.Redirector`1[T].OnDestroy () [0x00000] in <filename unknown>:0 
 ```
 
-In the stack trace above you can see some details of the mod that caused it: `Klyte.ElectricRoads`
+In the stack trace above you can see some details of the mod that caused it: `ElectricRoads`
 
 Note that the mod name could appear anywhere in the stack trace, but it's usually around the middle or end.
 
