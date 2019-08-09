@@ -1,6 +1,6 @@
 ## Symptom
 
-An error on screen or in log file:
+An error on screen or in [log file](./Share-your-Cities-Skylines-log-file):
 
 * `Simulation error: Cannot cast from source type to destination type`
 
