@@ -8,6 +8,8 @@ A `System.StackOverflowException` error occurs and game might crash to desktop.
 
 * Senior Citizens mod
 
+> Note: Mod author is still very active and it's likely this bug is now fixed.
+
 # Solutions
 
 * Unsubscribe the [Nursing Homes for Senior Citizens](https://steamcommunity.com/sharedfiles/filedetails/?id=554232266) mod
