@@ -1,5 +1,7 @@
 > Article verified: August 2019
 
+> Note: If the error is `IndexOutOfRangeException: Array index is out of range`, it might be caused by [[Broken road assets]].
+
 # Symptoms
 
 You will see this error on-screen - either while a savegame is loading, or in-game:
