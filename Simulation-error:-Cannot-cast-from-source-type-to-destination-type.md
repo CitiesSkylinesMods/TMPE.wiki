@@ -1,3 +1,5 @@
+> Article verified: August 2019
+
 ## Symptom
 
 An error on screen or in [log file](./Share-your-Cities-Skylines-log-file):
@@ -12,7 +14,7 @@ In the log file, which contains full error message, there will usually be refere
 
 This error is _not_ caused by TM:PE.
 
-It's caused by the [Real Construction](https://steamcommunity.com/sharedfiles/filedetails/?id=1614061108) mod.
+One known cause is the [Real Construction](https://steamcommunity.com/sharedfiles/filedetails/?id=1614061108) mod.
 
 ## Solution
 
