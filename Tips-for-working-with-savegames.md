@@ -2,6 +2,10 @@ Working with large savegames can be problematic, as they can contain dozens of m
 
 This guide contains a few tips for dealing with that.
 
+## Check LSM settings
+
+If you've set LSM to skip prefabs, you might want to turn that off while testing the save.
+
 ## Using shared Steam account
 
 This is by far the easiest way to test saves, but you need a spare gaming rig to do it.
