@@ -1,3 +1,5 @@
+> Article verified: August 2019
+
 ## Symptom
 
 > Note: This error occurs when exiting the game so you can safely choose to ignore it if desired.
@@ -11,6 +13,8 @@ You see an error on-screen or in the log file like this:
 This error is _not_ caused by TM:PE.
 
 It's caused by mods that do not properly maintain their Harmony patch/redirect state.
+
+Update (August 2019): Adding NExt 2 or MOM 9 (not sure which yet) seems to trigger this error, especially on lots of the "\<verb> It!" mods. So, if you're seeing multiple mods reporting the `KeyNotFoundException` try disabling NExt/MOM (see: [[How to remove workshop netoworks]]) and see if that helps.
 
 ## Solution
 
