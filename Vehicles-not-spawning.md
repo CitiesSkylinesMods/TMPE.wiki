@@ -52,6 +52,7 @@ Install the **[Watch It](https://steamcommunity.com/sharedfiles/filedetails/?id=
     * Use [Cargo Hold Fix](https://steamcommunity.com/sharedfiles/filedetails/?id=1721492498) mod to ensure cargo vehicles are more fully filled with cargo.
     * Use [Advanced Vehicle Options](https://steamcommunity.com/sharedfiles/filedetails/?id=1548831935) to increase capacity of vehicles. Don't go crazy - AIs get confused if the capacity is too big (see: [[Vanilla Capacities]]).
     * Use [Crazy Tourist Fix](https://steamcommunity.com/sharedfiles/filedetails/?id=1759269367) mod prevent tourists getting stuck in your city.
+    * Turn off [Boost Connections](https://skylines.paradoxwikis.com/Policies) policy (it causes 20% more outside traffic)
     * If you have a decent computer, you could try [More Vehicles Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=1764208250) which increases the vehicle limit
 * **Citizen limit reached?**
     * Use [Hide It](https://steamcommunity.com/sharedfiles/filedetails/?id=1591417160) or [Remove All Animals](https://steamcommunity.com/sharedfiles/filedetails/?id=1706704781) mods to despawn animals (which count towards citizen limit)
