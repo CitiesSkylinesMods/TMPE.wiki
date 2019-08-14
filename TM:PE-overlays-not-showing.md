@@ -9,14 +9,14 @@
 
 This is due to an issue with your graphics card not supporting shaders that the game requires.
 
-You will likely see something like this in the log file:
+You will likely see something like this in the game log file:
 
 ```js
 WARNING: Shader Unsupported: 'Hidden/Dof/DX11Dof' - Pass '' has no vertex shader
 WARNING: Shader Unsupported: 'Hidden/Dof/DX11Dof' - Setting to default shader.
 ```
 
-Most commonly this affects Intel graphics cards which are not officially supported by the game.
+Most commonly this is due to **Intel graphics** - they are not complete graphics card; it's just a virtual graphics device running on the CPU.
 
 ## Solution
 
