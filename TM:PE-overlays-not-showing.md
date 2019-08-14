@@ -18,7 +18,7 @@ WARNING: Shader Unsupported: 'Hidden/Dof/DX11Dof' - Setting to default shader.
 
 And you will probably see huge numbers of warnings in the log, like this:
 
-```js
+```csharp
 d3d: failed to create 2D texture id=66947 w=1 h=1 mips=3 d3dfmt=21 [invalid call]
 ```
 
