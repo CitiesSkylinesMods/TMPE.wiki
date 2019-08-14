@@ -16,6 +16,12 @@ WARNING: Shader Unsupported: 'Hidden/Dof/DX11Dof' - Pass '' has no vertex shader
 WARNING: Shader Unsupported: 'Hidden/Dof/DX11Dof' - Setting to default shader.
 ```
 
+And you will probably see huge numbers of warnings in the log, like this:
+
+```js
+d3d: failed to create 2D texture id=66947 w=1 h=1 mips=3 d3dfmt=21 [invalid call]
+```
+
 Most commonly this is due to **Intel graphics** - they are not complete graphics card; it's just a virtual graphics device running on the CPU.
 
 ## Solution
