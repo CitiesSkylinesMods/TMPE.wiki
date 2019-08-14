@@ -66,7 +66,7 @@ In version 11 and above, the incompatible mod checker will always run, even if u
 
 * A list of all subscribed mods is added to `TMPE.log`, showing:
     * Name and workshop ID are shown
-        * `(local)` = `...\Cities_Skylines\Addons\Mods` folder
+    * `(local)` = `...\Cities_Skylines\Addons\Mods` folder
     * `!` indicates incompatible mod
     * `*` indicates enabled mod
 * If duplicate instances of TM:PE are subscribed:
