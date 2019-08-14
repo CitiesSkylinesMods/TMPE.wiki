@@ -38,7 +38,8 @@ If you're still having problems, you could try the following:
 2. If your computer has more than one graphics card (eg. integrated graphics and dedicated graphics):
     * Set the computer to use the dedicated graphics card
     * For more information, see **Hardware > Graphics** in [Performance Tuning Guide](https://steamcommunity.com/sharedfiles/filedetails/?id=465790009)
-3. If you still have problems, try either (not both) the `-force-d3d9` or `-force-glcore` [Launch Options](https://steamcommunity.com/sharedfiles/filedetails/?id=466981085)
+3. If you still have problems, try either (not both) the `-force-d3d9` (DirectX 11) or `-force-glcore` (OpenGL) [Launch Options](https://steamcommunity.com/sharedfiles/filedetails/?id=466981085)
+    * If you have Intel UHD Graphics (Shader model 30 or above), however, don't use either of those launch options as it now supports the `Hidden/Dof/DX11Dof` shaders. Note, however, that it's really, _really_, slow.
 
 ## Fixed?
 
