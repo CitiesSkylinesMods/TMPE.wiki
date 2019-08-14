@@ -59,3 +59,18 @@ If a mod is about to become compatible, don't remove it from the list until it b
 The mod checker feature can be a source of friction with the community, so we added options to [[General]] [[Settings]] that allow users to disable it completely, or ignore disabled mods. This means that mod incompatibility issues may still arise, even for known incompatible mods.
 
 The [[Troubleshooting]] guide should always be first place to look when users report any errors or issues.
+
+## Changes in TM:PE v11
+
+In version 11 and above, the incompatible mod checker will always run, even if user has disabled it:
+
+* A list of all subscribed mods is added to `TMPE.log`, showing:
+    * Name and workshop ID are shown
+        * `(local)` = `...\Cities_Skylines\Addons\Mods` folder
+    * `!` indicates incompatible mod
+    * `*` indicates enabled mod
+* If duplicate instances of TM:PE are subscribed:
+    * A warning panel will be shown to user even if they disabled mod checker
+    * The updated mod checker now successfully detects all other TM:PE instances
+
+As such, the `TMPE.log` is now more useful for support purposes
