@@ -94,7 +94,6 @@ We are seeking more savegames / log files to try and replicate the following bug
 * [[No audio]]
 * [[Policies panel missing]]
 * [[Road names distorted]]
-* [[Traffic lights turning white]]
 * [[Buttons missing in asset editor]]
 
 ### Miscellaneous Log File Stuff
@@ -105,6 +104,7 @@ We are seeking more savegames / log files to try and replicate the following bug
 
 These issues should now be fixed (if not, let us know):
 
+* [[Traffic lights turning white]] - BP fixed the "More Flags" mod in August 2019
 * [[Mod options screen not showing properly]]
 * [[Options screen showing wrong options for selected mod]]
 * [[Industry resources collection and delivery issues]]
