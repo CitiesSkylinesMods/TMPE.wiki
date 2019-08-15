@@ -12,6 +12,7 @@
 
 * **[[Report a Bug]]**
 * [Share Savegame](./Share-your-Savegame-on-Steam)
+* [Share Screenshot](./Share-screenshots)
 * [Share Log file](./Share-your-Cities-Skylines-log-file)
 
 ### [[Settings]]
