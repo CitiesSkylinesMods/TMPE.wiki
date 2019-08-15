@@ -1,4 +1,8 @@
-> Article verified: June 2019
+> Article verified: August 2019
+
+> # Fixed!
+>  
+> The "More Flags" mod has been updated to fix the problem with traffic lights.
 
 # Symptoms
 
