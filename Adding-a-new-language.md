@@ -22,11 +22,13 @@ See: [[Localisation]] for full details.
 
 The localisation file must be placed in `TLM/TLM/Resources` folder, where all the existing `lang_*.txt` files are.
 
-Open Visual Studio and under the `TLM` project, find and right-click the `Resources` folder then choose `Add new item...`:
+Open Visual Studio and under the `TLM` project, find and right-click the `Resources` folder then choose `Add existing item...`:
 
 ![Add to resources](https://user-images.githubusercontent.com/1386719/58388665-9b53aa00-8019-11e9-8863-bb8a528106a1.png)
 
-Then locate the new file and add it. Once added:
+Locate the new file (you might need to set file types to `All Files` in the file dialog) and add it.
+
+Once added:
 
 * Right-click the file in the sidebar (eg. `lang_es.txt`)
 * Choose `Properties...`
