@@ -2,7 +2,7 @@
 
 ## Overview
 
-This guide is primarily aimed at TM:PE support team, but translators are more than welcome to go through these steps themselves (it saves us lots of time!) if they want. (:
+This guide is primarily aimed at TM:PE support team who will ensure the new language is properly defined, but translators are more than welcome to go through these steps themselves if they feel comfortable doing so.
 
 When adding a new language, the file must be embedded within the published TM:PE files (not just copied to the build folder) and the `Translation.cs` class must also be updated.
 
