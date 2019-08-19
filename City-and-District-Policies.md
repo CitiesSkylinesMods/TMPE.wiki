@@ -51,10 +51,34 @@ Several of the [vanilla game "city and district" policies](https://skylines.para
 
 > These affect volume or flow of traffic, which in turn affects congestion.
 
-* **Boost connections**
-    * 20% more outside traffic (more traffic and congestion)
+* **Ad campaign (Concerts)**
+    * Advertise the Festival to attract more visitors
+* **Advanced Automation**
+    * Increase industry production output by 10%
+    * More cargo vehicles in the area
+* **Advertisement campaign (Parks)**
+    * Draws 20% more visitors
+* **Advertisement campaign (Varsity)**
+    * Draws 20% more visitors to arenas on campus
 * **Automated toll**
     * Faster passage through toll booths (less congestion)
+* **Big business benefactor**
+    * High density commercial buildings double their sales
+    * (Not tested yet) More cargo deliveries are required
+* **Boost connections**
+    * 20% more outside traffic (more traffic and congestion)
+* **High ticket prices**
+    * Fewer cims use public transport (so more road traffic and congestion)
+    * See also: Free public transport
+* **Improved logistics**
+    * Increases the storage capacity of Extractors and Processing buildings by 20%
+    * Can increase or reduce cargo traffic flows depending on how your industry is set up
+* **Industrial space planning**
+    * Doubles goods from industrial buildings
+    * More cargo vehicles on the roads
+* **Industry 4.0**
+    * Increased production output by 50% = more cargo vehicles
+    * Reduces workplaces by 30% / zoned industry = fewer cims travel to industry
 * **Night tours**
     * Park gets 30% more custom at night (more traffic)
     * Note: Not sure if it actually affects traffic that much
@@ -62,9 +86,6 @@ Several of the [vanilla game "city and district" policies](https://skylines.para
     * Leisure shuts down at night (less traffic)
 * **Prefer parks**
     * Parks, Plazas and Park Areas draw 10% more visitors
-* **High ticket prices**
-    * Fewer cims use public transport (so more road traffic and congestion)
-    * See also: Free public transport
 * **Studded tires**
     * This policy is only available on Winter biome (Snowfall DLC)
     * Snow doesn't slow down traffic speeds as much
@@ -76,15 +97,25 @@ Several of the [vanilla game "city and district" policies](https://skylines.para
 
 > These affect services; their impact on traffic is usually minimal.
 
+* **Fast Recovery**
+    * No searching for survivors after disasters
+    * Fewer disaster recovery vehicles on the roads
+    * Road blockages due to collapsed buildings can be cleared faster
+* **Free WiFi**
+    * Reduce mail accumulation by 15%
+    * Fewer postal service vehicles in those areas
+* **Harsh prison dentences**
+    * Reduces crime rate
+    * Fewer police vehicles in those areas
 * **Helicopter priority**
     * Police, fire and ambulance services will dispatch helicopters to the area, instead of road vehicles
     * Most effective in remote areas that would take long time to reach by road vehicles
-* **Lightning Rods**
+* **Lightning rods**
     * Tallest buildings install lightning rods to lower the likelihood of them catching fire during a thunderstorm
     * Fewer fire engines on your roads
     * Fewer blocked roads due to building fires
     * See also: Smoke detector distribution
-* **Park Maintenance Boost**
+* **Park maintenance boost**
     * Increases Park Maintenance vehicles' shift length by 50%
     * Possibly more park maintenance vehicles on the roads
 * **Pet ban**
