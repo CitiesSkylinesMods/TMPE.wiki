@@ -28,46 +28,77 @@ Several of the [vanilla game "city and district" policies](https://skylines.para
 
 > These determine what kinds of transport cims prefer to use or must use.
 
-* Encourage biking
+* **Encourage biking**
     * Cims try to cycle more often, reducing road vehicle usage
     * See also: Bike ban on sidewalks
-* Electric cars
+* **Electric cars**
     * Cims living in the area are forced to buy electric vehicles
     * See also: Combustion engine ban
-* Prefer ferries
+* **Prefer ferries**
     * Cims will try and use ferry service if it is available
-* Free public transport
+* **Free public transport**
     * Cims much more likely to use your public transport services
     * Notes:
         * Only applies to bus, tram, metro, monorail, and local train fares.
         * For district policies, only passengers _leaving_ from that district will get a free ride.
         * Intercity trains, cargo trains, ships, planes and taxis will still continue to provide revenue, regardless.
     * See also: High ticket prices
-* Come one, come all
+* **Come one, come all**
     * This is actually a Stadium policy (Match Day DLC)
     * When enabled, cims will prefer public transport when attending matches at the stadium
-* Helicopter priority
-    * Police, fire and ambulance services will dispatch helicopters to the area, instead of road vehicles
-    * Most effective in remote areas that would take long time to reach by road vehicles
 
 ### Transport volume and congestion
 
 > These affect volume or flow of traffic, which in turn affects congestion.
 
-* Boost connections
+* **Boost connections**
     * 20% more outside traffic (more traffic and congestion)
-* Automated toll
+* **Automated toll**
     * Faster passage through toll booths (less congestion)
-* Night tours
+* **Night tours**
     * Park gets 30% more custom at night (more traffic)
     * Note: Not sure if it actually affects traffic that much
-* NIMBY
+* **NIMBY**
     * Leisure shuts down at night (less traffic)
-* High ticket prices
+* **Prefer parks**
+    * Parks, Plazas and Park Areas draw 10% more visitors
+* **High ticket prices**
     * Fewer cims use public transport (so more road traffic and congestion)
     * See also: Free public transport
-* Studded tires
-    * Snow doesn't impact traffic speed so much
+* **Studded tires**
+    * This policy is only available on Winter biome (Snowfall DLC)
+    * Snow doesn't slow down traffic speeds as much
     * Notes:
         * Vanilla game will boost speed of well maintained roads
         * TM:PE will reduce speed of unmaintained roads
+
+### Services
+
+> These affect services; their impact on traffic is usually minimal.
+
+* **Helicopter priority**
+    * Police, fire and ambulance services will dispatch helicopters to the area, instead of road vehicles
+    * Most effective in remote areas that would take long time to reach by road vehicles
+* **Lightning Rods**
+    * Tallest buildings install lightning rods to lower the likelihood of them catching fire during a thunderstorm
+    * Fewer fire engines on your roads
+    * Fewer blocked roads due to building fires
+    * See also: Smoke detector distribution
+* **Park Maintenance Boost**
+    * Increases Park Maintenance vehicles' shift length by 50%
+    * Possibly more park maintenance vehicles on the roads
+* **Pet ban**
+    * Slightly reduced garbage accumulation
+    * Fewer garbage trucks in those areas
+* **Recycle garbage**
+    * This is actually a Park policy (Park Life DLC)
+    * Decrease garbage accumulation by 20% for the Nature Reserve buildings.
+    * Fewer garbage trucks in those areas
+* **Recycling**
+    * Slightly reduced garbage accumulation
+    * Fewer garbage trucks on your roads
+* **Smoke detector distribution**
+    * Significantly reduced fire risk
+    * Fewer fire engines on your roads
+    * Fewer blocked roads due to building fires
+    * See also: Lightning rods
