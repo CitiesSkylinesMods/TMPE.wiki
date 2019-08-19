@@ -51,11 +51,11 @@ Maximum speeds are based on the [[Speed limits]] defined for roads, which are th
 | Covered       | Unmaintained   | Enabled             | -43.75%, max. 40 km/h    |
 | Covered       | Unmaintained   | Enabled             | -43.75%, max. 20 km/h    |
 
-### Individual driving speeds
+### Individual driving styles
 
-> Note: This option was called **Realist driving speeds** in TM:PE version 10.20 and earlier.
+> Note: This option was called **Realistic driving speeds** in TM:PE version 10.20 and earlier.
 
-If individual driving speeds are enabled, its calculations are applied after the road condition calculations above. However, at any time it is guaranteed that the resulting speed limit does not fall below 10 km/h.
+If the individual driving styles option is enabled, its speed calculations are applied after the road condition calculations above. However, at any time it is guaranteed that the resulting speed limit does not fall below 10 km/h.
 
 ## See also
 
