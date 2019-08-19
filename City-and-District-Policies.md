@@ -4,7 +4,7 @@
 
 The [vanilla game and DLC policies](https://skylines.paradoxwikis.com/Policies) can affect traffic in your city in many ways...
 
-### Vehicle Restrictions
+## Vehicle Restrictions
 
 > These are separate to TM:PE's [[Vehicle Restrictions]], and in effect act as an additional layer of restrictions.
 
@@ -24,7 +24,7 @@ The [vanilla game and DLC policies](https://skylines.paradoxwikis.com/Policies) 
     * Blocks non-local traffic
     * Also blocks some public transport vehicles (likely a bug, see #371)
 
-### Transport preferences
+## Transport preferences
 
 > These determine what kinds of transport cims prefer to use or must use.
 
@@ -47,7 +47,7 @@ The [vanilla game and DLC policies](https://skylines.paradoxwikis.com/Policies) 
     * This is actually a Stadium policy (Match Day DLC)
     * When enabled, cims will prefer public transport when attending matches at the stadium
 
-### Transport patterns, volume and congestion
+## Transport patterns, volume and congestion
 
 > These affect volume or flow of traffic, and traffic patterns, which in turn affects congestion.
 
@@ -93,7 +93,7 @@ The [vanilla game and DLC policies](https://skylines.paradoxwikis.com/Policies) 
         * Vanilla game will boost speed of well maintained roads
         * TM:PE will reduce speed of unmaintained roads
 
-### Services
+## Services
 
 > These affect services; their impact on traffic is usually minimal.
 
