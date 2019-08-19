@@ -12,6 +12,7 @@ Winter maps only:
 
 * Speed is reduced if there is snow on the road
 * You can reduce the effect using the **Studded tires** policy
+* Snow ploughs, which clear the snow, will keep roads running normally
 * Snow effect can be seen on the [Snow info view](https://skylines.paradoxwikis.com/Info_views#Snow)
 
 Non-winter maps:
