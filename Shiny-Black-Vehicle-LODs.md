@@ -10,30 +10,25 @@
 
 # Cause
 
-> Some users are completely unaffected by this issue. It seems to be most prevalent on older computers with weak graphics cards, but that's just a hunch. Just because other users claim an asset is working isn't a guarantee that it will work on your computer.
-
 The vehicles with 'shiny black' LODs aren't usually the problem assets; they are symptoms of some other broken asset that (and it doesn't even have to be the same type of vehicle).
 
-The problem is caused by an as-yet-unknown fault in a vehicle asset, which causes other vehicle assets to exhibit 'shiny black LODs'.
+This is caused by assets that have [invalid texture sizes](https://steamcommunity.com/workshop/filedetails/discussion/667342976/1639789306562159404/) (their dimensions _must_ be a power of two).
+
+The load order (somewhat random) determines which other assets are adversely affected (those loaded after the broken asset).
 
 # Solution
 
-Hopefully it's an asset we know about:
+1. Subscribe and enable [Loading Screen Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=667342976) (LSM)
+2. In LSM mod otions, enable **Check assets for errors** and make a note of the folder path shown above that option
+3. Load your save game that has the black LOD issues
+4. Exit to desktop
 
-* Unsubscribe any [[Broken Vehicle Assets]]
-* Quit the game (to desktop)
-* Relaunch the game and see if it's fixed
+Next, go in to the folder you made a note of in step 2 above. You will see a `Reports` folder, which in turn contains a `LoadingScreenMod` folder. Locate the most recent `Assets report` file in that folder and open it in a browser.
 
-Still having problems? You'll have to use a [process of elimination](https://en.wikipedia.org/wiki/Process_of_elimination) to find the broken asset:
+* Look for any assets which have `Invalid LOD texture size` next to them
+* Unsubscribe those assets (and please let the asset author know!)
 
-* If game is running, exit to desktop
-* Launch the Cities: Skylines app
-* Disable a batch of assets ([**Main Menu > Content Manager > Assets**](https://skylines.paradoxwikis.com/Content_Manager))
-* Load a savegame - any better?
-    * **Fixed?** One of the disabled vehicles is the problem; enable one at a time until you find the one that breaks LODs
-    * **Not fixed?** Enable the previous batch, then disable a new batch, and repeat the process (yeah, it's a pain)
-
-If you find a broken asset, please, PLEASE, let us know! We'll add it to our list.
+Some known broken vehicles are listed in [[Broken Vehicle Assets]]. If you find more, please let us know and we'll add to the list!
 
 # Fixed?
 
