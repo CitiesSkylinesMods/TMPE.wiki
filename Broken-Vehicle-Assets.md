@@ -14,6 +14,9 @@ Troubleshooting guide: [[Shiny Black Vehicle LODs]]
 * [Small Ship](https://steamcommunity.com/sharedfiles/filedetails/?id=931760630) - derived from the 'Small Boat' asset above, so possibly has the same issue
 * [Taurus Cargo](https://steamcommunity.com/sharedfiles/filedetails/?id=457431411) - some mentions of this asset causing problems, but haven't been able to 100% confirm yet
 * [BR 187 - BLS/Wascosa (8Cars)](https://steamcommunity.com/sharedfiles/filedetails/?id=1557982704) - possible cause of issue, asset author is investigating (June 2019)
+* [Alstom Euroduplex - TGV Carmillon](https://steamcommunity.com/sharedfiles/filedetails/?id=1269154707) (and also variants with different numbers of cars) - author notified (August 2019)
+* [DR 232 Demag Molten Iron](https://steamcommunity.com/sharedfiles/filedetails/?id=1377524690) (and also variants with different numbers of cars) - author notified (August 2019)
+* [BR 187 - Railpool/ZACENS Oil Mixed](https://steamcommunity.com/sharedfiles/filedetails/?id=1559332186) (and also variants with different numbers of cars) - author notified (August 2019)
 
 ### Vehicle LODs Flashing:
 
