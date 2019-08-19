@@ -38,6 +38,10 @@ Several of the [vanilla game "city and district" policies](https://skylines.para
     * Cims will try and use ferry service if it is available
 * Free public transport
     * Cims much more likely to use your public transport services
+    * Notes:
+        * Only applies to bus, tram, metro, monorail, and local train fares.
+        * For district policies, only passengers _leaving_ from that district will get a free ride.
+        * Intercity trains, cargo trains, ships, planes and taxis will still continue to provide revenue, regardless.
     * See also: High ticket prices
 * Come one, come all
     * This is actually a Stadium policy (Match Day DLC)
