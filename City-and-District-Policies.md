@@ -2,7 +2,7 @@
 
 # Overview
 
-Several of the [vanilla game "city and district" policies](https://skylines.paradoxwikis.com/Policies) which can affect traffic in your city.
+The [vanilla game and DLC policies](https://skylines.paradoxwikis.com/Policies) can affect traffic in your city in many ways...
 
 ### Vehicle Restrictions
 
