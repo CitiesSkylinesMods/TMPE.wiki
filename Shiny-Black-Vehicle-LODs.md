@@ -25,7 +25,7 @@ The load order (somewhat random) determines which other assets are adversely aff
 
 Next, go in to the folder you made a note of in step 2 above. You will see a `Reports` folder, which in turn contains a `LoadingScreenMod` folder. Locate the most recent `Assets report` file in that folder and open it in a browser.
 
-* Look for any assets which have `Invalid LOD texture size` next to them
+* Look for any assets which have `Invalid texture size` (or similar) next to them
 * Unsubscribe those assets (and please let the asset author know!)
 
 Some known broken vehicles are listed in [[Broken Vehicle Assets]]. If you find more, please let us know and we'll add to the list!
