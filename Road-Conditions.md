@@ -1,10 +1,71 @@
 > Article is currently under construction and may contain errors.
 
+Use this feature to make road conditions have a bigger impact on traffic speed.
+
 ## Overview
 
-The **Snowfall DLC** introduced a new game mechanic: Road maintenance. Well maintained roads (or, on winter maps, roads free of snow) allow for faster driving.
+The **Snowfall DLC** introduced new game mechanics: Road maintenance and snow coverage.
 
-However, neglecting maintenance does not yield negative effects. You can configure TM:PE to add this additional game mechanic.
+Road maintenance:
+
+* Well maintained roads allow vehicles to travel slightly faster
+* Road Maintenance service is used to improve the road condition
+* Available in all map biomes
+
+Snow coverage:
+
+* Snow covered roads incur a speed penalty
+* Studded Tires city/district policy reduces the speed penalty
+* Snow Plough service clears the snow, removing the speed penalty
+* Only available in the Winter biome ("snow maps")
+
+One missing feature is that poorly maintained roads do not incur speed penalties. 
+
+## Activate
+
+Choose the **Road condition has a bigger impact on vehicle speed** in [[Gameplay]] [[settings]].
+
+## Customise
+
+Once activated, the feature is automatically applied to all roads. No further customisation is required.
+
+## Deactivate
+
+The feature can be disabled at any time by turning off the option in Gameplay settings.
+
+## Notes
+
+The maximum speed is determined by the [[Speed limits]] of your road, which are then increased or decreased depending on the road conditions as shown in the tables below.
+
+### Non-winter biomes
+
+| Road wetness | Road condition | Resulting speed modifier |
+| :---:        | :---:          | :---                     |
+| Dry          | Maintained     | ±0 %                     |
+| Wet          | Maintained     | -25 %, max. 100 km/h     |
+| Dry          | Unmaintained   | -25 %, max. 80 km/h      |
+| Wet          | Unmaintained   | -43.75 %, max. 80 km/h   |
+
+You can reduce road wetness using the Pumping service, and improve road condition using the Road Maintenance service.
+
+### Winter biome
+
+| Snow coverage | Road condition |Studded Tires policy | Resulting speed modifier |
+| :---:         | :---:          | :---:               | :---                     |
+| None          | Maintained     | Enabled/Disabled    | ±0 %                     |
+| Covered       | Maintained     | Enabled             | max. 40 km/h             |
+| Covered       | Maintained     | Disabled            | max. 20 km/h             |
+| None          | Unmaintained   | Enabled/Disabled    | -25%, max. 80 km/h       |
+| Covered       | Unmaintained   | Enabled             | -43.75%, max. 40 km/h    |
+| Covered       | Unmaintained   | Enabled             | -43.75%, max. 20 km/h    |
+
+You can reduce snow coverage using the Snow Plough service, and improve road condition using the Road Maintenance service.
+
+### Individual driving styles
+
+> Note: This option was called **Realistic driving speeds** in TM:PE version 10.20 and earlier.
+
+If [[Individual Driving Styles]] is enabled, its speed calculations are applied _after_ the road condition calculations above. However, at any time it is guaranteed that the resulting speed limit does not fall below 10 km/h.
 
 ## Vanilla game and DLC effects
 
@@ -20,47 +81,13 @@ Non-winter maps:
 * Speed is increased on roads that are well maintained
 * Boosted roads appear green on the [Road Maintenance info view](https://skylines.paradoxwikis.com/Info_views#Road_maintenance)
 
-## TM:PE effects
-
-In TM:PE [[settings]], enable **Road condition has a bigger impact on vehicle speed** on the [[Gameplay]] tab.
-
-Maximum speeds are based on the [[Speed limits]] defined for roads, which are then modified by the following factors:
-
-* Road "wetness":
-    * Winter biome: Amount of snow on the road
-    * Non-winter biome: Amount of water on the road
-* Road maintenance condition
-* Studded Tires policy (winter biome only)
-
-### Non-winter biomes
-
-| Road wetness | Road condition | Resulting speed modifier |
-| :---:        | :---:          | :---                     |
-| Dry          | Maintained     | ±0 %                     |
-| Wet          | Maintained     | -25 %, max. 100 km/h     |
-| Dry          | Unmaintained   | -25 %, max. 80 km/h      |
-| Wet          | Unmaintained   | -43.75 %, max. 80 km/h   |
-
-### Winter biome
-
-| Snow coverage | Road condition |Studded Tires policy | Resulting speed modifier |
-| :---:         | :---:          | :---:               | :---                     |
-| None          | Maintained     | Enabled/Disabled    | ±0 %                     |
-| Covered       | Maintained     | Enabled             | max. 40 km/h             |
-| Covered       | Maintained     | Disabled            | max. 20 km/h             |
-| None          | Unmaintained   | Enabled/Disabled    | -25%, max. 80 km/h       |
-| Covered       | Unmaintained   | Enabled             | -43.75%, max. 40 km/h    |
-| Covered       | Unmaintained   | Enabled             | -43.75%, max. 20 km/h    |
-
-### Individual driving styles
-
-> Note: This option was called **Realistic driving speeds** in TM:PE version 10.20 and earlier.
-
-If the individual driving styles option is enabled, its speed calculations are applied after the road condition calculations above. However, at any time it is guaranteed that the resulting speed limit does not fall below 10 km/h.
-
 ## See also
 
 Cities: Skylines official wiki:
 
 * [Road maintenance](https://skylines.paradoxwikis.com/Roads#Maintenance)
 * [Snow](https://skylines.paradoxwikis.com/Weather#Snow)
+
+Old TM:PE wiki:
+
+* [Road condition has a bigger impact on vehicle speed](https://tmpe.viathinksoft.com/wiki/index.php?title=Road_condition_has_a_bigger_impact_on_vehicle_speed)
