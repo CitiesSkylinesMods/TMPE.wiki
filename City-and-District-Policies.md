@@ -47,9 +47,9 @@ Several of the [vanilla game "city and district" policies](https://skylines.para
     * This is actually a Stadium policy (Match Day DLC)
     * When enabled, cims will prefer public transport when attending matches at the stadium
 
-### Transport volume and congestion
+### Transport patterns, volume and congestion
 
-> These affect volume or flow of traffic, which in turn affects congestion.
+> These affect volume or flow of traffic, and traffic patterns, which in turn affects congestion.
 
 * **Ad campaign (Concerts)**
     * Advertise the Festival to attract more visitors
