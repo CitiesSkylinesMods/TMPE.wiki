@@ -2,7 +2,7 @@
 
 # Overview
 
-Several of the vanilla game "city and district" policies affect traffic.
+Several of the [vanilla game "city and district" policies](https://skylines.paradoxwikis.com/Policies) which can affect traffic in your city.
 
 ### Vehicle Restrictions
 
@@ -38,6 +38,7 @@ Several of the vanilla game "city and district" policies affect traffic.
     * Cims will try and use ferry service if it is available
 * Free public transport
     * Cims much more likely to use your public transport services
+    * See also: High ticket prices
 * Come one, come all
     * This is actually a Stadium policy (Match Day DLC)
     * When enabled, cims will prefer public transport when attending matches at the stadium
@@ -45,9 +46,9 @@ Several of the vanilla game "city and district" policies affect traffic.
     * Police, fire and ambulance services will dispatch helicopters to the area, instead of road vehicles
     * Most effective in remote areas that would take long time to reach by road vehicles
 
-### Transport volumes
+### Transport volume and congestion
 
-> These affect volume or flow of traffic, thus affect congestion.
+> These affect volume or flow of traffic, which in turn affects congestion.
 
 * Boost connections
     * 20% more outside traffic (more traffic and congestion)
@@ -60,11 +61,7 @@ Several of the vanilla game "city and district" policies affect traffic.
     * Leisure shuts down at night (less traffic)
 * High ticket prices
     * Fewer cims use public transport (so more road traffic and congestion)
-
-### Other
-
-> These affect other factors not covered above.
-
+    * See also: Free public transport
 * Studded tires
     * Snow doesn't impact traffic speed so much
     * Notes:
