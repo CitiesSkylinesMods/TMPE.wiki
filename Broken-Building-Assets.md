@@ -6,7 +6,7 @@
 
 > Note: Some vehicle assets cause similar problems, see: [[Broken Vehicle Assets]]
 
-* [International Finance Center GuangZhou](https://steamcommunity.com/sharedfiles/filedetails/?id=1633845925) - causes 'black roofs' and sometimes 'darkened buildings'
+* [International Finance Center GuangZhou](https://steamcommunity.com/sharedfiles/filedetails/?id=1633845925) - causes 'black roofs' and sometimes 'darkened buildings' (this is same sort of issue as [[Shiny black vehicle LODs]], but for buildings)
 * Moorfield House - It was a pack of houses, now removed from workshop. Steam Workshop ID was 1416566861 ([more info](https://steamcommunity.com/app/255710/discussions/0/1748980761791722336/?ctp=4))
 
 ## Game breaking
