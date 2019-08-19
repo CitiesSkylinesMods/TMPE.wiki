@@ -4,9 +4,9 @@
 
 > **LOD** means **Level of Detail**. When you zoom out, the game uses simplified LOD models and textures for assets (cims, buildings, vehicles, etc) to reduce graphics workload.
 
-* Some or all vehicle LODs have turned 'black or shiny black'
+* Some or all vehicle LODs have turned 'black' or 'shiny black'
 * In addition, they may become more box-like (brick-shaped)
-* Busses and other large vehicles seem to be more susceptible to this issue
+* Busses and other large vehicles seem to be more frequently affected
 
 # Cause
 
@@ -14,7 +14,7 @@ The vehicles with 'shiny black' LODs aren't usually the problem assets; they are
 
 This is caused by assets that have [invalid texture sizes](https://steamcommunity.com/workshop/filedetails/discussion/667342976/1639789306562159404/) (their dimensions _must_ be a power of two).
 
-The load order (somewhat random) determines which other assets are adversely affected (those loaded after the broken asset).
+The load order (somewhat random) determines which other assets are adversely affected (those loaded after the broken asset). You might see the affected assets change over time due to this.
 
 # Solution
 
