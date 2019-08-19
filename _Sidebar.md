@@ -51,6 +51,8 @@
     * [Traffic](./Traffic-Info-View)
     * [Traffic Routes](./Traffic-Routes-Info-View)
 * Policies:
+    * [[Bus Lane Restrictions]]
+    * [[City and District Policies]]
     * [[Enter Blocked Junctions]]
     * [[Evacuation Bus Rules]]
     * [[Flexible Bus Routing]]
@@ -60,7 +62,6 @@
     * [[Prevent Unnecessary Transfers]]
     * [[U-Turns at Junctions]]
     * [[Unprotected Turns]]
-    * [[Bus Lane Restrictions]]
 * Roads:
     * [[Road Conditions]]
     * [[Vehicle Restriction Aggression]]
