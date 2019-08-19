@@ -1,5 +1,7 @@
 > Article verified: August 2019
 
+> Looking for TM:PE policies [[settings]]? See: [[Policies]]
+
 # Overview
 
 The [vanilla game and DLC policies](https://skylines.paradoxwikis.com/Policies) can affect traffic in your city in many ways...
