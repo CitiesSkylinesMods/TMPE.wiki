@@ -19,7 +19,12 @@ Snow coverage:
 * Snow Plough service clears the snow, removing the speed penalty
 * Only available in the Winter biome ("snow maps")
 
-One missing feature is that poorly maintained roads do not incur speed penalties. 
+There are, however, two notable features missing:
+
+* Poorly maintained roads don't incur a speed penalty
+* Water on roads in non-Winter biome maps doesn't incur a speed penalty
+
+TM:PE can add both of those features.
 
 ## Activate
 
