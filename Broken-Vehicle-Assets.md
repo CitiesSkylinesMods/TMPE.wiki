@@ -8,7 +8,7 @@ If you know of a broken asset that's not on the list, please let us know!!
 
 Troubleshooting guide: [[Shiny Black Vehicle LODs]]
 
-> This is likely due to textures being wrong size (their dimensions _must_ be a power of two).
+> This is likely due to [textures being wrong size](https://steamcommunity.com/workshop/filedetails/discussion/667342976/1639789306562159404/) (their dimensions _must_ be a power of two). The [Loading Screen Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=667342976) has option to **Check assets for errors** which will tell you if you have any assets with this issue.
 
 * [Small Boat](https://steamcommunity.com/sharedfiles/filedetails/?id=667891104) - confirmed to cause issue
 * [Small Ship](https://steamcommunity.com/sharedfiles/filedetails/?id=931760630) - derived from the 'Small Boat' asset above, so possibly has the same issue
