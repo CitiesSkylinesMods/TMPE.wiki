@@ -71,17 +71,17 @@ This section describes configuration parameters that are used by the main module
 
 | Parameter                               | Range <br /> <sup>Type</sup> <br /> `Default`                 | Notes  |
 | :---                                    | :---:                                                         | :----- |
-| `MainMenuButtonX`                       | 0..+∞         <br /> <sup>integer</sup>     <br /> `464`      | Main menu button X position. |
-| `MainMenuButtonY`                       | 0..+∞         <br /> <sup>integer</sup>     <br /> `10`       | Main menu button Y position. |
+| `MainMenuButtonX`                       | 0 → +∞        <br /> <sup>integer</sup>     <br /> `464`      | Main menu button X position. |
+| `MainMenuButtonY`                       | 0 → +∞        <br /> <sup>integer</sup>     <br /> `10`       | Main menu button Y position. |
 | `MainMenuButtonPosLocked`               | true\|false   <br /> <sup>boolean</sup>     <br /> `false`    | Specifies if the main menu button position should be fixed. |
-| `MainMenuX`                             | 0..+∞         <br /> <sup>integer</sup>     <br /> `85`       | Main menu X position. |
-| `MainMenuY`                             | 0..+∞         <br /> <sup>integer</sup>     <br /> `60`       | Main menu Y position. |
+| `MainMenuX`                             | 0 → +∞        <br /> <sup>integer</sup>     <br /> `85`       | Main menu X position. |
+| `MainMenuY`                             | 0 → +∞        <br /> <sup>integer</sup>     <br /> `60`       | Main menu Y position. |
 | `MainMenuPosLocked`                     | true\|false   <br /> <sup>boolean</sup>     <br /> `false`    | Specifies if the main menu position should be fixed. |
 | `DisplayedTutorialMessages`             | _list_        <br /> <sup>string list</sup> <br /> `""`       | Tutorial messages that have already been shown to the player. |
 | `EnableTutorial`                        | true\|false   <br /> <sup>boolean</sup>     <br /> `true`     | Specifies if tutorial messages should be shown to the player. |
 | `TinyMainMenu`                          | true\|false   <br /> <sup>boolean</sup>     <br /> `true`     | Specifies if a more compact main menu should be used. |
-| `GuiTransparency`                       | 0..100        <br /> <sup>integer</sup>     <br /> `30`       | Window transparency. |
-| `OverlayTransparency`                   | 0..100        <br /> <sup>integer</sup>     <br /> `40`       | Overlay transparency. |
+| `GuiTransparency`                       | 0 → 100       <br /> <sup>integer</sup>     <br /> `30`       | Window transparency. |
+| `OverlayTransparency`                   | 0 → 100       <br /> <sup>integer</sup>     <br /> `40`       | Overlay transparency. |
 | `ShowCompatibilityCheckErrorMessage`    | true\|false   <br /> <sup>boolean</sup>     <br /> `false`    | If `true`, a warning message will be displayed if an [unexpected mod conflict](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/wiki/Incompatible-mods#unexpected-mod-conflicts) is detected. |
 | `ScanForKnownIncompatibleModsAtStartup` | true\|false   <br /> <sup>boolean</sup>     <br /> `true`     | If `true`, a dialog will be displayed listing subscribed [known incompatible mods](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/wiki/Incompatible-mods#known-incompatibilities). |
 | `IgnoreDisabledMods`                    | true\|false   <br /> <sup>boolean</sup>     <br /> `true`     | If `true`, disabled mods will be ignored while checking for known incompatible mods. |
