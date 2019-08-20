@@ -1,27 +1,31 @@
-> Article verified: June 2019  
-> TM:PE Support Team: See details on how to maintain the [[Incompatible Mods List]]
+> Article verified: August 2019  
 
 ## Overview
 
-We take every effort to make TM:PE compatible with other mods, but due to the nature of modding it's not always possible.
+We take every effort to make TM:PE compatible with other mods, but due to the nature of modding conflicts may still occur.
 
-## Known incompatible mods
+## Detection of incompatible mods
 
-TM:PE will warn you if it detects known incompatible mods; you should unsubscribe any that are detected.
+TM:PE performs several automatic checks to detect incompatible mods.
 
-> Note: A list of incompatible mods is built in to TM:PE at time of publishing to workshop. If we find additional incompatible mods after publishing, those won't get added to the internal list until we next update TM:PE - so always check the list below if you are unusure or getting weird errors.
+#### Known incompatibilities
 
-* We have moved the list to a Steam page as that's where most users will find it: [Click here for full list](https://steamcommunity.com/workshop/filedetails/discussion/1637663252/1678063648163943780/)
+> **TM:PE Team:** See details on how to maintain the [[Incompatible Mods List]]
 
-## Automatic detection of mod conflicts
+When you launch Cities: Skylines app, or first enable TM:PE, we scan to see if you have any [known incompatible mods](https://steamcommunity.com/workshop/filedetails/discussion/1637663252/1678063648163943780/) subscribed. If any are found, an on-screen warning is shown which allows you to unsubscribe them.
 
-In addition to the built-in list of incompatible mods, TM:PE is also able to detect mod conflicts when patching/redirecting code. It will try and identify the conflicting mod, and will warn you about potential issues.
+You can customise how the mod checker works in [[General]] [[settings]].
+
+#### Unexpected mod conflicts
+
+If TM:PE detects that another mod has altered it's game code patches or detours it will display an on-screen warning after starting a new game or loading an existing game.
+
+You can choose whether to show the on-screen warning in [[General]] [[settings]].
+
+#### TMPE.log
+
+Details of any incompatibilities, whether known or unexpected, can be found in the [[TMPE.log]] file.
 
 ## Broken or obsolete mods
 
-While not directly a problem for TM:PE, there are lots of other broken or obsolete mods which can break the game or cause other issues.
-
-* [Google doc listing broken and incompatible mods](https://docs.google.com/spreadsheets/d/1mVFkj_7ij4FLzKs2QJaONNmb9Z-SRqUeG6xFGqEX1ew/htmlview#)
-* See [[Recommended Mod Substitutions]] to find more modern alternatives for many older mods.
-
-Please let us know if you discover any more that aren't listed.
+There are numerous other mods which can break your game. TM:PE won't check for those, however you can find a list of them in the [Online spreadhseet of broken or incompatible mods](https://docs.google.com/spreadsheets/d/1mVFkj_7ij4FLzKs2QJaONNmb9Z-SRqUeG6xFGqEX1ew/htmlview#). We have also prepared a list of [[Recommended Mod Substitutions]] should you need reliable alternatives to old broken mods.
