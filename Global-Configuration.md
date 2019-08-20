@@ -21,15 +21,69 @@ For more information, see:
 
 This section describes configuration parameters that are used by the Advanced [[Vehicle AI]].
 
-| Parameter                           | Range <br /> <sup>Type</sup> <br /> `Default` | Notes  |
-| :---                                | :---:                                         | :----- |
-| `LaneRandomizationJunctionSel`      | 1..+∞  <br /> <sup>integer</sup> <br /> `3`   | At every `n`<sup>th</sup> junction (where `n` is the parameter value), the AI randomly selects a favorite lane for the vehicle that a path-calculation is being performed for. |
-| `LaneRandomizationCostFactor`       | 0..+∞  <br /> <sup>float  </sup> <br /> `1`   | During lane selection randomization, the AI assigns this cost value to a lane with a probability of 50%. In the remaining 50%, a lane is not assigned any additional costs. |
-| `LaneChangingBaseMinCost`           | 1..+∞  <br /> <sup>float  </sup> <br /> `1.1` | Minimum cost factor, applied to path costs for every considered lane change. |
-| `LaneChangingBaseMaxCost`           | 1..+∞  <br /> <sup>float  </sup> <br /> `1.5` | Maximum cost factor, applied to path costs for every considered lane change. |
-| `LaneChangingJunctionBaseCost`      | 1..+∞  <br /> <sup>float  </sup> <br /> `2`   | Cost factor, applied to path costs for every considered lane change in front of junctions. |
-| `JunctionBaseCost`                  | 0..+∞  <br /> <sup>float  </sup> <br /> `0.1` | Cost factor, applied to path costs for every highway interchange considered during path-finding. |
-| `MoreThanOneLaneChangingCostFactor` | 1..+∞  <br /> <sup>float  </sup> <br /> `2`   | Cost factor, applied to path costs for every considered multi-lane change. |
-| `TrafficCostFactor`                 | 0..+∞  <br /> <sup>float  </sup> <br /> `4`   | At every junction considered during path-finding, this cost factor is multiplied with the inverted (slightly randomized) mean speed of the current segment. |
-| `LaneDensityRandInterval`           | 0..100 <br /> <sup>integer</sup> <br /> `20`  | Segment mean speeds that are queried during path-finding are randomized before multiplying with the set `TrafficCostFactor`. This value defines the zero-centered randomization interval (e.g. if the value is set to `20`, it is equally likely that _10%_ are _added to_ or _subtracted from_ the current segment's relative mean speed). |
-| `MaxTrafficBuffer`                  | 1..+∞  <br /> <sup>integer</sup> <br /> `10`  | Real-time traffic measurements collects [mean](https://en.wikipedia.org/wiki/Mean) speeds of up to `n` vehicles (where `n` is the parameter value). If the threshold is reached, collected mean speeds are forgotten and a fresh measurement cycle begins. |
+| Parameter                           | Range <br /> <sup>Type</sup> <br /> `Default`  | Notes  |
+| :---                                | :---:                                          | :----- |
+| `LaneRandomizationJunctionSel`      | 1 → +∞  <br /> <sup>integer</sup> <br /> `3`   | At every `n`<sup>th</sup> junction (where `n` is the parameter value), the AI randomly selects a favorite lane for the vehicle that a path-calculation is being performed for. |
+| `LaneRandomizationCostFactor`       | 0 → +∞  <br /> <sup>float  </sup> <br /> `1`   | During lane selection randomization, the AI assigns this cost value to a lane with a probability of 50%. In the remaining 50%, a lane is not assigned any additional costs. |
+| `LaneChangingBaseMinCost`           | 1 → +∞  <br /> <sup>float  </sup> <br /> `1.1` | Minimum cost factor, applied to path costs for every considered lane change. |
+| `LaneChangingBaseMaxCost`           | 1 → +∞  <br /> <sup>float  </sup> <br /> `1.5` | Maximum cost factor, applied to path costs for every considered lane change. |
+| `LaneChangingJunctionBaseCost`      | 1 → +∞  <br /> <sup>float  </sup> <br /> `2`   | Cost factor, applied to path costs for every considered lane change in front of junctions. |
+| `JunctionBaseCost`                  | 0 → +∞  <br /> <sup>float  </sup> <br /> `0.1` | Cost factor, applied to path costs for every highway interchange considered during path-finding. |
+| `MoreThanOneLaneChangingCostFactor` | 1 → +∞  <br /> <sup>float  </sup> <br /> `2`   | Cost factor, applied to path costs for every considered multi-lane change. |
+| `TrafficCostFactor`                 | 0 → +∞  <br /> <sup>float  </sup> <br /> `4`   | At every junction considered during path-finding, this cost factor is multiplied with the inverted (slightly randomized) mean speed of the current segment. |
+| `LaneDensityRandInterval`           | 0 → 100 <br /> <sup>integer</sup> <br /> `20`  | Segment mean speeds that are queried during path-finding are randomized before multiplying with the set `TrafficCostFactor`. This value defines the zero-centered randomization interval (e.g. if the value is set to `20`, it is equally likely that _10%_ are _added to_ or _subtracted from_ the current segment's relative mean speed). |
+| `MaxTrafficBuffer`                  | 1 → +∞  <br /> <sup>integer</sup> <br /> `10`  | Real-time traffic measurements collects [mean](https://en.wikipedia.org/wiki/Mean) speeds of up to `n` vehicles (where `n` is the parameter value). If the threshold is reached, collected mean speeds are forgotten and a fresh measurement cycle begins. |
+
+### `DynamicLaneSelection`
+
+This section describes configuration parameters that are used by [[Dynamic Lane Selection]].
+
+> TODO: Fill in missing info and better describe recently added parameters.
+
+| Parameter                           | Range <br /> <sup>Type</sup> <br /> `Default`  | Notes  |
+| :---                                | :---:                                          | :----- |
+| `MaxReservedSpace                   | 0 → +∞  <br /> <sup>float  </sup> <br /> `0.5` | Maximum amount of space that is allowed to be reserved by other vehicles on the lane right behind the next candidate lane. If the space reservation exceeds this value, DLS ignores the candidate lane if a lane change is necessary to reach it. |
+| `MaxRecklessReservedSpace           | 0 → +∞  <br /> <sup>float  </sup> <br /> `10`  | Like above, but this value is used by reckless drivers only. |
+| `LaneSpeedRandInterval              | 0 → 100 <br /> <sup>integer</sup> <br /> `5`   | Randomization interval for artificially modifying measured lane speeds (the same principle as in `AdvancedVehicleAI` → `LaneDensityRandInterval` is used here. |
+| `MaxOptLaneChanges                  | 1 → +∞  <br /> <sup>integer</sup> <br /> `2`   | Maximum number of future lane changes to consider within the 5-segment window. |
+| `MaxUnsafeSpeedDiff                 | 0 → +∞  <br /> <sup>float  </sup> <br /> `0.4` | Maximum allowed difference between current cruise speed and measured speed on next candidate lane if the lane change that is necessary to switch to the candidate lane was classified as unsafe. |
+| `MinSafeSpeedImprovement            | 0 → +∞  <br /> <sup>integer</sup> <br /> `25`  | Minimum speed improvement (absolute velocity) necessary to consider the candidate lane during the evaluation of egoistic lane transitions. |
+| `MinSafeTrafficImprovement          | 0 → +∞  <br /> <sup>integer</sup> <br /> `20`  | Minimum traffic flow improvement (in %) necessary to consider the candidate lane during the evaluation of altruistic lane transitions. |
+| `VolumeMeasurementRelSpeedThreshold | 0 → 150 <br /> <sup>integer</sup> <br /> `50`  | Minimum measured relative vehicle speed necessary when traffic volume starts to affect lane changing decisions. |
+| `MinMaxReservedSpace`               | ? <br /> <sup>?</sup> <br /> `0`               | Minimum maximum allowed reserved space on previous vehicle lane (for regular drivers). |
+| `MaxMaxReservedSpace`               | ? <br /> <sup>?</sup> <br /> `5`               | Maximum value for Maximum allowed reserved space on previous vehicle lane (for regular drivers). |
+| `MinMaxRecklessReservedSpace`       | ? <br /> <sup>?</sup> <br /> `10`              | Minimum maximum allowed reserved space on previous vehicle lane (for reckless drivers). |
+| `MaxMaxRecklessReservedSpace`       | ? <br /> <sup>?</sup> <br /> `50`              | Maximum maximum allowed reserved space on previous vehicle lane (for reckless drivers). |
+| `MinLaneSpeedRandInterval`          | ? <br /> <sup>?</sup> <br /> `0`               | Minimum lane speed randomization interval. |
+| `MaxLaneSpeedRandInterval`          | ? <br /> <sup>?</sup> <br /> `25`              | Maximum lane speed randomization interval. |
+| `MinMaxOptLaneChanges`              | ? <br /> <sup>?</sup> <br /> `1`               | Minimum maximum number of considered lane changes. |
+| `MaxMaxOptLaneChanges`              | ? <br /> <sup>?</sup> <br /> `3`               | Maximum maximum number of considered lane changes. |
+| `MinMaxUnsafeSpeedDiff`             | ? <br /> <sup>float</sup> <br /> `0.1`         | Minimum maximum allowed speed difference for unsafe lane changes (in game units). |
+| `MaxMaxUnsafeSpeedDiff`             | ? <br /> <sup>?</sup> <br /> `1`               | Maximum maximum allowed speed difference for unsafe lane changes (in game units). |
+| `MinMinSafeSpeedImprovement`        | ? <br /> <sup>?</sup> <br /> `5`               | Minimum minimum required speed improvement for safe lane changes (in game units). |
+| `MaxMinSafeSpeedImprovement`        | ? <br /> <sup>?</sup> <br /> `30`              | Maximum minimum required speed improvement for safe lane changes (in game units). |
+| `MinMinSafeTrafficImprovement`      | ? <br /> <sup>?</sup> <br /> `5`               | Minimum minimum required traffic flow improvement for safe lane changes (in %). |
+| `MaxMinSafeTrafficImprovement`      | ? <br /> <sup>?</sup> <br /> `30`              | Maximum minimum required traffic flow improvement for safe lane changes (in %). |
+
+### `Main`
+
+This section describes configuration parameters that are used by the main module.
+
+| Parameter                               | Range <br /> <sup>Type</sup> <br /> `Default`                 | Notes  |
+| :---                                    | :---:                                                         | :----- |
+| `MainMenuButtonX`                       | 0..+∞         <br /> <sup>integer</sup>     <br /> `464`      | Main menu button X position. |
+| `MainMenuButtonY`                       | 0..+∞         <br /> <sup>integer</sup>     <br /> `10`       | Main menu button Y position. |
+| `MainMenuButtonPosLocked`               | true\|false   <br /> <sup>boolean</sup>     <br /> `false`    | Specifies if the main menu button position should be fixed. |
+| `MainMenuX`                             | 0..+∞         <br /> <sup>integer</sup>     <br /> ``         | Main menu X position. |
+| `MainMenuY`                             | 0..+∞         <br /> <sup>integer</sup>     <br /> ``         | Main menu Y position. |
+| `MainMenuPosLocked`                     | true\|false   <br /> <sup>boolean</sup>     <br /> `false`    | Specifies if the main menu position should be fixed. |
+| `DisplayedTutorialMessages`             | _list_        <br /> <sup>string list</sup> <br /> ``         | Tutorial messages that have already been shown to the player. |
+| `EnableTutorial`                        | true\|false   <br /> <sup>boolean</sup>     <br /> `true`     | Specifies if tutorial messages should be shown to the player. |
+| `TinyMainMenu`                          | true\|false   <br /> <sup>boolean</sup>     <br /> `true`     | Specifies if a more compact main menu should be used. |
+| `GuiTransparency`                       | 0..100        <br /> <sup>integer</sup>     <br /> `30`       | Window transparency. |
+| `OverlayTransparency`                   | 0..100        <br /> <sup>integer</sup>     <br /> `40`       | Overlay transparency. |
+| `ShowCompatibilityCheckErrorMessage`    | true\|false   <br /> <sup>boolean</sup>     <br /> `false`    | If `true`, a warning message will be displayed if an [unexpected mod conflict](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/wiki/Incompatible-mods#unexpected-mod-conflicts) is detected. |
+| `ScanForKnownIncompatibleModsAtStartup` | true\|false   <br /> <sup>boolean</sup>     <br /> `true`     | If `true`, a dialog will be displayed listing subscribed [known incompatible mods](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/wiki/Incompatible-mods#known-incompatibilities). |
+| `IgnoreDisabledMods`                    | true\|false   <br /> <sup>boolean</sup>     <br /> `true`     | If `true`, disabled mods will be ignored while checking for known incompatible mods. |
+| `DisplaySpeedLimitsMph`                 | true\|false   <br /> <sup>boolean</sup>     <br /> `false`    | If `true`, speed limits will be displayed in Miles Per Hour (MPH) rather than km/h. |
+| `MphRoadSignStyle`                      | _[MphSignStyle](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/blob/master/TLM/TLM/UI/SubTools/SpeedLimits/MphSignStyle.cs)_ <br /> <sup>string</sup>     <br /> `SquareUS` | Determines which speed limit sign style to use if `DisplaySpeedLimitsMph` is `true`. |
