@@ -6,23 +6,25 @@ Use this feature to make road conditions have a bigger impact on traffic speed.
 
 The **Snowfall DLC** introduced new game mechanics relating to road condition: Maintenance and Snow.
 
-### Road Maintenance (all map biomes):
+#### Road Maintenance (all map biomes):
 
 * Road Maintenance depot sends out trucks to maintain your roads
 * Well maintained roads allow vehicles to travel _slightly faster_
+* [Road Maintenance info view](https://skylines.paradoxwikis.com/Info_views#Road_maintenance) shows road state
 
-### Snow Coverage (only Winter biomes):
+#### Snow Coverage (only Winter biomes):
 
 * Snow covered roads cause vehicles to travel _more slowly_
     * Studded Tires policy reduces the speed penalty
 * Snow Dumps send out trucks to clear away the snow
+* [Snow info view](https://skylines.paradoxwikis.com/Info_views#Snow) shows road state
 
 There are, however, two notable features missing:
 
 * Poorly maintained roads don't incur a speed penalty
 * On non-Winter biomes, water on roads doesn't incur a speed penalty
 
-TM:PE can add both of those features.
+You can instruct TM:PE to add those missing features...
 
 ## Activate
 
@@ -40,7 +42,7 @@ The feature can be disabled at any time by turning off the option in Gameplay se
 
 The maximum speed is determined by the [[Speed limits]] of your road, which are then increased or decreased depending on the road conditions as shown in the tables below.
 
-### Non-winter biomes
+#### Non-winter biomes
 
 | Road wetness | Road condition | Resulting speed modifier |
 | :---:        | :---:          | :---                     |
@@ -51,7 +53,7 @@ The maximum speed is determined by the [[Speed limits]] of your road, which are 
 
 You can reduce road wetness using the Pumping service, and improve road condition using the Road Maintenance service.
 
-### Winter biome
+#### Winter biome
 
 | Snow coverage | Road condition |Studded Tires policy | Resulting speed modifier |
 | :---:         | :---:          | :---:               | :---                     |
@@ -64,29 +66,15 @@ You can reduce road wetness using the Pumping service, and improve road conditio
 
 You can reduce snow coverage using the Snow Plough service, and improve road condition using the Road Maintenance service.
 
-### Individual driving styles
+#### Individual driving styles
 
 > Note: This option was called **Realistic driving speeds** in TM:PE version 10.20 and earlier.
 
 If [[Individual Driving Styles]] is enabled, its speed calculations are applied _after_ the road condition calculations above. However, at any time it is guaranteed that the resulting speed limit does not fall below 10 km/h.
 
-## Vanilla game and DLC effects
-
-Winter maps only:
-
-* Speed is reduced if there is snow on the road
-* You can reduce the effect using the **Studded tires** policy
-* Snow ploughs, which clear the snow, will keep roads running normally
-* Snow effect can be seen on the [Snow info view](https://skylines.paradoxwikis.com/Info_views#Snow)
-
-Non-winter maps:
-
-* Speed is increased on roads that are well maintained
-* Boosted roads appear green on the [Road Maintenance info view](https://skylines.paradoxwikis.com/Info_views#Road_maintenance)
-
 ## FAQ
 
-### Does it affect train/tram/monorail/metro tracks?
+#### Does it affect train/tram/monorail/metro tracks?
 > Not currently.
 
 ## See also
