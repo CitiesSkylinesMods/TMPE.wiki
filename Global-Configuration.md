@@ -24,7 +24,7 @@ This section describes configuration parameters that are used by the Advanced [[
 | Parameter | Range | Type  | Default | Notes   |
 | :---      | :---: | :---: | :---:   | :-----  |
 | `LaneRandomizationJunctionSel` | 1..+∞ | integer | `3` | At every `n`<sup>th</sup> junction (where `n` is the parameter value), the AI randomly selects a favorite lane for the vehicle that a path-calculation is being performed for. |
-| `LaneRandomizationCostFactor` | 0..+∞ | floating-point number | `1` | During lane selection randomization, the AI assigns this cost value to a lane with a probability of 50 %. In the remaining 50 %, a lane is not assigned any additional costs. |
+| `LaneRandomizationCostFactor` | 0..+∞ | floating-point number | `1` | During lane selection randomization, the AI assigns this cost value to a lane with a probability of 50%. In the remaining 50%, a lane is not assigned any additional costs. |
 | `LaneChangingBaseMinCost` | 1..+∞ | floating-point number | `1.1` | Minimum cost factor, applied to path costs for every considered lane change. |
 | `LaneChangingBaseMaxCost` | 1..+∞ | floating-point number | `1.5` | Maximum cost factor, applied to path costs for every considered lane change. |
 | `LaneChangingJunctionBaseCost` | 1..+∞ | floating-point number | `2` | Cost factor, applied to path costs for every considered lane change in front of junctions. |
