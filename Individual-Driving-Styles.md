@@ -35,13 +35,13 @@ When the feature is activated, each cim is given a unique 'pseudo-random seed' w
 
 #### Lane changes
 
-The diving style of a cim determines when they will make lane changes and can greatly reduce the amount of "single lane bunching", particularly near junctions.
+The diving style of a cim determines when and where they will make lane changes. It can greatly reduce the amount of "single lane bunching", particularly near junctions.
 
 The effect is applied in the pathfinder and, if activated, the [[Advanced Vehicle AI]] - specifically its [[Dynamic Lane Selection]] (DLS) feature. DLS greatly reduces lane bunching along long stretches of road, however it adds extra workload to the CPU which might be problematic on slower computers.
 
 #### Driving speed
 
-The speed a cim drives at is determined by several factors. It can be summarised as: Maximum speed modified by individual driving speed. The effect of the individual driving speed is dependent on the category of vehicle being driven.
+The speed a cim drives at is determined by several factors. It can be summarised as: Maximum speed modified by individual driving style. The effect of the individual driving style is dependent on the category of vehicle being driven.
 
 This means that if two cims were to dive the same vehicle asset, on the same road, in the same driving conditions, they would both drive at different speeds.
 
