@@ -27,7 +27,7 @@ This section describes configuration parameters that are used by the Advanced [[
 | `LaneChangingBaseMaxCost` | 1..+∞ | floating-point number |  | Maximum cost factor, applied to path costs for every considered lane change. |
 | `LaneChangingJunctionBaseCost` | 1..+∞ | floating-point number |  | Cost factor, applied to path costs for every considered lane change in front of junctions. |
 | `JunctionBaseCost` | 0..+∞ | floating-point number |  | Cost factor, applied to path costs for every highway interchange considered during path-finding. |
-| `MoreThanOneLane`… `ChangingCostFactor` | 1..+∞ | floating-point number |  | Cost factor, applied to path costs for every considered multi-lane change. |
+| `MoreThanOneLaneChangingCostFactor` | 1..+∞ | floating-point number |  | Cost factor, applied to path costs for every considered multi-lane change. |
 | `TrafficCostFactor` | 0..+∞ | floating-point number |  | At every junction considered during path-finding, this cost factor is multiplied with the inverted (slightly randomized) mean speed of the current segment. |
 | `LaneDensityRandInterval` | 0..100 | integer |  | Segment mean speeds that are queried during path-finding are randomized before multiplying with the set TrafficCostFactor. This value defines the zero-centered randomization interval (e.g. if the value is set to 20, it is equally likely that 10 % are added to or substracted from the current segment's relative mean speed). |
 | `MaxTrafficBuffer` | 1..+∞ | integer |  | Real-time traffic measurements collects means speeds of up to n vehicles (where n is the parameter value). If the threshold is reached, collected mean speeds are forgotten and a fresh measurement cycle begins. |
