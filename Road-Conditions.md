@@ -40,7 +40,7 @@ The feature can be disabled at any time by turning off the option in Gameplay se
 
 ## Notes
 
-The maximum speed is determined by the [[Speed limits]] of your road, which are then increased or decreased depending on the road conditions as shown in the tables below.
+The maximum speed for a road segment is based on [[Speed limits]] which are then increased or decreased depending on the road conditions as shown in the tables below.
 
 #### Non-winter biomes
 
@@ -51,7 +51,7 @@ The maximum speed is determined by the [[Speed limits]] of your road, which are 
 | Dry          | Unmaintained   | -25 %, max. 80 km/h      |
 | Wet          | Unmaintained   | -43.75 %, max. 80 km/h   |
 
-You can reduce road wetness using the Pumping service, and improve road condition using the Road Maintenance service.
+You can reduce road wetness using the Water Pumping service, and improve road condition using the Road Maintenance service.
 
 #### Winter biome
 
@@ -74,7 +74,16 @@ If [[Individual Driving Styles]] is enabled, its speed calculations are applied 
 
 ## FAQ
 
+#### Does it affect framerate or cause lag?
+> Slightly, but barely noticeable - even on big cities.
+
 #### Does it affect train/tram/monorail/metro tracks?
+> Not currently.
+
+#### Does it affect pedestrians and cyclists?
+> Not currently.
+
+#### Does it affect ships and aircraft?
 > Not currently.
 
 ## See also
