@@ -1,4 +1,4 @@
-> Note: In TM:PE v10.20 and earlier, this feature was called **Realistic speeds**. In TM:PE v10.21 it was renamed to **Individual Driving Styles** due to additional features being added.
+> In TM:PE v10.20 and earlier, this feature was called **Realistic speeds**. In TM:PE v10.21 it was renamed to **Individual Driving Styles** due to additional features being added.
 
 Use this feature to give each cim their own unique driving style.
 
