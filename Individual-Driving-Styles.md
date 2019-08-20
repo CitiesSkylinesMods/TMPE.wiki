@@ -1,15 +1,15 @@
-> Note: In TM:PE v10.20 and earlier, this feature was called **Realistic speeds** because it only affected driving speed of vehicles. In TM:PE v10.21 it was renamed to **Individual Driving Styles** due to the addition of lane change randomisation.
+> Note: In TM:PE v10.20 and earlier, this feature was called **Realistic speeds**. In TM:PE v10.21 it was renamed to **Individual Driving Styles** due to additional features being added.
 
-Use this feature to give each driver their own unique driving style.
+Use this feature to give each cim their own unique driving style.
 
 ## Overview
 
-In the vanilla game, the only difference between drivers is the vehicle they drive. While the vehicle asset defines some factors such as breaking, acceleration and maximum speed, it's effects on traffic are still minimal.
+In the vanilla game, the only difference between drivers is the vehicle asset they drive. While the vehicle asset defines some factors such as breaking, acceleration and maximum speed, it's effects on traffic are still minimal.
 
-To make traffic more realistic, TM:PE can give each driver their own unique driving style which determines:
+To make traffic more realistic, TM:PE can give each cim their own unique driving style. It determines:
 
-* The speed they drive at
-* When they make lane changes
+* Their driving speed preferences
+* Their lane changing habits
 
 ## Activate
 
