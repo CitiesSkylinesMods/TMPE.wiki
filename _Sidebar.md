@@ -68,7 +68,7 @@
     * [[Nodes, Segments, Lanes]]
 * Vehicles:
     * [[Dynamic Lane Selection]] (DLS)
-    * [[Individual Driving Styles]
+    * [[Individual Driving Styles]]
     * [[Reckless Drivers]]
 
 ### For Creators:
