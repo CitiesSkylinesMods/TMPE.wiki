@@ -67,8 +67,9 @@
     * [[Vehicle Restriction Aggression]]
     * [[Nodes, Segments, Lanes]]
 * Vehicles:
+    * [[Dynamic Lane Selection]] (DLS)
+    * [[Individual Driving Styles]
     * [[Reckless Drivers]]
-    * [[Realistic Speeds]]
 
 ### For Creators:
 
