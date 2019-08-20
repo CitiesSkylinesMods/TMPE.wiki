@@ -6,12 +6,12 @@ Use this feature to make road conditions have a bigger impact on traffic speed.
 
 The **Snowfall DLC** introduced new game mechanics relating to road condition: Maintenance and Snow.
 
-Road Maintenance (all map biomes):
+### Road Maintenance (all map biomes):
 
 * Road Maintenance depot sends out trucks to maintain your roads
 * Well maintained roads allow vehicles to travel _slightly faster_
 
-Snow Coverage (only Winter biomes):
+### Snow Coverage (only Winter biomes):
 
 * Snow covered roads cause vehicles to travel _more slowly_
     * Studded Tires policy reduces the speed penalty
