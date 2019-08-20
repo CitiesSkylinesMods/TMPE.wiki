@@ -54,8 +54,8 @@ This section describes configuration parameters that are used by [[Dynamic Lane 
 | `MaxMaxReservedSpace`                | ? <br /> <sup>float</sup> <br /> `5`           | Maximum value for Maximum allowed reserved space on previous vehicle lane (for regular drivers). |
 | `MinMaxRecklessReservedSpace`        | ? <br /> <sup>float</sup> <br /> `10`          | Minimum maximum allowed reserved space on previous vehicle lane (for reckless drivers). |
 | `MaxMaxRecklessReservedSpace`        | ? <br /> <sup>float</sup> <br /> `50`          | Maximum maximum allowed reserved space on previous vehicle lane (for reckless drivers). |
-| `MinLaneSpeedRandInterval`           | ? <br /> <sup>float</sup> <br /> `0`           | Minimum lane speed randomization interval. |
-| `MaxLaneSpeedRandInterval`           | ? <br /> <sup>float</sup> <br /> `25`          | Maximum lane speed randomization interval. |
+| `MinLaneSpeedRandInterval`           | 0 → 100 <br /> <sup>float</sup> <br /> `0`     | Minimum lane speed randomization interval. |
+| `MaxLaneSpeedRandInterval`           | 0 → 100 <br /> <sup>float</sup> <br /> `25`    | Maximum lane speed randomization interval. |
 | `MinMaxOptLaneChanges`               | ? <br /> <sup>integer</sup> <br /> `1`         | Minimum maximum number of considered lane changes. |
 | `MaxMaxOptLaneChanges`               | ? <br /> <sup>integer</sup> <br /> `3`         | Maximum maximum number of considered lane changes. |
 | `MinMaxUnsafeSpeedDiff`              | ? <br /> <sup>float</sup> <br /> `0.1`         | Minimum maximum allowed speed difference for unsafe lane changes (in game units). |
