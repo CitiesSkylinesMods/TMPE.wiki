@@ -50,20 +50,20 @@ This section describes configuration parameters that are used by [[Dynamic Lane 
 | `MinSafeSpeedImprovement            | 0 → +∞  <br /> <sup>integer</sup> <br /> `25`  | Minimum speed improvement (absolute velocity) necessary to consider the candidate lane during the evaluation of egoistic lane transitions. |
 | `MinSafeTrafficImprovement          | 0 → +∞  <br /> <sup>integer</sup> <br /> `20`  | Minimum traffic flow improvement (in %) necessary to consider the candidate lane during the evaluation of altruistic lane transitions. |
 | `VolumeMeasurementRelSpeedThreshold | 0 → 150 <br /> <sup>integer</sup> <br /> `50`  | Minimum measured relative vehicle speed necessary when traffic volume starts to affect lane changing decisions. |
-| `MinMaxReservedSpace`               | ? <br /> <sup>?</sup> <br /> `0`               | Minimum maximum allowed reserved space on previous vehicle lane (for regular drivers). |
-| `MaxMaxReservedSpace`               | ? <br /> <sup>?</sup> <br /> `5`               | Maximum value for Maximum allowed reserved space on previous vehicle lane (for regular drivers). |
-| `MinMaxRecklessReservedSpace`       | ? <br /> <sup>?</sup> <br /> `10`              | Minimum maximum allowed reserved space on previous vehicle lane (for reckless drivers). |
-| `MaxMaxRecklessReservedSpace`       | ? <br /> <sup>?</sup> <br /> `50`              | Maximum maximum allowed reserved space on previous vehicle lane (for reckless drivers). |
-| `MinLaneSpeedRandInterval`          | ? <br /> <sup>?</sup> <br /> `0`               | Minimum lane speed randomization interval. |
-| `MaxLaneSpeedRandInterval`          | ? <br /> <sup>?</sup> <br /> `25`              | Maximum lane speed randomization interval. |
-| `MinMaxOptLaneChanges`              | ? <br /> <sup>?</sup> <br /> `1`               | Minimum maximum number of considered lane changes. |
-| `MaxMaxOptLaneChanges`              | ? <br /> <sup>?</sup> <br /> `3`               | Maximum maximum number of considered lane changes. |
+| `MinMaxReservedSpace`               | ? <br /> <sup>float</sup> <br /> `0`           | Minimum maximum allowed reserved space on previous vehicle lane (for regular drivers). |
+| `MaxMaxReservedSpace`               | ? <br /> <sup>float</sup> <br /> `5`           | Maximum value for Maximum allowed reserved space on previous vehicle lane (for regular drivers). |
+| `MinMaxRecklessReservedSpace`       | ? <br /> <sup>float</sup> <br /> `10`          | Minimum maximum allowed reserved space on previous vehicle lane (for reckless drivers). |
+| `MaxMaxRecklessReservedSpace`       | ? <br /> <sup>float</sup> <br /> `50`          | Maximum maximum allowed reserved space on previous vehicle lane (for reckless drivers). |
+| `MinLaneSpeedRandInterval`          | ? <br /> <sup>float</sup> <br /> `0`           | Minimum lane speed randomization interval. |
+| `MaxLaneSpeedRandInterval`          | ? <br /> <sup>float</sup> <br /> `25`          | Maximum lane speed randomization interval. |
+| `MinMaxOptLaneChanges`              | ? <br /> <sup>integer</sup> <br /> `1`         | Minimum maximum number of considered lane changes. |
+| `MaxMaxOptLaneChanges`              | ? <br /> <sup>integer</sup> <br /> `3`         | Maximum maximum number of considered lane changes. |
 | `MinMaxUnsafeSpeedDiff`             | ? <br /> <sup>float</sup> <br /> `0.1`         | Minimum maximum allowed speed difference for unsafe lane changes (in game units). |
-| `MaxMaxUnsafeSpeedDiff`             | ? <br /> <sup>?</sup> <br /> `1`               | Maximum maximum allowed speed difference for unsafe lane changes (in game units). |
-| `MinMinSafeSpeedImprovement`        | ? <br /> <sup>?</sup> <br /> `5`               | Minimum minimum required speed improvement for safe lane changes (in game units). |
-| `MaxMinSafeSpeedImprovement`        | ? <br /> <sup>?</sup> <br /> `30`              | Maximum minimum required speed improvement for safe lane changes (in game units). |
-| `MinMinSafeTrafficImprovement`      | ? <br /> <sup>?</sup> <br /> `5`               | Minimum minimum required traffic flow improvement for safe lane changes (in %). |
-| `MaxMinSafeTrafficImprovement`      | ? <br /> <sup>?</sup> <br /> `30`              | Maximum minimum required traffic flow improvement for safe lane changes (in %). |
+| `MaxMaxUnsafeSpeedDiff`             | ? <br /> <sup>float</sup> <br /> `1`           | Maximum maximum allowed speed difference for unsafe lane changes (in game units). |
+| `MinMinSafeSpeedImprovement`        | ? <br /> <sup>float</sup> <br /> `5`           | Minimum minimum required speed improvement for safe lane changes (in game units). |
+| `MaxMinSafeSpeedImprovement`        | ? <br /> <sup>float</sup> <br /> `30`          | Maximum minimum required speed improvement for safe lane changes (in game units). |
+| `MinMinSafeTrafficImprovement`      | ? <br /> <sup>float</sup> <br /> `5`           | Minimum minimum required traffic flow improvement for safe lane changes (in %). |
+| `MaxMinSafeTrafficImprovement`      | ? <br /> <sup>float</sup> <br /> `30`          | Maximum minimum required traffic flow improvement for safe lane changes (in %). |
 
 ### `Main`
 
