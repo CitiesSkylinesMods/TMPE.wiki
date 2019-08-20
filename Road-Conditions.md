@@ -87,7 +87,7 @@ If [[Individual Driving Styles]] is enabled, its speed calculations are applied 
 > Not currently.
 
 #### Does it affect breaking and acceleration?
-> Not currently.
+> Not directly, but by changing speeds it affects the amount of breaking and acceleration required by vehicles.
 
 ## See also
 
