@@ -72,9 +72,9 @@ Note: Emergency vehicles will behave like reckless drivers when they are respond
 ## FAQ
 
 #### Does this reduce frame rate or cause lag?
-> On its own, the effect is minimal, even on large cities.
+> On its own, the effect is minimal, even in large cities.
 >  
-> However, if you activate the [[Dynamic Lane Selection]] feature, the effects will be much more noticeable - especially on large cities.
+> However, if you activate the [[Dynamic Lane Selection]] feature, the effects will be much more noticeable - especially in large cities.
 
 #### What are "Heavy Vehicles"?
 > * Ships (cargo, ferry)
