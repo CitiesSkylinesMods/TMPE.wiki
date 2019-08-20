@@ -4,6 +4,8 @@
 
 We take every effort to make TM:PE compatible with other mods, but due to the nature of modding conflicts may still occur.
 
+TM:PE version 11.0 and above use the Harmony library which greatly improves compatibility with other mods, and also provides better reporting on any remaining incompatibilities.
+
 ## Detection of incompatible mods
 
 TM:PE performs several automatic checks to detect incompatible mods.
