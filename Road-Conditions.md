@@ -4,25 +4,23 @@ Use this feature to make road conditions have a bigger impact on traffic speed.
 
 ## Overview
 
-The **Snowfall DLC** introduced new game mechanics: Road maintenance and snow coverage.
+The **Snowfall DLC** introduced new game mechanics relating to road condition: Maintenance and Snow.
 
-Road maintenance:
+Road Maintenance (all map biomes):
 
-* Well maintained roads allow vehicles to travel slightly faster
-* Road Maintenance service is used to improve the road condition
-* Available in all map biomes
+* Road Maintenance depot sends out trucks to maintain your roads
+* Well maintained roads allow vehicles to travel _slightly faster_
 
-Snow coverage:
+Snow Coverage (only Winter biomes):
 
-* Snow covered roads incur a speed penalty
-* Studded Tires city/district policy reduces the speed penalty
-* Snow Plough service clears the snow, removing the speed penalty
-* Only available in the Winter biome ("snow maps")
+* Snow covered roads cause vehicles to travel _more slowly_
+    * Studded Tires policy reduces the speed penalty
+* Snow Dumps send out trucks to clear away the snow
 
 There are, however, two notable features missing:
 
 * Poorly maintained roads don't incur a speed penalty
-* Water on roads in non-Winter biome maps doesn't incur a speed penalty
+* On non-Winter biomes, water on roads doesn't incur a speed penalty
 
 TM:PE can add both of those features.
 
@@ -32,7 +30,7 @@ Choose the **Road condition has a bigger impact on vehicle speed** in [[Gameplay
 
 ## Customise
 
-Once activated, the feature is automatically applied to all roads. No further customisation is required.
+Once activated, the feature is automatically applied to all roads on the map.
 
 ## Deactivate
 
@@ -85,6 +83,11 @@ Non-winter maps:
 
 * Speed is increased on roads that are well maintained
 * Boosted roads appear green on the [Road Maintenance info view](https://skylines.paradoxwikis.com/Info_views#Road_maintenance)
+
+## FAQ
+
+### Does it affect train/tram/monorail/metro tracks?
+> Not currently.
 
 ## See also
 
