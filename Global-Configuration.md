@@ -74,10 +74,10 @@ This section describes configuration parameters that are used by the main module
 | `MainMenuButtonX`                       | 0..+∞         <br /> <sup>integer</sup>     <br /> `464`      | Main menu button X position. |
 | `MainMenuButtonY`                       | 0..+∞         <br /> <sup>integer</sup>     <br /> `10`       | Main menu button Y position. |
 | `MainMenuButtonPosLocked`               | true\|false   <br /> <sup>boolean</sup>     <br /> `false`    | Specifies if the main menu button position should be fixed. |
-| `MainMenuX`                             | 0..+∞         <br /> <sup>integer</sup>     <br /> ``         | Main menu X position. |
-| `MainMenuY`                             | 0..+∞         <br /> <sup>integer</sup>     <br /> ``         | Main menu Y position. |
+| `MainMenuX`                             | 0..+∞         <br /> <sup>integer</sup>     <br /> `85`       | Main menu X position. |
+| `MainMenuY`                             | 0..+∞         <br /> <sup>integer</sup>     <br /> `60`       | Main menu Y position. |
 | `MainMenuPosLocked`                     | true\|false   <br /> <sup>boolean</sup>     <br /> `false`    | Specifies if the main menu position should be fixed. |
-| `DisplayedTutorialMessages`             | _list_        <br /> <sup>string list</sup> <br /> ``         | Tutorial messages that have already been shown to the player. |
+| `DisplayedTutorialMessages`             | _list_        <br /> <sup>string list</sup> <br /> `""`       | Tutorial messages that have already been shown to the player. |
 | `EnableTutorial`                        | true\|false   <br /> <sup>boolean</sup>     <br /> `true`     | Specifies if tutorial messages should be shown to the player. |
 | `TinyMainMenu`                          | true\|false   <br /> <sup>boolean</sup>     <br /> `true`     | Specifies if a more compact main menu should be used. |
 | `GuiTransparency`                       | 0..100        <br /> <sup>integer</sup>     <br /> `30`       | Window transparency. |
