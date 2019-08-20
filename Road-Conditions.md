@@ -86,6 +86,9 @@ If [[Individual Driving Styles]] is enabled, its speed calculations are applied 
 #### Does it affect ships and aircraft?
 > Not currently.
 
+#### Does it affect breaking and acceleration?
+> Not currently.
+
 ## See also
 
 Cities: Skylines official wiki:
