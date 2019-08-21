@@ -86,7 +86,7 @@ This section describes configuration parameters that are used by the main module
 | `ScanForKnownIncompatibleModsAtStartup` | true\|false   <br /> <sup>boolean</sup>     <br /> `true`     | If `true`, a dialog will be displayed listing subscribed [known incompatible mods](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/wiki/Incompatible-mods#known-incompatibilities). |
 | `IgnoreDisabledMods`                    | true\|false   <br /> <sup>boolean</sup>     <br /> `true`     | If `true`, disabled mods will be ignored while checking for known incompatible mods. |
 | `DisplaySpeedLimitsMph`                 | true\|false   <br /> <sup>boolean</sup>     <br /> `false`    | If `true`, speed limits will be displayed in Miles Per Hour (MPH) rather than km/h. |
-| `MphRoadSignStyle`                      | _[MphSignStyle](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/blob/master/TLM/TLM/UI/SubTools/SpeedLimits/MphSignStyle.cs)_ <br /> <sup>string</sup>     <br /> `SquareUS` | Determines which speed limit sign style to use (only applies if `DisplaySpeedLimitsMph` is `true`). |
+| `MphRoadSignStyle`                      | _[MphSignStyle](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/blob/master/TLM/TLM/UI/SubTools/SpeedLimits/MphSignStyle.cs)_ <br /> <sup>enumeration</sup> <br /> `SquareUS` | Determines which speed limit sign style to use (only applies if `DisplaySpeedLimitsMph` is `true`). |
 
 ### `Gameplay`
 
@@ -137,3 +137,24 @@ This section describes configuration parameters that are used by the modified pa
 | `PublicTransportTransitionMinPenalty`    | 0..+∞ <br /> <sup>float</sup>   <br /> `0`    | Minimum penalty applied to path costs whenever a cim switches between different public transport lines. |
 | `PublicTransportTransitionMaxPenalty`    | 0..+∞ <br /> <sup>float</sup>   <br /> `100`  | Maximum penalty applied to path costs whenever a cim switches between different public transport lines. |
 
+### `PriorityRules`
+
+This section describes configuration parameters that are used for [[Priority Signs]].
+
+| Parameter                 | Range <br /> <sup>Type</sup> <br /> `Default` | Notes  |
+| :---                      | :---:                                         | :----- |
+| `MaxPriorityCheckSqrDist` | 0..+∞ <br /> <sup>float</sup>   <br /> `225`  | Maximum squared distance between other vehicles and the junction center point. If the vehicle is yet further away from the junction, it is not considered as a possibly conflicting vehicle. |
+| `MaxPriorityApproachTime` | 0..+∞ <br /> <sup>float</sup>   <br /> `15`   | Maximum junction approach time difference between queried vehicle and other vehicles. If two vehicles will reach a junction at completely different moments priority rule checking is skipped for them. |
+| `MaxPriorityWaitTime`     | 0..+∞ <br /> <sup>integer</sup> <br /> `100`  | Maximum waiting time in front of yield/stop signs. If the waiting time exceeds this value, priority rule checking is temporarily disabled for the vehicle in question. |
+| `MaxYieldVelocity`        | ?     <br /> <sup>float</sup>   <br /> `2.5`  | Maximum yield velocity. |
+| `MaxStopVelocity`         | ?     <br /> <sup>float</sup>   <br /> `0.1`  | Maximum stop velocity. |
+
+### `TimedTrafficLights`
+
+This section describes configuration parameters that are used by [[Timed Traffic Lights]].
+
+| Parameter          | Range <br /> <sup>Type</sup> <br /> `Default`      | Notes  |
+| :---               | :---:                                              | :----- |
+| `FlowWaitCalcMode` | _[FlowWaitCalcMode](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/blob/master/TLM/TMPE.API/Traffic/Enums/FlowWaitCalcMode.cs)_ <br /> <sup>enumeration</sup> <br /> `Mean` | Vehicle counting method to use. Mean: The average number of waiting/driving vehicles is being used as for comparison. Total: The sum of all waiting/driving vehicles is being used for comparison.
+| `FlowToWaitRatio`  | 0..+∞       <br /> <sup>float</sup>  <br /> `0.8`  | Default traffic light sensitivity.
+| `SmoothingFactor`  | 0..1        <br /> <sup>float</sup>  <br /> `0.1`  | Smoothing factor for updating the number of waiting/driving vehicles. Used to prevent counting spikes from happening during adaptive traffic light phases. For every vehicle counting, the previous number of waiting/driving vehicles is multiplied with the smoothing factor. The current number of waiting/driving vehicles is then multiplied with `1 - SmoothingFactor` and finally added to the result.
