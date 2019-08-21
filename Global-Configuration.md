@@ -19,7 +19,7 @@ For more information, see:
 
 ### `AdvancedVehicleAI`
 
-This section describes configuration parameters that are used by the Advanced [[Vehicle AI]].
+This section describes configuration parameters that are used by the [[Advanced Vehicle AI]].
 
 | Parameter                           | Range <br /> <sup>Type</sup> <br /> `Default`  | Notes  |
 | :---                                | :---:                                          | :----- |
@@ -87,3 +87,37 @@ This section describes configuration parameters that are used by the main module
 | `IgnoreDisabledMods`                    | true\|false   <br /> <sup>boolean</sup>     <br /> `true`     | If `true`, disabled mods will be ignored while checking for known incompatible mods. |
 | `DisplaySpeedLimitsMph`                 | true\|false   <br /> <sup>boolean</sup>     <br /> `false`    | If `true`, speed limits will be displayed in Miles Per Hour (MPH) rather than km/h. |
 | `MphRoadSignStyle`                      | _[MphSignStyle](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/blob/master/TLM/TLM/UI/SubTools/SpeedLimits/MphSignStyle.cs)_ <br /> <sup>string</sup>     <br /> `SquareUS` | Determines which speed limit sign style to use (only applies if `DisplaySpeedLimitsMph` is `true`). |
+
+### `Gameplay`
+
+This section describes configuration parameters that are used the Gameplay module.
+
+| Parameter                | Range <br /> <sup>Type</sup>    <br /> `Default` | Notes  |
+| :---                     | :---:                                            | :----- |
+| `VehicleTimedRandModulo` | 0 → ? <br /> <sup>integer</sup> <br /> `10`      | Modulo value for time-varying vehicle behavior randomization. |
+
+### `ParkingAI`
+
+This section describes configuration parameters that are used by the [[Parking AI]].
+
+| Parameter                                | Range <br /> <sup>Type</sup> <br /> `Default` | Notes  |
+| :---                                     | :---:                                         | :----- |
+| `ParkingSpacePositionRand`               | 1..+∞  <br /> <sup>integer</sup> <br /> `32`  | Randomization radius for manipulating the point where the search for available parking spaces starts. Randomization is performed to allow road-side parking spaces on the opposite site of the road to be considered during parking space search. |
+| `VicinityParkingSpaceSelectionRand`      | 1..+∞  <br /> <sup>integer</sup> <br /> `4`   | For every found candidate parking space, a random number between 0 and ParkingSpacePositionRand - 1 is generated. If the drawn number is zero, the parking space is skipped. This procedure is applied in order to prevent vehicles from only selecting the closest parking space available. |
+| `MaxParkingAttempts`                     | 1..+∞  <br /> <sup>float</sup>   <br /> `10`  | Maximum number of parking attempts to perform. Vehicles despawn if the number of attempts exceeds this value. |
+| `MaxParkedCarInstanceSwitchSqrDistance`  | 0..+∞  <br /> <sup>float</sup>   <br /> `6`   | Squared distance between a parked car and the pedestrian that enters the car, at which the car entering procedure is executed. |
+| `MaxBuildingToPedestrianLaneDistance`    | 0..+∞  <br /> <sup>float</sup>   <br /> `96`  | Maximum allowed distance between building parking spaces and the nearest pedestrian lanes. Building parking spaces that are located too far away from pedestrian paths are not considered in order to prevent pedestrians from floating over long distances. |
+| `MaxParkedCarDistanceToHome`             | 0..+∞  <br /> <sup>float</sup>   <br /> `256` | Maximum acceptable distance between parked vehicles and their owner's home. If the parked vehicle is located further away from home than this value, car owners will be forced to use the car when returning home in order to relocate it to a position that lies closer. |
+| `MaxParkedCarDistanceToBuilding`         | 0..+∞  <br /> <sup>float</sup>   <br /> `512` | Maximum acceptable distance between parked vehicles and the current target building. If the distance between target building and source location is smaller than this value the owner citizen prefers to walk or to use public transportation to reach the target. |
+| `PublicTransportDemandIncrement`         | 1..+∞  <br /> <sup>integer</sup> <br /> `10`  | If a citizen is unable to reach a specific target building by means of walking, driving or public transport, public transport demand of both the source and target buildings are increased by this value. |
+| `PublicTransportDemandWaitingIncrement`  | 1..+∞  <br /> <sup>integer</sup> <br /> `3`   | If the maximum acceptable time a citizen waits for a public transport vehicle to arrive at a stop (e.g. a bus stop) is exceeded, the citizen starts searching for alternative routes to the current target building and public transport demand of the target building is increased by this value. |
+| `PublicTransportDemandDecrement`         | 1..+∞  <br /> <sup>integer</sup> <br /> `1`   | Public transport demand associated with buildings is continuously diminished by this value. |
+| `PublicTransportDemandUsageDecrement`    | 1..+∞  <br /> <sup>integer</sup> <br /> `7`   | If a citizen succeeds in finding a path to a target building that includes using public tranportation, public transport demand of both the source and target buildings are diminished by this value. |
+| `ParkingSpaceDemandDecrement`            | 1..+∞  <br /> <sup>integer</sup> <br /> `1`   | Parking space demand associated with buildings is continuously diminished by this value. |
+| `MinSpawnedCarParkingSpaceDemandDelta`   | -∞..+∞ <br /> <sup>integer</sup> <br /> `-5`  | When a parked car is spawned near the source building, parking space demand is either decreased or increased, depending on the distance between the parked car and the source building. This value reflects the maximum penalty or minimum reward used for modifying the demand value. |
+| `MaxSpawnedCarParkingSpaceDemandDelta`   | -∞..+∞ <br /> <sup>integer</sup> <br /> `3`   | As above. This value reflects the minimum penalty or maximum reward used for modifying the demand value. |
+| `MinFoundParkPosParkingSpaceDemandDelta` | -∞..+∞ <br /> <sup>integer</sup> <br /> `-5`  | When a parking space is found near the target building, parking space demand is either decreased or increased, depending on the distance between the parked car and the target building. This value reflects the maximum penalty or minimum reward used for modifying the demand value. |
+| `MaxFoundParkPosParkingSpaceDemandDelta` | -∞..+∞ <br /> <sup>integer</sup> <br /> `3`   | As above. This value reflects the minimum penalty or maximum reward used for modifying the demand value. |
+| `FailedParkingSpaceDemandIncrement`      | 1..+∞  <br /> <sup>integer</sup> <br /> `5`   | If no parking space can be found near the target building, parking space demand is increased by this value. |
+| `FailedSpawnParkingSpaceDemandIncrement` | 1..+∞  <br /> <sup>integer</sup> <br /> `10`  | If no parking space can be found near the source building, parking space demand is increased by this value. |
+
