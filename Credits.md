@@ -2,26 +2,9 @@
 
 # Code
 
-The mod is derived from several earlier mods:
-
-* [Traffic++](https://github.com/joaofarias/csl-traffic) by [Joao Farias](https://github.com/joaofarias)
-    * Vehicle Restrictions
-    * Speed Limits
-    * Lane Connector
-    * Realistic Speeds
-* Prevent Vehicle Despawn by CBeTHaX
-    * Toggle Despawn
-* [Traffic Manager](https://github.com/SvetlozarValchev/Skylines-Traffic-Manager) by [Svetlozar Valchev](https://github.com/SvetlozarValchev)
-    * Traffic Lights
-    * Priority Signs
-    * Lane Arrowss
-    * Clear Traffic
-* [Improved Vehicle AI (Traffic++)](https://steamcommunity.com/sharedfiles/filedetails/?id=492391912) by [Joao Farias](https://github.com/joaofarias)
-    * This was an early attempt at congestion avoidance and dynamic lane changing
-
-The original Traffic Manager code was [heavily refactored](https://github.com/SvetlozarValchev/Skylines-Traffic-Manager/compare/master...seiggy:master) by [seiggy](https://github.com/seiggy), and was later adopted by [Victor-Philipp Negoescu]() who, over a 3 year period, made a staggering [387 updates](https://github.com/iMarbot/Skylines-Traffic-Manager-Plus/compare/master...VictorPhilipp:master) - including incorporation of Traffic++ features, the improved vehicle AI, and also development of the ParkingAI amongst many other things. Most recently the mod was adopted by [Krzysztof Grabowski](https://github.com/krzychu124) who, along with other developers, has been working on bug fixes, enhancements and new features.
-
 It has taken a huge amount of effort by [many people over many years](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/network/members) to get it to where it is today. We are just the current maintainers, and there will hopefully be many more after us.
+
+See [Changelog](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/blob/master/CHANGELOG.md) for full history of TM:PE, including all the earlier mods that merged in to it.
 
 # Icons
 
