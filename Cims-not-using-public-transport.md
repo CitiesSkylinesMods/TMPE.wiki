@@ -1,4 +1,4 @@
-> Article verified: July 2019
+> Article verified: August 2019
 
 # Symptoms
 
@@ -79,8 +79,8 @@ Try disabling mods like that, exit to desktop and then reload the game to see wh
 
 # Fixed?
 
-If not, and you feel it's an issue with TM:PE, please let us know: [[Report a bug]]
-
-You might have hit vehicle or citizen limits, see: [[Vehicles not spawning]]
+If not:
+    * You might have hit vehicle or citizen limits, see: [[Vehicles not spawning]]
+    * If you feel it's an issue with TM:PE, please let us know: [[Report a bug]]
 
 Something else? See: [[Troubleshooting]]
