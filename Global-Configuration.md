@@ -1,10 +1,34 @@
 > This section is going to take a while to port across from old docs. For now see [old docs](https://tmpe.viathinksoft.com/wiki/index.php?title=Global_configuration)
 
-> Default values shown are correct as of TM:PE v11.0-alpha6
+## Overview
 
-## Sections
+The `TMPE_GlobalConfig.xml` contains numerous parameters, many of which are not shown in the mod [[settings]] UI. You can change these parameters to fine-tune TM:PE to your requirements.
 
-The log file is split in to several sections as shown below.
+You can find the file in the following path (may be different depending on where you installed the game):
+
+> `C:\Program Files (x86)\Steam\steamapps\common\Cities_Skylines`
+
+The log file is split in to several sections as listed below:
+
+* [`Debug`](#debug) (only in developer `DEBUG` builds)
+* [`AdvancedVehicleAI`](#advancedvehicleai)
+* [`DynamicLaneSelection`](#dynamiclaneselection)
+* [`Main`](#main)
+* [`Gameplay`](#gameplay)
+* [`ParkingAI`](#parkingai)
+* [`PathFinding`](#pathfinding)
+* [`PriorityRules`](#priorityrules)
+* [`TimedTrafficLights`](#timedtrafficlights)
+
+Each section contains parameters relating to a specific [`ConfigData` class](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/tree/master/TLM/TLM/State/ConfigData) within TM:PE.
+
+## Changing values
+
+> Default values shown are correct as of TM:PE v11.0-alpha6 (August 2019)
+
+If editing the file, make sure you use a plain text editor, not a word processor. For more information, see: [[Text Editors]]
+
+Note that TM:PE only performs basic type checking on values. If you specify invalid value types, or values outside the specified range, you will get errors.
 
 ### `Debug`
 
@@ -100,42 +124,42 @@ This section describes configuration parameters that are used the Gameplay modul
 
 This section describes configuration parameters that are used by the [[Parking AI]].
 
-| Parameter                                | Range <br /> <sup>Type</sup> <br /> `Default` | Notes  |
-| :---                                     | :---:                                         | :----- |
-| `ParkingSpacePositionRand`               | 1..+∞  <br /> <sup>integer</sup> <br /> `32`  | Randomization radius for manipulating the point where the search for available parking spaces starts. Randomization is performed to allow road-side parking spaces on the opposite site of the road to be considered during parking space search. |
-| `VicinityParkingSpaceSelectionRand`      | 1..+∞  <br /> <sup>integer</sup> <br /> `4`   | For every found candidate parking space, a random number between `0` and `ParkingSpacePositionRand - 1` is generated. If the drawn number is `0`, the parking space is skipped. This procedure is applied in order to prevent vehicles from only selecting the closest parking space available. |
-| `MaxParkingAttempts`                     | 1..+∞  <br /> <sup>float</sup>   <br /> `10`  | Maximum number of parking attempts to perform. Vehicles despawn if the number of attempts exceeds this value. |
-| `MaxParkedCarInstanceSwitchSqrDistance`  | 0..+∞  <br /> <sup>float</sup>   <br /> `6`   | Squared distance between a parked car and the pedestrian that enters the car, at which the car entering procedure is executed. |
-| `MaxBuildingToPedestrianLaneDistance`    | 0..+∞  <br /> <sup>float</sup>   <br /> `96`  | Maximum allowed distance between building parking spaces and the nearest pedestrian lanes. Building parking spaces that are located too far away from pedestrian paths are not considered in order to prevent pedestrians from floating over long distances. |
-| `MaxParkedCarDistanceToHome`             | 0..+∞  <br /> <sup>float</sup>   <br /> `256` | Maximum acceptable distance between parked vehicles and their owner's home. If the parked vehicle is located further away from home than this value, car owners will be forced to use the car when returning home in order to relocate it to a position that lies closer. |
-| `MaxParkedCarDistanceToBuilding`         | 0..+∞  <br /> <sup>float</sup>   <br /> `512` | Maximum acceptable distance between parked vehicles and the current target building. If the distance between target building and source location is smaller than this value the owner citizen prefers to walk or to use public transportation to reach the target. |
-| `PublicTransportDemandIncrement`         | 1..+∞  <br /> <sup>integer</sup> <br /> `10`  | If a citizen is unable to reach a specific target building by means of walking, driving or public transport, the _public transport demand_ of both the source and target buildings are increased by this value. |
-| `PublicTransportDemandWaitingIncrement`  | 1..+∞  <br /> <sup>integer</sup> <br /> `3`   | If the maximum acceptable time a citizen waits for a public transport vehicle to arrive at a stop (e.g. a bus stop) is exceeded, the citizen starts searching for alternative routes to the current target building and public transport demand of the target building is increased by this value. |
-| `PublicTransportDemandDecrement`         | 1..+∞  <br /> <sup>integer</sup> <br /> `1`   | Public transport demand associated with buildings is continuously diminished by this value. |
-| `PublicTransportDemandUsageDecrement`    | 1..+∞  <br /> <sup>integer</sup> <br /> `7`   | If a citizen succeeds in finding a path to a target building that includes using public tranportation, the _public transport demand_ of both the source and target buildings are diminished by this value. |
-| `ParkingSpaceDemandDecrement`            | 1..+∞  <br /> <sup>integer</sup> <br /> `1`   | Parking space demand associated with buildings is continuously diminished by this value. |
-| `MinSpawnedCarParkingSpaceDemandDelta`   | -∞..+∞ <br /> <sup>integer</sup> <br /> `-5`  | When a parked car is spawned near the source building, parking space demand is either decreased or increased, depending on the distance between the parked car and the source building. This value reflects the maximum penalty or minimum reward used for modifying the demand value. |
-| `MaxSpawnedCarParkingSpaceDemandDelta`   | -∞..+∞ <br /> <sup>integer</sup> <br /> `3`   | As above. This value reflects the minimum penalty or maximum reward used for modifying the demand value. |
-| `MinFoundParkPosParkingSpaceDemandDelta` | -∞..+∞ <br /> <sup>integer</sup> <br /> `-5`  | When a parking space is found near the target building, the _parking space demand_ is either decreased or increased, depending on the distance between the parked car and the target building. This value reflects the maximum penalty or minimum reward used for modifying the demand value. |
-| `MaxFoundParkPosParkingSpaceDemandDelta` | -∞..+∞ <br /> <sup>integer</sup> <br /> `3`   | As above. This value reflects the minimum penalty or maximum reward used for modifying the demand value. |
-| `FailedParkingSpaceDemandIncrement`      | 1..+∞  <br /> <sup>integer</sup> <br /> `5`   | If no parking space can be found near the target building, the _parking space demand_ is increased by this value. |
-| `FailedSpawnParkingSpaceDemandIncrement` | 1..+∞  <br /> <sup>integer</sup> <br /> `10`  | If no parking space can be found near the source building, the _parking space demand_ is increased by this value. |
+| Parameter                                | Range <br /> <sup>Type</sup> <br /> `Default`  | Notes  |
+| :---                                     | :---:                                          | :----- |
+| `ParkingSpacePositionRand`               | 1 → +∞  <br /> <sup>integer</sup> <br /> `32`  | Randomization radius for manipulating the point where the search for available parking spaces starts. Randomization is performed to allow road-side parking spaces on the opposite site of the road to be considered during parking space search. |
+| `VicinityParkingSpaceSelectionRand`      | 1 → +∞  <br /> <sup>integer</sup> <br /> `4`   | For every found candidate parking space, a random number between `0` and `ParkingSpacePositionRand - 1` is generated. If the drawn number is `0`, the parking space is skipped. This procedure is applied in order to prevent vehicles from only selecting the closest parking space available. |
+| `MaxParkingAttempts`                     | 1 → +∞  <br /> <sup>float</sup>   <br /> `10`  | Maximum number of parking attempts to perform. Vehicles despawn if the number of attempts exceeds this value. |
+| `MaxParkedCarInstanceSwitchSqrDistance`  | 0 → +∞  <br /> <sup>float</sup>   <br /> `6`   | Squared distance between a parked car and the pedestrian that enters the car, at which the car entering procedure is executed. |
+| `MaxBuildingToPedestrianLaneDistance`    | 0 → +∞  <br /> <sup>float</sup>   <br /> `96`  | Maximum allowed distance between building parking spaces and the nearest pedestrian lanes. Building parking spaces that are located too far away from pedestrian paths are not considered in order to prevent pedestrians from floating over long distances. |
+| `MaxParkedCarDistanceToHome`             | 0 → +∞  <br /> <sup>float</sup>   <br /> `256` | Maximum acceptable distance between parked vehicles and their owner's home. If the parked vehicle is located further away from home than this value, car owners will be forced to use the car when returning home in order to relocate it to a position that lies closer. |
+| `MaxParkedCarDistanceToBuilding`         | 0 → +∞  <br /> <sup>float</sup>   <br /> `512` | Maximum acceptable distance between parked vehicles and the current target building. If the distance between target building and source location is smaller than this value the owner citizen prefers to walk or to use public transportation to reach the target. |
+| `PublicTransportDemandIncrement`         | 1 → +∞  <br /> <sup>integer</sup> <br /> `10`  | If a citizen is unable to reach a specific target building by means of walking, driving or public transport, the _public transport demand_ of both the source and target buildings are increased by this value. |
+| `PublicTransportDemandWaitingIncrement`  | 1 → +∞  <br /> <sup>integer</sup> <br /> `3`   | If the maximum acceptable time a citizen waits for a public transport vehicle to arrive at a stop (e.g. a bus stop) is exceeded, the citizen starts searching for alternative routes to the current target building and public transport demand of the target building is increased by this value. |
+| `PublicTransportDemandDecrement`         | 1 → +∞  <br /> <sup>integer</sup> <br /> `1`   | Public transport demand associated with buildings is continuously diminished by this value. |
+| `PublicTransportDemandUsageDecrement`    | 1 → +∞  <br /> <sup>integer</sup> <br /> `7`   | If a citizen succeeds in finding a path to a target building that includes using public tranportation, the _public transport demand_ of both the source and target buildings are diminished by this value. |
+| `ParkingSpaceDemandDecrement`            | 1 → +∞  <br /> <sup>integer</sup> <br /> `1`   | Parking space demand associated with buildings is continuously diminished by this value. |
+| `MinSpawnedCarParkingSpaceDemandDelta`   | -∞ → +∞ <br /> <sup>integer</sup> <br /> `-5`  | When a parked car is spawned near the source building, parking space demand is either decreased or increased, depending on the distance between the parked car and the source building. This value reflects the maximum penalty or minimum reward used for modifying the demand value. |
+| `MaxSpawnedCarParkingSpaceDemandDelta`   | -∞ → +∞ <br /> <sup>integer</sup> <br /> `3`   | As above. This value reflects the minimum penalty or maximum reward used for modifying the demand value. |
+| `MinFoundParkPosParkingSpaceDemandDelta` | -∞ → +∞ <br /> <sup>integer</sup> <br /> `-5`  | When a parking space is found near the target building, the _parking space demand_ is either decreased or increased, depending on the distance between the parked car and the target building. This value reflects the maximum penalty or minimum reward used for modifying the demand value. |
+| `MaxFoundParkPosParkingSpaceDemandDelta` | -∞ → +∞ <br /> <sup>integer</sup> <br /> `3`   | As above. This value reflects the minimum penalty or maximum reward used for modifying the demand value. |
+| `FailedParkingSpaceDemandIncrement`      | 1 → +∞  <br /> <sup>integer</sup> <br /> `5`   | If no parking space can be found near the target building, the _parking space demand_ is increased by this value. |
+| `FailedSpawnParkingSpaceDemandIncrement` | 1 → +∞  <br /> <sup>integer</sup> <br /> `10`  | If no parking space can be found near the source building, the _parking space demand_ is increased by this value. |
 
 ### `PathFinding`
 
 This section describes configuration parameters that are used by the modified path-finding algorithm.
 
-| Parameter                                | Range <br /> <sup>Type</sup> <br /> `Default` | Notes  |
-| :---                                     | :---:                                         | :----- |
-| `PublicTransportLanePenalty`             | 1..+∞ <br /> <sup>float</sup>   <br /> `10`   | Represents the cost multiplier that is used to keep regular traffic away from transport lanes (see Bus lane reservation). |
-| `PublicTransportLaneReward`              | 0..1  <br /> <sup>float</sup>   <br /> `0.1`  | Represents the (inverted) cost multiplier that is used to keep public transport on the respective transport lanes (see Bus lane reservation). |
-| `HeavyVehicleMaxInnerLanePenalty`        | 0..+∞ <br /> <sup>float</sup>   <br /> `0.5`  | Represents the maximum cost multiplier that is used to keep heavy vehicles away from inner lanes on highways (see Heavy trucks prefer outer lanes on highways). |
-| `HeavyVehicleInnerLanePenaltySegmentSel` | 1..+∞ <br /> <sup>integer</sup> <br /> `3`    | Randomization value that controls the ratio of segments where the inner lane penalty is applied for heavy vehicles. |
-| `IncompatibleLaneDistance`               | 0..+∞ <br /> <sup>integer</sup> <br /> `2`    | Represents the cost factor that is applied to lane changes that are normally not allowed due to incompatible lane arrow configurations. It is used to advice busses to use compatible lanes even if they are allowed to ignore lane arrows (see Busses may ignore lane arrows). |
-| `UturnLaneDistance`                      | 0..+∞ <br /> <sup>integer</sup> <br /> `2`    | Represents the cost factor that is applied to u-turns. It is used to minimize the number of performed u-turns (only relevant, if the option Vehicles may do u-turns at junctions is activated) |
-| `MaxWalkingDistance`                     | 0..+∞ <br /> <sup>float</sup>   <br /> `2500` | Represents the maximum walking distance (base game default: `1000`). |
-| `PublicTransportTransitionMinPenalty`    | 0..+∞ <br /> <sup>float</sup>   <br /> `0`    | Minimum penalty applied to path costs whenever a cim switches between different public transport lines. |
-| `PublicTransportTransitionMaxPenalty`    | 0..+∞ <br /> <sup>float</sup>   <br /> `100`  | Maximum penalty applied to path costs whenever a cim switches between different public transport lines. |
+| Parameter                                | Range <br /> <sup>Type</sup> <br /> `Default`  | Notes  |
+| :---                                     | :---:                                          | :----- |
+| `PublicTransportLanePenalty`             | 1 → +∞ <br /> <sup>float</sup>   <br /> `10`   | Represents the cost multiplier that is used to keep regular traffic away from transport lanes (see Bus lane reservation). |
+| `PublicTransportLaneReward`              | 0 → 1  <br /> <sup>float</sup>   <br /> `0.1`  | Represents the (inverted) cost multiplier that is used to keep public transport on the respective transport lanes (see Bus lane reservation). |
+| `HeavyVehicleMaxInnerLanePenalty`        | 0 → +∞ <br /> <sup>float</sup>   <br /> `0.5`  | Represents the maximum cost multiplier that is used to keep heavy vehicles away from inner lanes on highways (see Heavy trucks prefer outer lanes on highways). |
+| `HeavyVehicleInnerLanePenaltySegmentSel` | 1 → +∞ <br /> <sup>integer</sup> <br /> `3`    | Randomization value that controls the ratio of segments where the inner lane penalty is applied for heavy vehicles. |
+| `IncompatibleLaneDistance`               | 0 → +∞ <br /> <sup>integer</sup> <br /> `2`    | Represents the cost factor that is applied to lane changes that are normally not allowed due to incompatible lane arrow configurations. It is used to advice busses to use compatible lanes even if they are allowed to ignore lane arrows (see Busses may ignore lane arrows). |
+| `UturnLaneDistance`                      | 0 → +∞ <br /> <sup>integer</sup> <br /> `2`    | Represents the cost factor that is applied to u-turns. It is used to minimize the number of performed u-turns (only relevant, if the option Vehicles may do u-turns at junctions is activated) |
+| `MaxWalkingDistance`                     | 0 → +∞ <br /> <sup>float</sup>   <br /> `2500` | Represents the maximum walking distance (base game default: `1000`). |
+| `PublicTransportTransitionMinPenalty`    | 0 → +∞ <br /> <sup>float</sup>   <br /> `0`    | Minimum penalty applied to path costs whenever a cim switches between different public transport lines. |
+| `PublicTransportTransitionMaxPenalty`    | 0 → +∞ <br /> <sup>float</sup>   <br /> `100`  | Maximum penalty applied to path costs whenever a cim switches between different public transport lines. |
 
 ### `PriorityRules`
 
@@ -143,9 +167,9 @@ This section describes configuration parameters that are used for [[Priority Sig
 
 | Parameter                 | Range <br /> <sup>Type</sup> <br /> `Default` | Notes  |
 | :---                      | :---:                                         | :----- |
-| `MaxPriorityCheckSqrDist` | 0..+∞ <br /> <sup>float</sup>   <br /> `225`  | Maximum squared distance between other vehicles and the junction center point. If the vehicle is yet further away from the junction, it is not considered as a possibly conflicting vehicle. |
-| `MaxPriorityApproachTime` | 0..+∞ <br /> <sup>float</sup>   <br /> `15`   | Maximum junction approach time difference between queried vehicle and other vehicles. If two vehicles will reach a junction at completely different moments priority rule checking is skipped for them. |
-| `MaxPriorityWaitTime`     | 0..+∞ <br /> <sup>integer</sup> <br /> `100`  | Maximum waiting time in front of yield/stop signs. If the waiting time exceeds this value, priority rule checking is temporarily disabled for the vehicle in question. |
+| `MaxPriorityCheckSqrDist` | 0 → +∞ <br /> <sup>float</sup>   <br /> `225` | Maximum squared distance between other vehicles and the junction center point. If the vehicle is yet further away from the junction, it is not considered as a possibly conflicting vehicle. |
+| `MaxPriorityApproachTime` | 0 → +∞ <br /> <sup>float</sup>   <br /> `15`  | Maximum junction approach time difference between queried vehicle and other vehicles. If two vehicles will reach a junction at completely different moments priority rule checking is skipped for them. |
+| `MaxPriorityWaitTime`     | 0 → +∞ <br /> <sup>integer</sup> <br /> `100` | Maximum waiting time in front of yield/stop signs. If the waiting time exceeds this value, priority rule checking is temporarily disabled for the vehicle in question. |
 | `MaxYieldVelocity`        | ?     <br /> <sup>float</sup>   <br /> `2.5`  | Maximum yield velocity. |
 | `MaxStopVelocity`         | ?     <br /> <sup>float</sup>   <br /> `0.1`  | Maximum stop velocity. |
 
@@ -156,5 +180,5 @@ This section describes configuration parameters that are used by [[Timed Traffic
 | Parameter          | Range <br /> <sup>Type</sup> <br /> `Default`      | Notes  |
 | :---               | :---:                                              | :----- |
 | `FlowWaitCalcMode` | _[FlowWaitCalcMode](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/blob/master/TLM/TMPE.API/Traffic/Enums/FlowWaitCalcMode.cs)_ <br /> <sup>enumeration</sup> <br /> `Mean` | Vehicle counting method to use. Mean: The average number of waiting/driving vehicles is being used as for comparison. Total: The sum of all waiting/driving vehicles is being used for comparison.
-| `FlowToWaitRatio`  | 0..+∞       <br /> <sup>float</sup>  <br /> `0.8`  | Default traffic light sensitivity.
-| `SmoothingFactor`  | 0..1        <br /> <sup>float</sup>  <br /> `0.1`  | Smoothing factor for updating the number of waiting/driving vehicles. Used to prevent counting spikes from happening during adaptive traffic light phases. For every vehicle counting, the previous number of waiting/driving vehicles is multiplied with the smoothing factor. The current number of waiting/driving vehicles is then multiplied with `1 - SmoothingFactor` and finally added to the result.
+| `FlowToWaitRatio`  | 0 → +∞       <br /> <sup>float</sup>  <br /> `0.8` | Default traffic light sensitivity.
+| `SmoothingFactor`  | 0 → 1        <br /> <sup>float</sup>  <br /> `0.1` | Smoothing factor for updating the number of waiting/driving vehicles. Used to prevent counting spikes from happening during adaptive traffic light phases. For every vehicle counting, the previous number of waiting/driving vehicles is multiplied with the smoothing factor. The current number of waiting/driving vehicles is then multiplied with `1 - SmoothingFactor` and finally added to the result.
