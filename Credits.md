@@ -1,4 +1,4 @@
-> this is temporary page, will eventually move to main repo
+> Article verified: August 2019
 
 # Code
 
@@ -47,10 +47,12 @@ Priority:
 
 Speeds:
 
-* 10..130 - [Roadgeek 2005 Mittelschrift - Michael D. Adams](https://www.fontspace.com/michael-d-adams/roadgeek-2005/2890/charmap)
-* 'No Limit' - [Victor Phillip](https://github.com/VictorPhilipp)
+* km/h:
+    * German - [Victor Phillip](https://github.com/VictorPhilipp), fonts: [Roadgeek 2005 Mittelschrift - Michael D. Adams](https://www.fontspace.com/michael-d-adams/roadgeek-2005/2890/charmap)
+* MPH:
+   * USA, German, British - [Kvakvs & FireController](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/pull/384)
 
 Traffic lights:
 
 * Traffic light state icons by Svetlozar Valchev
-* Updated by Victor Philipp Negoescu
+    * Updated by [Victor Phillip](https://github.com/VictorPhilipp)
