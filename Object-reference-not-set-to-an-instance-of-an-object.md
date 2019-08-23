@@ -1,6 +1,6 @@
 > Article verified: June 2019
 
-# Symptoms
+## Symptoms
 
 You see an error on-screen like the following:
 
@@ -10,13 +10,13 @@ Or, you might see either on-screen or in your log file an error like:
 
 * `Simulation error: Object reference not set to an instance of an object`
 
-# Cause
+## Cause
 
 Currently, TM:PE is not reported to cause this error.
 
 This is caused when a mod tries to access a game object (usually) that no longer exists. It's very common error, but we'll try and document some solutions to known causes below...
 
-# Solutions
+## Solutions
 
 First:
 
@@ -35,20 +35,80 @@ What we're interested in is the stuff that appears on the next few lines after t
     * [Seems this is caused](https://steamcommunity.com/app/255710/discussions/0/1639789306556401437/?ctp=4) by the [Ploppable RICO mod](https://steamcommunity.com/sharedfiles/filedetails/?id=586012417) or maybe building assets that require that mod (see below).
     * It is possible the issue is exacerbated by **Building Anarchy** mod.
 
-**Ploppabe RICO** buildings that include content from a DLC you don't own (or have installed) can cause the error:
+> There are reports that **Service Vehicles Manager** also causes the error, although we haven't seen a log file to confirm.
 
-1. Look at the lines _above_ the error in your log file
-2. See if there are any assets mentioned
-3. Check if they are Ploppable RICO and if so do they mention needing DLC?
-    * Sometimes they don't mention DLC but still need it
-    * Most commonly it's either **After Dark** or **Mass Transit** DLCs (their network prefabs are commonly used in RICO buildings)
-    * Those we currently know of are listed in [[Broken Building Assets]] (let us know if you find more!!)
-4. Either unsubscribe that building, or buy/enable the DLC it needs :/ 
-5. If all else fails, disable the Ploppable RICO mod and those buildings will revert to whatever their base AI class is (usually a unique building, monument, or something like that)
+#### Ploppabe RICO
 
-There are reports that **Service Vehicles Manager** also causes the error, although we haven't seen a log file to confirm.
+This is specifically for when you have the `at BuildingAI.CheckUnlocking` shown in the error(s) near the end of your log file.
 
-# Fixed?
+As far as we can tell, it's triggered when a Ploppable RICO building asset uses content from a DLC you don't have installed (usually **After Dark** or **Mass Transit**). So how do we find those assets?
+
+Further up your log file, there will be more `PloppableRICO` errors. We've identified two variants of the error as shown below:
+
+Variant 1:
+
+> ```csharp
+> InitPrefab Failed920507824.Barn 04 - RICO_Data
+>  
+> (Filename: C:/buildslave/unity/build/artifacts/generated/common/runtime/DebugBindings.gen.cpp Line: 51)
+> 
+> NullReferenceException: Object reference not set to an instance of an object
+>   at ToolBase.OnEnable () [0x00000] in <filename unknown>:0 
+> UnityEngine.GameObject:Internal_AddComponentWithType(Type)
+> UnityEngine.GameObject:AddComponent(Type)
+> UnityEngine.GameObject:AddComponent()
+> PloppableRICO.PloppableTool:Initialize()
+> PloppableRICO.Loading:OnLevelLoaded(LoadMode)
+> LoadingWrapper:OnLevelLoaded(UpdateMode)
+> <LoadLevelComplete>c__Iterator9:MoveNext()
+> LoadingManager:Update()
+> ```
+>  
+> We want the line that starts with **`InitPrefab Failed`**, for example:
+>  
+> `InitPrefab Failed920507824.Barn 04 - RICO_Data`
+
+Variant 2:
+
+> ```csharp
+> 897729711.Savelovskiy_City_Davis_Data Button Destroyed
+>  
+> (Filename: C:/buildslave/unity/build/artifacts/generated/common/runtime/DebugBindings.gen.cpp Line: 51)
+> 
+> NullReferenceException: Object reference not set to an instance of an object
+>   at PloppableRICO.PloppableCommercial.GetConstructionCost () [0x00000] in <filename unknown>:0 
+>   at BuildingAI.GetLocalizedTooltip () [0x00000] in <filename unknown>:0 
+>   at PrefabInfo.GetLocalizedTooltip () [0x00000] in <filename unknown>:0 
+>   at PloppableRICO.PloppableTool.DrawBuildingButton (.BuildingInfo BuildingPrefab, System.String type) [0x00000] in <filename unknown>:0 
+> UnityEngine.DebugLogHandler:Internal_LogException(Exception, Object)
+> UnityEngine.DebugLogHandler:LogException(Exception, Object)
+> UnityEngine.Logger:LogException(Exception, Object)
+> UnityEngine.Debug:LogException(Exception)
+> PloppableRICO.PloppableTool:DrawBuildingButton(BuildingInfo, String)
+> PloppableRICO.PloppableTool:PopulateAssets()
+> PloppableRICO.PloppableTool:Initialize()
+> PloppableRICO.Loading:OnLevelLoaded(LoadMode)
+> LoadingWrapper:OnLevelLoaded(UpdateMode)
+> <LoadLevelComplete>c__Iterator9:MoveNext()
+> LoadingManager:Update()
+> ```
+>  
+> We want the line that starts with a long number followed by **`.`**, for example:
+>  
+> `897729711.Savelovskiy_City_Davis_Data Button Destroyed`
+
+So, as you can see, in both variants of the error, there's an asset mentioned a few lines before. We want the long number so we can add it to `https://steamcommunity.com/sharedfiles/filedetails/?id=` to get the workshop page for the asset.
+
+For example:
+
+* `InitPrefab Failed920507824.Barn 04 - RICO_Data` becomes:
+    > https://steamcommunity.com/sharedfiles/filedetails/?id=920507824
+* `897729711.Savelovskiy_City_Davis_Data Button Destroyed` becomes:
+    > https://steamcommunity.com/sharedfiles/filedetails/?id=897729711
+
+The put the link in your browser and you'll find the broken asset. Unsubscribe it and it should fix the problem.
+
+## Fixed?
 
 If TM:PE is causing the error, please let us know: [[Report a bug]]
 
