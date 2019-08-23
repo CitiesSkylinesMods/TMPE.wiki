@@ -33,6 +33,7 @@ What we're interested in is the stuff that appears on the next few lines after t
     * A better alternative is [Bulldoze It!](https://steamcommunity.com/sharedfiles/filedetails/?id=1627986403)
 * `BuildingAI.CheckUnlocking`
     * [Seems this is caused](https://steamcommunity.com/app/255710/discussions/0/1639789306556401437/?ctp=4) by the [Ploppable RICO mod](https://steamcommunity.com/sharedfiles/filedetails/?id=586012417) or maybe building assets that require that mod (see below).
+    * It is possible the issue is exacerbated by **Building Anarchy** mod.
 
 **Ploppabe RICO** buildings that include content from a DLC you don't own (or have installed) can cause the error:
 
@@ -40,7 +41,7 @@ What we're interested in is the stuff that appears on the next few lines after t
 2. See if there are any assets mentioned
 3. Check if they are Ploppable RICO and if so do they mention needing DLC?
     * Sometimes they don't mention DLC but still need it
-    * Most commonly it's either After Dark or Mass Transit DLCs
+    * Most commonly it's either **After Dark** or **Mass Transit** DLCs (their network prefabs are commonly used in RICO buildings)
     * Those we currently know of are listed in [[Broken Building Assets]] (let us know if you find more!!)
 4. Either unsubscribe that building, or buy/enable the DLC it needs :/ 
 5. If all else fails, disable the Ploppable RICO mod and those buildings will revert to whatever their base AI class is (usually a unique building, monument, or something like that)
