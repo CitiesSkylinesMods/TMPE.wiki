@@ -1,21 +1,25 @@
-### Why we need the log file
+> Article verified: August 2019
+
+## Why we need the log file
 
 The log file contains detailed information about any errors that have occurred, and that helps us determine where to look in the code as a starting point in our bug-fixing investigations.
 
-### Log file names
+> Details of how to share log file are posted near end of this page.
 
-We always need the game log:
+## Log file names
+
+We always need the game log as it contains hardware details and detailed error reports:
 
 * `output_log.txt` (Windows)
 * `Player.log` (Mac / Linux)
 
-A problem with TM:PE? We _also_ need your `TMPE.log` (see [[TMPE.log]] for location).
+A problem with TM:PE? We _also_ need your `TMPE.log` (see [[TMPE.log]] for details).
 
-### Log file locations
+## Log file locations
 
 Location depends on operating system...
 
-**Windows:**
+#### Windows:
 
 The game log is called **`output_log.txt`** and can be found at:
 
@@ -23,40 +27,43 @@ The game log is called **`output_log.txt`** and can be found at:
 
 Note: The ```<SteamFolder>``` is _usually_ found at ```C:\Program Files (x86)\Steam```.
 
-**Apple Mac:**
+#### Apple Mac:
 
 The game log is called **`Player.log`** and can be found at:
 
 > ```Users/<username>/Library/Logs/Unity/Player.log```
 
-**Linux:**
+#### Linux:
 
 The game log is called **`Player.log`** and can be found at:
 
 > ```~/.config/unity3d/Colossal Order/Cities: Skylines/Player.log```
 
-### Sharing your log file
+## Obtaining list of mods
+
+* If using **TM:PE v11-alpha3 or above**, a list of mods can be found in your [`TMPE.log`](./TMPE.log) file. In the list, an asterisk (`*`) denotes enabled mods and exclamation marks (`!`) denote mods which are known to be incompatible with TM:PE.
+* If using **TM:PE v10.21.1 or earlier**, subscribe and enable the [Mods Listing](https://steamcommunity.com/sharedfiles/filedetails/?id=588691634) mod; it will add the list of mods to the game log file.
+* If you want an HTML file that lists mods, subscribe the [Stream It!](https://steamcommunity.com/sharedfiles/filedetails/?id=1597285962) mod (read workshop page for details of how to use it).
+
+## Sharing your log file
 
 Where are you contacting us?
 
-**On Steam**
+#### On Steam:
 
-Log files are too big for Steam, so you'll have to upload the file somewhere else (use [Google Drive](https://support.google.com/drive/answer/2494822?co=GENIE.Platform%3DDesktop&hl=en), [DropBox](https://help.dropbox.com/files-folders/share/view-only-access), [ZeroBin](https://zerobin.net/), or some other proper file sharing site), make sure it's publicly viewable, and post the share URL in a comment.
+Log files are too big for Steam, so you'll have to upload the file somewhere else such as any of these:
 
-> **Do NOT** put the log file on "Pastebin" (size limit is too small for log files) or "Dochub" (very difficult and slow to work with).
+* Paste contents in to [Paste.ee](https://paste.ee) or, if file is too big, use [ZeroBin](https://zerobin.net/) instead
+* [Google Drive](https://drive.google.com/) ([how to upload?](https://support.google.com/drive/answer/2424368), [how to share?](https://support.google.com/drive/answer/2494822))
+* [DropBox](https://www.dropbox.com) ([how to upload?](https://help.dropbox.com/files-folders/share/add-files), [how to share?](https://help.dropbox.com/files-folders/share/view-only-access))
+* Do NOT use: ~~Pastebin~~ (too small size limit), ~~Dochub~~ (very slow to read files)
 
-**In Discourse Chat**
+Make sure the file is publicly viewable, then share the URL in a comment.
 
-Drag the file in to chat window to attach it. Remember to state in the chat what it's regarding otherwise it's just random log file we have no idea what for lol.
+#### In Discourse chat:
 
-**On GitHub**
+Drag the file in to the `#support` chat window to attach it. Also tell us why you're sharing the file, otherwise it's just a random file and we have no idea what we're looking for.
 
-Just drag and drop your log file in to the text box in your issue ticket. Wait for it to upload, then click the green button (**Submit new issue**, if you're creating a new issue, or **Comment**, if you're posting to existing issue).
+#### On GitHub:
 
-### Obtaining list of mods
-
-If you use TM:PE v11-alpha3 or above, a list of mods can be found in your [`TMPE.log`](./TMPE.log) file. In the list, an asterisk (`*`) denotes enabled mods and exclamation marks (`!`) denote mods which are known to be incompatible with TM:PE.
-
-If you want a list of mods in your main game log, subscribe and enable the [Mods Listing](https://steamcommunity.com/sharedfiles/filedetails/?id=588691634) mod.
-
-If you want to export a list of mods to a HTML file, you can use the [Stream It!](https://steamcommunity.com/sharedfiles/filedetails/?id=1597285962) mod.
+On your issue ticket, drag and drop your log file in to the large text box. Wait for it to upload (the text will change from `[Uploading ...]()` to something else), then click the green button (**Submit new issue**, if you're creating a new issue, or **Comment**, if you're posting to existing issue).
