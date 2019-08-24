@@ -26,12 +26,13 @@ Try each of these in turn; if it starts working you can stop.
     * Then exit Steam client, and relaunch it
     * Log in
 * You need Steam to be in **online mode** for mods to work; they disappear in [offline mode](https://support.steampowered.com/kb_article.php?ref=3160-agcb-2555)
+* Make sure you aren't using the `--noWorkshop` or `--disableMods` [launch parameters](https://steamcommunity.com/sharedfiles/filedetails/?id=466981085)
+    * If you are, remove them, then relaunch the game
 * In Steam Workshop, **make sure you are * NOT * subscribed** to these two mods:
     * [Improved Assets Panel](http://steamcommunity.com/sharedfiles/filedetails/?id=417430545)
     * [Improved Mods Panel](http://steamcommunity.com/sharedfiles/filedetails/?id=416033610)
     * Or any other versions of those mods
 * In **Content Manager > Mods**, press **F5** to refresh the page.
-* Remove the `--noWorkshop` or `--disableMods` [launch parameters](https://steamcommunity.com/sharedfiles/filedetails/?id=466981085)
 * Exit the game and reload:
     * Depending on Steam settings (or server issues), subscribed items might not download while the game is running
     * Disabling mods such as [Less Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=812107110), [Skip Intro](https://steamcommunity.com/sharedfiles/filedetails/?id=1665106193) or [NoIntro](https://steamcommunity.com/sharedfiles/filedetails/?id=1675213439) might also help in rare cases
