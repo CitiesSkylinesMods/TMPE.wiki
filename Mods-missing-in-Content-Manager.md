@@ -29,6 +29,7 @@ Try each of these in turn; if it starts working you can stop.
 * In Steam Workshop, **make sure you are * NOT * subscribed** to these two mods:
     * [Improved Assets Panel](http://steamcommunity.com/sharedfiles/filedetails/?id=417430545)
     * [Improved Mods Panel](http://steamcommunity.com/sharedfiles/filedetails/?id=416033610)
+    * Or any other versions of those mods
 * In **Content Manager > Mods**, press **F5** to refresh the page.
 * Remove the `--noWorkshop` or `--disableMods` [launch parameters](https://steamcommunity.com/sharedfiles/filedetails/?id=466981085)
 * Exit the game and reload:
