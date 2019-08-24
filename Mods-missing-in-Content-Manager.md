@@ -26,6 +26,7 @@ Try each of these in turn; if it starts working you can stop.
     * Then exit Steam client, and relaunch it
     * Log in
 * You need Steam to be in **online mode** for mods to work; they disappear in [offline mode](https://support.steampowered.com/kb_article.php?ref=3160-agcb-2555)
+    * Lots of mods, particularly the more advanced ones, _need_ to be run online because it's how they detect other mods for compatibility purposes
 * Make sure you aren't using the `--noWorkshop` or `--disableMods` [launch parameters](https://steamcommunity.com/sharedfiles/filedetails/?id=466981085)
     * If you are, remove them, then relaunch the game
 * In Steam Workshop, **make sure you are * NOT * subscribed** to these two mods:
