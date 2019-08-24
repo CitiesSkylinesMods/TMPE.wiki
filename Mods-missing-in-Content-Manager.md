@@ -19,7 +19,12 @@ It is likely a temporary workshop error or problem with another mod.
 
 Try each of these in turn; if it starts working you can stop.
 
-* Completely log out of Steam client, then log back in again.
+* Completely log out of your Steam client account, then log back in again.
+    * Exit Cities: Skylines (exit to desktop)
+    * In Steam client, click your profile link (top right corer of window)
+    * Log out
+    * Then exit Steam client, and relaunch it
+    * Log in
 * You need Steam to be in **online mode** for mods to work; they disappear in [offline mode](https://support.steampowered.com/kb_article.php?ref=3160-agcb-2555)
 * In Steam Workshop, **make sure you are * NOT * subscribed** to these two mods:
     * [Improved Assets Panel](http://steamcommunity.com/sharedfiles/filedetails/?id=417430545)
