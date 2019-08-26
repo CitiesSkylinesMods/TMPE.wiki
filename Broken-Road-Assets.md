@@ -16,14 +16,14 @@ Issues with bus routing or bus stops:
     > * [#34](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/34): When a junction is added, the positioning of bus lanes seems to move
 
 * **[Six-Lane Road with Bike and Bus Lanes, Decorative Grass](https://steamcommunity.com/sharedfiles/filedetails/?id=1226063060)**
-    > Unconfirmed reports that cims can't use bus stops on this road due to the grass verge / bike lane
+    > * Unconfirmed reports that cims can't use bus stops on this road due to the grass verge / bike lane
 
 ### Interchanges
 
 Unsubscribe these:
 
 * **[5 way Clover Full Capacity Final](https://steamcommunity.com/workshop/filedetails/?id=932939897)**
-    * `IndexOutOfRangeException: Array index is out of range.`
+    > * `IndexOutOfRangeException: Array index is out of range.`
 
 ### Pedestrian networks
 
