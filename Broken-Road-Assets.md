@@ -24,3 +24,7 @@ Unsubscribe these:
 
 * **[5 way Clover Full Capacity Final](https://steamcommunity.com/workshop/filedetails/?id=932939897)**
     * `IndexOutOfRangeException: Array index is out of range.`
+
+### Pedestrian networks
+
+* Pedestrian Suspension Bridge (no longer in workshop; asset id: 418352365) - [Very large LOD texture](https://steamcommunity.com/workshop/filedetails/discussion/667342976/1639789306562181099/) will cause problems on weak graphics cards and could cause severe degradation of other LODs
