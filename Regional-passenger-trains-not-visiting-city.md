@@ -43,7 +43,6 @@ There are some other causes:
 If not, see:
 
 * [[Tracked vehicles not routing or spawning]]
-* [[Problems routing tracked vehicles]] - similar problems can affect outside trains
 * [[Cims not using public transport]]
 * [[Vehicles not spawning]]
 
