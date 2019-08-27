@@ -1,4 +1,4 @@
-> Article verified: June 2019
+> Article verified: August 2019
 
 # Symptoms
 
@@ -7,9 +7,11 @@ These issues can affect trains, metros, monorails, trams, or any other tracked n
 * Unable to create routes between stations ([example](https://steamcommunity.com/app/255710/discussions/0/1768134097428152371/))
 * Vehicles not spawning on to routes
 
-> In the case of trains, please note that intercity trains (from out of town) can often still use broken tracks.
+> If out-of-city cargo trains are spawning but passenger trains aren't, see: [[Regional passenger trains not visiting city]]
 
 # Causes
+
+> In the case of trains, please note that intercity trains (from out of town) can often still use broken tracks.
 
 * Bend angles too sharp
 * Gaps in tracks (often caused by mods that move or alter tracks or terrain)
