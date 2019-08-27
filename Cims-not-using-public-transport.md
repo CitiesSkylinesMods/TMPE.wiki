@@ -16,14 +16,35 @@
 
 This can be caused by:
 
-* Problems with the stops or route
+* Lack of comprehension of game mechanics
 * Mod-related issues
+* Problems with the stops or route
 
 # Solutions
 
-### Known problem mods:
+### Game mechanics
 
-* [AutoLineBudget](https://steamcommunity.com/sharedfiles/filedetails/?id=1767246646) - tanks PT usage; unsubscribe
+If you provide good transport service, cims are more likely to use PT. That means they need to be able to find good public transport from where they live (residential areas) to where they work (offices, industry, commerce), shop (commerce), get educated (schools, universities, campuses) and play (parks, unique buildings, monuments, etc).
+
+* TM:PE highlights problems with public transport on the [[Public Transport Info View]].
+* TM:PE highlights problems with parking (cims often drive to stations) on the [[Traffic Info View]]
+* [Real Time](https://steamcommunity.com/sharedfiles/filedetails/?id=1420955187) mod highlights which buildings cims are struggling to reach on the [[Traffic Routes Info View]]
+
+### Mods:
+
+Mods which change budgets can cause lots of problems:
+
+* [AutoLineBudget](https://steamcommunity.com/sharedfiles/filedetails/?id=1767246646)
+* Any other mods which affect transport budgets (eg. [Total Autobudget](https://steamcommunity.com/sharedfiles/filedetails/?id=1541897355))
+
+If the budget mod has features for setting which budgets it controls, prevent it from controlling transport budgets. If it doesn't let you do that, disable or unsubscribe it then exit to desktop and then reload the game to see what happens.
+
+Some mods change public transport preferences of cims, either directly or based on transport cost, for example:
+
+* [Ticket Price Customizer](https://steamcommunity.com/sharedfiles/filedetails/?id=1393820309) mod?
+* [Resident Travel Rebalance](https://steamcommunity.com/sharedfiles/filedetails/?id=541673195)
+
+Try disabling mods like that, exit to desktop and then reload the game to see what happens.
 
 ### Roads:
 
@@ -72,15 +93,6 @@ This can be caused by:
 * If they are longer it sometimes breaks the AI and cims will stop using the station
 * Check any pedestrian path connections that might be needed for the station
 * If problems persist with MOM, contact the author of MOM
-
-### Other mods
-
-Some mods change public transport preferences of cims, either directly or based on transport cost, for example:
-
-* [Ticket Price Customizer](https://steamcommunity.com/sharedfiles/filedetails/?id=1393820309) mod?
-* [Resident Travel Rebalance](https://steamcommunity.com/sharedfiles/filedetails/?id=541673195)
-
-Try disabling mods like that, exit to desktop and then reload the game to see what happens.
 
 # Fixed?
 
