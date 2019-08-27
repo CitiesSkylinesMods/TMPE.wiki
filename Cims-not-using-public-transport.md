@@ -21,6 +21,10 @@ This can be caused by:
 
 # Solutions
 
+### Known problem mods:
+
+* [AutoLineBudget](https://steamcommunity.com/sharedfiles/filedetails/?id=1767246646) - tanks PT usage; unsubscribe
+
 ### Roads:
 
 * Roads with pavements are essential for your transit infrastructure
@@ -37,8 +41,8 @@ This can be caused by:
 * Building must be within 2 zoning tiles of a road to connect to the road
 * If the road has no pavement, pedestrians can't access the building and thus won't use the transport
 * Some workshop assets are broken
-    * Some are missing spawn points where cims enter and leave the building
-    * Use [Spawn Points Fix](https://steamcommunity.com/sharedfiles/filedetails/?id=820157360) to solve that issue
+    * Some buildings don't define spawn points where cims enter and leave the building
+    * Subscribe and enable [Spawn Points Fix](https://steamcommunity.com/sharedfiles/filedetails/?id=820157360) to solve that
 
 ### Vehicles
 
@@ -55,8 +59,9 @@ This can be caused by:
     >  
     > Example: Did you convert some trains to trams and then later disable the Snowfall DLC?
 
-### Traffic Manager: President Edition:
+### Traffic Manager: President Edition (TM:PE):
 
+* Make sure you are using TM:PE 10.21.1 or later; earlier versions had bad bugs in Parking AI
 * In [[Policies]] settings, set **Vehicle restrictions aggression** to **Low** - if that works, your [[Vehicle restrictions]] are causing the problem.
 * Check your [[Junction Restrictions]] - in particular, disabled pedestrian crossings can sometimes [confuse the pathfinder](https://github.com/VictorPhilipp/Cities-Skylines-Traffic-Manager-President-Edition/issues/168)
 
