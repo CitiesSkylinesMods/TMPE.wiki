@@ -34,7 +34,7 @@ If you provide good transport service, cims are more likely to use PT. That mean
 
 Mods which change budgets can cause lots of problems:
 
-* [AutoLineBudget](https://steamcommunity.com/sharedfiles/filedetails/?id=1767246646)
+* [AutoLineBudget](https://steamcommunity.com/sharedfiles/filedetails/?id=1767246646) - known to cause severe problems
 * Any other mods which affect transport budgets (eg. [Total Autobudget](https://steamcommunity.com/sharedfiles/filedetails/?id=1541897355))
 
 If the budget mod has features for setting which budgets it controls, prevent it from controlling transport budgets. If it doesn't let you do that, disable or unsubscribe it then exit to desktop and then reload the game to see what happens.
