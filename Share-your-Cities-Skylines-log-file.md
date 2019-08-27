@@ -51,8 +51,9 @@ Where are you contacting us?
 
 #### On Steam:
 
-Log files are too big for Steam, so you'll have to upload the file somewhere else such as any of these:
+Log files are too big for Steam, so you'll have to upload the file somewhere. Here are some upload sites that people commonly use:
 
+* Drop file on to panel at [Uploadfiles.io](https://uploadfiles.io/) - free, no sign-up, can handle large files
 * Paste contents in to [Paste.ee](https://paste.ee) or, if file is too big, use [ZeroBin](https://zerobin.net/) instead
 * [Google Drive](https://drive.google.com/) ([how to upload?](https://support.google.com/drive/answer/2424368), [how to share?](https://support.google.com/drive/answer/2494822))
 * [DropBox](https://www.dropbox.com) ([how to upload?](https://help.dropbox.com/files-folders/share/add-files), [how to share?](https://help.dropbox.com/files-folders/share/view-only-access))
