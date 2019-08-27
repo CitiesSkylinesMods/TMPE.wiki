@@ -57,8 +57,9 @@ We are seeking more savegames / log files to try and replicate the following bug
 * [[Broken transport routes]]
 * [[Busses are using weird routes]]
 * [[Busses not spawning from depots]] -- may also be applicable for tracked vehicles
-* [Problems routing tracked vehicles](./Tracked-vehicles-not-routing-or-spawning) - trains, metros, trams, monorail
 * [[Cims not using public transport]]
+* [[Regional passenger trains not visiting city]]
+* [Problems routing tracked vehicles](./Tracked-vehicles-not-routing-or-spawning) - trains, metros, trams, monorail
 * [[Tracked vehicles not routing or spawning]] -- trains, metros, monorails, trams
 * [[Transport vehicles stuck on boarding]]
 
