@@ -39,6 +39,7 @@ We are seeking more savegames / log files to try and replicate the following bug
 ### Error messages
 
 * [[ArgumentNullException: Argument cannot be null]]
+* [[Could not get memory for large allocation]]
 * [[Could not load type 'TrafficManager.Geometry.Impl.SegmentGeometry']]
 * [[FileNotFoundException: Could not load file or assembly 'TrafficManager']]
 * [[GetColors(): format not supported System.NotImplementedException]]
