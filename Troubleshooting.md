@@ -52,12 +52,13 @@ We are seeking more savegames / log files to try and replicate the following bug
 * [[System.ArgumentNullException: '' with 1 arguments]]
 * [[System.Reflection.TargetInvocationException: ... TMPE.log is denined]]
 
-### Public transport
+### Public transport, and Cargo trains
 
 * [[Broken transport routes]]
 * [[Busses are using weird routes]]
 * [[Busses not spawning from depots]] -- may also be applicable for tracked vehicles
 * [[Cims not using public transport]]
+* [[Train network clogged with near-empty cargo trains]]
 * [[Regional passenger trains not visiting city]]
 * [Problems routing tracked vehicles](./Tracked-vehicles-not-routing-or-spawning) - trains, metros, trams, monorail
 * [[Tracked vehicles not routing or spawning]] -- trains, metros, monorails, trams
