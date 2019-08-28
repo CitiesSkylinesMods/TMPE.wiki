@@ -102,7 +102,11 @@ Variant 2:
 >  
 > `897729711.Savelovskiy_City_Davis_Data Button Destroyed`
 
-So, as you can see, in both variants of the error, there's an asset mentioned a few lines before. We want the long number so we can add it to `https://steamcommunity.com/sharedfiles/filedetails/?id=` to get the workshop page for the asset.
+So, as you can see, in both variants of the error, there's an asset mentioned a few lines before. We want the long number so we can construct a URL to the workshop page.
+
+The base URL is: `https://steamcommunity.com/sharedfiles/filedetails/?id=`
+
+The long number should be added to the end of that base URL.
 
 For example:
 
