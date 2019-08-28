@@ -6,6 +6,8 @@ This page outlines which TM:PE features can be applied to the various networks t
 
 ### Pedestrian paths
 
+> **Park Life DLC** is required for Walking Tours (TM:PE version 10.17 or later required)
+
 Supported features:
 
 * None
@@ -102,17 +104,26 @@ Also works on:
 
 ### Aircraft, Blimps, Balloons, Helicopters
 
+> **Mass Transit DLC** is required to use Blimps  
+> **Park Life DLC** is required to use Hot Air Balloons  
+> **Natural Disasters DLC** is required to use Helicopters
+> **Industries DLC** is required to use cargo aircraft
+
 Supported features:
 
 * None
 
 ### Cable Cars
 
+> **Mass Transit DLC** is required to use Cable Cars
+
 Supported Features:
 
 * None
 
 ### Ships, Ferries
+
+> **Mass Transit DLC** is required to use Ferries.
 
 Supported features:
 
