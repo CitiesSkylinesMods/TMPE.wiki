@@ -13,7 +13,12 @@ First, check that your rail network is properly configured. You should make use 
 * You need to ensure trains leaving the station have priority, as that will free up space for any train wanting to enter the station.
 * So, a Stop sign should be placed facing the entrance to the station (NOT the exit from the station).
 
-Second, make sure you haven't altered the train tracks in the station with Move It mod - this can confuse the AIs which don't always register changes to station tracks, particularly if you only changed the length of the station tracks:
+Second, it is always a good idea to separate your cargo and passenger train networks to reduce changes of congestion and train jams:
+
+* If you have TM:PE, you can use [[Vehicle Restrictions]] on the train tracks to control what type of train can use the tracks.
+* Alternatively, see [this Steam Guide](https://steamcommunity.com/sharedfiles/filedetails/?id=564699396) for some ways to achieve similar results in the vanilla game.
+
+Third, make sure you haven't altered the train tracks in the station with Move It mod - this can confuse the AIs which don't always register changes to station tracks, particularly if you only changed the length of the station tracks:
 
 * One confirmed case of this was caused by selecting the station and the tracks with Move it, then moving the station.
 * One end (node) of the station tracks moved with the station, while the other end remained fixed to the rail network outside the station.
