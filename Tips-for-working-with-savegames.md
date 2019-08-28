@@ -95,6 +95,15 @@ You should also ask the player what mods they had enabled. The issue here is tha
 
 This helps minimise the number of assets that get processed when loading the save.
 
+### Page file
+
+It is strongly recommended to have manually defined page file with following settings:
+
+* Minimum size: 1 x RAM
+* Maximum size: 2 x RAM
+
+Sometimes you will need even bigger page file for the largest saves.
+
 ### Endure save game testing
 
 Load the save game and see what happens. If it fails, you'll have to wade through your log file (I suggest creating a shortcut link to the file so you can easily open it from your desktop).
