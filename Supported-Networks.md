@@ -55,6 +55,7 @@ Also works on:
 
 * Mods that contain metro track assets, such as:
     * [Metro Overhaul Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=816260433)
+* Note: Bienvenüe assets are actually train tracks (see below).
 
 ### Train
 
@@ -78,7 +79,10 @@ Also works on:
 * Special tracks, such as:
     * Shinkansen tracks
     * [Funicular](https://steamcommunity.com/workshop/filedetails/?id=1251093114)
-    * [Railway](https://steamcommunity.com/workshop/filedetails/?id=1569088356) (some features may be unavailable on the nodeless assets)
+    * [Bienvenüe collection]https://steamcommunity.com/sharedfiles/filedetails/?id=1847665065)
+        * These are mostly visual addons for Railway collection below, and same note applies to nodeless tracks.
+    * [Railway collection](https://steamcommunity.com/workshop/filedetails/?id=1569088356)
+        * Some features may be unavailable or act weirdly on the nodeless assets
 
 ### Monorail
 
