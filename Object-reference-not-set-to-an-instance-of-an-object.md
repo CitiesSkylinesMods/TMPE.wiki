@@ -25,19 +25,22 @@ First:
 
 What we're interested in is the stuff that appears on the next few lines after the error message. That stuff will _usually_ be several lines starting with `  at`. Look for any of the following strings in that text: 
 
-* `RoadBaseAI.CanEnableTrafficLights`
-    * Can often be fixed with [Safenets](https://steamcommunity.com/sharedfiles/filedetails/?id=1620588636) mod
-    * More info and fixes: [[Simulation error: Object reference not set]]
+* `BuildingAI.CheckUnlocking`
+    * [Seems this is caused](https://steamcommunity.com/app/255710/discussions/0/1639789306556401437/?ctp=4) by the [Ploppable RICO mod](https://steamcommunity.com/sharedfiles/filedetails/?id=586012417) or maybe building assets that require that mod (see **Ploppable RICO** heading further down this page).
+    * It is possible the issue is exacerbated by **Building Anarchy** mod.
+* `IINS.PROPFINETUNING.PropFineTuner.Done`
+    * Unsubscribe [Prop Fine Tune](https://steamcommunity.com/sharedfiles/filedetails/?id=685747254)
+    * An alternative is to set up and use keyboard shortcuts in [Move It!](https://steamcommunity.com/sharedfiles/filedetails/?id=1619685021) mod options.
 * `MaZy.AutobulldozeMod`
     * Unsubscribe [Automatic Bulldoze Simple Edition](https://steamcommunity.com/sharedfiles/filedetails/?id=1393966192)
     * A better alternative is [Bulldoze It!](https://steamcommunity.com/sharedfiles/filedetails/?id=1627986403)
+* `RoadBaseAI.CanEnableTrafficLights`
+    * Can often be fixed with [Safenets](https://steamcommunity.com/sharedfiles/filedetails/?id=1620588636) mod
+    * More info and fixes: [[Simulation error: Object reference not set]]
 * `WaterSimulation.ReleaseWaterWave`
     * Possibly caused by [Ragnarok](https://steamcommunity.com/sharedfiles/filedetails/?id=811352708), [Natural Disasters Overhaul](https://steamcommunity.com/sharedfiles/filedetails/?id=1801953480) or some other mod that alters natural disasters (particularly the tsunami "tidal wave").
-* `BuildingAI.CheckUnlocking`
-    * [Seems this is caused](https://steamcommunity.com/app/255710/discussions/0/1639789306556401437/?ctp=4) by the [Ploppable RICO mod](https://steamcommunity.com/sharedfiles/filedetails/?id=586012417) or maybe building assets that require that mod (see below).
-    * It is possible the issue is exacerbated by **Building Anarchy** mod.
 
-> There are reports that **Service Vehicles Manager** also causes the error, although we haven't seen a log file to confirm.
+> There are reports that **Service Vehicles Manager** also causes object reference errors, although we haven't seen a log file to confirm.
 
 #### Ploppabe RICO
 
