@@ -39,7 +39,7 @@ What we're interested in is the stuff that appears on the next few lines after t
     * More info and fixes: [[Simulation error: Object reference not set]]
 * `WaterSimulation.ReleaseWaterWave`
     * Possibly caused by [Ragnarok](https://steamcommunity.com/sharedfiles/filedetails/?id=811352708), [Natural Disasters Overhaul](https://steamcommunity.com/sharedfiles/filedetails/?id=1801953480) or some other mod that alters natural disasters (particularly the tsunami "tidal wave").
-    * Solution: Launch a meteorite in to the water where the Tsunami was happening. This has to be the best bug fix ever found.
+    * Solution: Launch a meteorite in to the water where the Tsunami was happening. This has to be the best bug fix ever found. Thanks to steam user Darky for the tip!
 
 > There are reports that **Service Vehicles Manager** also causes object reference errors, although we haven't seen a log file to confirm.
 
