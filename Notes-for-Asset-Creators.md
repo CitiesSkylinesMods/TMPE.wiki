@@ -70,7 +70,7 @@ If your road or rails (including tram, metro, monorail) doesn't work with the [[
     * We are considering adding more in the future
     * AI warnings are only logged by `DEBUG` builds with debug switch `26` (`SpeedLimits`) enabled
 * If the road requires DLC, the DLC must be active 📜 
-* Property `m_vehicleTypes` must _not_ be `None` or only `Bicycle`
+* Property `m_vehicleTypes` must _not_ be `None` or only `Bicycle` 📜 
     * We might add support for bike paths in the future
 
 ## See also
