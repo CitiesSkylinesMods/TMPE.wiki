@@ -27,7 +27,11 @@ This issue mostly affects **train**, **metro** and **monorail**. Trams are much 
 
 The easiest solution is to rebuild your tracks between the stations, using two-way tracks (not one-way), ensuring each segment correctly joins to the next (no gaps) and taking care to ensure bends are gradual and smooth (not sharp).
 
-Note that if you use the 'straight track' tool when drawing tracks, it has a habit of creating sharp "angular" bends, which is bad for any kind of tracked vehicle. What you want is gradual, smooth curved bends. Either use the 'curved track' tool to draw your tracks, or use the [Move It!](https://steamcommunity.com/sharedfiles/filedetails/?id=1619685021) mod's curve snapping feature ([youtube tutorial](https://www.youtube.com/watch?v=pte_uz-3khg)).
+Gaps are sometimes, but not always, visible on the map:
+
+![Gaps in tracks](https://i.imgur.com/yuqLHfi.jpg)
+
+Note that if you use the 'straight track' tool when drawing tracks, it has a habit of creating sharp "angular" bends, which is bad for any kind of tracked vehicle. What you want is gradual, smooth curved bends. Either use the 'curved track' tool to draw your tracks, or use the [Move It!](https://steamcommunity.com/sharedfiles/filedetails/?id=1619685021) mod's curve snapping feature ([youtube tutorial](https://www.youtube.com/watch?v=pte_uz-3khg)) to smooth out your tracks.
 
 Where possible, try and avoid tiny segments, particularly if using mods such as [Tiny Segments](https://steamcommunity.com/sharedfiles/filedetails/?id=1586027591), [Move It!](https://steamcommunity.com/sharedfiles/filedetails/?id=1619685021), or various anarchy mods.
 
