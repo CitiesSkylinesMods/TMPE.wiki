@@ -61,7 +61,7 @@ If you're creating such roads, please let us know if you run in to problems!
 
 If your road or rails (including tram, metro, monorail) doesn't work with the [[Speed Limits]] tool, ensure the following criteria are met (items marked 📜 are reported in the [[TMPE.log]] file):
 
-* Property `name` must _not_ be null or empty string 📜 
+* Property `name` must _not_ be `null` or empty string 📜 
 * Property `m_netAI` must _not_ be `null` 📜 
 * The `m_netAI` must be one of the following (as of August 2019):
     * `RoadBaseAI`
@@ -72,6 +72,8 @@ If your road or rails (including tram, metro, monorail) doesn't work with the [[
 * If the road requires DLC, the DLC must be active 📜 
 * Property `m_vehicleTypes` must _not_ be `None` or only `Bicycle` 📜 
     * We might add support for bike paths in the future
+
+If your road does not meet the above criteria, the speed limits tool will not recognise it.
 
 ## See also
 
