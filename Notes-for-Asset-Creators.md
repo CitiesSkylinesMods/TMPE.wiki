@@ -24,7 +24,7 @@ Boats in particular are very fussy:
 
 Please note that TM:PE also affects vehicle speeds, mostly for road vehicles, in numerous ways:
 
-* [[Individual driving style]] (formerly called "Realistic Driving Speeds")
+* [[Individual driving styles]] (formerly called "Realistic Driving Speeds")
 * [[Reckless Drivers]]
 * [[Road Conditions]]
 * [[Speed Limits]] (of the road)
