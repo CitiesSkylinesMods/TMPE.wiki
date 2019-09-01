@@ -1,18 +1,32 @@
-> This feature is specific to [**Real Time**](https://steamcommunity.com/sharedfiles/filedetails/?id=1420955187) mod and does _not_ require TM:PE. We're including it here because users often confuse **Traffic Routes** (Real Time) and **Traffic** (TM:PE) info views.
-
 ## Overview
 
-The **Traffic Routes** info view shows which buildings it takes a long time for cims to reach.
+The **Traffic Routes** info view allows you to examine active transport routes in your city.
+
+You can click any of the following to see associated routes:
+
+* Buildings and stations
+* Roads, train tracks, metro tunnels, etc.
+* Vehicles of any kind
+* Pedestrians and cyclists
+
+## Real Time mod
+
+If you have [**Real Time**](https://steamcommunity.com/sharedfiles/filedetails/?id=1420955187) mod enabled, you'll also notice some buildings are highlighted on the Traffic Routes info view:
 
 ![Traffic Roues info view](https://steamuserimages-a.akamaihd.net/ugc/968724911470025976/B6E838B28E3C018C178D09963C95990A1CAE8EB4/?imw=637&imh=358&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true)
 
-Red buildings indicate that journey times are taking too long, and in some cases it will cause cims to abandon their journey and return home.
+Red buildings indicate that journey times are taking _too long_, and in some cases it will cause cims to abandon their journey and return home.
 
 ## How to fix
 
-* Find ways to reduce traffic jams during rush hour
-* Provide better public transport options
-* Provide local alternatives near where people live or work
+* Optimise your road network to help traffic reach its destination more quickly
+    * On busy routes, reducing the number of junctions helps a lot!
+    * Adding more lanes usually makes things worse (lane changes cause traffic jams!)
+    * Create fast 'bypass routes' for 'through traffic'
+* Provide good public transport along popular routes
+    * Bus lanes allow buses to drive past traffic jams
+    * Add some express routes which skip stops but reach destination faster
+* Use pedestrian and bike paths to create shortcuts to and from transit hubs
 
 ## See also
 
@@ -20,3 +34,8 @@ Info Views:
 
 * [[Public Transport Info View]]
 * [[Traffic Info View]]
+
+Mods:
+
+* [Real Time](https://steamcommunity.com/sharedfiles/filedetails/?id=1420955187) - creates more realistic daily routines for your city and cims
+* [Snooper](https://steamcommunity.com/sharedfiles/filedetails/?id=1435741602) - provides more detailed info panels for vehicles and cims
