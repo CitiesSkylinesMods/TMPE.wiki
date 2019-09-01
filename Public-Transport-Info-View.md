@@ -6,15 +6,32 @@ The **Public Transport** info view will highlight buildings that cims are strugg
 
 Red buildings are those which are difficult to reach.
 
+## Incoming vs. Outgoing demand
+
+With the [[Parking AI]] activated, you will notice a button near the top of the info view which allows you to toggle between incoming demand and outgoing demand:
+
+* **Incoming demand:** Cims could not _travel to_ this building via public transport
+* **Outgoing demand:** Cims could not _trabel from_ this building, to their next destination, via public transport
+
+## Using the routes view
+
+You can display active routes of cims to and from a building as follows:
+
+* Click the building
+* On the info panel, click the Routes icon
+
+You will be shown the [[Traffic Routes Info View]] which will indicate all active routes to and from the building.
+
 ## How to fix
 
 There are several ways to help cims get around by public transport:
 
-* Add more transport routes nearby
-* Add pedestrian paths from nearby transport routes
-    * Cims walk faster on pedestrian paths
-    * Pedestrian paths make great shortcuts
-* Sometimes a local taxi service can help
+* Determine common transport patterns using the [[Traffic Routes Info View]]:
+    * Add transport routes between popular sources and destinations
+* Cims take journey time and cost in to consideration when planning their transport:
+    * They might prefer an express bus service or train to save time
+* Use pedestrian and bike paths to encourage cims to ditch their cars
+* Provide a taxi service to help cims reach transport hubs
 
 ## See also
 
@@ -22,3 +39,9 @@ Info Views:
 
 * [[Traffic Info View]]
 * [[Traffic Routes Info View]]
+
+Mods:
+
+* [Stops and Stations](https://steamcommunity.com/sharedfiles/filedetails/?id=1776052533) - cims will look for alternate transport if there isn't enough available
+* [Realistic Walking Speeds](https://steamcommunity.com/sharedfiles/filedetails/?id=1412844620) - makes cims walk at normal speeds
+* [Real Time](https://steamcommunity.com/sharedfiles/filedetails/?id=1420955187) - gives cims more realistic daily routines
