@@ -2,13 +2,6 @@
 
 > If you haven't already done so, subscribe and enable [Loading Screen Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=667342976) - it loads maps much faster, reduces RAM consumption for better in-game performance, and fixes a load of common workshop bugs.
 
-## Graphics glitches
-
-> Note: Some vehicle assets cause similar problems, see: [[Broken Vehicle Assets]]
-
-* [International Finance Center GuangZhou](https://steamcommunity.com/sharedfiles/filedetails/?id=1633845925) - causes 'black roofs' and sometimes 'darkened buildings' (this is same sort of issue as [[Shiny black vehicle LODs]], but for buildings)
-* Moorfield House - It was a pack of houses, now removed from workshop. Steam Workshop ID was 1416566861 ([more info](https://steamcommunity.com/app/255710/discussions/0/1748980761791722336/?ctp=4))
-
 ## Game breaking
 
 These can crash the game or throw up errors in-game:
@@ -28,6 +21,7 @@ These can crash the game or throw up errors in-game:
 * [Sagrada Familia (2026), Barcelona, CATALUNYA - Right side (2/2)](https://steamcommunity.com/sharedfiles/filedetails/?id=479191809) - `BrokenAssetException` (LOD has too many vertices)
 * [Skytree with Complex](https://steamcommunity.com/sharedfiles/filedetails/?id=1478663564) - `BrokenAssetException` (LOD has too many vertices)
 * [Small Hanger no Reqs](https://steamcommunity.com/sharedfiles/filedetails/?id=438937962) - `System.IO.InvalidDataException`
+* [XXL Solar Power Sub Station](https://steamcommunity.com/sharedfiles/filedetails/?id=1565619102) - `NULL asset`
 
 ## Bad asset configs
 
@@ -46,6 +40,13 @@ These broken assets are usually filtered out by the loading process, but you sho
 * [Volleyball Court](https://steamcommunity.com/workshop/filedetails/?id=971132208) - `wants to be a sub-building for itself`
 
 > Yeah, I know those `Invalid dimensions` buildings could be revived with Larger Footprints mod, but that mod is obsolete. The assets need updating to unique buildings or sub-buildings.
+
+## Graphics glitches
+
+> Note: Some vehicle assets cause similar problems, see: [[Broken Vehicle Assets]]
+
+* [International Finance Center GuangZhou](https://steamcommunity.com/sharedfiles/filedetails/?id=1633845925) - causes 'black roofs' and sometimes 'darkened buildings' (this is same sort of issue as [[Shiny black vehicle LODs]], but for buildings)
+* Moorfield House - It was a pack of houses, now removed from workshop. Steam Workshop ID was 1416566861 ([more info](https://steamcommunity.com/app/255710/discussions/0/1748980761791722336/?ctp=4))
 
 ## Minor glitches
 
