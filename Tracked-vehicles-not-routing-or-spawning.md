@@ -42,6 +42,10 @@ Where possible, try and avoid tiny segments, particularly if using mods such as 
 
 ### Trains (Passenger and Cargo):
 
+* For passenger trains, only vanilla tracks can be used for outside connections:
+    * Tracks from the workshop do not generate the "fake station" that appears at edge of map
+    * Solve this by using vanilla tracks for outside connection = you get the fake station
+    * After the "X" in those tracks you can start using workshop tracks again for rest of route
 * TM:PE users: Check your [[Vehicle Restrictions]] - if you ban certain trains from a section of track, is there an alternate route for them?
 * Some station assets don't have spawn points, fix that with the [**Spawn Points Fix**](https://steamcommunity.com/sharedfiles/filedetails/?id=820157360) mod
 
