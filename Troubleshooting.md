@@ -48,8 +48,10 @@ We are seeking more savegames / log files to try and replicate the following bug
 * [[Simulation error: Array index is out of range]]
 * [[Simulation error: Cannot cast from source type to destination type]]
 * [[Simulation error: Object reference not set]] (`RoadBaseAI.CanEnableTrafficLights`)
-* [[System.StackOverflowException]]
 * [[System.ArgumentNullException: '' with 1 arguments]]
+* [[System.IO.IOException: Win32 IO returned 112]] - `TMPE.log` will be mentioned
+    * On screen  you might see something like `The Mod ... [.dll files] has caused an error`
+* [[System.StackOverflowException]]
 * [[System.Reflection.TargetInvocationException: ... TMPE.log is denined]]
 
 ### Public transport, and Cargo trains
