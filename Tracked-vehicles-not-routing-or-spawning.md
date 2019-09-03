@@ -14,6 +14,7 @@ These issues can affect trains, metros, monorails, trams, or any other tracked n
 > In the case of trains, please note that intercity trains (from out of town) can often still use broken tracks.
 
 * Bend angles too sharp
+* Wrong type of track for outside connections (breaks passenger trains)
 * Gaps in tracks (often caused by mods that move or alter tracks or terrain)
 * Track segments too short
 * One-way tracks (select the track in the build menu and you'll see arrows on any existing one-way tracks)
@@ -42,10 +43,10 @@ Where possible, try and avoid tiny segments, particularly if using mods such as 
 
 ### Trains (Passenger and Cargo):
 
-* For passenger trains, only vanilla tracks can be used for outside connections:
+* For **passenger trains**, only vanilla tracks can be used at the outside connections:
     * Tracks from the workshop do not generate the "fake station" that appears at edge of map
     * Solve this by using vanilla tracks for outside connection = you get the fake station
-    * After the "X" in those tracks you can start using workshop tracks again for rest of route
+    * After the end of the fake station (you see an "X" crossing in the tracks) you can then start using workshop tracks again
 * TM:PE users: Check your [[Vehicle Restrictions]] - if you ban certain trains from a section of track, is there an alternate route for them?
 * Some station assets don't have spawn points, fix that with the [**Spawn Points Fix**](https://steamcommunity.com/sharedfiles/filedetails/?id=820157360) mod
 
