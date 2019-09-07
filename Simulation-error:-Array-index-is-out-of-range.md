@@ -59,6 +59,12 @@ See: [[Array Index - Symptom 6]]
 
 See: [[Array Index - Symptom 7]]
 
+### Symptom 8:
+
+* `at UnlockManager.Unlocked ...`
+
+See: [[Array Index - Symptom 8]]
+
 ### Different symptom?
 
 If none of the symptoms above apply, then it's something we've not seen before; please [[Report a bug]] (TM:PE users only, please - we can't help debug other mods, sorry) and we'll investigate.
