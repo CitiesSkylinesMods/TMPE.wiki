@@ -52,7 +52,7 @@ Click on any string to show its detail screen:
 
 In the top box you'll see the **Source string**, which is the **key** TM:PE uses to locate a translation.
 
-Each source string includes a prefix followed by a colon - in the example above it's `Checkbox:`. Do NOT include the prefix in your translated string; you only need to translate the text _after_ the `:` - in the example above that would be `Ignore disabled mods`.
+Each source string includes a **prefix followed by a colon** - in the example above it's `Checkbox:`. Do NOT include the prefix in your translated string; you only need to translate the text _after_ the `:` - in the example above that would be `Ignore disabled mods`.
 
 The **Context** section provides some additional detail about where the string is used, often with a screenshot. If you click the screenshot you'll see a red box depicting where the string is used:
 
