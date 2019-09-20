@@ -8,13 +8,13 @@ We are hugely appreciative of anyone who can help us translate TM:PE in to other
 
 ## Crowdin account
 
-Before you can update translations, you'll need a free user account on CrowdIn.
+Before you can update translations, you'll need a user account on CrowdIn.
 
-(TODO)
-
-Once your account is setup, navigate to the [main project page](https://crowdin.com/project/tmpe) to view the languages.
+You can sign-up, **for free**, here: https://crowdin.com/join
 
 ## Languages
+
+Once your account is setup, navigate to the [main project page](https://crowdin.com/project/tmpe) to view the languages.
 
 Your preferred languages (as defined in your user account) are donated with a ⭐️ icon and should appear at the top of the list, for example:
 
