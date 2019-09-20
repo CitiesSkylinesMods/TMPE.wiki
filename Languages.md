@@ -4,7 +4,7 @@ TM:PE includes translations for multiple languages - click the image below for c
 
 > [![Click to view current translation progress](https://i.imgur.com/4FlulOFm.png)](https://crowdin.com/project/tmpe)
 
-By default, TM:PE uses the same language as the game. You can set it to any other language via [[General]] [[Settings]].
+TM:PE defaults to the game language, but you can choose other languages via [[General]] [[Settings]].
 
 ## Help us translate!
 
