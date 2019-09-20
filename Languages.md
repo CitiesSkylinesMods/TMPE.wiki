@@ -1,5 +1,3 @@
-## Supported Languages
-
 [![Crowdin](https://badges.crowdin.net/tmpe/localized.svg)](https://crowdin.com/project/tmpe)
 
 TM:PE includes translations for multiple languages - click the image below for current status:
