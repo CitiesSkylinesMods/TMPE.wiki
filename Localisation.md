@@ -2,6 +2,8 @@
 
 We are hugely appreciative of anyone who can help us translate TM:PE in to other Languages.
 
+[![Crowdin](https://badges.crowdin.net/tmpe/localized.svg)](https://crowdin.com/project/tmpe)
+
 You can view and edit translations here: https://crowdin.com/project/tmpe
 
 ## Crowdin account
