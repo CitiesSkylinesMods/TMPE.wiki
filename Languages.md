@@ -8,4 +8,4 @@ By default, TM:PE uses the same language as the game. You can set it to any othe
 
 ## Help us translate!
 
-If you want to help us translate TM:PE, or change existing translations, please see our [Localisation Guidelines](./Localisation).
+If you want to help us translate TM:PE, please see our [Localisation Guidelines](./Localisation).
