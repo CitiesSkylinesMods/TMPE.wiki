@@ -56,9 +56,7 @@ In the top box you'll see the **Source string**, which is the **key** TM:PE uses
 
 Each source string includes a **prefix followed by a colon** - in the example above it's `Checkbox:`. Do NOT include the prefix in your translated string; you only need to translate the text _after_ the `:` - in the example above that would be `Ignore disabled mods`.
 
-The **Context** section provides some additional detail about where the string is used, often with a screenshot. If you click the screenshot you'll see a red box depicting where the string is used:
-
-> ![TM:PE String screenshot](https://i.imgur.com/F9Fcn7pl.png)
+The **Context** section provides some additional detail about where the string is used, often with a screenshot. If you click a screenshot you'll see a red box depicting where the string is used.
 
 Below the context panel, the current translation (if there is one) is shown. Add or edit the translation, then click the **Save** button to submit it for approval.
 
