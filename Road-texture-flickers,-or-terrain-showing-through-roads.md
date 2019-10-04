@@ -21,7 +21,7 @@ Both symptoms are caused when the ground terrain isn't fully underneath the road
 
 The most common solution is to use the [Move It!](https://steamcommunity.com/sharedfiles/filedetails/?id=1619685021) mod to move nodes to more level terrain or raise/lower nodes so they cause the terrain to conform in a more uniform manner.
 
-An alternative is to use terrain-clipping [surfaces](https://steamcommunity.com/sharedfiles/filedetails/?id=1762784478) or [networks](https://steamcommunity.com/sharedfiles/filedetails/?id=1516956630), as illustrated below:
+An alternative is to use terrain-clipping [surfaces](https://steamcommunity.com/sharedfiles/filedetails/?id=1762784478) or [networks](https://steamcommunity.com/sharedfiles/filedetails/?id=1516956630) ([different widths version](https://steamcommunity.com/sharedfiles/filedetails/?id=1875956729)), as illustrated below:
 
 ![Terrain clipping surface](https://i.imgur.com/YUM7kIv.gif)
 
