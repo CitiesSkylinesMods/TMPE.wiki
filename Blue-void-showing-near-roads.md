@@ -43,7 +43,8 @@ Alternatively, you can take the approach of adjusting the terrain to the network
 If none of those things work, manually create your own terrain. This is most commonly achieved with the following mods or assets from the workshop (you'll need the [Find It!](https://steamcommunity.com/sharedfiles/filedetails/?id=837734529) mod to access them, and Move It! mod to put them in the right place):
 
 * [Ploppable Asphalt+](https://steamcommunity.com/workshop/filedetails/?id=1258162457) - provides dozens of flat surface shapes and sizes in different textures
-* [Slope Profiles](https://steamcommunity.com/sharedfiles/filedetails/?id=1674146668) and/or [Natural Slope Profiles](https://steamcommunity.com/sharedfiles/filedetails/?id=1708707788) - these networks slope downwards making them very good at covering vertical tears
+* [Surface Networks](https://steamcommunity.com/sharedfiles/filedetails/?id=1875956729) - the network equivalent of Ploppable Asphalt
+* [Slope Profiles](https://steamcommunity.com/sharedfiles/filedetails/?id=1674146668) and/or [Natural Slope Profiles](https://steamcommunity.com/sharedfiles/filedetails/?id=1708707788) - similar to Surface Networks, but they slope down at the edges
 
 Another alternative is to place rocks, trees/bushes, props or some other asset over the terrain tears to hide them.
 
