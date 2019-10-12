@@ -10,14 +10,28 @@ Troubleshooting guide: [[Shiny Black Vehicle LODs]]
 
 > This is caused by assets that have [invalid texture sizes](https://steamcommunity.com/workshop/filedetails/discussion/667342976/1639789306562159404/) (their dimensions _must_ be a power of two). The [Loading Screen Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=667342976) has option to **Check assets for errors** which will tell you if you have any assets with this issue.
 
-* [BR 187 - BLS/Wascosa (8Cars)](https://steamcommunity.com/sharedfiles/filedetails/?id=1557982704) - possible cause of issue, asset author is investigating (June 2019)
-* [Alstom Euroduplex - TGV Carmillon](https://steamcommunity.com/sharedfiles/filedetails/?id=1269154707) (and also variants with different numbers of cars) - author notified (August 2019)
-* [DR 232 Demag Molten Iron](https://steamcommunity.com/sharedfiles/filedetails/?id=1377524690) (and also variants with different numbers of cars) - author notified (August 2019)
-* [BR 187 - Railpool/ZACENS Oil Mixed](https://steamcommunity.com/sharedfiles/filedetails/?id=1559332186) (and also variants with different numbers of cars) - author notified (August 2019)
+> Thanks to **thale5** for the diagnostic tools in Loading Screen Mod, and REV0 for using it to test loads of train assets.
+
+* [BR 187 - BLS/Wascosa (8Cars)](https://steamcommunity.com/sharedfiles/filedetails/?id=1557982704) - REVO will update asset to fix (October 2019)
+* [Alstom Euroduplex - TGV Carmillon](https://steamcommunity.com/sharedfiles/filedetails/?id=1269154707) (and also variants with different numbers of cars) - REVO will update asset to fix (October 2019)
+* [BR 187 - Railpool/ZACENS Oil Mixed](https://steamcommunity.com/sharedfiles/filedetails/?id=1559332186) (and also variants with different numbers of cars) - REVO will update asset to fix (October 2019)
+* [DB BR101 EuroCity (SBB 12 Cars)](https://steamcommunity.com/sharedfiles/filedetails/?id=1635423025)
+* [Deutsche Bahn Intercity 2 (5Cars)](https://steamcommunity.com/sharedfiles/filedetails/?id=1548586669) - REVO will update asset to fix (October 2019)
+* [DR 232 Demag Molten Iron](https://steamcommunity.com/sharedfiles/filedetails/?id=1377524690) (and also variants with different numbers of cars) - REVO will update asset to fix (October 2019)
+* [JR East series E231-500 (11 Cars)](https://steamcommunity.com/sharedfiles/filedetails/?id=1692260417)
+* [SBB Re 460 EuroCity (12 Cars)](https://steamcommunity.com/sharedfiles/filedetails/?id=1635422665)
 * [Small Boat](https://steamcommunity.com/sharedfiles/filedetails/?id=667891104) - confirmed to cause issue
 * [Small Ship](https://steamcommunity.com/sharedfiles/filedetails/?id=931760630) - derived from the 'Small Boat' asset above, so possibly has the same issue
+* [STADLER EURODUAL DIESEL MOD Passenger Train (Concept)](https://steamcommunity.com/sharedfiles/filedetails/?id=1424374795)
+* [Stadler KISS - Caltrain (4Cars)](https://steamcommunity.com/sharedfiles/filedetails/?id=1292613603) - REVO will update asset to fix (October 2019)
+* [Stadler KISS - Caltrain (6Cars)](https://steamcommunity.com/sharedfiles/filedetails/?id=1290545737) - REVO will update asset to fix (October 2019)
+* [Stadler KISS - Generic/Factory (5Cars)](https://steamcommunity.com/sharedfiles/filedetails/?id=1292357726) - REVO will update asset to fix (October 2019)
 * [Taurus Cargo](https://steamcommunity.com/sharedfiles/filedetails/?id=457431411) - some mentions of this asset causing problems, but haven't been able to 100% confirm yet
 * [Tobu 500 Series (3/6 Cars) "Revaty"](https://steamcommunity.com/sharedfiles/filedetails/?id=1854555434)
+* [TRAXX Cargo (MRCE)](https://steamcommunity.com/sharedfiles/filedetails/?id=611092038)
+* [TRAXX Coil cargo (DB BR185)](https://steamcommunity.com/sharedfiles/filedetails/?id=639383797)
+
+> October 2019: REV0 is currently updating all his train vehicle and prop assets to fix the LOD sizes.
 
 ### Vehicle LODs Flashing:
 
