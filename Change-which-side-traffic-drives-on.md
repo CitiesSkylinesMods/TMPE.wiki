@@ -1,3 +1,5 @@
+> Article verified: October 2019
+
 ## Symptom
 
 Cars are driving on wrong side of road.
