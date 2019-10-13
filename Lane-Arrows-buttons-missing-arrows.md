@@ -1,3 +1,5 @@
+> Article verified: October 2019
+
 ## Symptom
 
 > This issue only affects TM:PE versions 10.21.1 and earlier
