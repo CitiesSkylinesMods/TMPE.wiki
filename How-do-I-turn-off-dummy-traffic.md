@@ -11,7 +11,7 @@ The base game generates dummy traffic to make highways look busy even when your 
 
 # Solution
 
-* Subscribe and enable [Cargo Hold Fix](https://steamcommunity.com/sharedfiles/filedetails/?id=1721492498) mod
+* Subscribe and enable [Optimised Outside Connections](https://steamcommunity.com/sharedfiles/filedetails/?id=1721492498) mod
 * In it's mod options you'll find settings to disable different kinds of dummy traffic
 
 # Fixed?
