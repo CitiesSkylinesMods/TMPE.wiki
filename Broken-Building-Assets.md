@@ -44,9 +44,15 @@ These broken assets are usually filtered out by the loading process, but you sho
 
 ## Graphics glitches
 
+LOD issues:
+
 > Note: Some vehicle assets cause similar problems, see: [[Broken Vehicle Assets]]
 
-* [International Finance Center GuangZhou](https://steamcommunity.com/sharedfiles/filedetails/?id=1633845925) - causes 'black roofs' and sometimes 'darkened buildings' (this is same sort of issue as [[Shiny black vehicle LODs]], but for buildings)
+* [International Finance Center GuangZhou](https://steamcommunity.com/sharedfiles/filedetails/?id=1633845925) - invalid LOD texture size 
+* [Providence performing arts center](https://steamcommunity.com/sharedfiles/filedetails/?id=1507892576) - invalid LOD texture size
+
+Causes buildings to flicker:
+
 * Moorfield House - It was a pack of houses, now removed from workshop. Steam Workshop ID was 1416566861 ([more info](https://steamcommunity.com/app/255710/discussions/0/1748980761791722336/?ctp=4))
 
 ## Minor glitches
