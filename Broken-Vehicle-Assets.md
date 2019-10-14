@@ -12,7 +12,7 @@ Troubleshooting guide: [[Shiny Black Vehicle LODs]]
 
 > Thanks to **thale5** for the diagnostic tools in Loading Screen Mod, and REV0 for using it to test loads of train assets.
 
-* [BR 187 - BLS/Wascosa (8Cars)](https://steamcommunity.com/sharedfiles/filedetails/?id=1557982704) - REVO will update asset to fix (October 2019)
+* ~~[BR 187 - BLS/Wascosa (8Cars)](https://steamcommunity.com/sharedfiles/filedetails/?id=1557982704)~~ - FIXED!
 * [Alstom Euroduplex - TGV Carmillon](https://steamcommunity.com/sharedfiles/filedetails/?id=1269154707) (and also variants with different numbers of cars) - REVO will update asset to fix (October 2019)
 * ~~[BR 187 - Railpool/ZACENS Oil Mixed](https://steamcommunity.com/sharedfiles/filedetails/?id=1559332186) (and also variants with different numbers of cars)~~ - FIXED!
 * [DB BR101 EuroCity (SBB 12 Cars)](https://steamcommunity.com/sharedfiles/filedetails/?id=1635423025)
