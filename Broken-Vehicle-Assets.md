@@ -16,7 +16,7 @@ Troubleshooting guide: [[Shiny Black Vehicle LODs]]
 * [Alstom Euroduplex - TGV Carmillon](https://steamcommunity.com/sharedfiles/filedetails/?id=1269154707) (and also variants with different numbers of cars) - REVO will update asset to fix (October 2019)
 * ~~[BR 187 - Railpool/ZACENS Oil Mixed](https://steamcommunity.com/sharedfiles/filedetails/?id=1559332186) (and also variants with different numbers of cars)~~ - FIXED!
 * [DB BR101 EuroCity (SBB 12 Cars)](https://steamcommunity.com/sharedfiles/filedetails/?id=1635423025)
-* [Deutsche Bahn Intercity 2 (5Cars)](https://steamcommunity.com/sharedfiles/filedetails/?id=1548586669) - REVO will update asset to fix (October 2019)
+* ~~[Deutsche Bahn Intercity 2 (5Cars)](https://steamcommunity.com/sharedfiles/filedetails/?id=1548586669)~~ - FIXED!
 * [DR 232 Demag Molten Iron](https://steamcommunity.com/sharedfiles/filedetails/?id=1377524690) (and also variants with different numbers of cars) - REVO will update asset to fix (October 2019)
 * [JR East series E231-500 (11 Cars)](https://steamcommunity.com/sharedfiles/filedetails/?id=1692260417)
 * [SBB Re 460 EuroCity (12 Cars)](https://steamcommunity.com/sharedfiles/filedetails/?id=1635422665)
