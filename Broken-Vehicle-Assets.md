@@ -27,7 +27,7 @@ Troubleshooting guide: [[Shiny Black Vehicle LODs]]
 * [Stadler KISS - Caltrain (6Cars)](https://steamcommunity.com/sharedfiles/filedetails/?id=1290545737) - REVO will update asset to fix (October 2019)
 * [Stadler KISS - Generic/Factory (5Cars)](https://steamcommunity.com/sharedfiles/filedetails/?id=1292357726) - REVO will update asset to fix (October 2019)
 * [Taurus Cargo](https://steamcommunity.com/sharedfiles/filedetails/?id=457431411) - some mentions of this asset causing problems, but haven't been able to 100% confirm yet
-* [Tobu 500 Series (3/6 Cars) "Revaty"](https://steamcommunity.com/sharedfiles/filedetails/?id=1854555434)
+* [Tobu 500 Series (3/6 Cars) "Revaty"](https://steamcommunity.com/sharedfiles/filedetails/?id=1854555434) - Author is planning to fix for late October 2019.
 * [TRAXX Cargo (MRCE)](https://steamcommunity.com/sharedfiles/filedetails/?id=611092038)
 * [TRAXX Coil cargo (DB BR185)](https://steamcommunity.com/sharedfiles/filedetails/?id=639383797)
 
