@@ -16,6 +16,7 @@ These can crash the game or throw up errors in-game:
     * Asset author states that this require After Dark and also PloppableRICO.
 * [Eurocorner 11 L3 3x3](https://steamcommunity.com/sharedfiles/filedetails/?id=804986196) - `System.BadImageFormatException`
 * [Gas Station](https://steamcommunity.com/sharedfiles/filedetails/?id=1131926009) - `ArgumentException: Offset and length were out of bounds` - this is the most horribly broken asset I've ever seen.
+* [LRT - Tram Station (Center Platform)](https://steamcommunity.com/sharedfiles/filedetails/?id=1564762222) - many users report placement issues, and it also seems to confuse Move It mod. Also, it's possible cause of "Array Index Out Of Range" errors (not confirmed but we've had reports that removing this specific station resolved that issue for one user).
 * [Phen - Cresentsun (LVL5) (growable)](https://steamcommunity.com/sharedfiles/filedetails/?id=422739257) - `InvalidDataException`
 * [regency_corner_restaurant](https://steamcommunity.com/sharedfiles/filedetails/?id=1122848011) - `System.FormatException`
 * [Sagrada Familia (2026), Barcelona, CATALUNYA - Left side (1/2)](https://steamcommunity.com/sharedfiles/filedetails/?id=479191043) - `BrokenAssetException` (LOD has too many vertices)
