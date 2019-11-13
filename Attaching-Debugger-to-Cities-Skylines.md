@@ -81,6 +81,12 @@ That's it, you are debugging. Now your mods are sure to be bugless :P
 * Use **Search** tab _(Ctrl+Shift+K)_ for to find class, property, field, method, etc...
 * You can right-click a method definition then select **Analyze** to see where it's used
 
+If you're struggling to step in to some code, note that the compiler creates a temporary class/method `<>c` for each delegate you create:
+
+* From the **Debug** menu, choose **Options -> Decompiler** then enable **Show hidden compiler generated types and methods**
+* Then place your breakpoint in the compiler generated class/method to make debugger stop there.
+* Alternatively, you could add `Debugger.Break()` in your code to create a breakpoint (not tested, but should work).
+
 ### Notes
 
 * You will see each mod's assembly at least twice in the module list. This is because of how Cities:Skylines loads the mods.
