@@ -8,10 +8,10 @@ Red buildings are those which are difficult to reach.
 
 ## Incoming vs. Outgoing demand
 
-With the [[Parking AI]] activated, you will notice a button near the top of the info view which allows you to toggle between incoming demand and outgoing demand:
+If you have [[Parking AI]] enabled, you will notice a button near the top of the info view which allows you to toggle between incoming and outgoing demand:
 
-* **Incoming demand:** Cims could not _travel to_ this building via public transport
-* **Outgoing demand:** Cims could not _trabel from_ this building, to their next destination, via public transport
+* **Incoming demand:** Indicates which buildings are difficult to reach via public transport
+* **Outgoing demand:** Indicates that cims leaving the building were struggling to reach their destination via public transport
 
 ## Using the routes view
 
