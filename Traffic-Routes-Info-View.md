@@ -2,12 +2,17 @@
 
 The **Traffic Routes** info view allows you to examine active transport routes in your city.
 
-You can click any of the following to see associated routes:
+With the info view active, you can click any of the following to see associated routes:
 
 * Buildings and stations
+    * Shows routes of cims travelling to and from the building
 * Roads, train tracks, metro tunnels, etc.
+    * Shows all vehicle routes that will drive over the selected segment
 * Vehicles of any kind
+    * Shows where the vehicle is going to
+    * You can use [Snooper](https://steamcommunity.com/sharedfiles/filedetails/?id=1435741602) mod to show where vehicle came from (on its info panel)
 * Pedestrians and cyclists
+    * Works the same way as vehicles (see above)
 
 ## Real Time mod
 
