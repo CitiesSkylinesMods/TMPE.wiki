@@ -15,7 +15,7 @@ If you have [[Parking AI]] enabled, you will notice a button near the top of the
 
 ## Using the routes view
 
-You can display active routes of cims to and from a building as follows:
+You can use the routes info view to see where cims are coming from and going to, in relation to a specific building.
 
 * Click the building
 * On the info panel, click the Routes icon
