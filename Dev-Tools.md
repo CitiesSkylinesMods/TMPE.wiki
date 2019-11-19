@@ -9,7 +9,14 @@ We use the latest language version and target .NET Framework 3.5 (what C:SL uses
 * [Rider](https://www.jetbrains.com/rider/) - Remember to [activate Roslyn Analyzers](https://www.jetbrains.com/help/rider/Settings_Roslyn_Analyzers.html) ([why?](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/pull/463))
 * [Visual Studio](https://visualstudio.microsoft.com/vs/) - You'll need [VS 2019](https://docs.microsoft.com/en-us/visualstudio/releases/2019/release-notes) or later ([why?](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/pull/463))
 
-## ILSpy
+## Decompilers:
+### dnSpy
+.NET browser and decompiler. Also useful for [debugging](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/wiki/Attaching-Debugger-to-Cities-Skylines). Requires manual install:
+
+* dnSpy-net472.zip : https://github.com/0xd4d/dnSpy/releases
+* [Visual Studio plugin](https://marketplace.visualstudio.com/items?itemName=VladimirChirikov.GoToDnSpy)
+
+### ILSpy
 
 .NET browser and decompiler. Requires manual install:
 
@@ -17,7 +24,7 @@ We use the latest language version and target .NET Framework 3.5 (what C:SL uses
 * [Standalone tool](https://github.com/icsharpcode/ILSpy/releases)
 * [Visual Studio plugin](https://marketplace.visualstudio.com/items?itemName=SharpDevelopTeam.ILSpy)
 
-## dotPeek
+### dotPeek
 
 .NET browser and decompiler. Requires manual install if not using Rider:
 
