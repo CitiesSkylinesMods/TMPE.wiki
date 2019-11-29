@@ -10,7 +10,7 @@ You can find the file in the following path (may be different depending on where
 
 The log file is split in to several sections as listed below:
 
-* [General Settings](#generalsettings)
+* [General Settings](#general-settings)
 * [`Debug`](#debug) (only in developer `DEBUG` builds)
 * [`AdvancedVehicleAI`](#advancedvehicleai)
 * [`DynamicLaneSelection`](#dynamiclaneselection)
