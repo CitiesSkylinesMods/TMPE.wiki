@@ -10,6 +10,7 @@ You can find the file in the following path (may be different depending on where
 
 The log file is split in to several sections as listed below:
 
+* [General Settings](#generalsettings)
 * [`Debug`](#debug) (only in developer `DEBUG` builds)
 * [`AdvancedVehicleAI`](#advancedvehicleai)
 * [`DynamicLaneSelection`](#dynamiclaneselection)
@@ -29,6 +30,15 @@ Each section contains parameters relating to a specific [`ConfigData` class](htt
 If editing the file, make sure you use a plain text editor, not a word processor. For more information, see: [[Text Editors]]
 
 Note that TM:PE only performs basic type checking on values. If you specify invalid value types, or values outside the specified range, you will get errors.
+
+### General Settings
+
+There are a few top-level keys containing general settings...
+
+| Parameter                           | Range <br /> <sup>Type</sup> <br /> `Default`  | Notes  |
+| :---                                | :---:                                          | :----- |
+| `Version`      | 1 → +∞  <br /> <sup>integer</sup> <br /> n/a   | The config file format version number; increments whenever we make alterations to the format. |
+| `LanguageCode` | [`AvailableLanguageCodes`](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/blob/master/TLM/TLM/UI/Localization/Translation.cs#L91) <br /> <sup>integer</sup> <br /> n/a   | A two-letter [ISO 639-1 code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) depicting the selected locale. If the key is not present, the default game language will be used.|
 
 ### `Debug`
 
