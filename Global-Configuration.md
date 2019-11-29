@@ -37,8 +37,10 @@ There are a few top-level keys containing general settings...
 
 | Parameter                           | Range <br /> <sup>Type</sup> <br /> `Default`  | Notes  |
 | :---                                | :---:                                          | :----- |
-| `Version`      | 1 → +∞  <br /> <sup>integer</sup> <br /> n/a   | The config file format version number; increments whenever we make alterations to the format. |
-| `LanguageCode` | [`AvailableLanguageCodes`](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/blob/master/TLM/TLM/UI/Localization/Translation.cs#L91) <br /> <sup>string</sup> <br /> n/a   | A two-letter [ISO 639-1 code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) depicting the selected locale. If the key is not present, the default game language will be used.|
+| `Version`      | 1 → +∞  <br /> <sup>integer</sup> <br /> _current_   | The config file format version number; increments whenever we make alterations to the format. |
+| `LanguageCode` | [`AvailableLanguageCodes`](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/blob/master/TLM/TLM/UI/Localization/Translation.cs#L91) <br /> <sup>string</sup> <br /> _game language_   | A two-letter [ISO 639-1 code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) depicting the selected locale. If the key is not present, or the value empty, the default game language will be used (as set in vanilla game options).|
+
+Note: We also provide some support for non-standard language codes used by popular game translation mods; we transpose them in to ISO 639-1 equivalents. For more details see [PR #534](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/pull/534).
 
 ### `Debug`
 
