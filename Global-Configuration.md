@@ -2,7 +2,7 @@
 
 ## Overview
 
-The `TMPE_GlobalConfig.xml` contains numerous parameters, many of which are not shown in the mod [[settings]] UI. You can change these parameters to fine-tune TM:PE to your requirements.
+The **`TMPE_GlobalConfig.xml`** contains numerous parameters, many of which are not shown in the mod [[settings]] UI. You can change these parameters to fine-tune TM:PE to your requirements.
 
 You can find the file in the following path (may be different depending on where you installed the game):
 
