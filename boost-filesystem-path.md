@@ -1,6 +1,6 @@
 ## Symptom
 
-You get an error mentioning `boost:filesystem`, such as:
+You get an error mentioning `boost::filesystem`, such as:
 
 * `boost::filesystem::path codecvt to wstring: error`
 
