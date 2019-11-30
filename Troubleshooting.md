@@ -53,6 +53,7 @@ We are seeking more savegames / log files to try and replicate the following bug
     * On screen  you might see something like `The Mod ... [.dll files] has caused an error`
 * [[System.StackOverflowException]]
 * [[System.Reflection.TargetInvocationException: ... TMPE.log is denined]]
+* [[boost filesystem path]]
 
 ### Public transport, and Cargo trains
 
