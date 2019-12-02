@@ -1,4 +1,4 @@
-> Article verified: June 2019
+> Article verified: December 2019
 
 # Symptom
 
@@ -16,11 +16,11 @@ This can be caused by:
 
 # Solution
 
-The settings are per-save, so you'll need to start a new game or load a save to see them.
+The settings are currently per-save, so you'll need to start a new game or load a save to use them.
 
 If just one setting is failing:
 
-* If you moved from LABS (or ALPHA) to STABLE, it's likely that STABLE doesn't support that feature (and won't save it)
+* If you switch to an earlier version of TM:PE, it's likely that version doesn't include the newer features.
 * Otherwise it's probably a bug in recent update - let us know (see link below)
 
 If the options screen is empty, or showing settings for a different mod, make sure you don't have old version of [Vanilla Trees Remover](https://steamcommunity.com/sharedfiles/filedetails/?id=877950833) mod installed. The latest version of that mod fixes that bug.
