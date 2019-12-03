@@ -2,6 +2,8 @@ To save time, and deal with some common scenarios, TM:PE provides several bulk a
 
 > Note: We need to standardise the keyboard shortcuts so some of these will change in later versions.
 
+Some shortcut keys can be edited via the [[Keyboard]] tab in [[Settings]].
+
 ## Modifier keys
 
 Most tools now support modifier keys (`Shift`, `Ctrl`, `Alt`) that change their behaviour.
