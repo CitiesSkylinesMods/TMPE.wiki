@@ -40,6 +40,7 @@
 * Vehicles:
     * [[Clear Traffic]]
     * [[Toggle Despawn]]
+* [[Bulk Applicators]]
 
 ### Advanced:
 
