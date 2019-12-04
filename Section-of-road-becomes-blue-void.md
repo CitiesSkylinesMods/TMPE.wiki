@@ -4,7 +4,7 @@ A section of road turns in to blue void, usually while defining the road in Rout
 
 ![Image](https://i.imgur.com/x8mzV89.png)
 
-> See also: [[Blue void showing near roads]]
+> Similar issue (not caused by "Adjust Roads" info view): [[Blue void showing near roads]]
 
 ## Cause
 
