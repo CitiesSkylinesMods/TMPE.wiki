@@ -8,7 +8,7 @@ A section of road turns in to blue void, usually while defining the road in **Tr
 
 ## Cause
 
-This issue is very rare, and full causes aren't yet known.
+This issue is very rare, and actual causes aren't yet known. It's not caused by TM:PE (testing with and without TM:PE made no difference).
 
 From initial experimentations, this issue seems to be caused by some combination of the following:
 
