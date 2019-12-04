@@ -4,7 +4,9 @@
 
 * "Blue void" gaps are appearing on or near roads, paths or tracks
 
-> See also: [[Road texture flickers, or terrain showing through roads]]
+> See also:
+> * [[Section of road becomes blue void]] - when using "Adjust Roads" info view
+> * [[Road texture flickers, or terrain showing through roads]]
 
 # Cause
 
