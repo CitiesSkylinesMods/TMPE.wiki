@@ -2,7 +2,7 @@
 
 ## Symptom
 
-when building roads (and maybe rails too) the blue road guides flicker ([video](https://imgur.com/a/LtlLHrq)).
+When building roads (and maybe rails too) the blue road guides flicker ([video](https://imgur.com/a/LtlLHrq)).
 
 ## Cause
 
