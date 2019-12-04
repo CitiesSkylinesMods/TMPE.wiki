@@ -1,0 +1,29 @@
+## Symptom
+
+A section of road turns in to blue void, usually while defining the road in Routes info view > Adjust Roads.
+
+![Image](https://i.imgur.com/x8mzV89.png)
+
+## Cause
+
+This issue is very rare, and full causes aren't yet known.
+
+From initial experimentations, this issue seems to be caused by some combination of the following:
+
+* Roads with very large numbers of tress/props (such as UK Roads Revived: Rural Roads)
+* Roads that are outside the central 25 Tile area
+* Roads that are high-up on a mountain
+
+## Solution
+
+In Routes info view > Adjust Roads tab, examine the road. If one end is blue void grab the green circle at the end of the 'road path' line and drag it to where the road is no longer blue void.
+
+![Image](https://i.imgur.com/ONBX7y0.png)
+
+That _should_ sort it out, as shown in image above.
+
+## Fixed?
+
+If not, you might need to bulldoze the road and rebuild it.
+
+Other issues? See: [[Troubleshooting]]
