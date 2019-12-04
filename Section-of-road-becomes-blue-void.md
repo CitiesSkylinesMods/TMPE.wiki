@@ -15,6 +15,7 @@ From initial experimentations, this issue seems to be caused by some combination
 * Roads with very large numbers of tress/props (such as UK Roads Revived: Rural Roads)
 * Roads that are outside the central 25 Tile area
 * Roads that are high-up on a mountain
+* Blue void might start near a junction where one of the roads consists only of a very tiny segment of road
 
 ## Solution
 
