@@ -1,6 +1,6 @@
 ## Symptom
 
-A section of road turns in to blue void, usually while defining the road in Routes info view > Adjust Roads.
+A section of road turns in to blue void, usually while defining the road in **Traffic Routes > Adjust Roads** info view.
 
 ![Image](https://i.imgur.com/x8mzV89.png)
 
