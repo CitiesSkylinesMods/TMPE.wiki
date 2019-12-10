@@ -45,7 +45,7 @@ We are seeking more savegames / log files to try and replicate the following bug
 * [[GetColors(): format not supported System.NotImplementedException]]
 * [[KeyNotFoundException: The given key was not present in the dictionary]]
 * [[Object reference not set to an instance of an object]]
-* [[Simulation error: Array index is out of range]]
+* **[[Simulation error: Array index is out of range]]**
 * [[Simulation error: Cannot cast from source type to destination type]]
 * [[Simulation error: Object reference not set]] (`RoadBaseAI.CanEnableTrafficLights`)
 * [[System.ArgumentNullException: '' with 1 arguments]]
