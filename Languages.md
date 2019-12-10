@@ -1,3 +1,5 @@
+> Article verified: December 2019
+
 [![Crowdin](https://badges.crowdin.net/tmpe/localized.svg)](https://crowdin.com/project/tmpe)
 
 TM:PE has been translated to multiple languages (click image for more details):
