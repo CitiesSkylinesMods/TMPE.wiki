@@ -1,6 +1,8 @@
-> Article verified: August 2019
-
-> Note: If the error is `IndexOutOfRangeException: Array index is out of range`, it might be caused by [[Broken road assets]].
+> Article verified: December 2019
+>  
+> **Notes:**
+> * If the error is `IndexOutOfRangeException: Array index is out of range`, it might be caused by [[Broken road assets]].
+> * As of October 2019, all versions of Loading Screen Mod include "Safe Mode" options that can _sometimes_ help recover from the "Array index" errors. See section at bottom of this page for details.
 
 ## Symptoms
 
@@ -71,8 +73,20 @@ If none of the symptoms above apply, then it's something we've not seen before; 
 
 If you use More Vehicles mod please note that lots of other mods aren't compatible as they generally hard-code the vehicle limit. TM:PE version 10.21.1 or above are compatible with More Vehicles.
 
+## Loading Screen Mod: Safe Mode
+
+Some array index errors can be fixed using the "Safe Mode" options in Loading Screen Mod:
+
+* Subscribe and enable Loading Screen Mod (LSM)
+* In it's mod options:
+    * Enable the optimisation/sharing options to reduce RAM use (will make games load faster)
+    * Enable the safe mode options
+* Now load your save - LSM will do everything it can to beat those errors
+
+In some cases it might only work once, but the error will come back on the next load. If that happens, you'll have to try and track down what specifically is causing the error and fix it at source.
+
 ## Fixed?
 
-If not, please post details of your error on the relevant mods' workshop page.
+If not, please post details of your error on the relevant mods' workshop page, or see if anyone can help on the official [Cities: Skylines Discord server](https://discordapp.com/channels/263634513861541888/513313798875119657).
 
 Other problems? See: [[Troubleshooting]]
