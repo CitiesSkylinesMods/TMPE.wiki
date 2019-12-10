@@ -8,11 +8,11 @@
 
 There are three branches of TM:PE, made by the same team:
 
-* **[TM:PE LABS](https://steamcommunity.com/sharedfiles/filedetails/?id=1637663252)** - this is currently the most reliable version for most users
-* **[TM:PE v11 ALPHA](https://steamcommunity.com/sharedfiles/filedetails/?id=1806963141)** - this version is the most regularly updated, and has much better compatibility with other mods (especially the Klyte45 mods) due to it's use of Harmony library.
+* **[TM:PE LABS](https://steamcommunity.com/sharedfiles/filedetails/?id=1637663252)** - This is best version for most users.
+* **[TM:PE v11 ALPHA](https://steamcommunity.com/sharedfiles/filedetails/?id=1806963141)** - This is the very latest version with regular updates (usually once or twice per month). It uses Harmony library so it has much better compatibility with other mods (especially those by Klyte45).
 * [TM:PE STABLE](https://steamcommunity.com/sharedfiles/filedetails/?id=583429740) - **Outdated** as LinuxFan hasn't been updating it. Use LABS or ALPHA version instead.
 
-> **ONLY USE ONE VERSION OF TM:PE AT A TIME. IF YOU HAVE MORE THAN ONE VERSION, IT WILL BREAK DUE TO UNRESOLVABLE ISSUE WITH THE MONO FRAMEWORK THAT UNITY GAMES RUN IN.**
+> **ONLY USE ONE VERSION OF TM:PE AT A TIME. IF YOU HAVE MORE THAN ONE VERSION SUBSCRIBED (EVEN IF DISABLED), IT WILL BREAK DUE TO UNRESOLVABLE ISSUE WITH THE MONO FRAMEWORK THAT UNITY GAMES RUN IN.**
 
 When you visit workshop page, you should see green **Subscribe** button. Click that and the mod will be downloaded and kept up-to-date automatically by Steam.
 
