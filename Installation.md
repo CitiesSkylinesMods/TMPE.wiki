@@ -14,9 +14,9 @@ There are three branches of TM:PE, made by the same team:
 
 > **ONLY USE ONE VERSION OF TM:PE AT A TIME**
 >  
-> If you have more than one version installed, the mod will break, even if the other versions are disabled. This is due to an unresolveable bug in the Mono Framework that Unity games run in - we cannot fix that. You have to completely unsubscribe/uninstall other versions of TM:PE so that there is only one TM:PE listed in the Content Manager.
+> If you have more than one version installed, the mod will break, even if the other versions are disabled. This is due to an unresolveable bug in the Mono Framework that the game runs in. You _must_ completely unsubscribe/uninstall other versions of TM:PE so that there is only one TM:PE listed in the Content Manager.
 >  
-> **Disabling other version will not fix the bug, you have to completely unsubscribe them.**
+> **Disabling other versions will not fix the bug, you have to _completely unsubscribe them_.**
 
 When you visit workshop page, you should see green **Subscribe** button. Click that and the mod will be downloaded and kept up-to-date automatically by Steam.
 
