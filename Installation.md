@@ -1,16 +1,26 @@
+> Article verified: December 2019
+
 **Exit the game** first, then follow these steps...
 
 ## 1. Subscribe the TM:PE mod
 
 > IMPORTANT: You can only have one branch of TM:PE subscribed at a time.
 
-There are two branches of TM:PE, made by the same team:
+There are three branches of TM:PE, made by the same team:
 
-* **[TM:PE STABLE](https://steamcommunity.com/sharedfiles/filedetails/?id=583429740)** is updated less frequently, but is considered more stable
-* **[TM:PE LABS](https://steamcommunity.com/sharedfiles/filedetails/?id=1637663252)** gets more regular updates and bug fixes, but may contain experimental features
-* If you play C:SL on Origin, you'll need to manually install: [[Installing on Origin]]
+* **[TM:PE LABS](https://steamcommunity.com/sharedfiles/filedetails/?id=1637663252)** - this is currently the most reliable version for most users
+* **[TM:PE v11 ALPHA](https://steamcommunity.com/sharedfiles/filedetails/?id=1806963141)** - this version is the most regularly updated, and has much better compatibility with other mods (especially the Klyte45 mods) due to it's use of Harmony library.
+* [TM:PE STABLE](https://steamcommunity.com/sharedfiles/filedetails/?id=583429740) - **Outdated** as LinuxFan hasn't been updating it. Use LABS or ALPHA version instead.
+
+> **ONLY USE ONE VERSION OF TM:PE AT A TIME. IF YOU HAVE MORE THAN ONE VERSION, IT WILL BREAK DUE TO UNRESOLVABLE ISSUE WITH THE MONO FRAMEWORK THAT UNITY GAMES RUN IN.**
+
+When you visit workshop page, you should see green **Subscribe** button. Click that and the mod will be downloaded and kept up-to-date automatically by Steam.
+
+However, if you play C:SL on **EA's Origin** game portal, or other similar portals, you'll have to manually download and install, and also do manual updates. See: [[Installing on Origin]]
 
 ## 2. Enable the mod
+
+Once the mod has downloaded/installed:
 
 * Launch the game
 * From the main menu, choose **Content Manager**
