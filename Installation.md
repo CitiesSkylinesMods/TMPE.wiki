@@ -14,7 +14,7 @@ There are two branches of TM:PE, made by the same team:
 
 * Launch the game
 * From the main menu, choose **Content Manager**
-* Choose **Mods** in the sidebar
+* Choose **Mods** category in the sidebar ![Mods category](https://i.imgur.com/SvYD315.png)
 * Find **TM:PE** in the list
 * Enable it
 
