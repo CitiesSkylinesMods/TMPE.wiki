@@ -1,4 +1,4 @@
-> Article verified: June 2019
+> Article verified: December 2019
 
 ## Symptoms
 
@@ -30,7 +30,7 @@ What we're interested in is the stuff that appears on the next few lines after t
     * It is possible the issue is exacerbated by **Building Anarchy** mod.
 * `IINS.PROPFINETUNING.PropFineTuner.Done`
     * Unsubscribe [Prop Fine Tune](https://steamcommunity.com/sharedfiles/filedetails/?id=685747254)
-    * An alternative is to set up and use keyboard shortcuts in [Move It!](https://steamcommunity.com/sharedfiles/filedetails/?id=1619685021) mod options.
+    * You could use keyboard shortcuts in [Move It!](https://steamcommunity.com/sharedfiles/filedetails/?id=1619685021) mod options to get similar functionality ;)
 * `MaZy.AutobulldozeMod`
     * Unsubscribe [Automatic Bulldoze Simple Edition](https://steamcommunity.com/sharedfiles/filedetails/?id=1393966192)
     * A better alternative is [Bulldoze It!](https://steamcommunity.com/sharedfiles/filedetails/?id=1627986403)
