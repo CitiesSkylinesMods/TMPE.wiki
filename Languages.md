@@ -1,11 +1,15 @@
 [![Crowdin](https://badges.crowdin.net/tmpe/localized.svg)](https://crowdin.com/project/tmpe)
 
-TM:PE includes translations for multiple languages - click the image below for current status:
+TM:PE has been translated to multiple languages (click image for more details):
 
-> [![Click to view current translation progress](https://i.imgur.com/4FlulOFm.png)](https://crowdin.com/project/tmpe)
+> [![Click to view current translation progress](https://i.imgur.com/y7U6JPQm.png)](https://crowdin.com/project/tmpe)
 
-TM:PE defaults to the game language, but you can choose other languages via [[General]] [[Settings]].
+It defaults to same language as game, but you can select different langauge via [[General]] [[Settings]]. It's compatible with several game language mods.
 
 ## Help us translate!
 
-If you want to help us translate TM:PE, please see our [Localisation Guidelines](./Localisation).
+Translations are contributed via our project on the Crowdin website.
+
+If you want to help us translate TM:PE, please read our [Localisation Guidelines](./Localisation) first.
+
+Note: The game currently doesn't have proper support for RTL languages, such as Arabic, however we are working on our own custom UI system which could support that in future.
