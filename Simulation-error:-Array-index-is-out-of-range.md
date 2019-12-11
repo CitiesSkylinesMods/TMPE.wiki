@@ -77,11 +77,12 @@ If you use More Vehicles mod please note that lots of other mods aren't compatib
 
 Some array index errors can be fixed using the "Safe Mode" options in Loading Screen Mod:
 
-* Subscribe and enable Loading Screen Mod (LSM)
-* In it's mod options:
+1. Exit game to desktop
+2. Subscribe and enable Loading Screen Mod (LSM)
+3. In it's mod options:
     * Enable the optimisation/sharing options to reduce RAM use (will make games load faster)
     * Enable the safe mode options
-* Now load your save - LSM will do everything it can to beat those errors
+4. Now load your save - LSM will do everything it can to beat those errors
 
 In some cases it might only work once, but the error will come back on the next load. If that happens, you'll have to try and track down what specifically is causing the error and fix it at source.
 
