@@ -133,8 +133,10 @@ Sometimes it just won't solve the problem, or it will only save it once but then
 
 ## Fixed?
 
-If TM:PE is causing the error, please let us know: [[Report a bug]]
+If not:
 
-Otherwise, ask for help in [Steam discussion forums](https://steamcommunity.com/app/255710/discussions/) or [Cities Skylines Discord Server](https://discordapp.com/channels/263634513861541888/513313798875119657). If we see any topics about this issue in there we try and investigate _if we have time_ and will update this guide accordingly. Remember to [share your log file](./Share-your-Cities-Skylines-log-file)!
+* If you think it's TM:PE that causes the error, please let us know: [[Report a bug]] (we're crazy busy so it may take a while for us to investigate)
+* You could check for broken assets - see: [Finding Broken and Bloated Assets](https://steamcommunity.com/sharedfiles/filedetails/?id=1846793796)
+* Seek help in [Steam discussion forums](https://steamcommunity.com/app/255710/discussions/) or [Cities Skylines Discord Server](https://discordapp.com/channels/263634513861541888/513313798875119657). Remember to [share your log file](./Share-your-Cities-Skylines-log-file)!
 
 Other issues? See: [[Troubleshooting]]
