@@ -122,11 +122,12 @@ The put the link in your browser and you'll find the broken asset. Unsubscribe i
 
 Sometimes the errors can be fixed using the "Safe Mode" options in Loading Screen Mod:
 
-* Subscribe and enable [Loading Screen Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=667342976) (LSM)
-* In it's mod options:
+1. Exit game to desktop
+2. Subscribe and enable [Loading Screen Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=667342976) (LSM)
+3. In it's mod options:
     * Enable the optimisation/sharing options to reduce RAM use (will make games load faster)
     * Enable the safe mode options
-* Now load your save - LSM will do everything it can to beat those errors
+4. Now load your save - LSM will do everything it can to beat those errors
 
 Sometimes it just won't solve the problem, or it will only save it once but then the error comes back on subsequent loads. If that's the case, it's almost certainly a broken asset, missing asset or broken mod.
 
