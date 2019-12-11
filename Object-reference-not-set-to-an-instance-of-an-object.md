@@ -118,10 +118,22 @@ For example:
 
 The put the link in your browser and you'll find the broken asset. Unsubscribe it and it should fix the problem.
 
+## Loading Screen Mod: Safe Mode
+
+Sometimes the errors can be fixed using the "Safe Mode" options in Loading Screen Mod:
+
+* Subscribe and enable [Loading Screen Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=667342976) (LSM)
+* In it's mod options:
+    * Enable the optimisation/sharing options to reduce RAM use (will make games load faster)
+    * Enable the safe mode options
+* Now load your save - LSM will do everything it can to beat those errors
+
+Sometimes it just won't solve the problem, or it will only save it once but then the error comes back on subsequent loads. If that's the case, it's almost certainly a broken asset, missing asset or broken mod.
+
 ## Fixed?
 
 If TM:PE is causing the error, please let us know: [[Report a bug]]
 
-Otherwise, ask for help in [Steam discussion forums](https://steamcommunity.com/app/255710/discussions/). If we see any topics about this issue in there we try and investigate _if we have time_ and will update this guide accordingly. Remember to [share your log file](./Share-your-Cities-Skylines-log-file)!
+Otherwise, ask for help in [Steam discussion forums](https://steamcommunity.com/app/255710/discussions/) or [Cities Skylines Discord Server](https://discordapp.com/channels/263634513861541888/513313798875119657). If we see any topics about this issue in there we try and investigate _if we have time_ and will update this guide accordingly. Remember to [share your log file](./Share-your-Cities-Skylines-log-file)!
 
 Other issues? See: [[Troubleshooting]]
