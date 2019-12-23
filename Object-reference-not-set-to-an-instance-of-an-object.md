@@ -22,7 +22,7 @@ This is caused when a mod tries to access a game object (usually) that no longer
 
 First:
 
-* Open the games' [log file](./Share-your-Cities-Skylines-log-file) in notepad or some other text editor
+* Open the **[log file](./Share-your-Cities-Skylines-log-file)** in notepad or some other text editor
 * Search for `Object reference not set`
 
 What we're interested in is the stuff that appears on the next few lines after the error message. That stuff will _usually_ be several lines starting with `  at`. Look for any of the following strings in that text: 
