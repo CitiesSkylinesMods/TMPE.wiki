@@ -61,7 +61,7 @@ If you see [[Helicopters and trucks from wrong depots]]:
 
 * [2018 Red Rosenbauer Commander Pumper](https://steamcommunity.com/sharedfiles/filedetails/?id=1942782674)
 
-If vehicles stop spawning: (see also [Issue #317](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/317))
+If vehicles stop spawning ([Issue #317](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/317)):
 
 * [Alfa Romeo 164](https://steamcommunity.com/sharedfiles/filedetails/?id=453021816)
     * Author of this asset states the problem has been fixed
