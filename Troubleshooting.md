@@ -70,6 +70,7 @@ We are seeking more savegames / log files to try and replicate the following bug
 ### Services
 
 * [[Hearses not Spawning]] - dead people not being collected
+* [[Helicopters and trucks from wrong depots]] - eg. fire helicopter spawns from a road-based fire station, or trucks spawning from helipads
 
 ### Cims / Vehicles / Outside connections
 
