@@ -59,7 +59,9 @@ Troubleshooting guide: [[Vehicle LODs are flashing]]
 
 If you see [[Helicopters and trucks from wrong depots]]:
 
-* [2018 Red Rosenbauer Commander Pumper](https://steamcommunity.com/sharedfiles/filedetails/?id=1942782674)
+> Asset authors: If your vehicle exhibits this bug, try reconstructing it and re-upload to workshop (thanks Ninjanoobslayer for the tip!)
+
+* ~~[2018 Red Rosenbauer Commander Pumper](https://steamcommunity.com/sharedfiles/filedetails/?id=1942782674)~~ FIXED!
 
 If vehicles stop spawning ([Issue #317](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/317)):
 
