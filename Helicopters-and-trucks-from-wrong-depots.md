@@ -1,0 +1,34 @@
+## Symptoms
+
+One or both of the following happen:
+
+* Helicopters spawning from fire/police/ambulance stations
+* Trucks spawning from fire/police/ambulance helicopter depots
+
+## Causes
+
+This can be caused by broken mod or asset.
+
+_We are not aware of any TM:PE bugs causing this issue at presenet._
+
+## Solutions
+
+* Did you subscribe to a service vehicle asset recently (or was one updated)?
+    * If so, try disabling or unsubscribing it.
+    * If that fixes it, please let us know so we can add it to [[Broken Vehicle Assets]] list
+    * See also: [Steam discussion](https://steamcommunity.com/app/255710/discussions/0/2666626567704943789/)
+* Do you have any mods that alter how services work?
+    * Try disabling them, exit to desktop, then reload game to see if that fixes it.
+    * If that fixes it, please let us know which mod was causing the problem.
+
+> Note: To find recnetly subscribed or updated mods/assets:
+>  
+> * Go to **Workshop** tab in Steam client
+> * Choose **Subscribed Items** from the **Your Files** menu on the right sidebar
+> * You can order by date subscribed, updated, etc., using the drop-down in the sidebar
+
+## Fixed?
+
+If not, uhm, meh.
+
+Other issues? See: [[Troubleshooting]]
