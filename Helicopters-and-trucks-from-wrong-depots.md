@@ -11,6 +11,8 @@ This can be caused by broken mod or asset.
 
 _We are not aware of any TM:PE bugs causing this issue at presenet._
 
+> Asset authors: If your vehicle exhibits this bug, try reconstructing it and re-upload to workshop (thanks Ninjanoobslayer for the tip!)
+
 ## Solutions
 
 * Did you subscribe to a service vehicle asset recently (or was one updated)?
