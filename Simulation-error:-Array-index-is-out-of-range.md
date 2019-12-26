@@ -67,6 +67,14 @@ See: [[Array Index - Symptom 7]]
 
 See: [[Array Index - Symptom 8]]
 
+### Symptom 9:
+
+Search your entire log file for the string `Node is not connected to segment`  - if you find it and see an error like this (`#` denotes a number which isn't important):
+
+* `Warning #: ExtSegmentEndManager.GetIndex(#, #): Node is not connected to segment.`
+
+See: [[Array Index - Symptom 9]]
+
 ### Different symptom?
 
 If none of the symptoms above apply, then it's something we've not seen before; please [[Report a bug]] (TM:PE users only, please - we can't help debug other mods, sorry) and we'll investigate.
