@@ -4,11 +4,11 @@
 
 ## Symptom
 
-You will see this error:
+You will see this error, or similar, on screen and in the log file:
 
 * `Simulation error: Array index is out of range.`
 
-In the [**log file**](./Share-your-Cities-Skylines-log-file) search to see if you find this error:
+In the [**log file**](./Share-your-Cities-Skylines-log-file) search to see if you find this error (it could be anywhere in the log):
 
 > Note: This error will only appear if you have TM:PE subscribed and it detected a ghost node. Even if you don't see the error, try the solution below regardless ;)
 
