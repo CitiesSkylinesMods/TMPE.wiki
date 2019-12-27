@@ -10,6 +10,8 @@ You will see this error:
 
 In the [**log file**](./Share-your-Cities-Skylines-log-file) search to see if you find this error:
 
+> Note: This error will only appear if you have TM:PE subscribed and it detected a ghost node. Even if you don't see the error, try the solution below regardless ;)
+
 * `Node is not connected to segment`
 
 The full error might look like this (`#` just denotes a number which isn't important):
