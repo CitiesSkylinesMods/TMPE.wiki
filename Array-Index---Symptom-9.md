@@ -18,7 +18,9 @@ The full error might look like this (`#` just denotes a number which isn't impor
 
 ## Cause
 
-This is due to "Ghost nodes" that aren't connected to anything. Usually these should not exist, however sometimes they occur due to reasons such as:
+This is due to **Ghost nodes** that aren't connected to any road/rail/path segments.
+
+Usually these should not exist, however sometimes they occur due to reasons such as:
 
 * Corrupted save game
 * Missing network asset
@@ -26,13 +28,17 @@ This is due to "Ghost nodes" that aren't connected to anything. Usually these sh
 * Mods that alter road placement
 * Mods that provide non-standard bulldozer tools
 
+As long as the ghost node exists, you will likely get array index errors as the game and other mods break due to the faulty node.
+
 ## Solution
 
-* Exit game to desktop
-* Subscribe and enable the [**Move It!**](https://steamcommunity.com/sharedfiles/filedetails/?id=1619685021) mod
-* Relaunch the game and load your save
-* From **Pause Menu**, choose **Options**
-* In **Move It** mod options, click the **Remove ghost nodes** button
+* If you haven't already done so, install **Move It** mod:
+    * Exit game to desktop
+    * Subscribe [**Move It!**](https://steamcommunity.com/sharedfiles/filedetails/?id=1619685021) mod
+    * Relaunch the game and enable Move It (Content Manager > Mods > Move It! > Enable)
+    * Reload your save
+* From **Pause Menu** in-game, choose **Options**
+* Select the **Move It** mod in the sidebar, then click the **Remove ghost nodes** button (you might need to scroll down the options screen to see the button)
 
 That should clear away any ghost nodes.
 
