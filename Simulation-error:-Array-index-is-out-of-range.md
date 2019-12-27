@@ -69,11 +69,11 @@ See: [[Array Index - Symptom 8]]
 
 ### Symptom 9:
 
+> Note: Even if you don't find this error in your log (it will only occur if TM:PE detects a "ghost node" in your city) try the solution in the Symptom 9 link below regardless; it won't do any harm and may fix your game.
+
 Search your entire log file for the string `Node is not connected to segment`  - if you find it and see an error like this (`#` denotes a number which isn't important):
 
 * `Warning #: ExtSegmentEndManager.GetIndex(#, #): Node is not connected to segment.`
-
-> Note: Even if you don't find this error in your log (it will only occur if TM:PE picks up on a "ghost node" error in your city) try the solution in the Symptom 9 link below regardless; it won't do any harm and may fix your game.
 
 See: [[Array Index - Symptom 9]]
 
