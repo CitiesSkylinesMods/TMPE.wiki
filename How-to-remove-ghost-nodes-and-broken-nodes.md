@@ -28,7 +28,7 @@ To fix:
     * Subscribe [**Broken Nodes Detector**](https://steamcommunity.com/sharedfiles/filedetails/?id=1777173984) mod
     * Relaunch the game and enable the mod (Main Menu > Content Manager > Mods > Broken Nodes Detector > Enable)
     * Reload your save
-* In-game, press `Ctrl+0` to open the detector ![Mod panel](https://i.imgur.com/2UKpjNa.png)
+* In-game, press `Ctrl` + `0` (zero) to open the detector ![Mod panel](https://i.imgur.com/2UKpjNa.png)
 * Click **Run Detector** button and wait for it to scan your map
 * If a broken node is detected, it will be highlighted on the map:
     * Either move (with Move It mod) or bulldoze the highlighted path, road or rail
