@@ -1,3 +1,5 @@
+> Article verified: December 2019
+
 ## Ghost Nodes
 
 Ghost nodes are a rare issue that might cause [[Simulation error: Array index is out of range]] errors while in-game.
