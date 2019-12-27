@@ -29,7 +29,7 @@ This is due to "Ghost nodes" that aren't connected to anything. Usually these sh
 ## Solution
 
 * Exit game to desktop
-* Subscribe and enable the [Move It!]() mod
+* Subscribe and enable the [**Move It!**](https://steamcommunity.com/sharedfiles/filedetails/?id=1619685021) mod
 * Relaunch the game and load your save
 * From **Pause Menu**, choose **Options**
 * In **Move It** mod options, click the **Remove ghost nodes** button
