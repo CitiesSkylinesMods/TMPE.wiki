@@ -38,7 +38,8 @@ As long as the ghost node exists, you will likely get array index errors as the 
     * Relaunch the game and enable Move It (Content Manager > Mods > Move It! > Enable)
     * Reload your save
 * From **Pause Menu** in-game, choose **Options**
-* Select the **Move It** mod in the sidebar, then click the **Remove ghost nodes** button (you might need to scroll down the options screen to see the button)
+* Select **Move It** in the sidebar, then click the **Remove ghost nodes** button
+    * You will need to scroll down through the options to see the button ![Move It button](https://i.imgur.com/uQ9A1Uh.png)
 
 That should clear away any ghost nodes.
 
