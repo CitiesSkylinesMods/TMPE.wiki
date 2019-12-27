@@ -26,7 +26,7 @@ _We are not aware of any TM:PE bugs causing this issue at presenet._
 > Note: To find recnetly subscribed or updated mods/assets:
 >  
 > * Go to **Workshop** tab in Steam client
-> * Choose **Subscribed Items** from the **Your Files** menu on the right sidebar
+> * From the **Your Files** menu on the right sidebar, choose **Subscribed Items**
 > * You can order by date subscribed, updated, etc., using the drop-down in the sidebar
 
 ## Fixed?
