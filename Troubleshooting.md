@@ -16,17 +16,18 @@ We are seeking more savegames / log files to try and replicate the following bug
 
 * [#244](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/244): Changing roads (adding junctions, upgrading, etc) breaks nearby transport routes.
 
-### Mods and Assets
+### General
 
-* [[How to remove workshop networks]] -- Roads, tracks, MOM, NEXT, etc.
+* [[How to remove workshop networks]] -- Roads, tracks, MOM, NExt2, etc.
 * Mods:
-    * [Mods that are incompatible with TM:PE](./Incompatible_Mods)
+    * [Incompatible with TM:PE](./Incompatible_Mods) -- note: TM:PE v11.0 and above has much better compatibility wityh other mods (particularly those made by Klyte45)
     * [Online list of game breaking mods](https://docs.google.com/spreadsheets/d/1mVFkj_7ij4FLzKs2QJaONNmb9Z-SRqUeG6xFGqEX1ew/htmlview)
     * [[Recommended Mod Substitutions]] -- our recommendations
 * Assets:
     * Broken: [Roads](./Broken-Road-Assets), [Vehicles](./Broken-Vehicle-Assets), [Buildings](./Broken-Building-Assets), [Props](./Broken-Prop-Assets), [District Styles](./Broken-District-Styles)
     * Vehicles: [[Vehicle LODs are flashing]], [[Shiny Black Vehicle LODs]]
     * [[Notes for asset creators]], [[Vanilla capacities]]
+* [[How to remove ghost nodes and broken nodes]]
 * [[How to move the game to a different disk drive]]
 
 ### Content manager / Mod options / Settings
