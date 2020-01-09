@@ -16,6 +16,11 @@ In the [**log file**](./Share-your-Cities-Skylines-log-file) search to find the 
 
 We suspect this is caused by the outdated and game-breaking mod **[Terraform Tool 0.9](https://steamcommunity.com/sharedfiles/filedetails/?id=411095553)**.
 
+Other possible causes (not verified but worth conisdering):
+
+* It could also be due to one or more mods not being compatible with 81 Tiles mod. Many older mods assume that your whole city will be within the central 25 tiles.
+* There is also a possibility that it could be the game-breaking [Building Anarchy](https://steamcommunity.com/sharedfiles/filedetails/?id=912329352) mod. Consider unsubscribing that mod and replace with a combination of "Plop the Growables" and "Find It" mods.
+
 ## Solution
 
 * Completely unsubscribe the **[Terraform Tool 0.9](https://steamcommunity.com/sharedfiles/filedetails/?id=411095553)** mod
