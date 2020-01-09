@@ -24,7 +24,7 @@ Other possible causes (not verified but worth conisdering):
 
 * It could also be due to one or more mods not being compatible with 81 Tiles mod. Many older mods assume that your whole city will be within the central 25 tiles.
 * There is also a possibility that it could be the game-breaking [Building Anarchy](https://steamcommunity.com/sharedfiles/filedetails/?id=912329352) mod. Consider unsubscribing that mod and replace with a combination of "Plop the Growables" and "Find It" mods.
-* Old mods that alter zoning around roads
+* Old mods that alter zoning around roads -- see also: [[Array Index - Symptom 5]]
 
 ## Solution
 
