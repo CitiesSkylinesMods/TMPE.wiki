@@ -1,4 +1,5 @@
-> Article verified: December 2019
+> Article verified: January 2020
+> **This article needs updating. New version of "Broken Nodes Detector" mod is much better at detecting and removing ghost nodes and several related problems.**
 
 > This is one cause of the [[Simulation error: Array index is out of range]] error.
 
