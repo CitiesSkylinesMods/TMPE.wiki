@@ -77,6 +77,12 @@ Search your entire log file for the string `Node is not connected to segment`  -
 
 See: [[Array Index - Symptom 9]]
 
+### Symptom 10:
+
+* `at TerrainModify.ApplyQuad ...`
+
+See: [[Array Index - Symptom 10]]
+
 ### Different symptom?
 
 If none of the symptoms above apply, then it's something we've not seen before; please [[Report a bug]] (TM:PE users only, please - we can't help debug other mods, sorry) and we'll investigate.
