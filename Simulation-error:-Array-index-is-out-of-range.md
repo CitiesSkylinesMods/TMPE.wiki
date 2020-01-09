@@ -81,6 +81,10 @@ See: [[Array Index - Symptom 9]]
 
 * `at TerrainModify.ApplyQuad ...`
 
+or
+
+* `at TerrainModify.UpdateAreaImplementation ...`
+
 See: [[Array Index - Symptom 10]]
 
 ### Different symptom?
