@@ -1,4 +1,4 @@
-> Article verified: October 2019
+> Article verified: January 2020
 
 # Symptom
 
@@ -67,6 +67,7 @@ To diagnose issues with outside connections, see: [[Outside connections not work
 
 There are some other issues to check if none of the above has worked:
 
+* No vehicles? See: [[Vehicles not spawning]]
 * Houses must be fully constructed before people will move in:
     * Once constructed, it can take some minutes for people to start moving in - be patient
     * Click a house and then click the routes icon in its info panel - you'll see if anyone is en route to the house
