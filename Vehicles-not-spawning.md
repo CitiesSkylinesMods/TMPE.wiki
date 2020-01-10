@@ -27,7 +27,7 @@ There are many possible causes for this, including:
 
 ### Make sure there are no broken nodes
 
-* Subscribe and enable [Broken Mods Detector](https://steamcommunity.com/sharedfiles/filedetails/?id=1777173984)
+* Subscribe and enable [Broken Nodes Detector](https://steamcommunity.com/sharedfiles/filedetails/?id=1777173984)
 * Read mod description page to learn how to use it
 
 ### TM:PE users: Try these first...
