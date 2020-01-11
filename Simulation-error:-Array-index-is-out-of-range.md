@@ -1,7 +1,7 @@
-> Article verified: December 2019
+> Article verified: January 2020
 >  
 > **Notes:**
-> * If the error is `IndexOutOfRangeException: Array index is out of range`, it might be caused by [[Broken road assets]].
+> * If the error is `IndexOutOfRangeException: Array index is out of range`, it might be caused by [[Broken road assets]] (see that link for solutions).
 > * As of October 2019, all versions of Loading Screen Mod include "Safe Mode" options that can _sometimes_ help recover from the "Array index" errors. See section at bottom of this page for details.
 
 ## Symptoms
@@ -86,6 +86,16 @@ or
 * `at TerrainModify.UpdateAreaImplementation ...`
 
 See: [[Array Index - Symptom 10]]
+
+### Symptom 11
+
+* `at TerrainManager.GetSurfaceCell ...`
+
+or
+
+* `Parameter name: index` followed by `at System.Collections.Generic.List ...`
+
+See: [[Array Index - Symptom 11]]
 
 ### Different symptom?
 
