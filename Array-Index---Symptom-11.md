@@ -36,7 +36,7 @@ However, if the log file contains the line below:
 
 * `Parameter name: index` followed by `at System.Collections.Generic.List ...`
 
-...it's your save game is corrupt and as far as we know there's no way to recover it, sorry. See if there is an earlier save or autosave that you can use instead?
+...your save game is corrupt and as far as we know there's no way to recover it, sorry. See if there is an earlier save or autosave that you can use instead?
 
 ## Fixed?
 
