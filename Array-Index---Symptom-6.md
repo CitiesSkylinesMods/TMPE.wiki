@@ -1,4 +1,4 @@
-> Article verified: August 2019
+> Article verified: January 2020
 
 > This is one cause of the [[Simulation error: Array index is out of range]] error.
 
@@ -15,6 +15,8 @@ In the [**log file**](./Share-your-Cities-Skylines-log-file), you'll see the fol
 ## Cause
 
 * Cause is currently unknown.
+
+If highway traffic is not spawning, it could potentially be "Cargo Info" mod.
 
 ## Solution
 
