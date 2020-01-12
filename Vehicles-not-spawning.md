@@ -1,4 +1,4 @@
-> Article verified: August 2019
+> Article verified: January 2020
 
 # Symptoms
 
@@ -95,6 +95,7 @@ There's also some information in [this Steam discussion](https://steamcommunity.
 
 ### Still not working? Check budgets, mods and assets:
 
+* **Cargo Info** mod is broken since Industries DLC; prevents vehicles spawning on highways and causes [[Array Index - Symptom 7]] error.
 * Remove any [[Broken Vehicle Assets]] and [[Broken Road Assets]]
 * **Check [service budgets](https://skylines.paradoxwikis.com/Economy#Budget):**
     * A budget lower than 100% will reduce the number of vehicles that can spawn from service buildings
