@@ -4,6 +4,7 @@
 
 Any of the following:
 
+* Outside traffic not spawning at highway outside connections
 * Vehicle count on building info panel flickers between 0 and 1
 * Vehicles spawn, but quickly disappear (despawn)
 * One or more buildings never spawn vehicles
