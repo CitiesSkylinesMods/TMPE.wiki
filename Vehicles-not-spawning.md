@@ -96,8 +96,12 @@ There's also some information in [this Steam discussion](https://steamcommunity.
 
 ### Still not working? Check budgets, mods and assets:
 
-* **Cargo Info** mod is broken since Industries DLC; prevents vehicles spawning on highways and causes [[Array Index - Symptom 7]] error.
 * Remove any [[Broken Vehicle Assets]] and [[Broken Road Assets]]
+* Outside connections:
+    * [Cargo Info](https://steamcommunity.com/sharedfiles/filedetails/?id=1072157697) mod is broken since Industries DLC; prevents vehicles spawning on highways and causes [[Array Index - Symptom 7]] error.
+    * Non-highway roads require the [Any Road Outside Connections](https://steamcommunity.com/sharedfiles/filedetails/?id=883332136) mod to work (and it will take some minutes after creating the connection before it starts working)
+    * Non-vanilla rail tracks cannot be used as outside connections; ensure last few segments of rail outside connections are made with vanilla rail tracks, not workshop tracks
+    * See also: [[Outside connections not working]]
 * **Check [service budgets](https://skylines.paradoxwikis.com/Economy#Budget):**
     * A budget lower than 100% will reduce the number of vehicles that can spawn from service buildings
     * [Total Autobudget](https://steamcommunity.com/sharedfiles/filedetails/?id=1541897355) mod can sometimes cause problems (it's recently been improved but try without it)
@@ -149,14 +153,12 @@ There's also some information in [this Steam discussion](https://steamcommunity.
     * Do not deactivate these vehicles from spawning, as your own placed industries will never spawn any vehicle. The community needs to develop alternate vehicles with correct vehicle service, so that these vehicles can be replaced in future.
 * **Custom "unique factories" might require specific vehicle assets:**
     * Check the "Required Items" on the details page of the asset.
-* **Some vehicle assets break spawning:**
-    * See list of [Broken Vehicle Assets](./Broken-Vehicle-Assets#breaks-vehicle-spawning)
-    * Unsubscribe any on that list (let is know if you find more!)
 
 # Fixed?
 
 If not, do any of the following apply?
 
+* [[Outside connections not working]]
 * [[Hearses not spawning]]
 * [[Busses not spawning from depots]]
 * [[Tracked vehicles not routing or spawning]]
