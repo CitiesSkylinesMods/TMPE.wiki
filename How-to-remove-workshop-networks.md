@@ -35,7 +35,7 @@ If you can still load your save game successfully, it's best to remove the newor
     * New Roads for Network Extensions
         - Alternatively, there is a [backwards compatibility mod](https://steamcommunity.com/sharedfiles/filedetails/?id=1737575423) (never tried it) which apparently upgrades the old roads in to Network Extensions 2 roads
     * Metro Overhaul Mod (prior to MOM v9)
-        - For recent versions of MOM, you can alternatively use its **Ghost Mode**. For more info, see [workshop description page](https://steamcommunity.com/sharedfiles/filedetails/?id=816260433))
+        - For recent versions of MOM, you can alternatively use its **Ghost Mode**. For more info, see [workshop description page](https://steamcommunity.com/sharedfiles/filedetails/?id=816260433).
     * Network Extensions 2
 
 ## Solution 2 - Fix a save broken by missing networks
