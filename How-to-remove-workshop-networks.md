@@ -12,6 +12,8 @@ The game breaks when trying to load a save with missing networks if you manually
 
 Unlike missing props and buildings, the game won't simply remove them from the map if it can't find the assets; with missing networks you'll get an error and the game will break.
 
+> **Tip: After removing networks, or recovering a save that broke due to removed networks, use the [Broken Nodes Detector](https://steamcommunity.com/sharedfiles/filedetails/?id=1777173984) mod to check for side-effects of network removal (such as broken transport lines, stops, and ghost nodes).**
+
 # Solution 1 - Replace them before removing them
 
 If you can still load your save game successfully, use this approach.
@@ -33,7 +35,7 @@ The automated approach:
     * New Roads for Network Extensions
         - Alternatively, there is a [backwards compatibility mod](https://steamcommunity.com/sharedfiles/filedetails/?id=1737575423) (never tried it) which apparently upgrades the old roads in to Network Extensions 2 roads
     * Metro Overhaul Mod (prior to MOM v9)
-        - remember to use the **Ghost Mode** (see [mod description](https://steamcommunity.com/sharedfiles/filedetails/?id=816260433))
+        - For recent versions of MOM, you can alternatively use its **Ghost Mode**. For more info, see [workshop description page](https://steamcommunity.com/sharedfiles/filedetails/?id=816260433))
     * Network Extensions 2
 
 # Solution 2 - Recover a save broken by missing networks
@@ -44,7 +46,8 @@ If your save game fails to load, due to missing networks, use this approach.
     * This will overcome most issues with missing networks
     * Specifically, it tries to fix: [[Simulation error: Object reference not set]] (the `RoadBaseAI.CanEnableTrafficLights` error)
 * Subscribe and enable [Loading Screen Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=667342976) (LSM):
-    * In it's mod options, enable the Reporting options and also the Safe Mode options
+    * In it's mod options, enable the **Reporting** options and also the **Safe Mode** options
+    * You might find this guide useful: [Finding Broken & Bloated Assets](https://steamcommunity.com/sharedfiles/filedetails/?id=1846793796) - it explains Loading Screen Mod quite well
 * Try loading your game...
 
 If the save loads properly, save it under a new file name, then exit to desktop. It should work fine after that.
