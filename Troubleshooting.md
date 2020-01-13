@@ -49,6 +49,7 @@ We are seeking more savegames / log files to try and replicate the following bug
 * **[[Object reference not set to an instance of an object]]**
 * **[[Simulation error: Array index is out of range]]**
 * [[Simulation error: Cannot cast from source type to destination type]]
+* [[Simulation error: Division by zero]]
 * [[Simulation error: Object reference not set]] (`RoadBaseAI.CanEnableTrafficLights`)
 * [[System.ArgumentNullException: '' with 1 arguments]]
 * [[System.IO.IOException: Win32 IO returned 112]] - `TMPE.log` will be mentioned
