@@ -1,12 +1,12 @@
 > Article verified: January 2020
 
-# Symptom
+## Symptom
 
 * After unsubscribing a workshop network, save games no longer load
 
 "Workshop networks" mean any road, rail, metro, tram or monorail, or any specialised networks derived from them, that you have subscribed to in the Steam Workshop - either as an _asset_ or a _mod containing the assets_.
 
-# Cause
+## Cause
 
 The game breaks when trying to load a save with missing networks if you manually placed them on the map in-game, or a building on the map contains the network (eg. some buildings have in-built roads or paths).
 
@@ -14,21 +14,21 @@ Unlike missing props and buildings, the game won't simply remove them from the m
 
 > **Tip: After removing networks, or recovering a save that broke due to removed networks, use the [Broken Nodes Detector](https://steamcommunity.com/sharedfiles/filedetails/?id=1777173984) mod to check for side-effects of network removal (such as broken transport lines, stops, and ghost nodes).**
 
-# Solution 1 - Replace them before removing them
+## Solution 1 - Replace them before removing them
 
-If you can still load your save game successfully, use this approach.
+If you can still load your save game successfully, it's best to remove the neworks from the map before you unsubscribe them...
 
-The manual approach:
+#### The manual approach:
 
 * Load your save
 * Find any instances of the network(s) you want o remove and eradicate them from the map
-    * Either upgrade them to a different network, or bulldoze them
-    * Tip: If you have Move It mod, switch to the marquee tool and click the "Picker" filter then click on a network you want to remove. Then zoom out and drag select over the entire map to select all instances of that network. Then you can see what to upgrade, or alternatively just bulldoze them.
+    * Either **upgrade** them to a different network, **or bulldoze** them
+    * Tip: If you have [Move It](https://steamcommunity.com/sharedfiles/filedetails/?id=1619685021) mod, switch to the marquee tool, then click the "Picker" filter, then click ("pick") a network you want to remove. Zoom out and drag select over the entire map to select all instances of that network. Then you can see what to upgrade, or alternatively just bulldoze them.
 * Save game under new file name
 * Exit to desktop, remove the workshop network asset and then try loading your save
     * If it fails to load, see Solution 2 heading below
 
-The automated approach:
+#### The automated approach:
 
 * Subscribe and enable [Road Removal Tool](https://steamcommunity.com/sharedfiles/filedetails/?id=1243740191) (read mod workshop page first before using it!)
 * It lets you replace (with nearest vanilla equivalent) or demolish roads/rails from:
@@ -38,9 +38,9 @@ The automated approach:
         - For recent versions of MOM, you can alternatively use its **Ghost Mode**. For more info, see [workshop description page](https://steamcommunity.com/sharedfiles/filedetails/?id=816260433))
     * Network Extensions 2
 
-# Solution 2 - Recover a save broken by missing networks
+# Solution 2 - Fix a save broken by missing networks
 
-If your save game fails to load, due to missing networks, use this approach.
+If your save game fails to load, due to missing networks...
 
 * Subscribe and enable the [Safenets](https://steamcommunity.com/sharedfiles/filedetails/?id=1620588636) mod.
     * This will overcome most issues with missing networks
