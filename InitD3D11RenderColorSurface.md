@@ -22,4 +22,4 @@ Check your Steam global settings and also game settings and disable anything tha
 
 If not, try adding the `-force-d3d9` [launch option](https://steamcommunity.com/sharedfiles/filedetails/?id=466981085) as a last resort.
 
-Other issues? See: [[Troublehsooting]]
+Other issues? See: [[Troubleshooting]]
