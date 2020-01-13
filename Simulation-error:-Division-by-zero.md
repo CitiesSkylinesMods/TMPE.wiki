@@ -45,6 +45,7 @@ We are currently investigating the following mods:
 * Traffic Report Mod
 * Enhanced District Services
 * Mayoral City Service Info
+* "DB WLS" font for Procedural Objects
 
 If you have some of those, try disabling them, exit to desktop (to flush them from RAM), then reload your save to see if it works. If you find a mod that causes the problem, please let us know!
 
