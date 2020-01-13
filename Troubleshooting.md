@@ -53,7 +53,7 @@ We are seeking more savegames / log files to try and replicate the following bug
 * [[System.ArgumentNullException: '' with 1 arguments]]
 * [[System.IO.IOException: Win32 IO returned 112]] - `TMPE.log` will be mentioned
     * On screen  you might see something like `The Mod ... [.dll files] has caused an error`
-* [[System.StackOverflowException]]
+* [[System.StackOverflowException]] (also sometimes without the `System.` bit)
 * [[System.Reflection.TargetInvocationException: ... TMPE.log is denined]]
 * [[boost filesystem path]]
 
