@@ -18,6 +18,8 @@ None at present
 
 We are currently investigating the following mods:
 
+* **Enhanced District Services** (very likely)
+* **Real City** (very likely)
 * Mod Tools (unlikely)
 * Extended Asset Editor (unlikely)
 * Stops and Stations
@@ -43,7 +45,6 @@ We are currently investigating the following mods:
 * Better Bulldozer
 * Demand Master
 * Traffic Report Mod
-* Enhanced District Services
 * Mayoral City Service Info
 * "DB WLS" font for Procedural Objects
 
