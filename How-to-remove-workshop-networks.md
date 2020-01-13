@@ -1,26 +1,59 @@
-> Article verified: June 2019
-
-By "workshop networks" we mean any road, rail, metro, tram or monorail, or any specialised networks derived from them, that you have subscribed to in the Steam Workshop - either as an _asset_ or a _mod containing the assets_. These things are often awesome, and I can't imagine playing the game without them, but if you improperly remove them your saves will break.
+> Article verified: January 2020
 
 # Symptom
 
 * After unsubscribing a workshop network, save games no longer load
 
+"Workshop networks" mean any road, rail, metro, tram or monorail, or any specialised networks derived from them, that you have subscribed to in the Steam Workshop - either as an _asset_ or a _mod containing the assets_.
+
 # Cause
 
-The game breaks when trying to load a save with missing networks.
+The game breaks when trying to load a save with missing networks if you manually placed them on the map in-game, or a building on the map contains the network (eg. some buildings have in-built roads or paths).
 
-# Solution
+Unlike missing props and buildings, the game won't simply remove them from the map if it can't find the assets; with missing networks you'll get an error and the game will break.
 
-You have to eradicate the unwanted workshop networks from your save before you unsubscribe them...
+# Solution 1 - Replace them before removing them
 
-* Subscribe and enable [Loading Screen Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=667342976) (LSM) and _enable its reporting options_ in the mod options.
-   * When you load a save, LSM will report which assets are missing in its report.
+If you can still load your save game successfully, use this approach.
+
+The manual approach:
+
+* Load your save
+* Find any instances of the network(s) you want o remove and eradicate them from the map
+    * Either upgrade them to a different network, or bulldoze them
+    * Tip: If you have Move It mod, switch to the marquee tool and click the "Picker" filter then click on a network you want to remove. Then zoom out and drag select over the entire map to select all instances of that network. Then you can see what to upgrade, or alternatively just bulldoze them.
+* Save game under new file name
+* Exit to desktop, remove the workshop network asset and then try loading your save
+    * If it fails to load, see Solution 2 heading below
+
+The automated approach:
+
+* Subscribe and enable [Road Removal Tool](https://steamcommunity.com/sharedfiles/filedetails/?id=1243740191) (read mod workshop page first before using it!)
+* It lets you replace (with nearest vanilla equivalent) or demolish roads/rails from:
+    * New Roads for Network Extensions
+        - Alternatively, there is a [backwards compatibility mod](https://steamcommunity.com/sharedfiles/filedetails/?id=1737575423) (never tried it) which apparently upgrades the old roads in to Network Extensions 2 roads
+    * Metro Overhaul Mod (prior to MOM v9)
+        - remember to use the **Ghost Mode** (see [mod description](https://steamcommunity.com/sharedfiles/filedetails/?id=816260433))
+    * Network Extensions 2
+
+# Solution 2 - Recover a save broken by missing networks
+
+If your save game fails to load, due to missing networks, use this approach.
+
+* Subscribe and enable the [Safenets](https://steamcommunity.com/sharedfiles/filedetails/?id=1620588636) mod.
+    * This will overcome most issues with missing networks (it prevents a common error that prevents saves loading).
+    * Specifically, it tries to fix: [[Simulation error: Object reference not set]] (the `RoadBaseAI.CanEnableTrafficLights` error)
+* Subscribe and enable [Loading Screen Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=667342976) (LSM):
+    * In it's mod options, enable the Reporting options and also the Safe Mode options
 * Try loading your game...
 
-If the game fails to load, look in the LSM report to see what road / rail / etc. assets are missing - find them in the workshop and resubscribe them. Then try loading your game again.
+If the save loads properly, save it under a new file name, then exit to desktop. It should work fine after that.
 
-If it's still not loading, you might be missing some 'Required Items' that are necessary for your other mods/assets to work. The required items are listed in the sidebar on workshop mod and asset pages. To work out which workshop mod or asset might be affected, look in your [log file](./Share-your-Cities-Skylines-log-fil) for `netinfo` errors like the following:
+If the save fails to load, look in the LSM asset report. You'll see a section about "Nets" or "Networks" which lists any missing network assets. Clicking on the links will take you to the workshop page where you can subscribe the asset and that might get your game running again (if so, refer to Solution 1 to remove those networks from the map then you can try unsubscribing them again).
+
+If it's still not loading, you might be missing some 'Required Items' that are necessary for your other mods/assets to work. This is particularly common with things like train, metro and tram stations, but it can affect other buildings too. The required items are listed in the sidebar on workshop mod and asset pages...
+
+To work out which workshop mod or asset might be affected, look in your [log file](./Share-your-Cities-Skylines-log-fil) for `netinfo` errors like the following:
 
 > If you see this, look for an asset name on the preceding lines in the log file then check its workshop page
 > ```
@@ -42,35 +75,15 @@ If it's still not loading, you might be missing some 'Required Items' that are n
 > ```
 > LSM detects and removes duplicates to reduce RAM consumption so this is actually a good thing.
 
-Still not loading? Do these extra steps:
+Once you identify a building that has a missing network, you can either:
 
-* Subscribe [Safenets](https://steamcommunity.com/sharedfiles/filedetails/?id=1620588636) mod which will try and recover from some of the most common errors caused by missing workshop networks.
-    * Specifically, it tries to fix: [[Simulation error: Object reference not set]] (the `RoadBaseAI.CanEnableTrafficLights` error)
-* Subscribe and enable [Save our Saves](https://steamcommunity.com/sharedfiles/filedetails/?id=529129546) which will try and fix some other errors
+* Unsubscribe the building, or
+* Look in its 'Required Items' list (on workshop page) and subscribe any networks you're missing
 
-If the game loads, you must eradicate any remaining unwanted workshop networks.
-
-You can use the [Road Removal Tool](https://steamcommunity.com/sharedfiles/filedetails/?id=1243740191) to quickly replace roads of the following mods with similar vanilla roads:
-
-* Network Extensions 2
-    - adds huge number of networks, but you can get most of them as normal workshop assets
-    - known to cause huge lag when loading save games
-* New Roads for Network Extensions
-    - this mod known to cause [[Zoning not working on roads]] error
-    - there is a [backwards compatibility](https://steamcommunity.com/sharedfiles/filedetails/?id=1737575423) mod which might be of interest (never tried it, no idea how it works...)
-* Metro Overhaul Mod
-    - remember to use the **Ghost Mode** (see [mod description](https://steamcommunity.com/sharedfiles/filedetails/?id=816260433))
-
-Once the workshop networks are removed from the map, save under a new name (don't overwrite the original save) and exit to main menu.
-
-> Note: If exiting to main menu takes you back to desktop, it's likely due to [Electric Roads](https://steamcommunity.com/sharedfiles/filedetails/?id=1689984220) mod.
-
-Now, go in to Content Manager and unsubscribe the unwanted workshop networks (under Assets or Mods section in Content Manager).
-
-Next, exit the game to desktop to flush out any lingering mod code or settings. Then relaunch the game.
+After doing that for all buildings, try loading the save again. If it works, save under new name and then it's up to you what you do with those buildings you just fixed/removed.
 
 # Fixed?
 
-If not, your save is probably lost. You should complain to Collossal Order / Paradox as this issue really needs dealing with in the base game already.
+If not, it's possible one of your mods is broken by missing networks. Most commonly it will be a mod that specifically deals with networks, such as MOM, Railway Replacer, Catenary Replacer, etc. Try disabling them, then exit to desktop, then relaunch game and try loading the save.
 
 Other issues? See: [[Troubleshooting]]
