@@ -38,7 +38,7 @@ If you can still load your save game successfully, it's best to remove the newor
         - For recent versions of MOM, you can alternatively use its **Ghost Mode**. For more info, see [workshop description page](https://steamcommunity.com/sharedfiles/filedetails/?id=816260433))
     * Network Extensions 2
 
-# Solution 2 - Fix a save broken by missing networks
+## Solution 2 - Fix a save broken by missing networks
 
 If your save game fails to load, due to missing networks...
 
@@ -52,7 +52,11 @@ If your save game fails to load, due to missing networks...
 
 If the save loads properly, save it under a new file name, then exit to desktop. It should work fine after that.
 
+#### Missing networks?
+
 If the save fails to load, look in the LSM asset report. You'll see a section about "Nets" or "Networks" which lists any missing network assets. Clicking on the links will take you to the workshop page where you can subscribe the asset and that might get your game running again (if so, refer to Solution 1 to remove those networks from the map then you can try unsubscribing them again).
+
+#### Required items missing?
 
 If it's still not loading, you might be missing some 'Required Items' that are necessary for your other mods/assets to work. This is particularly common with things like train, metro and tram stations, but it can affect other buildings too. The required items are listed in the sidebar on workshop mod and asset pages...
 
@@ -85,7 +89,7 @@ Once you identify a building that has a missing network, you can either:
 
 After doing that for all buildings, try loading the save again. If it works, save under new name and then it's up to you what you do with those buildings you just fixed/removed.
 
-# Fixed?
+## Fixed?
 
 If not, it's possible one of your mods is broken by missing networks. Most commonly it will be a mod that specifically deals with networks, such as MOM, Railway Replacer, Catenary Replacer, etc. Try disabling them, then exit to desktop, then relaunch game and try loading the save.
 
