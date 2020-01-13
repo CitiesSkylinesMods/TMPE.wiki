@@ -1,23 +1,36 @@
-> Article verified: June 2019
+> Article verified: January 2020
 
-# Symptom
+## Symptom
 
-A `System.StackOverflowException` error occurs and game might crash to desktop.
+One or both of the following:
 
-# Cause
+* A `System.StackOverflowException` error occurs and game might crash to desktop.
+* Log file might show `StackOverflowException` error
+
+# Causes
+
+We have identified two mods that cause this error:
 
 * Senior Citizens mod
+* Favorite Cims
 
-> Note: Mod author is still very active and it's likely this bug is now fixed.
+There is also a possibility that Procedual Objects mod can cause the error if there's a malformed font installed, although we haven't been able to confirm that yet.
 
-# Solutions
+## Solutions
+
+Senior Citizens mod:
 
 * Unsubscribe the [Nursing Homes for Senior Citizens](https://steamcommunity.com/sharedfiles/filedetails/?id=554232266) mod
 * Unsubscribe any assets it uses (retirement homes, nursing homes, hospice, etc)
-* Exit to desktop and restart the game
+* Exit to desktop then restart the game
 
-Fixed?
+Favorite Cims:
 
-If not, probably best to ask the internet - this isn't a TM:PE bug.
+* Unsubscribe the [Favorite Cims](https://steamcommunity.com/sharedfiles/filedetails/?id=426460372) mod
+* Exit to desktop then restart the game
+
+## Fixed?
+
+If not, ask for support in usual locations (Steam discussions, Discord, etc).
 
 Other issues? See: [[Troubleshooting]]
