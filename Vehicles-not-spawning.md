@@ -97,7 +97,7 @@ There's also some information in [this Steam discussion](https://steamcommunity.
 ### Still not working? Check budgets, mods and assets:
 
 * Remove any [[Broken Vehicle Assets]] and [[Broken Road Assets]]
-* Outside connections:
+* **Outside connections:**
     * [Cargo Info](https://steamcommunity.com/sharedfiles/filedetails/?id=1072157697) mod is broken since Industries DLC; prevents vehicles spawning on highways and causes [[Array Index - Symptom 7]] error.
     * Non-highway roads require the [Any Road Outside Connections](https://steamcommunity.com/sharedfiles/filedetails/?id=883332136) mod to work (and it will take some minutes after creating the connection before it starts working)
     * Non-vanilla rail tracks cannot be used as outside connections; ensure last few segments of rail outside connections are made with vanilla rail tracks, not workshop tracks
