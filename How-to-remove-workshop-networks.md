@@ -10,8 +10,6 @@ By "workshop networks" we mean any road, rail, metro, tram or monorail, or any s
 
 The game breaks when trying to load a save with missing networks.
 
-> The same happens with missing cims and vehicle assets too. You can use similar process to the solution below for dealing with those. Specifically, you must eradicate them from the map ([AVO mod](https://steamcommunity.com/sharedfiles/filedetails/?id=1548831935) allows you to do that) before saving game, and only then can you unsubscribe them.
-
 # Solution
 
 You have to eradicate the unwanted workshop networks from your save before you unsubscribe them...
