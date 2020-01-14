@@ -14,11 +14,14 @@ There are three branches of TM:PE, made by the same team:
 
 When you visit workshop page, you should see green **Subscribe** button. Click that and the mod will be downloaded and kept up-to-date automatically by Steam.
 
-However, if you play C:SL on **EA's Origin** game portal, or other similar portals, you'll have to manually download and install, and also do manual updates. See: [[Installing on Origin]]
-
 > AGAIN: **ONLY USE ONE VERSION OF TM:PE AT A TIME**
 >  
 > **Disabling other versions will not work, you have to _completely unsubscribe them_.**
+
+#### Not using Steam?
+
+* **EA's Origin or other similar portals**: See [[Installing on Origin]].
+* **Windows 10 store**: It's actually the Xbox console version of the game running on Windows, so it can't do mods, sorry!
 
 ## 2. Enable the mod
 
