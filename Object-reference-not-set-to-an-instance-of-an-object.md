@@ -1,4 +1,4 @@
-> Article verified: December 2019
+> Article verified: January 2020
 >  
 > Note: **Loading Screen Mod** "Safe Mode" options can sometimes recover from the error - see bottom of this page for details.
 
@@ -44,6 +44,7 @@ What we're interested in is the stuff that appears on the next few lines after t
     * Solution: Launch a meteorite in to the water where the Tsunami was happening. This has to be the best bug fix ever found. Thanks to steam user Darky for the tip!
 * `Rainfall.Hydraulics.updateDistrictAndDrainageGroup`
     * Caused by [Rainfall](https://steamcommunity.com/sharedfiles/filedetails/?id=698395457) mod, most likely due to missing [required assets](https://steamcommunity.com/workshop/filedetails/?id=698408622).
+    * Could be due to conflicts between Rainfall and other mods (namely any that affect water, weather or disasters).
 
 > There are reports that **Service Vehicles Manager** also causes object reference errors, although we haven't seen a log file to confirm.
 
