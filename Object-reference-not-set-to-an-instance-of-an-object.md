@@ -45,6 +45,8 @@ What we're interested in is the stuff that appears on the next few lines after t
 * `Rainfall.Hydraulics.updateDistrictAndDrainageGroup`
     * Caused by [Rainfall](https://steamcommunity.com/sharedfiles/filedetails/?id=698395457) mod, most likely due to missing [required assets](https://steamcommunity.com/workshop/filedetails/?id=698408622).
     * Could be due to conflicts between Rainfall and other mods (namely any that affect water, weather or disasters).
+* `ColossalFramework.UI.UIComponent.RebuildComponentOrder`
+    * If the stack trace in log mentions `at NetPicker`, it's the [Net Picker](https://steamcommunity.com/sharedfiles/filedetails/?id=1612012531) mod
 
 > There are reports that **Service Vehicles Manager** also causes object reference errors, although we haven't seen a log file to confirm.
 
