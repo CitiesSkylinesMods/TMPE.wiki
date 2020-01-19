@@ -82,6 +82,7 @@ We are seeking more savegames / log files to try and replicate the following bug
 * [[Outside connections not working]]
 * [[Population stuck at 0]]
 * [[Red cars everywhere]]
+* [[Floating vehicles]]
 * [[Vehicles not spawning]] -- industry, services, public transport
 
 ### Roads & Tracks
