@@ -21,3 +21,9 @@ To reduce cars floating to car parks, try moving car park to different side of r
 For vehicles floating around cargo and transit hubs, try unsubscribing Service Vehicle Selector or similar mods, then exit to desktop (flush the mod from RAM) and reload your save to see if that fixes it.
 
 For cims walking across the map, ensure there are public transit hubs that link to outside connections as tourists will use that if they can no longer find or reach their car.
+
+## Fixed?
+
+If not, try disabling various mods and workshop vehicles to see if that helps (if you find bugged mods or vehicles, please let us know so we can add to the list).
+
+Other issues? See: [[Troubleshooting]]
