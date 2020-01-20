@@ -91,6 +91,7 @@ We are seeking more savegames / log files to try and replicate the following bug
 * [[Change which side traffic drives on]]
 * [[Blue void showing near roads]] - also applies to paths, tracks, etc.
 * [[Flickering blue road building guides]]
+* [[Flying Trees]]
 * [[Section of road becomes blue void]]
 * [[Road LODs look ugly or glitching]] - can also cause massive "terrain spikes" on the map
 * [[Road texture flickers, or terrain showing through roads]] - also applies to paths, tracks, etc.
