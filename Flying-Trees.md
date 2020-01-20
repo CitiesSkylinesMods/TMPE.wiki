@@ -1,6 +1,7 @@
 ## Symptom
 
-* Trees are floating in the air ![Flying trees](https://i.imgur.com/Qrpgleb.png)
+* Trees are floating in the air
+![Flying trees](https://i.imgur.com/Qrpgleb.png)
 
 ## Cause
 
