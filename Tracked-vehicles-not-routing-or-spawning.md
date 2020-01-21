@@ -57,12 +57,13 @@ Where possible, try and avoid tiny segments, particularly if using mods such as 
 * Metro station should be _smaller_ than 192 meters long (try 144m to see if that works).
 * Ensure no sharp bends, they are particularly problematic with metro tracks!
 
-### Broken Nodes Bug
+### Broken and Ghost Nodes
 
 There's a bug in vanilla game that can affect path finding, causing vehicles not to spawn or to despawn.
 
 * Subscribe and enable [Broken Nodes Detector](https://steamcommunity.com/sharedfiles/filedetails/?id=1777173984)
-* Read it's mod description page to learn how to use it
+* The workshop page describes how to use it
+* Note that it now has extra features for finding and fixing ghost nodes, broken transport lines, etc - you'll see when you run it in-game.
 
 # Fixed?
 
