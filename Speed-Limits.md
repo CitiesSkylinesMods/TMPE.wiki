@@ -51,11 +51,9 @@ After choosing a speed, apply it to your roads and rails:
 * **Click** icons on the map to change their speed
 * **Click+Drag** along a series of segments to set their speed
 * **Shift+Click** to set the speed of all segments between two junctions
-* **Control+Click** to set the speed of individual lanes
+* **Control** (or **Cmd** on Macs) temporarily toggles between direction and lane-wise modes
 
-> Tip: If you're doing a lot of lane-specific speed limits, enable **Show lane-wise speed limits** in the floating panel.
-
-> Note: If setting the speed of a tram track that's part of a road, both the road and the tram track will be set to the same speed.
+> Note: When setting the speed of a tram track that's part of a road, both the road and the tram track will be set to the same speed.
 
 ### Deactivate
 
@@ -75,6 +73,14 @@ Press **Esc** or switch to any other tool when you're finished.
 
 # See Also
 
+Advanced - Policies:
+
 * [[Evacuation Bus Rules]]
-* [[Reckless Drivers]]
+
+Advanced - Roads:
+
 * [[Road Conditions]]
+
+Advanced - Vehicles:
+
+* [[Reckless Drivers]]
