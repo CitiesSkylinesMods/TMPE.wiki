@@ -1,4 +1,4 @@
-> This documentation is under construction
+> Article verified: January 2020
 
 Use this tool to set the maximum speed for:
 
@@ -49,8 +49,8 @@ After choosing a speed, apply it to your roads and rails:
 
 #### Default speeds:
 
-> * See [old documentation](https://tmpe.viathinksoft.com/wiki/index.php?title=Speed_limits#Default_speed_limits_per_road_type) for current implementation of default speeds
-> * See [Issue #12](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/12) for discussions about planned overhaul for default speed feature
+> * See [old documentation](https://tmpe.viathinksoft.com/wiki/index.php?title=Speed_limits#Default_speed_limits_per_road_type) for current implementation
+> * See [Issue #12](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/12) for details of how we hope to improve the feature
 
 ### Deactivate
 
