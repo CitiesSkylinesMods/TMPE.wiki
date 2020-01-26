@@ -1,4 +1,4 @@
-> Article verified: January 2020
+> Article verified: January 2020 - TM:PE v11.0
 
 Use this tool to set the maximum speed for:
 
@@ -16,9 +16,9 @@ Choose **Speed Limits** on the [[Toolbar]]:
 
 ![Speed limit button](https://i.imgur.com/9iZWRpN.png)
 
-> Tip: You can set a keyboard shortcut to activate the tool in the [[Keybinds]] [[Settings]].
-
 > Button missing? Enable **Speed Limits** in [[Maintenance]] settings.
+
+> Tip: You can set a keyboard shortcut to activate the tool in the [[Keybinds]] [[Settings]].
 
 ### Customise
 
