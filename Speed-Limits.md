@@ -8,8 +8,6 @@ Use this tool to set the maximum speed for:
 * Metro tracks
 * Train tracks
 
-You can set the speed for individual lanes, segments or even networks.
-
 ### Activate
 
 Choose **Speed Limits** on the [[Toolbar]]:
