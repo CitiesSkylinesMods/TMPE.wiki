@@ -14,7 +14,7 @@ You can set the speed for individual lanes, segments or even networks.
 
 Choose **Speed Limits** on the [[Toolbar]]:
 
-(todo: image)
+![Speed limit button](https://i.imgur.com/9iZWRpN.png)
 
 > Button missing? Enable **Speed Limits** in [[Maintenance]] settings.
 
@@ -22,7 +22,7 @@ Choose **Speed Limits** on the [[Toolbar]]:
 
 Current speed limits, for nearby roads and rails, are indicated on the map:
 
-(todo: image)
+![Speeds overlay](https://i.imgur.com/NnOCHKP.png)
 
 > To see the speeds for more distant roads and rails, scroll the camera towards them. Depending on camera position, you might need to zoom in a little.
 
@@ -30,7 +30,7 @@ Current speed limits, for nearby roads and rails, are indicated on the map:
 
 In the floating panel, **Click** to select the speed you want to use:
 
-(todo: image)
+![Speed palette](https://i.imgur.com/BcEfb6d.png)
 
 > The white circle with black stripes means "maximum possible speed".
 
