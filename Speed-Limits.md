@@ -73,14 +73,13 @@ Press **Esc** or switch to any other tool when you're finished.
 
 # See Also
 
-Advanced - Policies:
+Settings:
+
+* [[General]] - choose MPH speed icon style
+* [[Keybinds]] - choose shortcut to activate tool
+
+Advanced:
 
 * [[Evacuation Bus Rules]]
-
-Advanced - Roads:
-
-* [[Road Conditions]]
-
-Advanced - Vehicles:
-
 * [[Reckless Drivers]]
+* [[Road Conditions]]
