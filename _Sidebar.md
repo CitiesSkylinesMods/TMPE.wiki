@@ -22,7 +22,7 @@
 * [[Policies]]
 * [[Overlays]]
 * [[Maintenance]]
-* [[Keyboard]]
+* [[Keybinds]]
 * [Fine Tuning](./Global-Configuration)
 
 ### [[Toolbar]]:
