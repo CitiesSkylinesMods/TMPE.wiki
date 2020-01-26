@@ -34,8 +34,11 @@ In the floating panel, **Click** to select the speed you want to use:
 
 > The white circle with black stripes means "maximum possible speed".
 
-You'll notice there's also two checkboxes at the bottom of the panel:
+You'll notice there's a few other options at the bottom of the panel:
 
+* **Default speed limits:** Allows you to set default speed limits for roads and rails.
+    > * See [old documentation](https://tmpe.viathinksoft.com/wiki/index.php?title=Speed_limits#Default_speed_limits_per_road_type) for current implementation
+    > * See [Issue #12](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/12) for details of how we hope to improve the feature
 * **Show lane-wise speed limits:** When enabled, you can set the speed for each lane individually.
 * **Display speed limits as MPH instead of km/h:** When enabled, speeds will be shown in miles per hour (you can also choose from a few different speed icon styles in [[General]] [[Settings]].
 
@@ -51,11 +54,6 @@ After choosing a speed, apply it to your roads and rails:
 > Tip: If you're doing a lot of lane-specific speed limits, enable **Show lane-wise speed limits** in the floating panel.
 
 > Note: If setting the speed of a tram track that's part of a road, both the road and the tram track will be set to the same speed.
-
-#### Default speeds:
-
-> * See [old documentation](https://tmpe.viathinksoft.com/wiki/index.php?title=Speed_limits#Default_speed_limits_per_road_type) for current implementation
-> * See [Issue #12](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/12) for details of how we hope to improve the feature
 
 ### Deactivate
 
