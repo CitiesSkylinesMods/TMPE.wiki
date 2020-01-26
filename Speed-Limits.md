@@ -20,21 +20,26 @@ Choose **Speed Limits** on the [[Toolbar]]:
 
 ### Customise
 
-Current speed limits, for nearby roads and rails, are indicated on the map:
+When the tool is active, the current speeds are shown on the map:
 
 ![Speeds overlay](https://i.imgur.com/NnOCHKP.png)
 
 > To see the speeds for more distant roads and rails, scroll the camera towards them. Depending on camera position, you might need to zoom in a little.
 
-You will also see a floating panel listing available speeds to choose from...
-
-#### Choose a speed:
-
-In the floating panel, **Click** to select the speed you want to use:
+You'll also see a floating panel containing available speed options:
 
 ![Speed palette](https://i.imgur.com/BcEfb6d.png)
 
 > The white circle with black stripes means "maximum possible speed".
+
+Applying speeds works a bit like "copy and paste":
+
+* Click a button on the floating panel to copy its speed, then
+* Click icons on the map to paste that speed on to them
+
+> Note: When setting the speed of a tram track that's part of a road, both the road and the tram track will be set to the same speed.
+
+### Additional features
 
 You'll notice there's a few other options at the bottom of the panel:
 
@@ -44,16 +49,11 @@ You'll notice there's a few other options at the bottom of the panel:
 * **Show lane-wise speed limits:** When enabled, you can set the speed for each lane individually.
 * **Display speed limits as MPH instead of km/h:** When enabled, speeds will be shown in miles per hour
 
-#### Apply the speed:
+### Shortcuts
 
-After choosing a speed, apply it to your roads and rails:
-
-* **Click** icons on the map to change their speed
-* **Click+Drag** along a series of segments to set their speed
-* **Shift+Click** to set the speed of all segments between two junctions
-* **Control** (or **Cmd** on Macs) temporarily toggles between direction and lane-wise modes
-
-> Note: When setting the speed of a tram track that's part of a road, both the road and the tram track will be set to the same speed.
+* **Click + Drag** along several segments to paste the speed to each of them in turn
+* **Shift + Click** to paste the speed to all segments between two junctions
+* Hold **Control** (or **Cmd** on Macs) to temporarily toggle between direction and lane-wise modes; you can combine this with the other shortcuts above
 
 ### Deactivate
 
