@@ -42,7 +42,7 @@ You'll notice there's a few other options at the bottom of the panel:
     > * See [old documentation](https://tmpe.viathinksoft.com/wiki/index.php?title=Speed_limits#Default_speed_limits_per_road_type) for current implementation
     > * See [Issue #12](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/12) for details of how we hope to improve the feature
 * **Show lane-wise speed limits:** When enabled, you can set the speed for each lane individually.
-* **Display speed limits as MPH instead of km/h:** When enabled, speeds will be shown in miles per hour (you can also choose from a few different speed icon styles in [[General]] [[Settings]].
+* **Display speed limits as MPH instead of km/h:** When enabled, speeds will be shown in miles per hour
 
 #### Apply the speed:
 
@@ -75,7 +75,7 @@ Press **Esc** or switch to any other tool when you're finished.
 
 Settings:
 
-* [[General]] - choose MPH speed icon style
+* [[General]] - choose MPH speed icon style (British, German, USA)
 * [[Keybinds]] - choose shortcut to activate tool
 
 Advanced:
