@@ -34,6 +34,11 @@ In the floating panel, **Click** to select the speed you want to use:
 
 > The white circle with black stripes means "maximum possible speed".
 
+You'll notice there's also two checkboxes at the bottom of the panel:
+
+* **Show lane-wise speed limits:** When enabled, you can set the speed for each lane individually.
+* **Display speed limits as MPH instead of km/h:** When enabled, speeds will be shown in miles per hour (you can also choose from a few different speed icon styles in [[General]] [[Settings]].
+
 #### Apply the speed:
 
 After choosing a speed, apply it to your roads and rails:
