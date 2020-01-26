@@ -54,6 +54,7 @@ You'll notice there's a few other options at the bottom of the panel:
 * **Click + Drag** along several segments to paste the speed to each of them in turn
 * **Shift + Click** to paste the speed to all segments between two junctions
 * Hold **Control** (or **Cmd** on Macs) to temporarily toggle between direction and lane-wise modes; you can combine this with the other shortcuts above
+* If icons overlap, click the overlap to paste the speed to both of them at the same time; you can combine this with the other shorcuts above
 
 ### Deactivate
 
