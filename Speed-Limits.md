@@ -28,6 +28,8 @@ Current speed limits, for nearby roads and rails, are indicated on the map:
 
 > To see the speeds for more distant roads and rails, scroll the camera towards them. Depending on camera position, you might need to zoom in a little.
 
+You will also see a floating panel listing available speeds to choose from...
+
 #### Choose a speed:
 
 In the floating panel, **Click** to select the speed you want to use:
