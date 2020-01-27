@@ -9,14 +9,14 @@
 ### Screen recording
 
 * Use [bandicam](https://www.bandicam.com/downloads/) or similar screen recording app
-* Set capture area to be 636x358 pixels
+* Set capture area to be 637x358 pixels (Steam specifies 636x358, but 63**7**x358 seems to work better)
 * Clips should be no longer than 5-7 seconds
 
 ### Header and footer images
 
 * These will be overlayed on top of the video
-* Header: 636x50 pixels - should contain title and optionally an icon
-* Footer: 636x30 pixels - should contain brief interaction guide (eg. info about which mouse button or keyboard shortcut to use)
+* Header: 637x50 pixels - should contain title and optionally an icon
+* Footer: 637x30 pixels - should contain brief interaction guide (eg. info about which mouse button or keyboard shortcut to use)
 
 > TODO: Style guide
 
