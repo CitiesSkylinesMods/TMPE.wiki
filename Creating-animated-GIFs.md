@@ -1,0 +1,62 @@
+> This is a work in progress
+
+### Screen recording
+
+* Use [bandicam](https://www.bandicam.com/downloads/) or similar screen recording app
+* Set capture area to be 636x358 pixels
+* Clips should be no longer than 5-7 seconds
+
+### Header and footer images
+
+* These will be overlayed on top of the video
+* Header: 636x50 pixels - should contain title and optionally an icon
+* Footer: 636x30 pixels - should contain brief interaction guide (eg. info about which mouse button or keyboard shortcut to use)
+
+> TODO: Style guide
+
+### Conversion to GIF
+
+Uploading:
+
+* Upload the image to [Video to GIF](https://ezgif.com/video-to-gif)
+* Size: Original (up to 800px)
+* Frame rate: 5 (max 60 seconds)
+* Method: FFMPEG
+* Do _not_ select the 'Optimise for static background' checkbox
+
+Add header:
+
+* Use Overlay tool
+* Upload header image
+* Top: 0, Left: 0
+
+Add footer:
+
+* Use Overlay tool
+* Upload footer image
+* Top: 328, Left 0
+
+Optimise #1:
+
+* Use Optimise tool
+* Method: Remove duplicate frames
+* Fuzz: ~15% (higher if it doesn't degrade quality)
+
+Frames:
+
+* Use Frames tool
+* Set delay of first and last fames to 60
+* Loop count: 3
+
+Optimise #2:
+
+* Use Optimise tool
+* Method: Optimise transparency
+* Fuzz: ~15% (higher if it doesn't degrade quality)
+
+Optimise #3:
+
+* Use Optimise tool
+* Method: Use single colour table for all frames
+
+You should now have a nice small GIF that can be uploaded to workshop page or wiki.
