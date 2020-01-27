@@ -59,4 +59,7 @@ Optimise #3:
 * Use Optimise tool
 * Method: Use single colour table for all frames
 
-You should now have a nice small GIF that can be uploaded to workshop page or wiki.
+
+Save:
+
+* You should now have a nice small GIF that can be uploaded to workshop page or wiki :)
