@@ -52,7 +52,7 @@ Frames:
 
 * Use Frames tool
 * Set delay of first and last fames to 60
-* Loop count: 3
+* Loop count: Leave blank (unlimited)
 
 Optimise #2:
 
