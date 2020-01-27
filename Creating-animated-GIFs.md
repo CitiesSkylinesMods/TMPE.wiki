@@ -34,13 +34,13 @@ Add header:
 
 * Use Overlay tool
 * Upload header image
-* Top: 0, Left: 0
+* Left: 0, Top: 0
 
 Add footer:
 
 * Use Overlay tool
 * Upload footer image
-* Top: 328, Left 0
+* Left: 0, Top: 328 (or just drag the image to the bottom of the gif)
 
 Optimise #1:
 
