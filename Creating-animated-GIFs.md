@@ -46,7 +46,7 @@ Optimise #1:
 
 * Use Optimise tool
 * Method: Remove duplicate frames
-* Fuzz: ~15% (higher if it doesn't degrade quality)
+* Fuzz: ~30% (higher if it doesn't degrade quality)
 
 Frames:
 
