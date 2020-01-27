@@ -12,6 +12,11 @@
 * [[Documentation]]
 * [[Incompatible Mods List]]
 
+### Images and animations
+
+* Use PNG format for all textures
+* [[Creating animated GIFs]]
+
 ### Code changes
 
 * [[Dev Tools]]
