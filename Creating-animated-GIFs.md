@@ -1,5 +1,11 @@
 > This is a work in progress
 
+### Graphics quality
+
+* Subscribe and enable Dynamic Resolution mod
+* Set internal resolution to 250% (if your GPU can handle it; keep an eye on temperature!)
+* Ideally do the recording during in-game golden hour (that hour where the sun is in just the right spot to make everything look super nice)
+
 ### Screen recording
 
 * Use [bandicam](https://www.bandicam.com/downloads/) or similar screen recording app
