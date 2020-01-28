@@ -26,7 +26,7 @@ In rare cases you might get a `System.IO.IOException` with a log file showing th
 ```
 System.IO.IOException: Sharing violation on path D:\SteamLibrary\steamapps\common\Cities_Skylines\Cities_Data\TMPE.log
 at System.IO.FileStream..ctor (System.String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, Boolean anonymous, FileOptions options) [0x00000] in <filename unknown>:0 
-``
+```
 
 # Cause
 
