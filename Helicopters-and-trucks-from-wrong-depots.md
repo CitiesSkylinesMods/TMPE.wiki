@@ -7,11 +7,11 @@ One or both of the following happen:
 
 ## Causes
 
-This can be caused by broken mod or asset.
-
-_We are not aware of any TM:PE bugs causing this issue at presenet._
+This can be caused by broken mod (such as Service Vehicle Selector 2), vehicle asset (eg. wrong AI), or building asset (eg. wrong spawn points used).
 
 > Asset authors: If your vehicle exhibits this bug, try reconstructing it and re-upload to workshop (thanks Ninjanoobslayer for the tip!)
+
+_We are not aware of any TM:PE bugs causing this issue at presenet._
 
 ## Solutions
 
@@ -21,6 +21,7 @@ _We are not aware of any TM:PE bugs causing this issue at presenet._
     * See also: [Steam discussion](https://steamcommunity.com/app/255710/discussions/0/2666626567704943789/)
 * Do you have any mods that alter how services work?
     * Try disabling them, exit to desktop, then reload game to see if that fixes it.
+    * [Service Vehicle Selector 2](https://steamcommunity.com/sharedfiles/filedetails/?id=934994075) is known to cause the problem ([steam discussion](https://steamcommunity.com/app/255710/discussions/0/1742265730179840204/))
     * If that fixes it, please let us know which mod was causing the problem.
 
 > Note: To find recnetly subscribed or updated mods/assets:
