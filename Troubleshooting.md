@@ -56,7 +56,8 @@ We are seeking more savegames / log files to try and replicate the following bug
 * [[System.IO.IOException: Win32 IO returned 112]] - `TMPE.log` will be mentioned
     * On screen  you might see something like `The Mod ... [.dll files] has caused an error`
 * [[System.StackOverflowException]] (also sometimes without the `System.` bit)
-* [[System.Reflection.TargetInvocationException: ... TMPE.log is denined]]
+* [[System.Reflection.TargetInvocationException: ... TMPE.log is denined]] - or any other `TMPE.log` error
+    * Sometimes shown as `System.IO.IOException: Sharing violation`
 * [[boost filesystem path]]
 
 ### Public transport, and Cargo trains
