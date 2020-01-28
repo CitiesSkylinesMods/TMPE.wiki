@@ -21,8 +21,8 @@ _We are not aware of any TM:PE bugs causing this issue at presenet._
     * See also: [Steam discussion](https://steamcommunity.com/app/255710/discussions/0/2666626567704943789/)
 * Do you have any mods that alter how services work?
     * Try disabling them, exit to desktop, then reload game to see if that fixes it.
-    * [Service Vehicle Selector 2](https://steamcommunity.com/sharedfiles/filedetails/?id=934994075) is known to cause the problem ([steam discussion](https://steamcommunity.com/app/255710/discussions/0/1742265730179840204/))
     * If that fixes it, please let us know which mod was causing the problem.
+    * [Service Vehicle Selector 2](https://steamcommunity.com/sharedfiles/filedetails/?id=934994075) is known to cause the problem ([steam discussion](https://steamcommunity.com/app/255710/discussions/0/1742265730179840204/))
 
 > Note: To find recnetly subscribed or updated mods/assets:
 >  
