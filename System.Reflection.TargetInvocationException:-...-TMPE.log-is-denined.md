@@ -32,7 +32,7 @@ at System.IO.FileStream..ctor (System.String path, FileMode mode, FileAccess acc
 
 [#292](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/292): The `System.Exception` error is caused by faulty installation of the game on a different disk drive (ie. not Drive C:).
 
-The `System.IO.IOException` error can also be caused by incorrect move of game to different drive (see solution below), but it can sometimes also be caused by running out of disk space (similar issue to [[System.IO.IOException: Win32 IO returned 112]]).
+[#629](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/629): The `System.IO.IOException` error can also be caused by incorrect move of game to different drive (see solution below), but it can sometimes also be caused by running out of disk space (similar issue to [[System.IO.IOException: Win32 IO returned 112]]).
 
 # Solution
 
