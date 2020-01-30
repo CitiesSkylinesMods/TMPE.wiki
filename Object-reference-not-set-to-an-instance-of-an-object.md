@@ -47,9 +47,10 @@ What we're interested in is the stuff that appears on the next few lines after t
     * Could be due to conflicts between Rainfall and other mods (namely any that affect water, weather or disasters).
 * `ColossalFramework.UI.UIComponent.RebuildComponentOrder`
     * If the stack trace in log mentions `at NetPicker`, it's the [Net Picker](https://steamcommunity.com/sharedfiles/filedetails/?id=1612012531) mod
-* `VehicleEffects.VehicleEffectsMod.OnLevelUnloading`
+* `VehicleEffects.VehicleEffectsMod`
     * Caused by either [Vehicle Effects](https://steamcommunity.com/sharedfiles/filedetails/?id=780720853) or [Extra Vehicle Effects](https://steamcommunity.com/sharedfiles/filedetails/?id=815103125) mod(s) when trying to apply effects to a vehicle asset that is no longer available (unsubscribed or, in case of vanilla assets, skipped via Loading Screen Mod).
     * Solution: If you recently unsubscribed an vehicle asset, either resubscribe it or remove the effects definitions for it (usaully a separate mod). If you recently added some vanilla or DLC vehicles to the Loading Screen Mod `skip.txt`, try putting a `#` in front of those new entries and see if that fixes it. Usually it will be just one specific vehicle.
+    * If the error mentions `OnLevelUnloading` then it's probably some other mod that broke the loading process (and thus Vehicle Effects mod couldn't intialise properly so it breaks again when trying to de-initialise as game exits).
 
 > There are reports that **Service Vehicles Manager** also causes object reference errors, although we haven't seen a log file to confirm.
 
