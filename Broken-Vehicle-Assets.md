@@ -4,6 +4,10 @@
 
 If you know of a broken asset that's not on the list, please let us know!!
 
+### Potentially game breaking
+
+* [727-200 Freighter UPS](https://steamcommunity.com/sharedfiles/filedetails/?id=1562199538) - broken LOD aci followed by crash to dekstop
+
 ### Vehicle LODs Turn Black
 
 Troubleshooting guide: [[Shiny Black Vehicle LODs]]
