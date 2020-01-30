@@ -48,9 +48,11 @@ What we're interested in is the stuff that appears on the next few lines after t
 * `ColossalFramework.UI.UIComponent.RebuildComponentOrder`
     * If the stack trace in log mentions `at NetPicker`, it's the [Net Picker](https://steamcommunity.com/sharedfiles/filedetails/?id=1612012531) mod
 * `VehicleEffects.VehicleEffectsMod`
-    * Caused by either [Vehicle Effects](https://steamcommunity.com/sharedfiles/filedetails/?id=780720853) or [Extra Vehicle Effects](https://steamcommunity.com/sharedfiles/filedetails/?id=815103125) mod(s) when trying to apply effects to a vehicle asset that is no longer available (unsubscribed or, in case of vanilla assets, skipped via Loading Screen Mod).
+    * If the error mentions `OnLevelUnloading` then it's some other mod that broke the loading process (and thus Vehicle Effects mod couldn't intialise properly so it breaks again when trying to de-initialise as game exits). Solution: Find what the other mod caused the problem and fix that instead.
+    * Otherwise, it's issue with [Vehicle Effects](https://steamcommunity.com/sharedfiles/filedetails/?id=780720853) or [Extra Vehicle Effects](https://steamcommunity.com/sharedfiles/filedetails/?id=815103125) mod(s) when trying to apply effects to a vehicle asset that is no longer available (unsubscribed or, in case of vanilla assets, skipped via Loading Screen Mod).
     * Solution: If you recently unsubscribed an vehicle asset, either resubscribe it or remove the effects definitions for it (usaully a separate mod). If you recently added some vanilla or DLC vehicles to the Loading Screen Mod `skip.txt`, try putting a `#` in front of those new entries and see if that fixes it. Usually it will be just one specific vehicle.
-    * If the error mentions `OnLevelUnloading` then it's probably some other mod that broke the loading process (and thus Vehicle Effects mod couldn't intialise properly so it breaks again when trying to de-initialise as game exits).
+* `VanillaGarbageBinBlocker.PropManagerDataPatch.Prefix`
+    * This error occurs if you have [Garbage Bin Controller]() mod, but you skipped the `Garbage Bin` prefab with Loading Screen Mod's `skip.txt` file. Solution: Don't skip `Garbage Bin`.
 
 > There are reports that **Service Vehicles Manager** also causes object reference errors, although we haven't seen a log file to confirm.
 
