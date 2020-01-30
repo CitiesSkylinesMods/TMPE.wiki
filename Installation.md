@@ -6,27 +6,35 @@
 
 > IMPORTANT: You can only have one branch of TM:PE subscribed at a time. Every other version must be completely unsubscribed, not just disabled.
 
-There are three branches of TM:PE, made by the same team:
+There are to maintained branches of TM:PE, made by the same team:
 
 * **[TM:PE LABS](https://steamcommunity.com/sharedfiles/filedetails/?id=1637663252)** - This is best version for most users (unless you use mods by Klyte45 in which case use the ALPHA version)
 * **[TM:PE v11 ALPHA](https://steamcommunity.com/sharedfiles/filedetails/?id=1806963141)** - This is the very latest version with regular updates. It has much better compatibility with other mods
-* [TM:PE STABLE](https://steamcommunity.com/sharedfiles/filedetails/?id=583429740) - **Outdated** as LinuxFan hasn't been updating it: Use LABS or ALPHA version instead
+
+> Note: [TM:PE STABLE v10.20](https://steamcommunity.com/sharedfiles/filedetails/?id=583429740) is no longer maintained. Use LABS or ALPHA versions linked above.
 
 Which game portal do you use?
 
-* **Steam** (recommended): Visit the workshop page (linked above) and click green **Subscribe** button and it will download automatically. Steam will also automatically keep the mod updated when we release updates.
-* **EA's Origin or other similar game portals**: You must install manually; see [[Installing on Origin]].
+* **Steam** (recommended):
+    * Visit the workshop page (linked above) and click green **Subscribe** button and it will download automatically.
+    * Steam will also automatically keep the mod updated when we release updates.
+    * You will need to enable the mod (see next section)
+* **EA's Origin or other similar game portals**:
+    * You must install manually; see [[Installing on Origin]].
+    * You will have to manually update the mod each time a new release is made (just follow same process as when you installed it, but with new files)
+    * You will need to enable the mod (see next section)
 * **Windows 10 store**: It's actually just a port of the Xbox version of game, which doesn't allow mods :(
 
 ## 2. Enable the mod
 
 > AGAIN: **ONLY USE ONE VERSION OF TM:PE AT A TIME**
 >  
-> **Disabling other versions will not work, you have to _completely unsubscribe them_.**
+> **Disabling other versions will not work, you have to _completely unsubscribe them_ and always exit to desktop after changing mods to flush old mod code from RAM. If you don't you will get settings loss.**
 
 Once the mod has downloaded/installed:
 
 * Launch the game
+    * If the Paradox Launcher appears, choose **Play** (or whatever option takes you to the game Main Menu screen)
 * From the main menu, choose **Content Manager**
 * Choose **Mods** category in the sidebar ![Mods category](https://i.imgur.com/SvYD315.png)
 * Find **TM:PE** in the list
