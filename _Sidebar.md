@@ -52,17 +52,18 @@
 * [[Monorails]]
 
 Todo:
-    * [[Bus Lane Restrictions]]
-    * [[City and District Policies]]
-    * [[Enter Blocked Junctions]]
-    * [[Evacuation Bus Rules]]
-    * [[Flexible Bus Routing]]
-    * [[Heavy Truck Highway Rules]]
-    * [[Highway Junction Rules]]
-    * [[Lane Change at Junctions]]
-    * [[Prevent Unnecessary Transfers]]
-    * [[U-Turns at Junctions]]
-    * [[Unprotected Turns]]
+
+* [[Bus Lane Restrictions]]
+* [[City and District Policies]]
+* [[Enter Blocked Junctions]]
+* [[Evacuation Bus Rules]]
+* [[Flexible Bus Routing]]
+* [[Heavy Truck Highway Rules]]
+* [[Highway Junction Rules]]
+* [[Lane Change at Junctions]]
+* [[Prevent Unnecessary Transfers]]
+* [[U-Turns at Junctions]]
+* [[Unprotected Turns]]
 
 ### Advanced:
 
