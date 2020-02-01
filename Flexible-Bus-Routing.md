@@ -4,9 +4,7 @@ Use these techniques to make bus routing more flexible.
 
 ## Overview
 
-Busses, like all traffic, will follow your road rules and customisations.
-
-However, unlike most other road traffic, busses have to keep making stops at the edge (or middle, if using custom road assets) of the road. This can lead to situations where they have to drive around the block to do sufficient lane changes to reach a stop.
+Busses, like all traffic, will follow your road rules and customisations. However, this can lead to cumbersome routes if they are unable to make the required lane changes to directly approach their next stop; they might need to drive round the block to reach it.
 
 > ![Cumbersome bus route](https://i.imgur.com/3Boqd3y.png)
 > Busses going from A to B have to take detours because there is no lane changing point between A and the following junction. Since they are not allowed to ignore lane arrows, they have to approach B via a more complex, inconvient path.
@@ -15,12 +13,13 @@ However, unlike most other road traffic, busses have to keep making stops at the
 
 Enable **Busses may ignore lane arrows*** in [[Policies]] settings. This gives normal busses more lane changing opportunities at junctions (where three or more roads meet) and transitions (where two different types of road meet).
 
-> Tip: If you want the same for emergency evacuation busses, see: [[Evacuation Bus Rules]]
+> Tip: For evacuation busses, see: [[Evacuation Bus Rules]]
 
 If busses are still having to drive around the block, you'll have to add more nodes (where two segments of the same type of road meet):
 
 * Add a junction by connecting a road to an existing road; this creates a junction node. Then delete the newly added road; the junction node turns in to a normal node.
 * Alternatively, and more easily, install [Elektrix's Road Tools](https://steamcommunity.com/sharedfiles/filedetails/?id=1645781000) mod which includes a tool for adding nodes.
+* For more information on nodes, see; [[Nodes, Segments, Lanes]]
 
 Each node provides additional lane changing opportunities for your busses.
 
@@ -50,6 +49,7 @@ Advanced:
 * [[Bus Lane Restrictions]] - prevent trucks and cars from using bus lanes
 * [[Evacuation Bus Rules]]
 * [[Vehicle Restriction Aggression]]
+* [[Nodes, Segments, Lanes]]
 
 [[Troubleshooting]]:
 
