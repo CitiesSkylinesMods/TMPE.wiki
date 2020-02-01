@@ -1,4 +1,4 @@
-> The old wiki is still online at: [https://tmpe.viathinksoft.com/wiki/](https://tmpe.viathinksoft.com/wiki/)
+> This GitHub wiki is still under construction. You can view the old wiki at: [https://tmpe.viathinksoft.com/wiki/](https://tmpe.viathinksoft.com/wiki/)
 
 <p align="center"><img src="https://user-images.githubusercontent.com/16494272/59316295-ee189d00-8c7a-11e9-93a2-266292b6f3e9.png" width="740" height="232" /></p>
 
