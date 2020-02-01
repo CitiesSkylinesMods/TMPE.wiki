@@ -157,7 +157,5 @@ Having problems? See these troubleshooting guides:
 
 Advanced:
 
-* [[Bus Lane Restrictions]] - prevent trucks and cars from using bus lanes
-* [[Evacuation Bus Rules]]
 * [[Vehicle Restriction Aggression]]
 * [[Nodes, Segments, Lanes]]
