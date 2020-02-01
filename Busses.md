@@ -81,7 +81,7 @@ Routes between bus stops will generally prefer road-defined bus lanes over norma
     * It doesn't actually ban them; it imposes a penalty that makes the lane look less desirable
 * Use the [[Speed Limits]] tool; the pathfinder prefers faster lanes more than slower lanes
 
-> Tip: You can use [[Vehicle Restricions]] to turn any normal lane in to a pseudo bus lane by banning cars and trucks from that lane. Note, however, that the bus routes won't automatically be attracted to pseudo bus lanes like they would with real road-defined bus lanes.
+> Tip: You can use [[Vehicle Restrictions]] to turn any normal lane in to a pseudo bus lane by banning cars and trucks from that lane. Note, however, that the bus routes won't automatically be attracted to pseudo bus lanes like they would with real road-defined bus lanes.
 
 ## Lane changes
 
