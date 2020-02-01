@@ -16,7 +16,7 @@ First, if you use bus lane roads, enable **Ban private cars and trucks on bus la
 
 Next, if your busses are taking weird routes, enable **Busses may ignore lane arrows*** in [[Policies]] settings. This gives normal busses more lane changing opportunities at junctions (where three or more roads meet) and transitions (where two different types of road meet).
 
-If you want the same for emergency evacuation busses, enable **Evacuation busses may ignore traffic rules** in [[Policies]] settings.
+> Tip: If you want the same for emergency evacuation busses, see: [[Evacuation Bus Rules]]
 
 If busses are still having to drive around the block, you'll have to add more nodes (where two segments of the same type of road meet):
 
