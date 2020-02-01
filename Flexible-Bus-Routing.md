@@ -28,6 +28,9 @@ Each node provides additional lane changing opportunities for your busses.
 **Does this affect frame rate or cause lag?**
 > No. In fact, facilitating shorter routes will _reduce_ CPU workload and make bus routes more effective (less wait time) which in turn will encourage more cims to use the bus route.
 
+**Will they ignore [[Lane Connector]] customisations?**
+> No. If you use lane connectors, busses must always adhere to those regardless of policy settings.
+
 **Are there any side effects?**
 > If you add more nodes, that can alter nearby RICO zoning and might cause some growable buildings to despawn.
 
