@@ -44,7 +44,12 @@
 
 ### Guides:
 
-* [[Bus Routing]]
+* [[Busses]]
+* [[Taxis]]
+* [[Trams]]
+* [[Trains]]
+* [[Metros]]
+* [[Monorails]]
 
 Todo:
     * [[Bus Lane Restrictions]]
