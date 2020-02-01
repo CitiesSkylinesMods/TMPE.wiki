@@ -15,11 +15,11 @@ Enable **Busses may ignore lane arrows*** in [[Policies]] settings. This gives n
 
 > Tip: For evacuation busses, see: [[Evacuation Bus Rules]]
 
-If busses are still having to drive around the block, you'll have to add more nodes (where two segments of the same type of road meet):
+If busses are still having to drive around the block, you'll have to provide more lane changing opportunities by adding more nodes:
 
 * Add a junction by connecting a road to an existing road; this creates a junction node. Then delete the newly added road; the junction node turns in to a normal node.
 * Alternatively, and more easily, install [Elektrix's Road Tools](https://steamcommunity.com/sharedfiles/filedetails/?id=1645781000) mod which includes a tool for adding nodes.
-* For more information on nodes, see; [[Nodes, Segments, Lanes]]
+* For more information on nodes, see: [[Nodes, Segments, Lanes]]
 
 Each node provides additional lane changing opportunities for your busses.
 
