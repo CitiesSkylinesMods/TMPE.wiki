@@ -10,23 +10,23 @@ Segments are pieces of road or track. Each segment has a node at both ends, and 
 
 ![Segment with node either end](https://imgur.com/gXKfyae.png)
 
-For a given road or rail asset, there are usually several types of segment:
+Depending on the road or track asset used, there will be several styles of segment available:
 
-* **Ground** (G) - this is the most common, where the segment is at ground level
-* **Elevated** (E) - the segment is raised above ground a little
-* **Bridge** (B) - the segment can be raised higher and span longer distances
-* **Slope** (S) - the transition between ground and tunnel
-* **Tunnel** (T) - the segment is underground
+* **Ground** (G) - segment follows or flattens the terrain
+* **Elevated** (E) - small raised section or short bridge
+* **Bridge** (B) - robust bridge, can span long distances
+* **Slope** (S) - transition between ground and tunnel
+* **Tunnel** (T) - fully underground
 
 > Tip: For great looking bridges, try this sequence of segments: GEBEG (depends on the particular road as to how well it works)
+
+## Lanes
 
 The segment will consist of one or more lanes, either in one or both directions:
 
 * **One-way** - all the lanes go in the same direction
 * **Two-way** - there are lanes in both directions
 * **Asymmetric** - like two-way, but one direction has more lanes than the other
-
-## Lanes
 
 todo
 
