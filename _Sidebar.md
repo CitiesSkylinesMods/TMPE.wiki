@@ -42,16 +42,11 @@
     * [[Toggle Despawn]]
 * [[Shortcuts]]
 
-### Advanced:
+### Guides:
 
-* AIs:
-    * [[Vehicle AI]]
-    * [[Parking AI]]
-* Info Views:
-    * [Public Transport](./Public-Transport-Info-View)
-    * [Traffic](./Traffic-Info-View)
-    * [Traffic Routes](./Traffic-Routes-Info-View)
-* Policies:
+* [[Bus Routing]]
+
+Todo:
     * [[Bus Lane Restrictions]]
     * [[City and District Policies]]
     * [[Enter Blocked Junctions]]
@@ -63,6 +58,16 @@
     * [[Prevent Unnecessary Transfers]]
     * [[U-Turns at Junctions]]
     * [[Unprotected Turns]]
+
+### Advanced:
+
+* AIs:
+    * [[Vehicle AI]]
+    * [[Parking AI]]
+* Info Views:
+    * [Public Transport](./Public-Transport-Info-View)
+    * [Traffic](./Traffic-Info-View)
+    * [Traffic Routes](./Traffic-Routes-Info-View)
 * Roads:
     * [[Road Conditions]]
     * [[Vehicle Restriction Aggression]]
