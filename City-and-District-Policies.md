@@ -1,6 +1,6 @@
 > Article verified: February 2020
 
-> Looking for TM:PE [[settings]]? See: [[Policies]]
+> Looking for TM:PE settings? See: [[Policies]]
 
 # Overview
 
@@ -157,10 +157,21 @@ The [vanilla game and DLC policies](https://skylines.paradoxwikis.com/Policies) 
 
 ## See also:
 
-Settings:
+[[Settings]]:
 
 * [[Gameplay]]
 * [[Policies]]
+
+[[Toolbar]]:
+
+* [[Parking Restrictions]]
+* [[Vehicle Restrictions]]
+
+Info views:
+
+* [[Public Transport]]
+* [[Traffic]]
+* [[Traffic Routes]]
 
 Mods:
 
