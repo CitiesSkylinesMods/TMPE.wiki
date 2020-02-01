@@ -1,16 +1,16 @@
+> Verified: February 2020
+
 Use these techniques to make bus routing more flexible.
 
-# Overview
+## Overview
 
 Busses, like all traffic, will follow your road rules and customisations.
 
-However, unlike most other road traffic, busses have to keep making stops at the edge (or middle, if using custom road assets) of the road.
+However, unlike most other road traffic, busses have to keep making stops at the edge (or middle, if using custom road assets) of the road. This can lead to unusual situations where they have to drive around the block to do sufficient lane changes to reach a stop, like this:
 
-This can lead to unusual situations where they have to drive around the block to do sufficient lane changes to reach a stop, like this:
+![Cumbersome bus route](https://i.imgur.com/3Boqd3y.png)
 
-(todo: image)
-
-# Customise
+## Customise
 
 First, if you use bus lane roads, enable **Ban private cars and trucks on bus lanes** in [[Policies]] settings to reduce traffic density and congestion on those lanes.
 
@@ -25,7 +25,7 @@ If busses are still having to drive around the block, you'll have to add more no
 
 Each node provides additional lane changing opportunities for your busses.
 
-# FAQ
+## FAQ
 
 **Does this affect frame rate or cause lag?**
 > No.
@@ -33,7 +33,7 @@ Each node provides additional lane changing opportunities for your busses.
 **Are there any other side effects?**
 > Adding nodes can alter nearby RICO zoning and might cause some growable buildings to despawn.
 
-# Also
+## See Also
 
 [[Toolbar]]:
 
