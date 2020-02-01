@@ -49,7 +49,12 @@ Routes have several settings which you can customise:
 
 > Tip: You can use [IPT](https://steamcommunity.com/sharedfiles/filedetails/?id=928128676) or [TLM](https://steamcommunity.com/sharedfiles/filedetails/?id=1312767991) mod (only one, not both) if you need more advanced customisation options.
 
-To customise a route, either go in to **Info Views > Transport Routes** and click the magnifying glass on the bus row, or click any bus on the road and choose **Line Details** from it's info panel. Note that on the line details screen, you can click individual stops to see more information about them and even rename them.
+To customise a route:
+
+* Open **Info Views > Transport Routes** and click the magnifying glass on the bus row
+* Alternatively, click any bus on the road and choose **Line Details** from it's info panel
+
+Note that on the line details screen, you can click individual stops to see more information about them and even rename them.
 
 ## Bus jams
 
@@ -85,9 +90,11 @@ Busses will often need to change lanes several times to achieve the most direct 
 > ![Cumbersome bus route](https://i.imgur.com/3Boqd3y.png)
 > The bus travelling from A to B couldn't change lane, so it had to take a detour around the block.
 
-If [[Lane Arrows]] are preventing busses from taking a more direct route, you can enable **Busses may ignore lane arrows** in [[Policies]] settings. This allows busses to ignore lane arrows at junctions so they have more freedom to change lanes.
+If [[Lane Arrows]] are preventing passenger and sightseeing busses from taking a more direct route, you can enable **Busses may ignore lane arrows** in [[Policies]] settings; it allows those busses to ignore lane arrows at junctions so they have more freedom to change lanes.
 
-You can also add additional 'nodes' along the route to provide more opportunities for lane changes:
+For evacuation busses, you can enable **Evacuation busses may ignore traffic rules** in [[Policies]] settings. This causes evacuation busses to behave like [[Reckless Drivers]] that ignore lane arrows, priority signs, speed limits and even traffic lights - they'll do whatever it takes to reach the next stop as quickly as possible, even if there's collapsing buildings and destroyed roads!
+
+You can also provide more places where vehicles can change lanes by adding additional nodes to your road network:
 
 * Add a junction by connecting a road to an existing road; this creates a junction node. Then delete the newly added road; the junction node turns in to a normal node.
 * Alternatively, and more easily, install [Elektrix's Road Tools](https://steamcommunity.com/sharedfiles/filedetails/?id=1645781000) mod which includes a tool for adding nodes.
@@ -95,24 +102,45 @@ You can also add additional 'nodes' along the route to provide more opportunitie
 
 ## Waiting times
 
-If cims are left waiting at a bus stop for too long, the bus route will become less desirable and they'll start looking for other ways to travel around the city:
+If cims are left waiting at a bus stop for too long, the bus route will become less popular and cims will start finding alternative routes (often in their cars). To fix that:
 
 * Optimise your routes using bus lanes and make sure there are enough places to change lanes
 * Add more busses to the route (increase budgets) to reduce waiting times
+* Get some bigger busses from the Steam Workshop that can carry more people
 * The [[Public Transport Info View]] shows buildings that are difficult to reach via public transport
 * The [Real Time](https://steamcommunity.com/sharedfiles/filedetails/?id=1420955187) mod makes cims cancel their journey if the bus takes too long to arrive
 * The [Stops & Stations](https://steamcommunity.com/sharedfiles/filedetails/?id=1776052533) mod can be used to discourage cims from using busy stops
 
+## Bus stations, terminals and hubs
+
+If you want to connect two or more bus routes, there's various ways you can achieve that...
+
+The most obvious way is to simply make multiple routes have a bus stop at the exact same place. While the passenger doesn't need to do any walking, it makes it really difficult for you to see which bus they are waiting for - which, in turn, makes it difficult spot stops with long waiting times.
+
+So, you could place several stops close to each other, but not directly on top of each other. This makes it much easier to see what bus cims are waiting for, but it adds some delay to their journeys and can get in the way of roadside parking or cycle lanes.
+
+Alternatively, you could make a custom bus station - several bus-only roads in parallel, maybe with bridges so the cims don't get run over trying to cross the bus roads. This separates out the bus stops from the main road network, and it's great if you like detailing as you can customise it any way you want. However, it also takes up a lot of space!
+
+If you want to shrink a bus station down to a smaller size, you can use bus terminals - buildings that contain several ready-made bus stops. The game has a strong prefernece for these buildings, as it allows cims to change between bus routes with minimal impact on the surrounding traffic.
+
+But what if they want to change from a bus line to some other type of public transport? That's where transport hubs come in - they are similar to a bus terminal, but they include other types of transport too, such as a ferry stop or train stop. Again, the game prefers these hubs because they separate route transfers away from surrounding traffic.
+
 ## FAQ
 
 **Does this affect frame rate or cause lag?**
-> No. In fact, facilitating shorter routes will _reduce_ CPU workload and make bus routes more effective (less wait time) which in turn will encourage more cims to use the bus route.
+> No. If you optimise your bus routes (use bus lanes, ensure enough lane changes can be made, etc.) you can acutally _reduce_ CPU load by making pathfinding easier between stops.
 
-**Will they ignore [[Lane Connector]] customisations?**
+**Can busses ignore [[Lane Connectors]]?**
 > No. If you use lane connectors, busses must always adhere to those regardless of policy settings.
 
-**Are there any side effects?**
-> If you add more nodes, that can alter nearby RICO zoning and might cause some growable buildings to despawn.
+## Troubleshooting
+
+Having problems? See these troubleshooting guides:
+
+* [[Busses are using weird routes]]
+* [[Busses not spawning from depots]]
+* [[Cims not using public transport]]
+* [[Transport vehicles stuck on boarding]]
 
 ## See Also
 
@@ -133,8 +161,3 @@ Advanced:
 * [[Evacuation Bus Rules]]
 * [[Vehicle Restriction Aggression]]
 * [[Nodes, Segments, Lanes]]
-
-[[Troubleshooting]]:
-
-* [[Busses are using weird routes]]
-* [[Cims not using public transport]]
