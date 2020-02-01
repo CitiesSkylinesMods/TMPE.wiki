@@ -11,7 +11,7 @@ Busses, like all traffic, will follow your road rules and customisations. Howeve
 
 ## Customise
 
-Enable **Busses may ignore lane arrows*** in [[Policies]] settings. This gives normal busses more lane changing opportunities at junctions (where three or more roads meet) and transitions (where two different types of road meet).
+Enable **Busses may ignore lane arrows** in [[Policies]] settings. This gives normal busses more lane changing opportunities at junctions (where three or more roads meet) and transitions (where two different types of road meet).
 
 > Tip: For evacuation busses, see: [[Evacuation Bus Rules]]
 
