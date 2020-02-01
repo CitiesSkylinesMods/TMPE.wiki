@@ -38,8 +38,6 @@ Busses loop around a predefined bus route consisting of two or more bus stops, v
 
 The route is defined by the order in which you define stops on that route. Between each stop the pathfinder finds the best route to the next stop. You can drag stops to move them, or right-click to delete them.
 
-> Tip: You can fix broken routes with the [Broken Nodes Detector](https://steamcommunity.com/sharedfiles/filedetails/?id=1777173984) mod.
-
 Routes have several settings which you can customise:
 
 * **Line color** - Most bus vehicles will change color to match the line color
@@ -141,6 +139,8 @@ Having problems? See these troubleshooting guides:
 * [[Busses not spawning from depots]]
 * [[Cims not using public transport]]
 * [[Transport vehicles stuck on boarding]]
+
+> Tip: You can find and remove broken routes and stops with the [Broken Nodes Detector](https://steamcommunity.com/sharedfiles/filedetails/?id=1777173984) mod.
 
 ## See Also
 
