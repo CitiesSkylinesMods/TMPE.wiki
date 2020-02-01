@@ -44,12 +44,28 @@
 
 ### Guides:
 
-* [[Busses]]
-* [[Taxis]]
-* [[Trams]]
-* [[Trains]]
-* [[Metros]]
-* [[Monorails]]
+* Info Views:
+    * [Public Transport](./Public-Transport-Info-View)
+    * [Traffic](./Traffic-Info-View)
+    * [Traffic Routes](./Traffic-Routes-Info-View)
+* Roads:
+    * [[Nodes, Segments, Lanes]]
+    * [[Road Conditions]]
+    * [[Roundabouts]]
+    * [[Vehicle Restriction Aggression]]
+* Public Transport:
+    * [[Busses]]
+    * [[Taxis]]
+    * [[Trams]]
+    * [[Trains]]
+    * [[Metros]]
+    * [[Monorails]]
+* Vehicles:
+    * [[Dynamic Lane Selection]] (DLS)
+    * [[Individual Driving Styles]]
+    * [[Parking AI]]
+    * [[Reckless Drivers]]
+    * [[Vehicle AI]]
 
 Todo:
 
@@ -62,31 +78,9 @@ Todo:
 * [[U-Turns at Junctions]]
 * [[Unprotected Turns]]
 
-### Advanced:
-
-* AIs:
-    * [[Vehicle AI]]
-    * [[Parking AI]]
-* Info Views:
-    * [Public Transport](./Public-Transport-Info-View)
-    * [Traffic](./Traffic-Info-View)
-    * [Traffic Routes](./Traffic-Routes-Info-View)
-* Roads:
-    * [[Road Conditions]]
-    * [[Vehicle Restriction Aggression]]
-    * [[Nodes, Segments, Lanes]]
-* Vehicles:
-    * [[Dynamic Lane Selection]] (DLS)
-    * [[Individual Driving Styles]]
-    * [[Reckless Drivers]]
-
 ### For Creators:
 
 * [CSL Modding Info](https://cslmodding.info)
 * [[Notes for Asset Creators]]
 * [[Vanilla Capacities]]
 * [[Contributing]] to TMPE
-
-### Other:
-
-* [[Roundabouts]]
