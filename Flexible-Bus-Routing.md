@@ -12,16 +12,16 @@ This can lead to unusual situations where they have to drive around the block to
 
 # Customise
 
-First, if you use bus lane roads, enable **Ban private cars and trucks on bus lanes** in [[Policies and Restrictions]] settings to reduce traffic density and congestion on those lanes.
+First, if you use bus lane roads, enable **Ban private cars and trucks on bus lanes** in [[Policies]] settings to reduce traffic density and congestion on those lanes.
 
-Next, if your busses are taking weird routes, enable **Busses may ignore lane arrows*** in [[Policies and Restrictions]] settings. This gives normal busses more lane changing opportunities at junctions (where three or more roads meet) and transitions (where two different types of road meet).
+Next, if your busses are taking weird routes, enable **Busses may ignore lane arrows*** in [[Policies]] settings. This gives normal busses more lane changing opportunities at junctions (where three or more roads meet) and transitions (where two different types of road meet).
 
-If you want the same for emergency evacuation busses, enable **Evacuation busses may ignore traffic rules** in [[Policies and Restrictions]] settings.
+If you want the same for emergency evacuation busses, enable **Evacuation busses may ignore traffic rules** in [[Policies]] settings.
 
 If busses are still having to drive around the block, you'll have to add more nodes (where two segments of the same type of road meet):
 
 * Add a junction by connecting a road to an existing road; this creates a junction node. Then delete the newly added road; the junction node turns in to a normal node.
-* Alternatively, and more easily, install [Elektrix's Road Tools](https://steamcommunity.com/sharedfiles/filedetails/?id=1645781000) mod, which includes a tool for adding nodes.
+* Alternatively, and more easily, install [Elektrix's Road Tools](https://steamcommunity.com/sharedfiles/filedetails/?id=1645781000) mod which includes a tool for adding nodes.
 
 Each node provides additional lane changing opportunities for your busses.
 
