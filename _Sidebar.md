@@ -53,11 +53,8 @@
 
 Todo:
 
-* [[Bus Lane Restrictions]]
 * [[City and District Policies]]
 * [[Enter Blocked Junctions]]
-* [[Evacuation Bus Rules]]
-* [[Flexible Bus Routing]]
 * [[Heavy Truck Highway Rules]]
 * [[Highway Junction Rules]]
 * [[Lane Change at Junctions]]
