@@ -8,7 +8,7 @@
 
 A node is a point on a route connected to one or more segments.
 
-### Orphan nodes
+### Orphan/Ghost nodes
 
 Nodes should always be connected to at least one segment. However, due to issues with some mods (usually anarchy mods), it's possible to get nodes that aren't connected to anything. These are known as "orphan nodes".
 
@@ -20,7 +20,7 @@ Orphan nodes can cause problems with the game.
 
 A node connected to only one segment:
 
-> todo: image
+![Terminal node](https://i.imgur.com/PqesVmW.png)
 
 Roads:
 
