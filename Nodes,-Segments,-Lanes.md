@@ -4,6 +4,32 @@
 
 > todo: brief summary of segments, lanes (incoming, outgoing), nodes
 
+## Segments
+
+Segments are pieces of road or track. Each segment has a node at both ends, and may curve and/or elevate between those two nodes.
+
+![Segment with node either end](https://imgur.com/gXKfyae.png)
+
+For a given road or rail asset, there are usually several types of segment:
+
+* **Ground** (G) - this is the most common, where the segment is at ground level
+* **Elevated** (E) - the segment is raised above ground a little
+* **Bridge** (B) - the segment can be raised higher and span longer distances
+* **Slope** (S) - the transition between ground and tunnel
+* **Tunnel** (T) - the segment is underground
+
+> Tip: For great looking bridges, try this sequence of segments: GEBEG (depends on the particular road as to how well it works)
+
+The segment will consist of one or more lanes, either in one or both directions:
+
+* **One-way** - all the lanes go in the same direction
+* **Two-way** - there are lanes in both directions
+* **Asymmetric** - like two-way, but one direction has more lanes than the other
+
+## Lanes
+
+todo
+
 ## Nodes
 
 A node is a point on a route connected to one or more segments.
@@ -116,28 +142,6 @@ Level crossing nodes are similar to junction nodes, however they only occur at g
 > todo: image
 
 Level crossings get a special traffic light that is combined with a barrier. Only one type of traffic can flow at a time, either the road vehicles or the tracked vehicles. When tracked vehicles are given right of way, the barriers close and road traffic must stop.
-
-## Segments
-
-Segments are pieces of road or track, joined together by nodes. Each segment has the ability to curve in one direction and each end has a node. The nodes can be different heights and, if so, the segment will be angled up or down accordingly.
-
-For a given road or rail asset, there are usually several types of segment:
-
-* Ground - this is the most common, where the segment is at ground level
-* Elevated - the segment is raised above ground a little
-* Bridge - the segment can be raised higher and span longer distances
-* Slope - the transition between ground and tunnel
-* Tunnel - the segment is underground
-
-The segment will consist of one or more lanes, either in one or both directions:
-
-* One-way - all the lanes go in the same direction
-* Two-way - there are lanes in both directions
-* Asymmetrical - like two-way, but one direction has more lanes than the other
-
-## Lanes
-
-todo
 
 ## See also
 
