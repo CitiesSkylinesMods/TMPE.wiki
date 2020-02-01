@@ -1,6 +1,6 @@
 > Article verified: February 2020
 
-> Looking for TM:PE policies [[settings]]? See: [[Policies]]
+> Looking for TM:PE [[settings]]? See: [[Policies]]
 
 # Overview
 
