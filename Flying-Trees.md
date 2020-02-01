@@ -16,6 +16,8 @@ _Thanks to Discord user **nilepereiraa** for this tip._
 
 Remove one of the mods, exit the game to desktop and then reload your save, it should be fixed.
 
+> Tip: You can use [Prop and Tree Anarchy](https://steamcommunity.com/sharedfiles/filedetails/?id=593588108) mod as an alternative to Tree Snapping mod ;)
+
 ## Fixed?
 
 If not you might need to drag-select all the trees with Move It! mod and then align them to terrain.
