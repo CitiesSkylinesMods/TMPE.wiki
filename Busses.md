@@ -6,8 +6,6 @@ This guide covers **passenger, sightseeing tour, and evacuation bus** services i
 
 Busses are an important component of any public transport system becuase they are extremely flexible, both in terms of capacity and routing.
 
-## Bus types
-
 In Cities: Skylines, there are three main types of bus:
 
 * **Passenger bus** - used by cims and tourists to travel around the city
