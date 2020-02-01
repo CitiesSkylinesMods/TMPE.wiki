@@ -6,7 +6,7 @@ By default, evacuation busses will adhere to your road customisations and rules 
 
 While this makes their routes predictable, it can cause problems during a disaster. Roads can become damaged or blocked, and the evacuation bus might not be able to reach its stops or the emergency shelter.
 
-To overcome this issue you can allow evacuation busses to ignore rules, in which case they'll act more like a [[reckless driver]]: They will ignore [[Stop, Yield, Priority]] signs, [[lane arrows]], [[traffic lights]] and [[speed limits]].
+To overcome this issue you can allow evacuation busses to ignore rules, in which case they'll act like [[reckless drivers]]: They will ignore [[Priority, Yield, Stop]] signs, [[Lane Arrows]], [[traffic lights]] and [[Speed Limits]].
 
 > Imagine Sandra Bullock is driving the bus. ("Speed", 1994)
 
