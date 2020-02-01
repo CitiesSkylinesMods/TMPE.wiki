@@ -22,25 +22,29 @@ Depending on the road or track asset used, there will be several styles of segme
 
 ## Lanes
 
-The segment will consist of one or more lanes, either in one or both directions:
+Segments contain one or more lanes, on which vehicles can travel.
 
-* **One-way** - all the lanes go in the same direction
-* **Two-way** - there are lanes in both directions
-* **Asymmetric** - like two-way, but one direction has more lanes than the other
+![Lanes](https://imgur.com/b3c9bC9)
 
-todo
+There are three configurations for lanes:
+
+* **One-way** - all lanes travel in one direction
+* **Two-way** - equal number of lanes in each direction
+* **Asymmetric** - different number of lanes in each direction
 
 ## Nodes
 
 A node is a point on a route connected to one or more segments.
 
-### Orphan/Ghost nodes
+### Ghost nodes
 
-Nodes should always be connected to at least one segment. However, due to issues with some mods (usually anarchy mods), it's possible to get nodes that aren't connected to anything. These are known as "orphan nodes".
+Nodes should always be connected to at least one segment. However, due to issues with some mods (usually anarchy mods), it's possible to get nodes that aren't connected to anything. These are known as "orphan nodes" or "ghost nodes".
 
-Orphan nodes can cause problems with the game.
+![Ghost node](https://imgur.com/1KcJ8Vo.png)
 
-> todo: create troubleshooting guide showing how to detect and/or remove orphan nodes
+Ghost nodes are problematic because most mods don't expect them to exist, so they'll crash the game (or spam annoying `Array index` erors) if they encounter one.
+
+Use [Broken Nodes Detector](https://steamcommunity.com/sharedfiles/filedetails/?id=1777173984) mod to find and automatically remove ghost nodes.
 
 ### Terminal nodes
 
