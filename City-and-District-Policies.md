@@ -55,6 +55,7 @@ The [vanilla game and DLC policies](https://skylines.paradoxwikis.com/Policies) 
 
 * **Ad campaign (Concerts)**
     * Advertise the Festival to attract more visitors
+    * Make sure you have good public transport, and/or plenty of car parking!
 * **Advanced Automation**
     * Increase industry production output by 10%
     * More cargo vehicles in the area
