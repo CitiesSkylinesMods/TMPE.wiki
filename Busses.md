@@ -54,6 +54,21 @@ To customise a route:
 
 Note that on the line details screen, you can click individual stops to see more information about them and even rename them.
 
+## Desirable routes
+
+Differnet types of bus service have different definitions of "desirable route":
+
+* Passenger busses should take cims to and from work and shops, and/or connect to other stations (train, metro, etc.)
+    * The [[Public Transport Info View]] shows buildings that are difficult to reach via public transport
+    * Click those buildings and open their [[Traffic Routes Info View]] to find out where cims were travelling from/to
+* Sightseeing busses should help tourists travel between beauty spots in your city
+    * Use the Tourism Info View to find beauty spots
+    * Don't forget to link to some stations where tourists enter and leave the city
+* Evacuation busses should stop near areas where there will be lots of cims
+    * Cims near the shelter will just walk, so no need for stops near the shelter
+
+Another useful trick is to provide pedestrian and cycle paths from populated areas to the bus stop so that cims can reach it more quickly.
+
 ## Bus jams
 
 > This issue does not apply to evacuation busses, because thier depot (the emergency shelter) only serves a single route.
@@ -98,16 +113,28 @@ You can also provide more places where vehicles can change lanes by adding addit
 * Alternatively, and more easily, install [Elektrix's Road Tools](https://steamcommunity.com/sharedfiles/filedetails/?id=1645781000) mod which includes a tool for adding nodes.
 * For more information on nodes, see: [[Nodes, Segments, Lanes]]
 
+## Turning points
+
+Sometimes busses need to turn around and travel back in the opposite direction. There's three ways they can do that:
+
+* At a junction that allows U-turns
+* Driving round the block or roundabout (going through several junctions)
+* At the end of a cul-de-sac (dead-end road)
+
+If a bus finds itself on a long stretch of road that doesn't offer any of those turning points, it would potentially have to travel miles/kilometers until it finds one. So, if you notice your bus driving down a long road just to turn round and come back again, add a bit of extra road that allows it to turn around sooner and cut out that excessive journey.
+
 ## Waiting times
 
 If cims are left waiting at a bus stop for too long, the bus route will become less popular and cims will start finding alternative routes (often in their cars). To fix that:
 
 * Optimise your routes using bus lanes and make sure there are enough places to change lanes
+* Delete any unnecessary stops along the route - you can use the Line Details screen to see how many cims are using each stop
 * Add more busses to the route (increase budgets) to reduce waiting times
-* Get some bigger busses from the Steam Workshop that can carry more people
-* The [[Public Transport Info View]] shows buildings that are difficult to reach via public transport
+* Maybe the route is too crowded - busses with bigger passenger capacity might help?
 * The [Real Time](https://steamcommunity.com/sharedfiles/filedetails/?id=1420955187) mod makes cims cancel their journey if the bus takes too long to arrive
 * The [Stops & Stations](https://steamcommunity.com/sharedfiles/filedetails/?id=1776052533) mod can be used to discourage cims from using busy stops
+
+Likewise, if the bus just takes too long to get the cim to their destination (for example, due to lack of turning points or big traffic jams), that too will make the route less popular.
 
 ## Bus stations, terminals and hubs
 
