@@ -6,15 +6,14 @@ Use these techniques to make bus routing more flexible.
 
 Busses, like all traffic, will follow your road rules and customisations.
 
-However, unlike most other road traffic, busses have to keep making stops at the edge (or middle, if using custom road assets) of the road. This can lead to unusual situations where they have to drive around the block to do sufficient lane changes to reach a stop, like this:
+However, unlike most other road traffic, busses have to keep making stops at the edge (or middle, if using custom road assets) of the road. This can lead to unusual situations where they have to drive around the block to do sufficient lane changes to reach a stop.
 
-![Cumbersome bus route](https://i.imgur.com/3Boqd3y.png)
+> ![Cumbersome bus route](https://i.imgur.com/3Boqd3y.png)
+> Busses going from A to B have to take detours because there is no lane changing point between A and the following junction. Since they are not allowed to ignore lane arrows, they have to approach B via a more complex, inconvient path.
 
 ## Customise
 
-First, if you use bus lane roads, enable **Ban private cars and trucks on bus lanes** in [[Policies]] settings to reduce traffic density and congestion on those lanes.
-
-Next, if your busses are taking weird routes, enable **Busses may ignore lane arrows*** in [[Policies]] settings. This gives normal busses more lane changing opportunities at junctions (where three or more roads meet) and transitions (where two different types of road meet).
+Enable **Busses may ignore lane arrows*** in [[Policies]] settings. This gives normal busses more lane changing opportunities at junctions (where three or more roads meet) and transitions (where two different types of road meet).
 
 > Tip: If you want the same for emergency evacuation busses, see: [[Evacuation Bus Rules]]
 
@@ -30,8 +29,8 @@ Each node provides additional lane changing opportunities for your busses.
 **Does this affect frame rate or cause lag?**
 > No.
 
-**Are there any other side effects?**
-> Adding nodes can alter nearby RICO zoning and might cause some growable buildings to despawn.
+**Are there any side effects?**
+> If you add more nodes, that can alter nearby RICO zoning and might cause some growable buildings to despawn.
 
 ## See Also
 
@@ -44,7 +43,8 @@ Each node provides additional lane changing opportunities for your busses.
 
 Advanced:
 
-* [[Bus Lane Restrictions]]
+* [[Bus Lane Restrictions]] - prevent trucks and cars from using bus lanes
+* [[Evacuation Bus Rules]]
 * [[Vehicle Restriction Aggression]]
 
 [[Troubleshooting]]:
