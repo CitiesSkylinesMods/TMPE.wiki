@@ -1,4 +1,4 @@
-> UNDER CONSTRUCTION
+> Article Verified: February 2020
 
 This guide covers **passenger, sightseeing tour, and evacuation bus** services in your city, and looks at how to optimise them using a mixture of TM:PE, vanilla game and DLC features.
 
@@ -86,7 +86,7 @@ Routes between bus stops will generally prefer road-defined bus lanes over norma
 Busses will often need to change lanes several times to achieve the most direct route to their next stop. If there aren't enough opportunities for them to change lane, they could be forced to take a more complex (and slower) route.
 
 > ![Cumbersome bus route](https://i.imgur.com/3Boqd3y.png)
-> The bus travelling from A to B couldn't change lane, so it had to take a detour around the block.
+> The bus travelling from A to B couldn't change lane, so it had to take a detour!
 
 If [[Lane Arrows]] are preventing passenger and sightseeing busses from taking a more direct route, you can enable **Busses may ignore lane arrows** in [[Policies]] settings; it allows those busses to ignore lane arrows at junctions so they have more freedom to change lanes.
 
