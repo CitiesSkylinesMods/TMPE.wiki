@@ -35,7 +35,7 @@ Each node provides additional lane changing opportunities for your busses.
 
 # Also
 
-[[Tools]]:
+[[Toolbar]]:
 
 * [[Vehicle Restrictions]]
 * [[Lane Arrows]]
