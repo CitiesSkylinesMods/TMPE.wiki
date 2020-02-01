@@ -26,7 +26,7 @@ Each node provides additional lane changing opportunities for your busses.
 ## FAQ
 
 **Does this affect frame rate or cause lag?**
-> No.
+> No. In fact, facilitating shorter routes will _reduce_ CPU workload and make bus routes more effective (less wait time) which in turn will encourage more cims to use the bus route.
 
 **Are there any side effects?**
 > If you add more nodes, that can alter nearby RICO zoning and might cause some growable buildings to despawn.
