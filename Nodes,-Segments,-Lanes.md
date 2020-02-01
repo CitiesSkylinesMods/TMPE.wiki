@@ -24,7 +24,7 @@ Depending on the road or track asset used, there will be several styles of segme
 
 Segments contain one or more lanes, on which vehicles can travel.
 
-![Lanes](https://imgur.com/b3c9bC9)
+![Lanes](https://imgur.com/b3c9bC9.png)
 
 There are three configurations for lanes:
 
