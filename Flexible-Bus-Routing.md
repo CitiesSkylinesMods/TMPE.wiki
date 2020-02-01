@@ -6,7 +6,7 @@ Use these techniques to make bus routing more flexible.
 
 Busses, like all traffic, will follow your road rules and customisations.
 
-However, unlike most other road traffic, busses have to keep making stops at the edge (or middle, if using custom road assets) of the road. This can lead to unusual situations where they have to drive around the block to do sufficient lane changes to reach a stop.
+However, unlike most other road traffic, busses have to keep making stops at the edge (or middle, if using custom road assets) of the road. This can lead to situations where they have to drive around the block to do sufficient lane changes to reach a stop.
 
 > ![Cumbersome bus route](https://i.imgur.com/3Boqd3y.png)
 > Busses going from A to B have to take detours because there is no lane changing point between A and the following junction. Since they are not allowed to ignore lane arrows, they have to approach B via a more complex, inconvient path.
@@ -34,12 +34,16 @@ Each node provides additional lane changing opportunities for your busses.
 
 ## See Also
 
+[[Settings]]:
+
+* [[Policies]] - set policies for busses and junctions
+
 [[Toolbar]]:
 
 * [[Vehicle Restrictions]]
 * [[Lane Arrows]]
 * [[Lane Connector]]
-* [[Junction Restrictions]]
+* [[Junction Restrictions]] - enable lane changes at junctions
 
 Advanced:
 
