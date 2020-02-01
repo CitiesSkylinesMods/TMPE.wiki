@@ -10,13 +10,11 @@ To overcome this issue you can allow evacuation busses to ignore rules, in which
 
 > Imagine Sandra Bullock is driving the bus. ("Speed", 1994)
 
-### Enable
+### Activate
 
-This feature requires [Natural Disasters DLC](https://store.steampowered.com/app/515191/Cities_Skylines__Natural_Disasters/).
+> This feature requires [Natural Disasters DLC](https://store.steampowered.com/app/515191/Cities_Skylines__Natural_Disasters/).
 
-### Customise
-
-To activate the feature, for all evacuation routes, enable **Evacuation busses may ignore traffic rules** in [[Policies and Restrictions]] settings.
+To activate the feature, for all evacuation routes, enable **Evacuation busses may ignore traffic rules** in [[Policies]] [[Settings]].
 
 # FAQ
 
