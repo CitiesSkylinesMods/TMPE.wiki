@@ -103,19 +103,6 @@ Tracks:
 
 * todo
 
-### Asymetric nodes
-
-These occur where an asymmetric road changes direction:
-
-> todo: image
-
-Roads:
-
-* Vehicles in the lane that ends must merge in to the remaining lane(s)
-* Vehicles going in the other direction may choose to move in to the extra lane.
-* Pedestrian crossings are disabled by default, but can be enabled
-* U-turns are disabled by default, but can be enabled (maybe a bug?)
-
 ### Transition nodes
 
 These occur when one type of road transitions to a different type of road. Generally, if there are different number of lanes, or the other road is different size or elevation, it will result in a transition node:
@@ -127,6 +114,19 @@ Transition nodes are _usually_ easy to spot due to the presence of a pedestrian 
 * Pedestrians can cross at these nodes by default
 * Vehicles can change lanes at these roads by default
 * U-turns are disabled by default, unless one of the segments is 1-way
+
+### Asymetric nodes
+
+Asymetric nodes are a special type of transition node that occurs where asymmetric roads change direction.
+
+> todo: image
+
+Roads:
+
+* Vehicles in the lane that ends must merge in to the remaining lane(s)
+* Vehicles going in the other direction may choose to move in to the extra lane.
+* Pedestrian crossings are disabled by default, but can be enabled
+* U-turns are disabled by default, but can be enabled (maybe a bug?)
 
 ### Junction nodes
 
@@ -141,6 +141,22 @@ Roads:
 Tracks:
 
 * todo
+
+### Nodeless junctions
+
+These are special junctions which are only available with Steam Workshop assets. Their primary benefit is that they don't try and distort (stretch, blend, etc) segments connected to the junction; it's as if the junction is a seamless node. That opens up lots of possibilities for determined asset creators and users alike.
+
+The [RWY](https://steamcommunity.com/sharedfiles/filedetails/?id=1569088356) project uses nodeless tracks to achieve much nicer-looking junctions (top is normal junction, bottom is nodeless):
+
+![Nodeless train tracks](https://imgur.com/QiattUe.png)
+
+The [LRT](https://steamcommunity.com/workshop/filedetails/?id=1560202570) project includes a sinking tram track, achieved by having two roads (an avenue road and a tram road) on top of each other:
+
+![Nodeless tram tracks](https://imgur.com/ybiEesx.png)
+
+The [CSUR](https://steamcommunity.com/workshop/filedetails/?id=1959216109) project offers pick-and-mix road nodeless networks to achieve extremely flexible urban roads:
+
+[![Nodeless CSUR roads](http://img.youtube.com/vi/C_QHwUnh430/0.jpg)](http://www.youtube.com/watch?v=C_QHwUnh430 "Watch on Youtube")
 
 ### Level crossing nodes
 
