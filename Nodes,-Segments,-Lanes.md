@@ -48,7 +48,7 @@ Use [Broken Nodes Detector](https://steamcommunity.com/sharedfiles/filedetails/?
 
 ### Terminal nodes
 
-A node connected to only one segment:
+A flat node connected to only one segment:
 
 ![Terminal node](https://i.imgur.com/PqesVmW.png)
 
@@ -65,13 +65,11 @@ Tracks:
 * Any train on a dead-end track will eventually despawn
 * This also applies to monorail, tram, and metro
 
-### Segment/Seamless nodes
+### Segment nodes
 
-The game splits long lengths of road or track in to multiple segments, where each segment is connected to the next one by a node:
+Segment nodes seamlessly connect two segments together, with no visible break in the road.
 
-> todo: image
-
-These segment nodes allow traffic to change lane, and for roads determine where zone block breaks can occur. They also reduce the likelihood of terrain tearing issues if the road/track is on uneven terrain.
+![Seamless node](https://imgur.com/dLPpayd.png)
 
 Roads:
 
@@ -86,15 +84,20 @@ Tracks:
 
 ### Bend nodes
 
-These are nodes on a sharp bend.
+When two segments join at sharp angles, they can form either a junction node (see later) or a bend node. The choice is pre-defined by the particular road or track asset being constructed.
 
-> todo: image, also work out what angle determines a sharp bend (likely prefab-specific?)
+![Bend node](https://imgur.com/s9eXb9m.png)
+
+At first glance, a bend node is similar to a seamless node. However, on closer inspection, you will see that the node is replaced by a virtual segment of the road or track (rather than a seamless transition between the two original segments):
+
+* To accommodate the virtual segment, the two real segments are shortened slightly to make room
+* The virtual segment is not selectable (as it's just a node pretending to be a segment)
+* The style of the virtual segment is based on the display order of roads in the roads menu
 
 Roads:
 
-* todo: check lane change situation (and determine if current defaults are suitable or not)
-* Pedestrians can cross at these nodes by default
-    * See [[Pedestrian Crossings]] for more details
+* Bend nodes are treated much like seamless nodes
+* Some [[Junction Restrictions]] can be applied at bend nodes
 
 Tracks:
 
