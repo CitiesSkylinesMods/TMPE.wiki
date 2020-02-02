@@ -36,7 +36,7 @@ Busses will always spawn from the depot nearest the first stop on their route.
 
 Busses loop around a predefined bus route consisting of two or more bus stops, visiting each stop in turn.
 
-The route is defined by the order in which you define stops on that route. Between each stop the pathfinder finds the best route to the next stop. You can drag stops to move them, or right-click to delete them.
+The route is defined by the order in which you define stops on that route. The last stop must always connect back to the first stop, to ensure the route is a loop. Between each stop the pathfinder finds the best route to the next stop. You can drag stops to move them, or right-click to delete them.
 
 Routes have several settings which you can customise:
 
@@ -67,7 +67,10 @@ Differnet types of bus service have different definitions of "desirable route":
 * Evacuation busses should stop near areas where there will be lots of cims
     * Cims near the shelter will just walk, so no need for stops near the shelter
 
-Another useful trick is to provide pedestrian and cycle paths from populated areas to the bus stop so that cims can reach it more quickly.
+Tips:
+
+* For passenger busses, it's often advantageous to have two routes along the same path, but going in different directions.
+* Encourage cims to use the bus (and other public transport) by creating shortcut pedestrian paths between bus stops and densely populated and/or often visited areas.
 
 ## Bus jams
 
