@@ -92,7 +92,7 @@ At first glance, a bend node is similar to a seamless node. However, on closer i
 
 * To accommodate the virtual segment, the two real segments are shortened slightly to make room
 * The virtual segment is not selectable (as it's just a node pretending to be a segment)
-* The style of the virtual segment is based on the display order of roads in the roads menu
+* The virtual segment is flat, and it copies the style of one of the adjacent segments
 
 Roads:
 
