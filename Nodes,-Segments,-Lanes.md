@@ -101,7 +101,8 @@ Roads:
 
 Tracks:
 
-* todo
+* AVOID!!
+* With the possible exception of trams, bend nodes are likely to break tracked vehicle AIs
 
 ### Transition nodes
 
@@ -111,9 +112,15 @@ These occur when one type of road transitions to a different type of road. Gener
 
 Transition nodes are _usually_ easy to spot due to the presence of a pedestrian crossing. However, some roads won't display the striped lines (it depends on the road being used).
 
+Roads:
+
 * Pedestrians can cross at these nodes by default
 * Vehicles can change lanes at these roads by default
 * U-turns are disabled by default, unless one of the segments is 1-way
+
+Transitions:
+
+* Tracked transition nodes behave just like seamless nodes
 
 ### Asymetric nodes
 
@@ -128,6 +135,10 @@ Roads:
 * Pedestrian crossings are disabled by default, but can be enabled
 * U-turns are disabled by default, but can be enabled (maybe a bug?)
 
+Tracks:
+
+* Currently there are no asymmetric tracks available
+
 ### Junction nodes
 
 Junction nodes occur at the confluence of three or more segments of road or track (not both):
@@ -141,6 +152,14 @@ Roads:
 Tracks:
 
 * todo
+
+### Level crossing nodes
+
+Level crossing nodes are similar to junction nodes, however they only occur at ground level and must include both road and track segments:
+
+> todo: image
+
+Level crossings get a special traffic light that is combined with a barrier. Only one type of traffic can flow at a time, either the road vehicles or the tracked vehicles. When tracked vehicles are given right of way, the barriers close and road traffic must stop.
 
 ### Nodeless junctions
 
@@ -157,14 +176,6 @@ The [LRT](https://steamcommunity.com/workshop/filedetails/?id=1560202570) projec
 The [CSUR](https://steamcommunity.com/workshop/filedetails/?id=1959216109) project offers pick-and-mix road nodeless networks to achieve extremely flexible urban roads:
 
 [![Nodeless CSUR roads](http://img.youtube.com/vi/C_QHwUnh430/0.jpg)](http://www.youtube.com/watch?v=C_QHwUnh430 "Watch on Youtube")
-
-### Level crossing nodes
-
-Level crossing nodes are similar to junction nodes, however they only occur at ground level and must include both road and track segments:
-
-> todo: image
-
-Level crossings get a special traffic light that is combined with a barrier. Only one type of traffic can flow at a time, either the road vehicles or the tracked vehicles. When tracked vehicles are given right of way, the barriers close and road traffic must stop.
 
 ## See also
 
