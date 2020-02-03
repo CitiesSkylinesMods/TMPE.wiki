@@ -67,6 +67,12 @@ Press **Esc** or switch to any other tool when you're finished.
 **Does it affect framerate or cause lag?**
 > A little, but not much. The vanilla game already has to check road and rail speeds for each network segment, TM:PE just redirects those checks to a different list.
 
+**Some drivers ignore speed limits**
+> The following vehicles can ignore speed limits:
+> * Emergency vehicles when their sirens are active (responding to emergency)
+> * [[Reckless Drivers]]; if **Reckless driving** enabled in [[Gameplay]] settings
+> * Evacuation [[Buses]]; if **Evacuation busses may ignore traffic rules** enabled in [[Policies]] settings
+
 **Pedestrian and cycle paths don't get speed icons**
 > Use these mods to control their speeds:
 > * [Advanced Vehicle Options](https://steamcommunity.com/sharedfiles/filedetails/?id=1548831935) - set speed of the bicycle 'vehicles' (they appear in Citizen category)
@@ -81,6 +87,5 @@ Settings:
 
 Advanced:
 
-* [[Evacuation Bus Rules]]
 * [[Reckless Drivers]]
 * [[Road Conditions]]
