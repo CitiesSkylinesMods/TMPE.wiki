@@ -153,6 +153,13 @@ If you want to shrink a bus station down to a smaller size, you can use bus term
 
 But what if they want to change from a bus line to some other type of public transport? That's where transport hubs come in - they are similar to a bus terminal, but they include other types of transport too, such as a ferry stop or train stop. Again, the game prefers these hubs because they separate route transfers away from surrounding traffic.
 
+## Other guides
+
+We found these guides useful too:
+
+* [Tips and How-To's: Buses](https://steamcommunity.com/sharedfiles/filedetails/?id=1186534752) (Steam Guide)
+* [How to make realistic/good looking bus network](https://steamcommunity.com/sharedfiles/filedetails/?id=1262357386) (Steam Guide)
+
 ## FAQ
 
 **Does this affect frame rate or cause lag?**
