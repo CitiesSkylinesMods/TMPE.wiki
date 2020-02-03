@@ -12,11 +12,11 @@ Choose **Parking Restrictions** on the [[Toolbar]]:
 
 ### Customise
 
-Applicable parking lanes are shown on the map:
+When the tool is active, current roadside parking states are shown on the map:
 
 (todo: screenshot)
 
-**Click** to toggle between parking and no parking:
+To change states, click the icons:
 
 |Icon|Description|
 |:---:|:---:|
