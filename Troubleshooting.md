@@ -26,6 +26,7 @@ We are seeking more savegames / log files to try and replicate the following bug
 * Assets:
     * Broken: [Roads](./Broken-Road-Assets), [Vehicles](./Broken-Vehicle-Assets), [Buildings](./Broken-Building-Assets), [Props](./Broken-Prop-Assets), [District Styles](./Broken-District-Styles)
     * Vehicles: [[Vehicle LODs are flashing]], [[Shiny Black Vehicle LODs]]
+    * Lemonster's [List of broken assets and mods](https://steamcommunity.com/sharedfiles/filedetails/?id=1814220327) (Steam Workshop Collection)
     * [[Notes for asset creators]], [[Vanilla capacities]]
 * [[How to remove ghost nodes and broken nodes]]
 * [[How to move the game to a different disk drive]]
