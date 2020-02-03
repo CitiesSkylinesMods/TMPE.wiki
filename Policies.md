@@ -10,7 +10,7 @@ Use these [[settings]] to customise the default behaviour of roads and junctions
 
 * Sometimes lane arrows causes overly complex bus routes
 * Enable this option to allow more flexible routing of busses
-* For more information, see: [[Busses]]
+* For more information, see: [[Buses]]
 
 **Vehicles may enter blocked junctions**
 
@@ -47,7 +47,7 @@ Use these [[settings]] to customise the default behaviour of roads and junctions
 
 * If enabled, this automatically restricts cars and trucks on road-defined bus lanes.
 * You can override this setting for individual lanes using [[Vehicle Restrictions]]
-* For more information, see: [[Busses]]
+* For more information, see: [[Buses]]
 
 **Enable highway-specific lane merging/splitting rules**
 
@@ -65,7 +65,7 @@ Use these [[settings]] to customise the default behaviour of roads and junctions
 **Evacuation busses may ignore traffic rules**
 
 * Allows evacuation busses to ignore the rules and possibly save more people
-* For more information, see: [[Busses]]
+* For more information, see: [[Buses]]
 
 # FAQ
 
