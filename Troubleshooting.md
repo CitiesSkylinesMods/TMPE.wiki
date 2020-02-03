@@ -33,6 +33,7 @@ We are seeking more savegames / log files to try and replicate the following bug
 ### Content manager / Mod options / Settings
 
 * [[Subscribed mod not showing in game]]
+* [[No Enable button in Content Manager]]
 * [[Mods missing in Content Manager]] (also applicable to assets)
 * [[TMPE mod options lost]] (the mod options screen)
 * [[Road and Rail customisations lost]] (lane arrows, traffic lights, restrictions, etc.)
