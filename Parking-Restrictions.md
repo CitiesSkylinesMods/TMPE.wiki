@@ -6,7 +6,7 @@ Use this tool to customise on-road parking.
 
 Choose **Parking Restrictions** on the [[Toolbar]]:
 
-![Parking button](https://imgur.com/JgZQ7ke)
+![Parking button](https://imgur.com/JgZQ7ke.png)
 
 > Button missing? Enable **Parking Restrictions** in [[Maintenance]] settings.
 
