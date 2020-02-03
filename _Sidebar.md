@@ -54,7 +54,7 @@
     * [[Roundabouts]]
     * [[Vehicle Restriction Aggression]]
 * Public Transport:
-    * [[Busses]]
+    * [[Buses]]
     * [[Taxis]]
     * [[Trams]]
     * [[Trains]]
