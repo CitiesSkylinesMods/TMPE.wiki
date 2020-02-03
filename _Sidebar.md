@@ -15,16 +15,6 @@
 * [Share Screenshot](./Share-screenshots)
 * [Share Log file](./Share-your-Cities-Skylines-log-file)
 
-### [[Settings]]
-
-* [[General]]
-* [[Gameplay]]
-* [[Policies]]
-* [[Overlays]]
-* [[Maintenance]]
-* [[Keybinds]]
-* [Fine Tuning](./Global-Configuration)
-
 ### [[Toolbar]]:
 
 * Road & Rail:
@@ -41,6 +31,16 @@
     * [[Clear Traffic]]
     * [[Toggle Despawn]]
 * [[Shortcuts]]
+
+### [[Settings]]
+
+* [[General]]
+* [[Gameplay]]
+* [[Policies]]
+* [[Overlays]]
+* [[Maintenance]]
+* [[Keybinds]]
+* [Fine Tuning](./Global-Configuration)
 
 ### Guides:
 
