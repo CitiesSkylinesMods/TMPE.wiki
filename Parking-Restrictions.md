@@ -1,6 +1,6 @@
 > This documentation is under construction
 
-Use this tool to customise on-road parking.
+Use this tool to toggle on-road parking.
 
 ### Activate
 
