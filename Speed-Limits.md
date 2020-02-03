@@ -49,6 +49,8 @@ You'll notice there's a few other options at the bottom of the panel:
 * **Show lane-wise speed limits:** When enabled, you can set the speed for each lane individually.
 * **Display speed limits as MPH instead of km/h:** When enabled, speeds will be shown in miles per hour
 
+If you choose MPH speeds, you'll see a differnet range of speed icons. You can also customise the icon style in [[General]] [[Settings]].
+
 ### Shortcuts
 
 * **Click + Drag** along several segments to paste the speed to each of them in turn
