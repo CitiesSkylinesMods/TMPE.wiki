@@ -18,7 +18,7 @@ Applicable parking lanes are shown on the map:
 
 **Click** to toggle between parking and no parking:
 
-||Icon||Description||
+|Icon|Description|
 |:---:|:---:|
 |![Allow](https://imgur.com/HXSjolO.png)|Roadside parking **allowed**|
 |![Deny](https://imgur.com/LMf5HwQ.png)|Roadside parking **denied**|
