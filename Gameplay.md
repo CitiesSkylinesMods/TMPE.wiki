@@ -1,8 +1,10 @@
 > Verified: February 2020 - TM:PE v11.0
 
-Use these [[settings]] to make traffic more realistic.
+[[Settings]]: [[General]] | **Gameplay** | [[Policies]] | [[Overlays]] | [[Maintenance]] | [[Keybinds]]
 
-![Gameplay tab](https://imgur.com/QLa9T1A.png)
+## Overview
+
+Use these [[settings]] to make traffic more realistic.
 
 ## Settings
 
