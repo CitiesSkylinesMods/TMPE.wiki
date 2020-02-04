@@ -2,7 +2,7 @@
 
 > Looking for list of traffic-affecting city policies? See: [[City and District policies]]
 
-[[Settings]]: [[General]] [[Gameplay]] **Policies** [[Overlays]] [[Maintenance]] [[Keybinds]] |
+[[Settings]]: [[General]] | [[Gameplay]] | **Policies** | [[Overlays]] | [[Maintenance]] | [[Keybinds]] |
 
 ## Overview
 
