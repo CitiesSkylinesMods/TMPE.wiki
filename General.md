@@ -4,54 +4,74 @@ Use these [[settings]] to configure the user interface and simulation.
 
 (todo: mod options image)
 
-### General
+## General
 
-These options affect the user interface.
+![General options](https://imgur.com/A0TV9RJ.png)
 
-**Language**
+#### Language
 
 * Defaults to same language as the game, but you can choose a different language if desired
 * For a list of current translations, see: [[Languages]]. To contribute translations, see: [[Localisation]].
 
-**Lock main menu position**
+#### Lock main menu position
 
 * If enabled, the position of the [[toolbar]] cannot be changed. Otherwise, you can drag the toolbar around the screen.
 
-**Lock main menu button position**
+#### Lock main menu button position
 
 * If enabled, the position of the button that toggles the [[toolbar]] cannot be changed. Otherwise, you can drag the button around the screen.
 
-**Compact main menu**
+#### Compact main menu
 
 * If enabled the [[toolbar]] will use smaller buttons, making it more compact.
 
-**Window transparency**
+#### Window transparency
 
 * Use this slider to set transparency of all TM:PE panels and windows, including the [[toolbar]].
 
-**Overlay transparency**
+#### Overlay transparency
 
-* Use this option to set the transparency of tool overlays (both active and persistent).
+* Use this option to set the transparency of tool overlay icons (both active and persistent).
+* Persistent overlays can be enabled via the [[Overlays]] settings.
 
-**Enable tutorial messages**
+#### Enable tutorial messages
 
-* If enabled, tutorial messages will be displayed when you first use various features on a new map.
+* If enabled, advisor tutorials will be shown the first time you use each tool on the [[Toolbar]]
+* You can still click the "(?)" advisor help button in-game to show tutorials at any time
 
-**Show error message if mod incompatibility is detected**
+#### Notify me if there is an unexpected mod conflict
 
-* Other mods can conflict with TM:PE if they try and alter the same game code
-* Enable this option if you want to be notified on-screen of any conflicts
+* If enabled, a warning will be shown if another mod overwrites or conflcits with TM:PE code
 * Conflicts will always be logged to the [[TMPE.log]] file, regardless of this setting
 * See also: [[Incompatible Mods]]
 
-### Simulation
+#### Scan for known incompatible mods on startup
+
+* If enabled, TM:PE will scan for mods it knows are incompatible on startup
+* If any are found, a panel will be shown asking you to unsubscribe them
+* Conflicts will always be logged to the [[TMPE.log]] file, regardless of this setting
+
+#### Ignore disabled mods
+
+* If enabled, disabled mods will be ignored when peforming the startup checks
+* Only applies if the **Scan for known incompatibel mods on startup** option is enabled
+
+#### Display speed limits as MPH instead of km/h
+
+* If enabled, the [[Speed Limits]] tool will work in Miles Per Hour instead of km/h
+* Does not (currently) affect roadside props such as speed limit sign posts
+
+#### Theme for MPH road signs
+
+* Choose road sign style for MPH road signs: European, British, American
+
+## Simulation
 
 These options affect the quality and responsiveness of the traffic simulation.
 
 **Simulation accuracy**
 
-* Determines the amount of processing resource allocated to the traffic simulation.
-* If set too high for your computer specs, it might cause a reduction in frame rate and increase lag.
+* This option was removed in TM:PE version 11
 
 **Customisations come in to effect immediately**
 
