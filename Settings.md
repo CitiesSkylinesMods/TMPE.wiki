@@ -29,4 +29,4 @@ Settings are saved directly to the save game, so you can have different settings
 
 ## Fine tuning
 
-In addition to the normal settings, there are also a number of other settings which can only be changed by editing a file on disk. For more information, see: [[Fine Tuning]]
+In addition to the normal settings, there are also some advanced settings which can be customised via [[Global Configuration]] file on disk.
