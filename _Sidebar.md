@@ -40,7 +40,7 @@
 * [[Overlays]]
 * [[Maintenance]]
 * [[Keybinds]]
-* [Fine Tuning](./Global-Configuration)
+* [[Global Configuration]]
 
 ### Guides:
 
