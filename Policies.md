@@ -10,8 +10,6 @@ Most of the policies can be overridden in-game using the [[Toolbar]], so essenti
 
 ## At Junctions
 
-![Junction policies](https://imgur.com/ilZLwjY.png)
-
 #### Busses may ignore lane arrows
 
 * Sometimes lane arrows causes overly complex bus routes
@@ -65,8 +63,6 @@ Most of the policies can be overridden in-game using the [[Toolbar]], so essenti
 
 ## On Roads
 
-![Road policies](https://imgur.com/tpRIOjN.png)
-
 #### Vehicle restrictions aggression
 
 * Determines the pathfinding penalty incurred by [[Vehicle Restrictions]]
@@ -91,8 +87,6 @@ Most of the policies can be overridden in-game using the [[Toolbar]], so essenti
 
 ## In Case of Emergency
 
-![Emergency policies](https://imgur.com/JQ4lz4K.png)
-
 #### Evacuation busses may ignore traffic rules
 
 * Allows evacuation busses to ignore the rules and possibly save more people
@@ -103,8 +97,6 @@ Most of the policies can be overridden in-game using the [[Toolbar]], so essenti
 > Experimental options likely to appear in v11.1 or v11.2; subject to change!
 
 These options configure the bulk applicator tool when applied to roundabouts.
-
-![Roundabout policies](https://imgur.com/BidOc0D.png)
 
 #### Pedestrians shall not cross to the center of roundabout
 
