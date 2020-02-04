@@ -86,11 +86,10 @@ Use these [[settings]] to configure the user interface and simulation.
 
 # FAQ
 
-**Do these settings alter frame rate or cause lag?**
-> The simulation settings will, as follows:  
->  
-> * Simulation accuracy: The higher it is, the more it will impact frame rate and cause lag. Reduce the accuracy if you need better performance.
-> * Customisations come in to effect immediately: If enabled, there might be some temporary lag after you make changes. The lag will only last a short time, while affected vehicles are being updated, and then things will go back to normal.
+#### Do these settings alter frame rate or cause lag?
+
+> * Generally, no, these options have no effect at all on performance.
+> * However, if enabled, **Customisations come in to effect immediately** option may cause momentary lag when you use tools on the [[Toolbar]] if you have a big city.
 
 # See Also
 
