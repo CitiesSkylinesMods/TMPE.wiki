@@ -4,7 +4,9 @@ Use these [[settings]] to configure the user interface and simulation.
 
 ![General tab](https://imgur.com/aEAH5hN.png)
 
-## General
+## Settings
+
+### General
 
 #### Language
 
@@ -63,9 +65,9 @@ Use these [[settings]] to configure the user interface and simulation.
 
 * Choose road sign style for MPH road signs: European, British, American
 
-## Simulation
+### Simulation
 
-**Simulation accuracy**
+#### Simulation accuracy
 
 * This option was removed in TM:PE version 11
 
@@ -80,13 +82,13 @@ Use these [[settings]] to configure the user interface and simulation.
 * Notably, it does not apply to:
     * [[Highway Junction Rules]]
 
-# FAQ
+## FAQ
 
 #### Do these settings alter frame rate or cause lag?
 
 > * Generally, no, these options have no effect at all on performance.
 > * However, if enabled, **Customisations come in to effect immediately** option may cause momentary lag when you use tools on the [[Toolbar]] if you have a big city.
 
-# See Also
+## See Also
 
 * (todo)
