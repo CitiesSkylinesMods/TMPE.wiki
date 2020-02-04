@@ -11,7 +11,7 @@ To access the setting screen:
 * From **Pause Menu**, choose: **Options > Mods Settings > TM:PE**
 * From **Main Menu**, choose: **Options > Mods Settings > TM:PE**
 
-The location of the **TM:PE** mod in the **Mod Settings** list will vary depending on when you subscribed it.
+> The location of **TM:PE** mod in the **Mod Settings** list varies depending on when it was subscribed.
 
 You can also access the TM:PE options via the **Options** button on the TM:PE mod entry in **Content Manager > Mods**.
 
