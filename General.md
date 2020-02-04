@@ -1,8 +1,10 @@
 > Verified: February 2020 - TM:PE v11.0
 
-Use these [[settings]] to configure the user interface and simulation.
+[[Settings]]: **General** | [[Gameplay]] | [[Policies]] | [[Overlays]] | [[Maintenance]] | [[Keybinds]]
 
-![General tab](https://imgur.com/aEAH5hN.png)
+## Overview
+
+Use these [[settings]] to configure the user interface and simulation.
 
 ## Settings
 
