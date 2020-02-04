@@ -2,9 +2,9 @@
 
 > Looking for list of traffic-affecting city policies? See: [[City and District policies]]
 
-Use these [[settings]] to set transport policies in your city.
+| [[General]] | [[Gameplay]] | **Policies** | [[Overlays]] | [[Maintenance]] | [[Keybinds]] |
 
-![Policies tab](https://imgur.com/gq0y4fz.png)
+Use these [[settings]] to set transport policies in your city.
 
 ## Settings
 
