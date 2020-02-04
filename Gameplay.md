@@ -2,7 +2,7 @@
 
 Use these [[settings]] to make traffic more realistic.
 
-(todo: mod options image)
+![Gameplay tab](https://imgur.com/QLa9T1A)
 
 ## Settings
 
