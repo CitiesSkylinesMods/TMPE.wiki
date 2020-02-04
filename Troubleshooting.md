@@ -44,6 +44,7 @@ We are seeking more savegames / log files to try and replicate the following bug
 * [[ArgumentNullException: Argument cannot be null]]
 * [[Could not get memory for large allocation]]
 * [[Could not load type 'TrafficManager.Geometry.Impl.SegmentGeometry']]
+* **[[Could not load type 'TrafficManager.Traffic.Data.VehicleState']]**
 * [[FileNotFoundException: Could not load file or assembly 'TrafficManager']]
 * [[GetColors(): format not supported System.NotImplementedException]]
 * [[InitD3D11RenderColorSurface]] (VR Device)
