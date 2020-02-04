@@ -67,13 +67,13 @@ Use these [[settings]] to configure the user interface and simulation.
 
 ## Simulation
 
-These options affect the quality and responsiveness of the traffic simulation.
+![Simulation options](https://imgur.com/4qOHils.png)
 
 **Simulation accuracy**
 
 * This option was removed in TM:PE version 11
 
-**Customisations come in to effect immediately**
+#### Customisations come in to effect immediately
 
 * If enabled, any existing vehicles that would be affected by the change will be updated accordingly. Otherwise, only subsequently spawned vehicles will be affected.
 * This setting only applies to the following tools:
