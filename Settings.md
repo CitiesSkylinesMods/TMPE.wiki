@@ -21,7 +21,7 @@ The settings are arranged in tabs, for more info click links below:
 
 * [[General]]
 * [[Gameplay]]
-* [[Policies and Restrictions]]
+* [[Policies]]
 * [[Overlays]]
 * [[Maintenance]]
 
