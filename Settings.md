@@ -5,13 +5,12 @@
 > Note: Currently, most settings can only be changed via the in-game Pause Menu.
 
 ![Settings screen](https://imgur.com/1uv2ubJ.png)
+> Location of **TM:PE** mod in **Mod Settings** list may be different to that shown above.
 
 To access the setting screen:
 
 * From **Pause Menu**, choose: **Options > Mods Settings > TM:PE**
 * From **Main Menu**, choose: **Options > Mods Settings > TM:PE**
-
-> The location of **TM:PE** mod in the **Mod Settings** list varies depending on when it was subscribed.
 
 You can also access the TM:PE options via the **Options** button on the TM:PE mod entry in **Content Manager > Mods**.
 
