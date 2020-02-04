@@ -100,11 +100,11 @@ Most of the policies can be overridden in-game using the [[Toolbar]], so essenti
 
 ## Roundabouts
 
+> Experimental options likely to appear in v11.1 or v11.2; subject to change!
+
 These options configure the bulk applicator tool when applied to roundabouts.
 
 ![Roundabout policies](https://imgur.com/BidOc0D.png)
-
-> Experimental options likely to appear in v11.1 or v11.2; subject to change
 
 #### Pedestrians shall not cross to the center of roundabout
 
