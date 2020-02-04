@@ -2,13 +2,15 @@
 
 > Looking for list of traffic-affecting city policies? See: [[City and District policies]]
 
-| [[General]] | [[Gameplay]] | **Policies** | [[Overlays]] | [[Maintenance]] | [[Keybinds]] |
+[[Settings]]: [[General]] [[Gameplay]] **Policies** [[Overlays]] [[Maintenance]] [[Keybinds]] |
+
+## Overview
 
 Use these [[settings]] to set transport policies in your city.
 
-## Settings
-
 Most of the policies can be overridden in-game using the [[Toolbar]], so essentially these policies set _what happens by default_ but you can change for specific junctions and roads if desired.
+
+## Settings
 
 ### At Junctions
 
