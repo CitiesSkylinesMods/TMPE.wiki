@@ -2,7 +2,7 @@
 
 Use these [[settings]] to configure the user interface and simulation.
 
-(todo: mod options image)
+![General tab](https://imgur.com/aEAH5hN.png)
 
 ## General
 
