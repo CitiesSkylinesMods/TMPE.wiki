@@ -24,7 +24,7 @@ The settings are arranged in tabs, for more info click links below:
 * [[Overlays]]
 * [[Maintenance]]
 
-Settings are saved directly to the save game, so you can have different settings on different games.
+Settings are saved directly to the save game, so you can have different settings on different cities.
 
 ## Fine tuning
 
