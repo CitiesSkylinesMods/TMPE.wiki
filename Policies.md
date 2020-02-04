@@ -6,9 +6,11 @@ Use these [[settings]] to set transport policies in your city.
 
 ![Policies tab](https://imgur.com/gq0y4fz.png)
 
+## Settings
+
 Most of the policies can be overridden in-game using the [[Toolbar]], so essentially these policies set _what happens by default_ but you can change for specific junctions and roads if desired.
 
-## At Junctions
+### At Junctions
 
 #### Busses may ignore lane arrows
 
@@ -61,7 +63,7 @@ Most of the policies can be overridden in-game using the [[Toolbar]], so essenti
 * Enable or disable automatic traffic light creation at big junctions
 * You can override this setting for each junction using [[Traffic Lights]] tools.
 
-## On Roads
+### On Roads
 
 #### Vehicle restrictions aggression
 
@@ -85,14 +87,14 @@ Most of the policies can be overridden in-game using the [[Toolbar]], so essenti
 * Enable this to encourage large trucks to stay in the outside lane on highways
 * See: [[Heavy Truck Highway Rules]]
 
-## In Case of Emergency
+### In Case of Emergency
 
 #### Evacuation busses may ignore traffic rules
 
 * Allows evacuation busses to ignore the rules and possibly save more people
 * For more information, see: [[Buses]]
 
-## Roundabouts
+### Roundabouts
 
 > Experimental options likely to appear in v11.1 or v11.2; subject to change!
 
@@ -129,7 +131,7 @@ These options configure the bulk applicator tool when applied to roundabouts.
 
 * TBC
 
-# FAQ
+## FAQ
 
 #### Do these settings affect frame rate or cause lag?
 
