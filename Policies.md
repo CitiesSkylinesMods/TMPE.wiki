@@ -139,7 +139,7 @@ These options configure the bulk applicator tool when applied to roundabouts.
 
 # FAQ
 
-#### Does this affect frame rate or cause lag?
+#### Do these settings affect frame rate or cause lag?
 
 > * Not really. These policies just change default values of the various tools on the [[Toolbar]].
 > * For more information, see the FAQ section in the documentation for the tool associated with the option.
