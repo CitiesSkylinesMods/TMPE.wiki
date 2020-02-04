@@ -4,6 +4,8 @@ You see an error on-screen or in the [log file](./Share-your-Cities-Skylines-log
 
 * `Could not load type 'TrafficManager.Traffic.Data.VehicleState' from assembly ...`
 
+This happens if you upgrade from TMPE v10.x to v11.x.
+
 ## Cause
 
 It's caused by **CSUR_TMPE_Laneconnector_Fix** mod which is now obsolete.
