@@ -1,4 +1,6 @@
-Use these [[settings]] to configure the user interface and control simulation accuracy.
+> Verified: February 2020 - TM:PE v11.0
+
+Use these [[settings]] to configure the user interface and simulation.
 
 (todo: mod options image)
 
@@ -8,7 +10,7 @@ These options affect the user interface.
 
 **Language**
 
-* Defaults to same language as the game, but you can choose a different language if desired (useful if you are working on [[localisation]] updates).
+* Defaults to same language as the game, but you can choose a different language if desired
 * For a list of current translations, see: [[Languages]]. To contribute translations, see: [[Localisation]].
 
 **Lock main menu position**
