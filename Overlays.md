@@ -16,17 +16,17 @@ Use these [[settings]] to create persistent overlays:
 
 > The corresponding tool must be enabled in [[Maintenance]] settings for the overlay to work!
 
-* Priority Signs = [[Stop, Yield, Priority]]
+* Priority Signs = [[Priority, Yield, Stop]]
 * Timed [[Traffic Lights]]
 * [[Speed Limits]]
 * [[Vehicle Restrictions]]
 * [[Parking Restrictions]]
 * [[Junction Restrictions]]
-* Connected Lanes = [[Lane Connector]]
+* Connected Lanes = [[Lane Connectors]]
 
 #### Debug overlays:
 
-> These are more advanced overlays used for development and debugging. They are not meant for normal use.
+> These are more advanced overlays used for development and debugging. They are not meant for normal gaming use.
 
 * Nodes and Segments
 * Lanes
