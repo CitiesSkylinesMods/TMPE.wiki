@@ -2,7 +2,7 @@
 
 Use these [[settings]] to make traffic more realistic.
 
-![Gameplay tab](https://imgur.com/QLa9T1A)
+![Gameplay tab](https://imgur.com/QLa9T1A.png)
 
 ## Settings
 
