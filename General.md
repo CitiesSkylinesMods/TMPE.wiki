@@ -6,8 +6,6 @@ Use these [[settings]] to configure the user interface and simulation.
 
 ## General
 
-![General options](https://imgur.com/A0TV9RJ.png)
-
 #### Language
 
 * Defaults to same language as the game, but you can choose a different language if desired
@@ -66,8 +64,6 @@ Use these [[settings]] to configure the user interface and simulation.
 * Choose road sign style for MPH road signs: European, British, American
 
 ## Simulation
-
-![Simulation options](https://imgur.com/4qOHils.png)
 
 **Simulation accuracy**
 
