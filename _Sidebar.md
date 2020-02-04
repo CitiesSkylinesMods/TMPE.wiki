@@ -24,7 +24,7 @@
 * Junctions:
     * [[Junction Restrictions]]
     * [[Lane Arrows]]
-    * [[Lane Connector]]
+    * [[Lane Connectors]]
     * [[Priority, Yield, Stop]]
     * [[Traffic Lights]]
 * Vehicles:
