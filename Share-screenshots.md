@@ -22,7 +22,7 @@ You can also take screenshots using **Steam** and share them to your profile:
 Windows / Mac / Linux screenshots:
 
 * Upload the files to an image sharing service
-* We like using: https://imgur.com/upload
+* We like using: https://imgur.com
 * After uploading you should see a URL to share to the image - that's what we need
 
 Steam screenshots:
