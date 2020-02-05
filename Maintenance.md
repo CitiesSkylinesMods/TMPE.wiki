@@ -1,3 +1,5 @@
+> Article verified: February 2020 - TM:PE 11.0
+
 [[Settings]]: [[General]] | [[Gameplay]] | [[Policies]] | [[Overlays]] | **Maintenance** | [[Keybinds]]
 
 ## Overview
