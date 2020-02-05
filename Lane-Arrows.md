@@ -32,13 +32,14 @@ Floating panels appear allowing you to edit the directions for each lane.
 Lane arrows can not be changed if:
 
 * [[Highway Junction Rules]] are applied to the junction (they override lane arrows)
+    * See: **Enable highway-specific lane merging/splitting rules** in [[Policies]] [[settings]].
 * [[Lane Connectors]] are applied to the junction (they override lane arrows)
 
 > This might change in future, particularly for highway rules.
 
 ### Shortcuts
 
-If a road has 2+ lanes entering a junction, you can dedicate one of those lanes as a "near-side" turning lane. It's just a quick way to set up the lane arrows. A "near-side" turn is one that does not cut across traffic coming in the opposite direction.
+If a road has 2 or more lanes entering a junction, you can dedicate one of those lanes as a "near-side" turning lane. It's just a quick way to set up the lane arrows. A "near-side" turn is one that does not cut across traffic coming in the opposite direction.
 
 * **Control + Click a junction**: Apply turning lanes to all roads entering the junction
 * **Alt + Click road entering junction**: Apply turning lane to that road
@@ -51,23 +52,19 @@ Press **Esc** or switch to any other tool when you're finished.
 
 ## FAQ
 
-**Does it affect frame rate or cause lag?**
-> No.
+#### Does it affect frame rate or cause lag?
+> No. Vanilla game already has lane arrows, we just change where they point.
 
-**Vehicles are ignoring the changes I made**
+#### Vehicles are ignoring the changes I made
 > * The changes will only affect vehicles spawned after you make the changes.
 > * If you want existing vehicles to be updated, enable **Customisations come in to effect immediately** in [[General]] settings.
 > * Emergency vehicles, when responding to emergencies, may ignore lane arrows.
 > * [[Reckless Drivers]] will sometimes ignore lane arrows.
 
-**Can I make exceptions for my bus routes?**
-> In [[Policies and Restrictions]] settings:
-> * For normal bus routes, choose **Busses may ignore lane arrows**
-> * For emergency routes, choose **Evacuation busses may ignore traffic rules**
-
-**Why can't I edit lane arrows on highways?**
-> * Lane arrows on highways can't be edited if **Enable highway-specific lane merging/splitting rules** is chosen in [[Policies and Restrictions]] settings.
-> * See: [[Highway Junction Rules]].
+#### They are messing up my bus routes...
+> To give buses more flexibility, in [[Policies]] [[settings]]:
+> * For passenger and sightseeing buses, choose **Busses may ignore lane arrows**
+> * For emergency evacuation buses, choose **Evacuation busses may ignore traffic rules**
 
 ## See Also
 
