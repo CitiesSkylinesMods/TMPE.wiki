@@ -77,6 +77,10 @@ Use these [[settings]] to make traffic more realistic.
 
 ## See Also
 
+[TM:PE v10.x Wiki](https://tmpe.viathinksoft.com/wiki):
+
+* [Gameplay options](https://tmpe.viathinksoft.com/wiki/index.php?title=Options#Gameplay)
+
 [[Settings]]:
 
 * [[Policies]]
