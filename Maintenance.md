@@ -1,31 +1,43 @@
-Use these [[settings]] to manage stuck vehicles, global configuration, and determine which tools are shown on the [[toolbar]].
+[[Settings]]: [[General]] | [[Gameplay]] | [[Policies]] | [[Overlays]] | **Maintenance** | [[Keybinds]]
 
-(todo: mod options image)
+## Overview
+
+Use these [[settings]] to perform some housekeeping tasks, and also to enable or disable [[Toolbar]] tools.
+
+## Settings
 
 ### Maintenance
 
-**Reset stuck cims and vehicles**
+#### Reset stuck cims and vehicles
 
-* Finds then removes any 'stuck' cims and vehicles
+* Finds then removes any 'stuck' cims and vehicles, and gives them a straight "ignore everything" path to their destination so they can safely reach it
 * A less-destructive alternative to the [[Clear Traffic]] tool
 
-**Reload global configuration**
+#### Remove parked vehicles
+
+* Instnatly despawns all parked vehicles on the map
+
+#### Remove all existing traffic lights
+
+* Removes all traffic lights on the map
+
+> To prevent more being automatically added, _disable_ **Automatically add traffic lights if applicable** in [[Policies]]
+
+#### Reload global configuration
 
 * Reloads [[Global Configuration]] file from disk
 * Useful if you make changes while the game is running
 
-**Reset global configuration**
+#### Reset global configuration
 
-* Reset [[Global Configuration]] to default values
+* Reset [[Global Configuration]] file to default values
 * Deleting the config file has the same effect
 
 ### Activated features
 
-These options enable or disable the features that are shown on the [[toolbar]].
+Use these settings to enable or disable TM:PE features that appear on the main [[Toolbar]].
 
-When a feature is **disabled**, it no longer affects the pathfinder or AIs so performance is improved (faster frame rate, less lag).
-
-For more information on the features, see:
+> If you are struggling with low frame rate or lag, disabling features could help improve performance.
 
 * Priority signs = [[Stop, Yield, Priority]]
 * [[Timed traffic lights]]
@@ -35,9 +47,19 @@ For more information on the features, see:
 * [[Junction restrictions]]
 * [[Lane connector]]
 
-Some of the toolbar features can't be disabled (luckily they don't cause any performance issues):
+## FAQ
 
-* [[Toggle traffic lights]]
-* [[Lane arrows]]
-* [[Toggle despawn]]
-* [[Clear traffic]]
+#### Do these settings affect frame rate or cause lag?
+> * The **Maintenance** buttons do not cause any problems.
+> * The **Activated features** can cause some lag, as each tool adds a little extra workload to the game; see the documentation page of the tool for more details.
+
+#### Some features can't be disabled?
+> Correct, the following features are always enabled (they don't affect frame rate or cause lag):
+> * [[Toggle traffic lights]]
+> * [[Lane arrows]]
+> * [[Toggle despawn]]
+> * [[Clear traffic]]
+
+## See also
+
+* (todo)
