@@ -93,4 +93,6 @@ Use these [[settings]] to configure the user interface and simulation.
 
 ## See Also
 
-* (todo)
+TM:PE v10.x Wiki:
+
+* [General options](https://tmpe.viathinksoft.com/wiki/index.php?title=Options#General)
