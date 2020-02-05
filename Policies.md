@@ -147,4 +147,6 @@ These options configure the bulk applicator tool when applied to roundabouts.
 
 ## See Also
 
-* TBC
+[TM:PE v10.x Wiki](https://tmpe.viathinksoft.com/wiki):
+
+* [Policies & Restrictions options](https://tmpe.viathinksoft.com/wiki/index.php?title=Options#Policies_.26_Restrictions)
