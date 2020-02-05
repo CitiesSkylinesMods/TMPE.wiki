@@ -1,4 +1,6 @@
-> Article verified: January 2020 - TM:PE v11.0
+> Verified: February 2020 - TM:PE 11.0
+
+## Overview
 
 Use this tool to set the maximum speed for:
 
@@ -7,6 +9,8 @@ Use this tool to set the maximum speed for:
 * Monorail tracks
 * Metro tracks
 * Train tracks
+
+## Usage
 
 ### Activate
 
@@ -18,7 +22,7 @@ Choose **Speed Limits** on the [[Toolbar]]:
 
 > Tip: You can set a keyboard shortcut to activate the tool in the [[Keybinds]] [[Settings]].
 
-### Customise
+### Apply
 
 When the tool is active, the current speeds are shown on the map:
 
@@ -39,7 +43,7 @@ Applying speeds works a bit like "copy and paste":
 
 > Note: When setting the speed of a tram track that's part of a road, both the road and the tram track will be set to the same speed.
 
-### Additional features
+### Extras
 
 You'll notice there's a few other options at the bottom of the panel:
 
@@ -48,8 +52,7 @@ You'll notice there's a few other options at the bottom of the panel:
     > * See [Issue #12](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/12) for details of how we hope to improve the feature
 * **Show lane-wise speed limits:** When enabled, you can set the speed for each lane individually.
 * **Display speed limits as MPH instead of km/h:** When enabled, speeds will be shown in miles per hour
-
-If you choose MPH speeds, you'll see a differnet range of speed icons. You can also customise the icon style in [[General]] [[Settings]].
+    > You can also customise the icon style in [[General]] [[settings]].
 
 ### Shortcuts
 
@@ -64,30 +67,30 @@ Press **Esc** or switch to any other tool when you're finished.
 
 > The speed icons will disappear, unless you enabled persistent [[Overlays]].
 
-# FAQ
+## FAQ
 
-**Does it affect framerate or cause lag?**
+#### Does it affect framerate or cause lag?
 > A little, but not much. The vanilla game already has to check road and rail speeds for each network segment, TM:PE just redirects those checks to a different list.
 
-**Some drivers ignore speed limits**
+#### Some drivers ignore speed limits
 > The following vehicles can ignore speed limits:
 > * Emergency vehicles when their sirens are active (responding to emergency)
 > * [[Reckless Drivers]]; if **Reckless driving** enabled in [[Gameplay]] settings
 > * Evacuation [[Buses]]; if **Evacuation busses may ignore traffic rules** enabled in [[Policies]] settings
 
-**Pedestrian and cycle paths don't get speed icons**
+#### Pedestrian and cycle paths don't get speed icons
 > Use these mods to control their speeds:
 > * [Advanced Vehicle Options](https://steamcommunity.com/sharedfiles/filedetails/?id=1548831935) - set speed of the bicycle 'vehicles' (they appear in Citizen category)
 > * [Realistic Walking Speed](https://steamcommunity.com/sharedfiles/filedetails/?id=1412844620) - set speed of pedestrians (works well with [RealTime](https://steamcommunity.com/sharedfiles/filedetails/?id=1420955187) mod)
 
-# See Also
+## See Also
 
-Settings:
+[[Settings]]:
 
 * [[General]] - choose MPH speed icon style (British, German, USA)
 * [[Keybinds]] - choose shortcut to activate tool
 
-Advanced:
+[[Advanced]]:
 
 * [[Reckless Drivers]]
 * [[Road Conditions]]
