@@ -6,9 +6,11 @@ Use this tool to customise the lane arrows on roads entering junctions.
 
 For a given incoming lane, the lane arrows allow you to restrict the choices of exit road for traffic entering the junction via the cusotmised lane.
 
+Unlike [[Lane Connectors]], which explictitly link an incoming lane to one or more outgoing lanes, the lane arrows just set a _general direction_.
+
 todo: image
 
-Unlike [[Lane Connectors]], which explictitly link incoming lanes to outgoing lanes, the lane arrows set a _general direction_. You could think of this as an arc drawn around the edge of the junction, and depending on the lane arrow the arc will be mostly to the left, ahead, right, or a mixture of those. Any road containing outgoing lanes that is within the arc is seen as a valid exit from the junction.
+You could think of this as an arc drawn around the edge of the junction, and depending on the lane arrow the arc will be mostly to the left, ahead, right, or a mixture of those. Any road containing outgoing lanes that is within the arc is seen as a valid exit from the junction.
 
 ## Usage
 
