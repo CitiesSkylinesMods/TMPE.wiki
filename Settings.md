@@ -1,5 +1,9 @@
 > Verified: February 2020 - TM:PE 11.0
 
+**Settings**: [[General]] | [[Gameplay]] | [[Policies]] | [[Overlays]] | [[Maintenance]] | [[Keybinds]]
+
+## Overview
+
 ## Accessing settings
 
 > Note: Currently, most settings can only be changed via the in-game Pause Menu.
