@@ -8,6 +8,8 @@ Use these [[settings]] to customise the keyboard shortcuts used to access TM:PE 
 
 > Tip: While in-game, you can hover over buttons to see what shortcut they use.
 
+For more information on tool-specific shortcuts, view the documentation pages for the various tools on the [[Toolbar]].
+
 ## Settings
 
 Usage:
