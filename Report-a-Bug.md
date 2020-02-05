@@ -17,7 +17,7 @@ Bugs can be reported in following places:
     * If you haven't already done so, provide concise details about the problem
 * **Github**
     * _This is our preferred way of getting bug reports._
-    * [**Click here to report a bug**](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/new?labels=bug%2C+triage&template=bug-report.md)
+    * [**Click here to report a bug**](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/new?labels=bug%2C+triage&template=bug-report.md) (you'll need a _free_ personal GitHub account to do this)
     * Please provide as much info as you can to help us understand the problem
 * **Discord chat**
     * Send a message in the [**#Issues**](https://discord.gg/faKUnST) channel
