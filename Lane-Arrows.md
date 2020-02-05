@@ -1,6 +1,10 @@
-> This documentation is under construction
+> Verified: February 2020 - TM:PE 11.0
 
-Use this tool to customise lane arrows at road junctions.
+## Overview
+
+Use this tool to customise lane arrows at road junctions, which changes the routes traffic can take across the junction.
+
+## Usage
 
 ### Activate
 
@@ -10,7 +14,7 @@ Choose **Lane Arrows** on the [[Toolbar]]:
  
 > Button missing? Enable **Lane Arrows** in [[Maintenance]] settings.
 
-### Customise
+### Apply
 
 **Click** a road segment next to a junction to select it.
 
@@ -23,11 +27,29 @@ Floating panels appear allowing you to edit the directions for each lane.
 * A **white arrow** means the direction is allowed.
 * A **red arrow** means it's not allowed.
 
+### Limitations
+
+Lane arrows can not be changed if:
+
+* [[Highway Junction Rules]] are applied to the junction (they override lane arrows)
+* [[Lane Connectors]] are applied to the junction (they override lane arrows)
+
+> This might change in future, particularly for highway rules.
+
+### Shortcuts
+
+If a road has 2+ lanes entering a junction, you can dedicate one of those lanes as a "near-side" turning lane. It's just a quick way to set up the lane arrows. A "near-side" turn is one that does not cut across traffic coming in the opposite direction.
+
+* **Control + Click a junction**: Apply turning lanes to all roads entering the junction
+* **Alt + Click road entering junction**: Apply turning lane to that road
+
+> Tip: To apply turning lanes (where applicable) to an entire route, see the shortcuts for [[Priority, Yield, Stop]].
+
 ### Deactivate
 
 Press **Esc** or switch to any other tool when you're finished.
 
-# FAQ
+## FAQ
 
 **Does it affect frame rate or cause lag?**
 > No.
@@ -47,7 +69,7 @@ Press **Esc** or switch to any other tool when you're finished.
 > * Lane arrows on highways can't be edited if **Enable highway-specific lane merging/splitting rules** is chosen in [[Policies and Restrictions]] settings.
 > * See: [[Highway Junction Rules]].
 
-# See Also
+## See Also
 
 [[Toolbar]]:
 
