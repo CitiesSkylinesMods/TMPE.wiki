@@ -1,6 +1,10 @@
-> This documentation is under construction
+> Verified: February 2020 - TM:PE 11.0
+
+## Overview
 
 Use this tool to toggle on-road parking.
+
+## Usage
 
 ### Activate
 
@@ -10,7 +14,7 @@ Choose **Parking Restrictions** on the [[Toolbar]]:
 
 > Button missing? Enable **Parking Restrictions** in [[Maintenance]] settings.
 
-### Customise
+### Apply
 
 When the tool is active, current roadside parking states are shown on the map:
 
@@ -33,42 +37,45 @@ Press **Esc** or switch to any other tool when you're finished.
 
 > The parking icons will disappear, unless you enabled persistent [[Overlays]].
 
-# FAQ
+## FAQ
 
-**Does this affect frame rate or cause lag?**
+#### Does this affect frame rate or cause lag?
 > No.
 
-**Some roads don't have parking icons?**
+#### What happens if I disable all roadside parking?
+> Cims will find it very hard to park (they'll be limited to parking spaces in buildings). If you have enabled [[Parking AI]], it might prevent cims reaching their destination.
+
+#### Some roads don't have parking icons?
 > * The road has to support in-road parking lanes; there's no way to add parking to roads that don't support it.
 > * Green 'parking allowed' icons aren't shown in the persistent [[Overlays]]; they only appear while the parking restrictions tool is active.
 > * Parking icons disappear if the road is too far from the camera; move the camera closer to the road.
 
-**Some vehicles still use the parking lanes**
+#### Some vehicles still use the parking lanes
 > [[Reckless Drivers]] ignore parking restrictions.
 
-**Does it work on [Parking Lot Roads](https://steamcommunity.com/sharedfiles/filedetails/?id=1285201733)?**
+#### Does it work on [Parking Lot Roads](https://steamcommunity.com/sharedfiles/filedetails/?id=1285201733)?
 > No. They use special 'building props': Use [Find It!](https://steamcommunity.com/sharedfiles/filedetails/?id=837734529) to add, [Move It!](https://steamcommunity.com/sharedfiles/filedetails/?id=1619685021) to move/copy, and bulldozer to delete.
 
-**Can I remove parking spaces from buildings?**
+#### Can I remove parking spaces from buildings?
 > No. You can try [Prop It Up](https://steamcommunity.com/sharedfiles/filedetails/?id=878991312), but it only works on parking props, not parking markers (which are what most buildings use).
 
-**Why don't parking meter props appear/disappear?**
+#### Why don't parking meter props appear/disappear?
 > They're randomly placed during road creation or upgrade; they won't change to reflect parking availability.
 
-**Why don't lane markings change?**
+#### Why don't lane markings change?
 > Lane markings are 'hard coded' in to the road design; they won't change to reflect parking availability.
 
-**Only local residents are parking here; why?**
-> If the **Old Town** [city/district policy](https://skylines.paradoxwikis.com/Policies) is active, non-local residents will avoid the affected roads.
+#### Only local residents are parking here; why?**
+> If the **Old Town** policy is active, non-local residents will avoid the affected roads. See: [[City and District Policies]]
 
-# See Also
+## See Also
 
-Settings:
+[[Settings]]:
 
 * [[Parking AI]] - improved parking, particularly in large car parks
 * [[Overlays]] - toggle persistent overlay
 
-Tools:
+[[Tools]]:
 
 * [[Vehicle Restrictions]]
 * [[Junction Restrictions]]
