@@ -64,4 +64,6 @@ Use these settings to enable or disable TM:PE features that appear on the main [
 
 ## See also
 
-* (todo)
+[TM:PE v10.x Wiki](https://tmpe.viathinksoft.com/wiki):
+
+* [Maintenance options](https://tmpe.viathinksoft.com/wiki/index.php?title=Options#Maintenance)
