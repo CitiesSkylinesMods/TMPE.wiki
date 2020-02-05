@@ -1,6 +1,6 @@
 Use this feature to adjust the 'strength' of vehicle restrictions.
 
-Overview
+## Overview
 
 When you set vehicle restrictions on roads or rails, the game interprets that as a penalty applied to those vehicles when they are planning routes. The penalty deters restricted vehicles from using the route, but it doesn't prevent them from using the route.
 
@@ -12,7 +12,7 @@ Before you can use this feature, you must enable **Vehicle Restrictions** in the
 
 ### Customise
 
-In the [[Policies and Restrictions]] settings, choose the desired **Vehicle Restriction Aggression** from the list:
+In the [[Policies]] settings, choose the desired **Vehicle Restriction Aggression** from the list:
 
 | Level  |  Penalty |
 | ------ | -------: |
