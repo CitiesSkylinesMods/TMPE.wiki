@@ -1,3 +1,5 @@
+> Verified: February 2020 - TM:PE 11.0
+
 ### Before you start
 
 * Check the **[[Troubleshooting]]** guide, which contains solutions to common problems.
