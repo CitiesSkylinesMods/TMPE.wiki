@@ -1,4 +1,4 @@
-> Article verified: December 2019
+> Verified: February 2020 - TM:PE 11.0
 
 [![Crowdin](https://badges.crowdin.net/tmpe/localized.svg)](https://crowdin.com/project/tmpe)
 
