@@ -1,12 +1,12 @@
-> Verified: February 2020 - TM:PE v11.0
-
-> Looking for list of traffic-affecting city policies? See: [[City and District policies]]
+> Verified: February 2020 - TM:PE 11.0
 
 [[Settings]]: [[General]] | [[Gameplay]] | **Policies** | [[Overlays]] | [[Maintenance]] | [[Keybinds]]
 
 ## Overview
 
 Use these [[settings]] to set transport policies in your city.
+
+> Looking for list of traffic-affecting city policies? See: [[City and District policies]]
 
 Most of the policies can be overridden in-game using the [[Toolbar]], so essentially these policies set _what happens by default_ but you can change for specific junctions and roads if desired.
 
