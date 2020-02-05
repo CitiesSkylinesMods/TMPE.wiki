@@ -4,7 +4,7 @@
 
 Use this tool to customise the lane arrows on roads entering junctions.
 
-For a given incoming lane, the lane arrows allow you to restrict the choices of exit road, on a lane-by-lane basis, for traffic entering a junction.
+For a given incoming lane, the lane arrows allow you to restrict the choices of exit road for traffic entering the junction via the cusotmised lane.
 
 todo: image
 
