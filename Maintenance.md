@@ -1,10 +1,10 @@
-> Article verified: February 2020 - TM:PE 11.0
+> Verified: February 2020 - TM:PE 11.0
 
 [[Settings]]: [[General]] | [[Gameplay]] | [[Policies]] | [[Overlays]] | **Maintenance** | [[Keybinds]]
 
 ## Overview
 
-Use these [[settings]] to perform some housekeeping tasks, and also to enable or disable [[Toolbar]] tools.
+Use these [[settings]] to perform some maintenance tasks, and also to enable or disable [[Toolbar]] features.
 
 ## Settings
 
