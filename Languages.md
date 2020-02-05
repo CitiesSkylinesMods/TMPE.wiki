@@ -2,9 +2,8 @@
 
 TM:PE has been translated to multiple languages (click image for more details):
 
-> [![Click to view current translation progress](https://i.imgur.com/y7U6JPQm.png)](https://crowdin.com/project/tmpe)
-
-Current status: [![Crowdin](https://badges.crowdin.net/tmpe/localized.svg)](https://crowdin.com/project/tmpe)
+> [![Click to view current translation progress](https://i.imgur.com/y7U6JPQm.png)](https://crowdin.com/project/tmpe)  
+> [![Crowdin](https://badges.crowdin.net/tmpe/localized.svg)](https://crowdin.com/project/tmpe)
 
 It defaults to same language as game, but you can select different langauge via [[General]] [[Settings]]. It's compatible with several game language mods.
 
