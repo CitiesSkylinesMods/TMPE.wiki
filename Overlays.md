@@ -44,4 +44,6 @@ Use these [[settings]] to create persistent overlays:
 
 ## See also
 
-* (todo)
+[TM:PE v10.x Wiki](https://tmpe.viathinksoft.com/wiki):
+
+* [Overlays options](https://tmpe.viathinksoft.com/wiki/index.php?title=Options#Overlays)
