@@ -2,7 +2,13 @@
 
 ## Overview
 
-Use this tool to customise lane arrows at road junctions, which changes the routes traffic can take across the junction.
+Use this tool to customise the lane arrows on roads entering junctions.
+
+For a given incoming lane, the lane arrows allow you to restrict the choices of exit road, on a lane-by-lane basis, for traffic entering a junction.
+
+todo: image
+
+Unlike [[Lane Connectors]], which explictitly link incoming lanes to outgoing lanes, the lane arrows set a _general direction_. You could think of this as an arc drawn around the edge of the junction, and depending on the lane arrow the arc will be mostly to the left, ahead, right, or a mixture of those. Any road containing outgoing lanes that is within the arc is seen as a valid exit from the junction.
 
 ## Usage
 
@@ -39,10 +45,12 @@ Lane arrows can not be changed if:
 
 If a road has 2 or more lanes entering a junction, you can dedicate one of those lanes as a "near-side" turning lane. It's just a quick way to set up the lane arrows. A "near-side" turn is one that does not cut across traffic coming in the opposite direction.
 
+Without selecting anything, but with the Lane Arrows tool active:
+
 * **Control + Click a junction**: Apply turning lanes to all roads entering the junction
 * **Alt + Click road entering junction**: Apply turning lane to that road
 
-> Tip: To apply turning lanes (where applicable) to an entire route, see the shortcuts for [[Priority, Yield, Stop]].
+> Tip: To apply turning lanes (where applicable) to an entire route, or at roundabouts, see the **shortcuts** for [[Priority, Yield, Stop]].
 
 ### Deactivate
 
