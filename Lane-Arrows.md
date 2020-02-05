@@ -11,8 +11,6 @@ Use this tool to customise lane arrows at road junctions, which changes the rout
 Choose **Lane Arrows** on the [[Toolbar]]:
 
 ![Lane arrows tool](https://imgur.com/y9KjHFD.png)
- 
-> Button missing? Enable **Lane Arrows** in [[Maintenance]] settings.
 
 ### Apply
 
