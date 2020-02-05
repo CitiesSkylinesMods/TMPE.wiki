@@ -1,4 +1,4 @@
-> Article verified: February 2020 - TM:PE 11.0
+> Verified: February 2020 - TM:PE 11.0
 
 ## Accessing settings
 
