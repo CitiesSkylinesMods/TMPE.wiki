@@ -75,7 +75,7 @@ Press **Esc** or switch to any other tool when you're finished.
 * [[Parking AI]] - improved parking, particularly in large car parks
 * [[Overlays]] - toggle persistent overlay
 
-[[Tools]]:
+[[Toolbar]]:
 
 * [[Vehicle Restrictions]]
 * [[Junction Restrictions]]
