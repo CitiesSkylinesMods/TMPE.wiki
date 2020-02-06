@@ -25,6 +25,8 @@ While the tool is active, detailed overlays will show the current state of all r
 (todo: image)
 > To see the parking state for more distant roads, scroll the camera towards them. Depending on camera position, you might need to zoom in a little.
 
+You can set the transparency of overlays in [[General]] [[settings]].
+
 When the tool is deactivated, overlays will be removed. You can enable a persistent summary overlay, which is visible whenever the [[Toolbar]] is visible, in [[Overlays]] [[settings]].
 
 ### Apply
