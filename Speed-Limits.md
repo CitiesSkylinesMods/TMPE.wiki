@@ -24,50 +24,54 @@ Choose **Speed Limits** on the [[Toolbar]]:
 
 > Tip: You can set a keyboard shortcut to activate the tool in the [[Keybinds]] [[Settings]].
 
-### Apply
+### Overlays
 
-When the tool is active, the current speeds are shown on the map:
+While the tool is active, detailed overlays show the current speeds of all roads and tracks on the map:
 
 ![Speeds overlay](https://i.imgur.com/NnOCHKP.png)
+> To see speeds for more distant roads and tracks, scroll the camera towards them. Depending on camera position, you might need to zoom in a little.
 
-> To see the speeds for more distant roads and rails, scroll the camera towards them. Depending on camera position, you might need to zoom in a little.
+When the tool is deactivated, overlays will be removed. You can enable a persistent summary overlay, which is visible whenever the [[Toolbar]] is visible, in [[Overlays]] [[settings]].
 
-You'll also see a floating panel containing available speed options:
+### Apply
+
+When the tool is active, you'll see a floating panel containing available speed options:
 
 ![Speed palette](https://i.imgur.com/BcEfb6d.png)
-
 > The white circle with black stripes means "maximum possible speed".
 
 Applying speeds works a bit like "copy and paste":
 
-* Click a button on the floating panel to copy its speed, then
-* Click icons on the map to paste that speed on to them
+* **Click button on panel** to copy its speed
+* **Click icon on map** to paste that speed
 
 > Note: When setting the speed of a tram track that's part of a road, both the road and the tram track will be set to the same speed.
 
 ### Extras
 
-You'll notice there's a few other options at the bottom of the panel:
+The floating panel has some other options:
 
 * **Default speed limits:** Allows you to set default speed limits for roads and rails.
     > * See [old documentation](https://tmpe.viathinksoft.com/wiki/index.php?title=Speed_limits#Default_speed_limits_per_road_type) for current implementation
-    > * See [Issue #12](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/12) for details of how we hope to improve the feature
+    > * See [Issue #12](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/12) for discussion of improvements
 * **Show lane-wise speed limits:** When enabled, you can set the speed for each lane individually.
 * **Display speed limits as MPH instead of km/h:** When enabled, speeds will be shown in miles per hour
     > You can also customise the icon style in [[General]] [[settings]].
 
 ### Shortcuts
 
+When the tool is active:
+
 * **Click + Drag** along several segments to paste the speed to each of them in turn
 * **Shift + Click** to paste the speed to all segments between two junctions
-* Hold **Control** (or **Cmd** on Macs) to temporarily toggle between direction and lane-wise modes; you can combine this with the other shortcuts above
-* If icons overlap, click the overlap to paste the speed to both of them at the same time; you can combine this with the other shorcuts above
+* Hold **Control** (or **Cmd** on Macs) to temporarily toggle between direction and lane-wise modes
+    * You can combine this with the other shortcuts above
+* If icons overlap, **click the overlap** to paste the speed to both of them at the same time
+    * You can combine this with the other shorcuts above
 
 ### Deactivate
 
 Press **Esc** or switch to any other tool when you're finished.
-
-> The speed icons will disappear, unless you enabled persistent [[Overlays]].
 
 ## FAQ
 
