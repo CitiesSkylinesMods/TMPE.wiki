@@ -43,15 +43,15 @@ Most of the policies can be overridden in-game using the [[Toolbar]], so essenti
 
 #### Also apply to left & right turns between one-way streets
 
-* Allows traffic to make far-side turns on red light, if turning on to 1-way road
+* Allows traffic to make far-side turns on red light, between one-way roads
 * If enabled:
     * Cars can cut across oncoming traffic to turn on to a one-way street
     * They must stop and wait for clear path before making the turn
-* This policy cannot be overriden in-game; it will apply to any junction that allows "Turn on Red"
+* This policy cannot be directly overriden in-game; it will apply to any junction that allows "Turn on Red"
 
 #### Vehicles going straight on may change lanes at junctions
 
-* Determines whether vehicles can change lanes if they are staying on the same route at junctions
+* If enabled, vehicles driving straight on at a junction can change their lane during the maneuver
 * You can override this setting for each junction via [[Junction Restrictions]] or the [[Lane Connector]]
 * See: [[Lane Change at Junctions]]
 
