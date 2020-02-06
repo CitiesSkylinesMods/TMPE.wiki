@@ -4,8 +4,6 @@
 
 Use this tool to discourage certain vehicle types from using specific roads or rails.
 
-A common misconception is that this tool _bans_ vehicles form using a certain lane of road or rail track. What it actually does is impose a _penalty_ during the pathfinding stage, where a vehicle is choosing its route. The penalty amount is determined by [[Vehicle Restriction Aggression]] setting. The penalties are cumulative, and the more of them the vehicle encounters along a given route, the less desirable that route becomes.
-
 ## Usage
 
 This tool can be applied to:
