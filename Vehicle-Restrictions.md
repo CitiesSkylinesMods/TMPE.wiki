@@ -12,49 +12,68 @@ Use this tool to discourage certain categories of vehicle from using specific ro
 
 Choose **Vehicle Restrictions** on the [[Toolbar]]:
 
-(todo: image)
+![Vehicle Restrictions tool](https://imgur.com/CbeZf0L.png)
 
 > Button missing? Enable **Vehicle Restrictions** in [[Maintenance]] settings.
 
+### Overlays
+
+While the tool is active, summary overlays are displayed on the map. To reduce clutter, these overlays only show where changes have been made.
+
+(todo: image)
+
+When the tool is deactivated, the summary overlays will be removed. If you want to keep them visible while the [[Toolbar]] is visible, including when other tools are active, you can make them persistent via [[Overlays]] [[settings]].
+
+When editing a road, icons for all vehicles will appear, for each lane...
+
 ### Apply
 
-**Click** the road or rail segment you want to customise. The available restrictions will be shown on the map:
+**Click** the road or rail segment you want to customise to display the full set of vehicle icons:
 
 (todo: screenshot)
 
-The following vehicle types apply to roads:
+A row of vehicle icons will be shown for each lane of the road or rail segment:
 
-| Icon                                    | Vehicles        | Notes
-| :---:                                   | ---             | ---
-| ![Bus](/img/bus_allowed.png)            | **Buses**       | Includes passenger, sightseeing and evacuation buses
-| ![Taxi](/img/taxi_allowed.png)          | **Taxis**       | 
-| ![Car](/img/passengercar_allowed.png)   | **Cars**        | Includes motorbikes
-| ![Truck](/img/cargotruck_allowed.png)   | **Trucks**      | Includes Industries DLC trucks
-| ![Service](/img/service_allowed.png)    | **Services**    | All service vehicles, including emergency vehicles
-| ![Emergency](/img/emergency_allowed.png)| **Emergencies** | Emergency vehicles, but only when responding to emergencies (lights flashing)
+* **Green outline:** The vehicle is allowed
+* **Red outline and strike:** The vehicle is restricted
 
-The following types apply to **train** tracks (including those at **level crossings**):
+To change a restriction, just **click the icon** to toggle its current state...
 
-| Icon                                         | Vehicles
-| ---                                          | ---
-| ![Passenger](/img/passengertrain_allowed.png)| **Passenger Trains**
-| ![Cargo](/img/cargotrain_allowed.png)        | **Cargo Trains**
+### Icons
 
-**Click** the icons to toggle which vehicle types are allowed:
+**Roads:**
 
-(todo: allowed / disallowed icons)
+| Allow                                      | Vehicles
+| :---:                                      | ---     
+| ![Bus](https://imgur.com/rLBqNbV.png)      | **Buses** - passenger, sightseeing and evacuation buses
+| ![Taxi](https://imgur.com/FSWQV5Q.png)     | **Taxis**
+| ![Car](https://imgur.com/ghhE9jF.png)      | **Cars**  - passenger cars and motorbikes
+| ![Truck](https://imgur.com/pnJVjwt.png)    | **Trucks** - all types of industry trucks
+| ![Service](https://imgur.com/zzRTuHN.png)  | **Services** - all services including emergency services
+| ![Emergency](https://imgur.com/zQqF8SC.png)| **Emergencies** - Emergency vehicles with active sirens
+
+**Trains:**
+
+| Icon                                        | Vehicles
+| ---                                         | ---
+| ![Passenger](https://imgur.com/YSJ9RZI.png) | **Passenger Trains**
+| ![Cargo](https://imgur.com/Mmh9nRV.png)     | **Cargo Trains**
 
 ### Shortcuts
 
 **Shift+Click** to change restrictions on all segments between two junctions.
 
-> If you want new restrictions to take immediate effect, enable **Customisations come in to effect immediately** in [[General]] settings.
+### Refresh
+
+When you change vehicle restrictions, the new restrictions will only apply to vehicles spawned _after_ that point.
+
+If you want existing vehicles take account of the new restrictions as soon as they are applied, enable **Customisations come in to effect immediately** in [[General]] [[settings]].
+
+Alternatively, you can use the [[Clear Traffic]] tool to remove all existing traffic from the map, leaving only newly spawned traffic that is aware of your changes.
 
 ### Deactivate
 
 Press **Esc** or switch to any other tool when you're finished.
-
-> The restriction icons will disappear, unless you enabled persistent [[Overlays]].
 
 ## Notes
 
