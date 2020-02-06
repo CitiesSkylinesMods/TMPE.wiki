@@ -35,7 +35,7 @@ You can set the transparency of overlays in [[General]] [[settings]].
 
 When the tool is deactivated, overlays will be removed. You can enable a persistent summary overlay, which is visible whenever the [[Toolbar]] is visible, in [[Overlays]] [[settings]].
 
-### Apply
+### Customise
 
 When the tool is active, you'll see a floating panel containing available speed options:
 
