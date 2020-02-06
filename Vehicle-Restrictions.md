@@ -73,9 +73,9 @@ Trains:
 
 ### Refresh
 
-When you change vehicle restrictions, the new restrictions will only apply to vehicles spawned _after_ that point.
+When you make changes, only vehicles spawned _after_ that point will be aware of them.
 
-If you want existing vehicles take account of the new restrictions as soon as they are applied, enable **Customisations come in to effect immediately** in [[General]] [[settings]].
+To make existing vehicles aware of changes, enable **Customisations come in to effect immediately** in [[General]] [[settings]]. This may add some momentary lag on old potato computers or on big cities.
 
 Alternatively, you can use the [[Clear Traffic]] tool to remove all existing traffic from the map, leaving only newly spawned traffic that is aware of your changes.
 
