@@ -35,8 +35,8 @@ It appears that MOM is not correctly handling deletion of metro assets or routes
 
 First, try this:
 
-* Subscribe and enable Loading Screen Mod (LSM)
-* In LSM mod options, enable the "Safe Mode" settings
+* Subscribe and enable [Loading Screen Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=667342976) (LSM)
+* In LSM mod options, enable the [Safe Mode](https://steamcommunity.com/workshop/filedetails/discussion/667342976/1626286205707786286/) settings
 * Load your save
 * If it works, save **under new name**, exit game to desktop, then relaunch and it should be fine after that (until MOM breaks again)
 
