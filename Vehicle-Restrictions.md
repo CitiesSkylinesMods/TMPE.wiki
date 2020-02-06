@@ -37,16 +37,13 @@ When the tool is deactivated overlays will be removed. You can enable a persiste
 
 (todo: screenshot)
 
-The icon indicates whether the vehicle is allowed or discouraged, for example:
+The icons indicate whether the vehicle type is allowed or discouraged, for example:
 
 |Allowed Car|Discouraged Car|
 |:---:|:---:|
 |![Allowed](https://imgur.com/jKzwoFH.png)|![Discouraged](https://imgur.com/idivPcu.png)|
 
-* **Green outline:** The vehicle is allowed
-* **Red outline and strike:** The vehicle is deterred
-
-To change a restriction, just **click the icon** to toggle its current state.
+**Click the icon** to toggle its current state.
 
 ### Shortcuts
 
