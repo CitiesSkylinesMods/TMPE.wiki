@@ -1,42 +1,72 @@
-Use this signs to define the priorities of roads entering a junction.
+## Overview
 
-# Activate
+Use priority signs to define who has right of way at a junction.
+
+## Usage
+
+This tool can be applied to junctions on:
+
+* Roads
+* Tram tracks
+* Metro tracks
+* Rail tracks
+* Monorail tracks
+
+### Activate
 
 Choose **Priority Signs** on the [[Toolbar]]:
 
 ![Priority Signs tool](https://imgur.com/Txc7Oqd.png)
 
-> Button missing? Enable **Priority Signs** in [[Maintenance]] settings.
+Button missing? Enable **Priority Signs** in [[Maintenance]] settings.
 
-> Tip: You can set a keyboard shortcut to activate the tool in the [[Keybinds]] [[Settings]].
+You can set a keyboard shortcut to activate the tool in the [[Keybinds]] [[settings]].
 
-# Customise
+### Overlays
 
-First, [[Select a Junction]] to customise.
+While the tool is active, summary overlays show the what customisations have been made to junctions on the map:
 
-## Adding signs
+(todo: screenshot)
 
-If the junction has no priority signs, empty spots will appear where you can place the signs:
+To see customisations for more distant roads and tracks, scroll the camera towards them. Depending on camera position, you might need to zoom in a little.
+
+You can set the transparency of overlays in [[General]] [[settings]].
+
+When the tool is deactivated, overlays will be removed. You can enable a persistent summary overlay, which is visible whenever the Toolbar is visible, in [[Overlays]] [[settings]].
+
+### Customise
+
+[[Select a Junction]] to customise. If it doesn't yet have priority signs, you'll see empty spots where they can be placed:
 
 (todo: image)
 
-**Click** a spot to add a **Priority** ("right of way") sign:
+**Clicking a spot** will cycle through the various priority signs:
 
-(todo: image)
+|Priority / Main Road|Yield / Give Way|Stop|
+|:---:|:---:|:---:|
+|![Priority](https://imgur.com/P6OJc3b.png)|![Yield](https://imgur.com/97UNtLt.png)|![Stop](https://imgur.com/QfXBx82.png)|
 
-> Tip: Save time by starting with a non-priority road: Click twice to give it a **Yield** ("give way") sign, and all other roads at the junction will automatically be given **Priority** signs.
+> ProTip: Start with a side road - click its spot twice to give it a **Yield** sign and all other roads at the junction will get **Priority** signs. 
 
-## Changing signs
+### Signs
 
-**Click** any sign to cycle through the available options:
+todo
 
-(todo: table listing options)
+### Removing signs
 
-## Removing signs
+**Click the red X icon** in the middle of the junction to clear signs for that junction.
 
-**Click** the red **X** icon in the middle of the junction to clear signs for that junction.
+### Shortcuts
 
-# Notes
+Whith the tool active:
+
+* (todo)
+
+### Deactivate
+
+Press **Esc** or switch to any other tool when you're finished.
+
+## Notes
 
 When traffic from multiple roads is entering a junction, there can be confusion over who gets to enter the junction first.
 
