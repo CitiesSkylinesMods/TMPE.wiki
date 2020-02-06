@@ -20,9 +20,9 @@ Choose **Speed Limits** on the [[Toolbar]]:
 
 ![Speed limit button](https://i.imgur.com/9iZWRpN.png)
 
-> Button missing? Enable **Speed Limits** in [[Maintenance]] [[Settings]].
+Button missing? Enable **Speed Limits** in [[Maintenance]] [[Settings]].
 
-> Tip: You can set a keyboard shortcut to activate the tool in the [[Keybinds]] [[Settings]].
+You can set a keyboard shortcut to activate the tool in the [[Keybinds]] [[Settings]].
 
 ### Overlays
 
