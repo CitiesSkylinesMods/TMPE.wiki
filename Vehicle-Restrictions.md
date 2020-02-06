@@ -47,7 +47,7 @@ While editing a road or rail segment:
 
 ### Icons
 
-**Roads:**
+Roads:
 
 | Allow                                      | Vehicles
 | :---:                                      | ---     
@@ -58,7 +58,7 @@ While editing a road or rail segment:
 | ![Service](https://imgur.com/zzRTuHN.png)  | **Services** - all services including emergency services
 | ![Emergency](https://imgur.com/zQqF8SC.png)| **Emergencies** - Emergency vehicles with active sirens
 
-**Trains:**
+Trains:
 
 | Icon                                        | Vehicles
 | ---                                         | ---
