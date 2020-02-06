@@ -1,6 +1,6 @@
 ## Overview
 
-The Toolbar provides access to all the main TM:PE tools, although there's a few extra tools lurking in [[Maintnance]] [[settings]].
+The Toolbar provides access to all the main TM:PE tools, although there's a few extra tools lurking in [[Maintenance]] [[settings]].
 
 ## Usage
 
