@@ -18,13 +18,16 @@ Choose **Parking Restrictions** on the [[Toolbar]]:
 
 > Button missing? Enable **Parking Restrictions** in [[Maintenance]] settings.
 
+### Overlays
+
+While the tool is active, icons will appear showing the current state of roadside parking on the map:
+
+(todo: image)
+> To see the parking state for more distant roads, scroll the camera towards them. Depending on camera position, you might need to zoom in a little.
+
 ### Apply
 
-When the tool is active, current roadside parking states are shown on the map:
-
-(todo: screenshot)
-
-To change states, click the icons:
+**Click an icon** to toggle its state between allowed and denied.
 
 |Icon|Description|
 |:---:|:---:|
@@ -33,7 +36,9 @@ To change states, click the icons:
 
 ### Shortcuts
 
-* **Shift+Click** to change parking on all road segments between two junctions.
+With the tool active:
+
+* **Shift + Click an icon** to apply the change to all segments up to the next junction or dead end
 
 ### Deactivate
 
