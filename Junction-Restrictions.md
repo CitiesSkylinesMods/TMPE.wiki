@@ -17,7 +17,7 @@ This tool can be applied at junctions of:
 
 Choose **Junction Restrictions** on the [[Toolbar]]:
 
-(todo: image)
+![Junction restrictions](https://imgur.com/KDDmUbj.png)
  
 > Button missing? Enable **Junction Restrictions** in [[Maintenance]] settings.
 
@@ -35,23 +35,25 @@ When the tool is deactivated overlays will be removed. You can enable a persiste
 
 ### Customise
 
-**Click** on the road junction you want to customise. The current settings for that junction will be displayed:
+**Click** on the junction you want to customise. A detailed overlay will show available options and their current state:
 
 (todo: screenshot)
 
-You'll see icons for each road or rail leading in to the junction:
+**Click an icon** to toggle its current state (on or off).
+
+### Shortcuts
+
+todo
+
+### Icons
 
 (todo: describe icons in table)
-
-**Click** an icon to toggle it on or off.
 
 ### Deactivate
 
 Press **Esc** or switch to any other tool when you're finished.
 
-> The junction icons will disappear, unless you enabled persistent [[Overlays]].
-
-# FAQ
+## FAQ
 
 **Does it affect frame rate or cause lag?**
 > Not usually. However, if you start disabling pedestrian crossings, it can cause more work for the pathfinder which may cause performance issues on larger cities.
@@ -59,7 +61,7 @@ Press **Esc** or switch to any other tool when you're finished.
 **I clicked on a rail junction but no icons appear?**
 > Only junctions that contain a road are supported (including **level crossings**). Rail-only junctions are not currently supported.
 
-# See Also
+## See Also
 
 [[Toolbar]]:
 
