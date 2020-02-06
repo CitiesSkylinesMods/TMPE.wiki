@@ -19,7 +19,9 @@ Choose **Junction Restrictions** on the [[Toolbar]]:
 
 ![Junction restrictions](https://imgur.com/KDDmUbj.png)
  
-> Button missing? Enable **Junction Restrictions** in [[Maintenance]] settings.
+Button missing? Enable **Junction Restrictions** in [[Maintenance]] [[Settings]].
+
+You can set a keyboard shortcut to activate the tool in the [[Keybinds]] [[Settings]].
 
 ### Overlays
 
