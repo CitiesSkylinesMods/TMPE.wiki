@@ -29,7 +29,8 @@ You can set a keyboard shortcut to activate the tool in the [[Keybinds]] [[setti
 While the tool is active, detailed overlays show the current speeds of all roads and tracks on the map:
 
 ![Speeds overlay](https://i.imgur.com/NnOCHKP.png)
-> To see speeds for more distant roads and tracks, scroll the camera towards them. Depending on camera position, you might need to zoom in a little.
+
+To see speeds for more distant roads and tracks, scroll the camera towards them. Depending on camera position, you might need to zoom in a little.
 
 You can set the transparency of overlays in [[General]] [[settings]].
 
