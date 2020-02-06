@@ -65,6 +65,14 @@ Without selecting anything, but with the Lane Arrows tool active:
 
 > Tip: To apply turning lanes (where applicable) to an entire route, or at roundabouts, see the **shortcuts** for [[Priority, Yield, Stop]].
 
+### Refresh
+
+When you make changes, only vehicles spawned _after_ that point will be aware of them.
+
+To make existing vehicles aware of changes, enable **Customisations come in to effect immediately** in [[General]] [[settings]]. This may add some momentary lag on old potato computers or on big cities.
+
+Alternatively, you can use the [[Clear Traffic]] tool to remove all existing traffic from the map, leaving only newly spawned traffic that is aware of your changes.
+
 ### Deactivate
 
 Press **Esc** or switch to any other tool when you're finished.
