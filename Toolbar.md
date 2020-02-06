@@ -31,7 +31,7 @@ For detailed documentation on the tools, see:
 * Vehicles:
     * [[Clear Traffic]]
     * [[Toggle Despawn]]
-* [[Shortcuts]]
+* [[Cheat Sheet]]
 
 ### Moving the menu button and toolbar
 
