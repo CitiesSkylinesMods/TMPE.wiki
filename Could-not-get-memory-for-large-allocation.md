@@ -1,3 +1,5 @@
+> Verified: February 2020 - TM:PE 11.0
+
 ## Symptom
 
 You see an error in the game log file:
@@ -23,10 +25,11 @@ The store page states the game will run in 4 GB RAM, that's a joke. Base game ne
 
 Open the [Performance Tuning Guide](https://steamcommunity.com/sharedfiles/filedetails/?id=465790009) and read following sections:
 
+* RAM and Page file
 * Loading Screen Mod
-* Hardware > Swap/Page File
-* Hardware > RAM
-* Assets and Mods
+* DLC, Assets and Mods
+
+Those sections will give you some ideas on how to reduce RAM consumption and what to do if that still doesn't work.
 
 ## Fixed?
 
