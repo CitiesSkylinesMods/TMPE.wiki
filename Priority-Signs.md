@@ -36,21 +36,17 @@ When the tool is deactivated, overlays will be removed. You can enable a persist
 
 ### Customise
 
-[[Select a Junction]] to customise. If it doesn't yet have priority signs, you'll see empty spots where they can be placed:
+[[Select a Junction]] to customise. You'll see a spot over each road entering the junction:
 
-(todo: image)
+|Spot|Priority / Main Road|Yield / Give Way|Stop|
+|:---:|:---:|:---:|:---:|
+|![Empty spot](https://imgur.com/xLNF3ZD.png)|![Priority](https://imgur.com/P6OJc3b.png)|![Yield](https://imgur.com/97UNtLt.png)|![Stop](https://imgur.com/QfXBx82.png)|
 
-**Clicking a spot** will cycle through the various priority signs:
-
-|Priority / Main Road|Yield / Give Way|Stop|
-|:---:|:---:|:---:|
-|![Priority](https://imgur.com/P6OJc3b.png)|![Yield](https://imgur.com/97UNtLt.png)|![Stop](https://imgur.com/QfXBx82.png)|
+**Clicking a spot** will cycle through the signs, starting with Prioty, then Yield, then Stop, then back to Priority and so on.
 
 > ProTip: Start with a side road - click its spot twice to give it a **Yield** sign and all other roads at the junction will get **Priority** signs. 
 
-### Signs
-
-todo
+If you're not familiar with the various signs, see **Notes** section below which explains each one in more detail.
 
 ### Removing signs
 
@@ -93,6 +89,8 @@ If vehicles drive on the **left**:
 > * If a road or rail segment entering the junction is too short, there isn't enough room for vehicles to slow down properly
 
 ## See Also
+
+[[Toolbar]]:
 
 * [[Traffic Lights]]
 * [[Junction Restrictions]]
