@@ -1,3 +1,5 @@
+> Verified: February 2020 - TM:PE 11.0
+
 ## Symptom
 
 You go in to content manager to enable a mod, but there's no enable button next to the mod.
