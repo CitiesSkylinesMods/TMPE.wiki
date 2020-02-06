@@ -6,6 +6,10 @@ Use this tool to toggle on-road parking.
 
 ## Usage
 
+This tool can be applied to:
+
+* Roads that contain roadside parking lanes
+
 ### Activate
 
 Choose **Parking Restrictions** on the [[Toolbar]]:
