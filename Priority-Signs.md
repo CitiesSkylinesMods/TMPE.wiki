@@ -24,7 +24,7 @@ You can set a keyboard shortcut to activate the tool in the [[Keybinds]] [[setti
 
 ### Overlays
 
-While the tool is active, summary overlays show the what customisations have been made to junctions on the map:
+While the tool is active, summary overlays show which junctions have been customised:
 
 (todo: screenshot)
 
@@ -42,7 +42,7 @@ When the tool is deactivated, overlays will be removed. You can enable a persist
 |:---:|:---:|:---:|:---:|
 |![Empty spot](https://imgur.com/xLNF3ZD.png)|![Priority](https://imgur.com/P6OJc3b.png)|![Yield](https://imgur.com/97UNtLt.png)|![Stop](https://imgur.com/QfXBx82.png)|
 
-* **Clicking a spot** will cycle through the signs, starting with Prioty, then Yield, then Stop, then back to Priority and so on.
+* **Clicking a spot** cycles the signs (Priority > Yield > Stop > Back to Priority...)
 * **Click the red X icon** in the middle of the junction to clear signs for that junction.
 
 > ProTip: Start with a side road and set it to **Yield**; all empty spots will get **Priority** signs. 
@@ -53,12 +53,12 @@ If you're not familiar with the various signs, see **Notes** section below which
 
 > Note: Some of these shortcuts are being added in v11.1
 
-The following shortcuts are applicable when the Priority Signs tool is activated...
+The following shortcuts are applicable when the Priority Signs tool is active...
 
 Camera / Overlays:
 
-* **Mouse wheel** zooms in or out of the map
-    * If you zoom out too far, overlay icons may disappear
+* **Mouse wheel** zoom in or out
+    * If you zoom out too far, icons may disappear
 * **PageDown** switches to underground view
 * **PageUp** switches to overground view
 * **Shift** highlights route that the mouse is over
@@ -67,23 +67,31 @@ Camera / Overlays:
 
 Basic applicators:
 
-> You must select a junction first for these to work
+> These change priority signs for the selected junction or route its on
 
-* **Click a spot/sign** to cycle through priority signs (Priority > Yield > Stop > back to Priority...)
-* **Shift + Click a spot/sign** to replicate the change to all junctions along the route
+* **Click a spot/sign** - change sign (Priority > Yield > Stop > back to Priority...)
+* **Shift + Click a spot/sign** - change sign and apply to whole route
 
 Bulk applicators:
 
-> These automatically apply priority signs, junction restrictions and lane arrows when:
+> These automatically apply priority signs, junction restrictions and lane arrows where:
 >  
-> * small road joins a bigger road
-> * two-way road splits in to two one-way roads
-> * semi-roundabout (a road forms a T-junction with a one way road)
+> * small road joins a bigger road (regardless of junction angle)
+> * two-way road splits in to two one-way roads (Y-junction or "fork")
+> * a road forms a T-junction with a one way road (like a roundabout junction)
 >  
 > You can customise the rules in [[Policies]] [[settings]]. Also, where applicable, Yield signs will automatically be removed to improve traffic flow.
 
 * **Control + Click a junction** to automatically apply configure
 * **Control + Shift + Click a junction/route** to automatically configure all junctions on the route
+
+### Refresh
+
+When you make changes, only vehicles spawned _after_ that point will be aware of them.
+
+To make existing vehicles aware of changes, enable **Customisations come in to effect immediately** in [[General]] [[settings]]. This may add some momentary lag on old potato computers or on big cities.
+
+Alternatively, use the [[Clear Traffic]] tool to delete all existing vehicles; it puts less strain on CPU so it's faster than the option above if you have potato computer or big city.
 
 ### Deactivate
 
@@ -110,6 +118,9 @@ If vehicles drive on the **left**:
 
 #### I Control + Clicked but nothing happened
 > If the tool can't identify an obvious priority road, it won't make any changes.
+
+#### I altered my roads but customisations didn't update
+> If you make changes to your roads, it's difficult for TM:PE to determine what to do, so it does nothing. It's why we highlight junctions and routes when using the tools - you're actually deciding what to do and the highligts are just visual encouragement for you to do that work ;)
 
 #### Some vehicles seem to ignore the rules!
 > * [[Reckless Drivers]] ignore priority rules
