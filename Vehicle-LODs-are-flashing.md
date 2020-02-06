@@ -1,6 +1,6 @@
-> Article verified: June 2019
+> Verified: February 2020 - TM:PE 11.0
 
-# Symptom
+## Symptom
 
 > **LOD** means **Level of Detail**. When you zoom out, the game uses simplified LOD models and textures for assets (cims, buildings, vehicles, etc) to reduce graphics workload.
 
@@ -12,7 +12,7 @@ One or more of the following symptoms can occur:
 
 > Shiny black LODs? See: [[Shiny Black Vehicle LODs]]
 
-# Cause
+## Cause
 
 This is almost always caused by the LOD texture not having the correct colours for brake lights, indicators or emergency lights.
 
@@ -24,7 +24,7 @@ When the game can't find the colours its looking for, it flashes all or part of 
 
 If all vehicle LODs are flashing, it's likely that the game had to rescale textures. This is either due to having too many assets (their textures can't fit in VRAM) or due to user choosing low quality textures in graphics settings.
 
-# Solution
+## Solution
 
 > Don't want to unsubscribe vehicles/assets? If your GPU can handle it: [Disable LODs!](https://steamcommunity.com/sharedfiles/filedetails/?id=561888259)
 
@@ -43,7 +43,7 @@ All vehicles flashing?
     * Use the [Mesh Info](https://steamcommunity.com/sharedfiles/filedetails/?id=453956891) mod to find poorly optimised assets and unsubscribe those first!
     * Can't kick your asset addiction? [Try this technique](https://steamcommunity.com/sharedfiles/filedetails/?id=449998850)!
 
-# Fixed?
+## Fixed?
 
 If not, please let us know: [[Report a Bug]]
 
