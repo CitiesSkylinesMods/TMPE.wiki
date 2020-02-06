@@ -24,6 +24,7 @@ Symptom 1 has been fixed! Make sure you are using latest version of [WG Configur
 * `at PassengerTrainAI.SimulationStep ...`
 * or `at PassengerTrainAI.StartPathFind ...`
 * or something similar starting with `at PassengerTrainAI`
+* or `at MetroOverhaul.Detours.PassengerTrainAIDetour.StartPathFind`
 
 See: [[Array Index - Symptom 2]]
 
