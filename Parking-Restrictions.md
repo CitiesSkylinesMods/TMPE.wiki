@@ -25,6 +25,8 @@ While the tool is active, icons will appear showing the current state of roadsid
 (todo: image)
 > To see the parking state for more distant roads, scroll the camera towards them. Depending on camera position, you might need to zoom in a little.
 
+When the tool is deactivated overlays will be removed, unless you make them persistent in [[Overlays]] [[settings]].
+
 ### Apply
 
 **Click an icon** to toggle its state between allowed and denied.
@@ -43,8 +45,6 @@ With the tool active:
 ### Deactivate
 
 Press **Esc** or switch to any other tool when you're finished.
-
-> The parking icons will disappear, unless you enabled persistent [[Overlays]].
 
 ## FAQ
 
