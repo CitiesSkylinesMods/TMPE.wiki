@@ -4,7 +4,7 @@ Use this signs to define the priorities of roads entering a junction.
 
 Choose **Priority Signs** on the [[Toolbar]]:
 
-(todo: image)
+![Priority Signs tool](https://imgur.com/Txc7Oqd.png)
 
 > Button missing? Enable **Priority Signs** in [[Maintenance]] settings.
 
@@ -52,16 +52,17 @@ If vehicles drive on the **left**:
 
 (todo: need to find a clear way to explain this)
 
-# FAQ
+## FAQ
 
-**Does this affect frame rate or cause lag?**
-> Very little. The game already has to determine priority order of roads at a junction; we're just feeding it custom information.
+#### Does this affect frame rate or cause lag?
+> Yes, especially on large cities or slow potato computers. Managing traffic at junctions is computationally expensive.
 
-**Some vehicles seem to ignore the rules!**
+#### Some vehicles seem to ignore the rules!
 > * [[Reckless Drivers]] ignore priority rules
 > * Emergency vehicles, while responding to emergencies, can ignore the rules
+> * If a road or rail segment entering the junction is too short, there isn't enough room for vehicles to slow down properly
 
-# Related
+## See Also
 
 * [[Traffic Lights]]
 * [[Junction Restrictions]]
