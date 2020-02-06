@@ -23,7 +23,15 @@ Choose **Junction Restrictions** on the [[Toolbar]]:
 
 ### Overlays
 
-(todo)
+While the tool is active, summary overlays are displayed on the map. To reduce clutter, these overlays only show where changes have been made:
+
+(todo: image)
+
+To see the restrictions for more distant roads and rails, scroll the camera towards them. Depending on camera position, you might need to zoom in a little.
+
+You can set the transparency of overlays in [[General]] [[settings]].
+
+When the tool is deactivated overlays will be removed. You can enable a persistent summary overlay, which is visible whenever the [[Toolbar]] is visible, in [[Overlays]] [[settings]].
 
 ### Customise
 
