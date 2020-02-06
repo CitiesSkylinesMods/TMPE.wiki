@@ -11,17 +11,15 @@ If you haven't already done so, select the desired tool from the [[Toolbar]]:
 * [[Priority Signs]]
 * [[Traffic Lights]]
 
-## Select junction
+## Select
 
-Move the mouse over a junction on the map.
-
-If it can be selected, a circle will appear:
+Move the mouse over a junction on the map; if it can be selected, a circle will appear:
 
 (todo: image)
 
-**Click** the circle to select the junction. You can now apply the active tool to that junction.
+**Click** the circle to select the junction, then customise it as desired.
 
-## Deselect junction
+## Deselect
 
 **Right-click** to deselect the junction.
 
