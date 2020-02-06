@@ -23,7 +23,7 @@ Choose **Vehicle Restrictions** on the [[Toolbar]]:
 
 ### Overlays
 
-While the tool is active, summary overlays are displayed on the map. To reduce clutter, these overlays only show where changes have been made.
+While the tool is active, summary overlays are displayed on the map. To reduce clutter, these overlays only show where changes have been made:
 
 (todo: image)
 
