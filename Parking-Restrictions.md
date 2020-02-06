@@ -23,7 +23,8 @@ Choose **Parking Restrictions** on the [[Toolbar]]:
 While the tool is active, detailed overlays will show the current state of all roadside parking lanes on the map:
 
 (todo: image)
-> To see the parking state for more distant roads, scroll the camera towards them. Depending on camera position, you might need to zoom in a little.
+
+To see the parking state for more distant roads, scroll the camera towards them. Depending on camera position, you might need to zoom in a little.
 
 You can set the transparency of overlays in [[General]] [[settings]].
 
