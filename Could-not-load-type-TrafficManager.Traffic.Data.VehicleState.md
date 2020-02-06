@@ -1,3 +1,5 @@
+> Verified: February 2020
+
 ## Symptom
 
 You see an error on-screen or in the [log file](./Share-your-Cities-Skylines-log-file) like this:
@@ -10,11 +12,15 @@ This happens if you upgrade from TMPE v10.x to v11.x.
 
 It's caused by **CSUR_TMPE_Laneconnector_Fix** mod which is now obsolete.
 
+Note: The mod is not in the Steam Workshop and seems to have been part of a closed beta test for new CSUR roads.
+
 ## Solution
 
-* Unsubscribe or delete **CSUR_TMPE_Laneconnector_Fix** mod
-* Exit game to desktop to flush out the old lane connector fix mod from RAM (otherwise problems will continue)
-* Subscribe and enable the [CSUR ToolBox](https://steamcommunity.com/sharedfiles/filedetails/?id=1959342332)
+* Open **Main Menu > Content Manager > Mods**
+* Find and remove **CSUR_TMPE_Laneconnector_Fix** mod (click small "(x)" button)
+* Exit game to desktop, then relaunch game
+
+> Tip: If you are using CSUR, try the [CSUR ToolBox](https://steamcommunity.com/sharedfiles/filedetails/?id=1959342332) mod which fixes a number of issues related to those roads.
 
 ## Fixed?
 
