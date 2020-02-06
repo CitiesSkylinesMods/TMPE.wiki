@@ -79,7 +79,7 @@ Press **Esc** or switch to any other tool when you're finished.
 > Lane markings are 'hard coded' in to the road design; they won't change to reflect parking availability.
 
 #### Why are only local residents parking here?
-> If the **Old Town** policy is active, non-local residents will avoid the affected roads. See: [[City and District Policies]]
+> City/district **Old Town** policy does that; see: [[City and District Policies]]
 
 ## See Also
 
