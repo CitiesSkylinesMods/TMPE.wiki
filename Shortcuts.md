@@ -1,24 +1,31 @@
+> Verified: February 2020 - TM:PE 11.0
+
+> UNDER CONSTRUCTION
+
+## Overview
+
 To save time, and deal with some common scenarios, TM:PE provides several bulk applicators that allow you to apply a tool, or combination of tools, to entire roads.
 
 > Note: We need to standardise the keyboard shortcuts so some of these will change in later versions.
 
-Some shortcut keys can be edited via the [[Keyboard]] tab in [[Settings]].
+Some shortcut keys can be customised in [[Keyboard]] [[settings]].
 
-## Modifier keys
+## Usage
 
 Most tools now support modifier keys (`Shift`, `Ctrl`, `Alt`) that change their behaviour.
 
-#### [[Speed Limits]] tool
+### [[Toolbar]]
 
-Direction vs. lane mode:
+The toolbar and most tools can be accessed via keyboard shortcuts which are defined in [[Keybinds]] [[settings]].
 
-* Hold `Ctrl` key to temporarily change mode
+### [[Speed Limits]]
 
-Apply between junctions:
+While the tool is active:
 
-* Hold `Shift` while setting a speed
+* **Shift + Click a speed sign** to set its speed and propagate that speed to nearest junctions/dead-ends
+* **Ctrl** temporarily toggles between direction and lane mode
 
-#### [[Priority, Yield, Stop]] tool
+### [[Priority Signs]]
 
 Apply to entire route:
 
