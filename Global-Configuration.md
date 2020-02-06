@@ -177,13 +177,13 @@ This section describes configuration parameters that are used by the modified pa
 
 This section describes configuration parameters that are used for [[Priority Signs]].
 
-| Parameter                 | Range <br /> <sup>Type</sup> <br /> `Default` | Notes  |
-| :---                      | :---:                                         | :----- |
-| `MaxPriorityCheckSqrDist` | 0 → +∞ <br /> <sup>float</sup>   <br /> `225` | Maximum squared distance between other vehicles and the junction center point. If the vehicle is yet further away from the junction, it is not considered as a possibly conflicting vehicle. |
-| `MaxPriorityApproachTime` | 0 → +∞ <br /> <sup>float</sup>   <br /> `15`  | Maximum junction approach time difference between queried vehicle and other vehicles. If two vehicles will reach a junction at completely different moments priority rule checking is skipped for them. |
-| `MaxPriorityWaitTime`     | 0 → +∞ <br /> <sup>integer</sup> <br /> `100` | Maximum waiting time in front of yield/stop signs. If the waiting time exceeds this value, priority rule checking is temporarily disabled for the vehicle in question. |
-| `MaxYieldVelocity`        | > 0.0 <br /> <sup>float</sup>   <br /> `2.5`  | Maximum vehicle velocity when approaching a Yield sign. See note below table for how to convert to/from km/h. |
-| `MaxStopVelocity`         | > 0.0 <br /> <sup>float</sup>   <br /> `0.1`  | Maximum vehicle velocity when approaching a Stop sign. See note below table for how to convert to/from km/h. |
+| Parameter                 | Range <br /> <sup>Type</sup> <br /> `Default`      | Notes  |
+| :---                      | :---:                                              | :----- |
+| `MaxPriorityCheckSqrDist` | 0 → +∞ <br /> <sup>float</sup>   <br /> `225`      | Maximum squared distance between other vehicles and the junction center point. If the vehicle is yet further away from the junction, it is not considered as a possibly conflicting vehicle. |
+| `MaxPriorityApproachTime` | 0 → +∞ <br /> <sup>float</sup>   <br /> `15`       | Maximum junction approach time difference between queried vehicle and other vehicles. If two vehicles will reach a junction at completely different moments priority rule checking is skipped for them. |
+| `MaxPriorityWaitTime`     | 0 → +∞ <br /> <sup>integer</sup> <br /> `100`      | Maximum waiting time in front of yield/stop signs. If the waiting time exceeds this value, priority rule checking is temporarily disabled for the vehicle in question. |
+| `MaxYieldVelocity`        | > 0.0 → +∞ <br /> <sup>float</sup>   <br /> `2.5`  | Maximum vehicle velocity when approaching a Yield sign. See note below table for how to convert to/from km/h. |
+| `MaxStopVelocity`         | > 0.0 → +∞ <br /> <sup>float</sup>   <br /> `0.1`  | Maximum vehicle velocity when approaching a Stop sign. See note below table for how to convert to/from km/h. |
 
 > The `MaxYieldVelocity` and `MaxStopVelocity` can be converted to km/h by multiplying their value by `8`. For example, if the specified velocity was `2.5` then that equates to `2.5 * 8` which is `20` km/h. If you want to convert km/h value in to velocity value, just divide the km/h by `8`.
 
