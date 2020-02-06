@@ -58,7 +58,8 @@ When the tool is active:
 * **Shift + Click** to paste the speed to all segments between two junctions
 * Hold **Control** (or **Cmd** on Macs) to temporarily toggle between direction and lane-wise modes
     * You can combine this with the other shortcuts above
-* If icons overlap, **click the overlap** to paste the speed to both of them at the same time
+* **Click overlap of adjacent icons** to paste the speed to both of them at the same time
+    * Zooming out a bit often makes icons overlap ;)
     * You can combine this with the other shorcuts above
 
 ### Extras
