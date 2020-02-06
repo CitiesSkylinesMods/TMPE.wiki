@@ -30,7 +30,7 @@
 * Vehicles:
     * [[Clear Traffic]]
     * [[Toggle Despawn]]
-* [[Shortcuts]]
+* [[Cheat Sheet]]
 
 ### [[Settings]]
 
