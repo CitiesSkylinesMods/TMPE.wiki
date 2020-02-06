@@ -33,11 +33,15 @@ When the tool is deactivated overlays will be removed. You can enable a persiste
 
 ### Customise
 
-**Click** the road or rail segment you want to customise to display the full set of vehicle icons:
+**Click a road or rail segment** to edit the restrictions. Each lane will have a row of vehicle icons:
 
 (todo: screenshot)
 
-A row of vehicle icons will be shown for each lane of the road or rail segment:
+The icon indicates whether the vehicle is allowed or discouraged, for example:
+
+|Allowed Car|Discouraged Car|
+|:---:|:---:|
+|![Allowed](https://imgur.com/cgyOKAp.png)|![Discouraged](https://imgur.com/RvqHa4z.png)|
 
 * **Green outline:** The vehicle is allowed
 * **Red outline and strike:** The vehicle is deterred
