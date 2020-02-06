@@ -20,7 +20,7 @@ We are seeking more savegames / log files to try and replicate the following bug
 
 * [[How to remove workshop networks]] -- Roads, tracks, MOM, NExt2, etc.
 * Mods:
-    * [Incompatible with TM:PE](./Incompatible_Mods) -- note: TM:PE v11.0 and above has much better compatibility wityh other mods (particularly those made by Klyte45)
+    * [[Incompatible Mods]] (mods that are incompatible with TM:PE)
     * [Online list of game breaking mods](https://docs.google.com/spreadsheets/d/1mVFkj_7ij4FLzKs2QJaONNmb9Z-SRqUeG6xFGqEX1ew/htmlview)
     * [[Recommended Mod Substitutions]] -- our recommendations
 * Assets:
