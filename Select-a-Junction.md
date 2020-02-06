@@ -7,8 +7,8 @@ Some tools require you to select a junction before you can use them...
 If you haven't already done so, select the desired tool from the [[Toolbar]]:
 
 * [[Junction Restrictions]]
-* [[Lane Connector]]
-* [[Priority, Yield, Stop]]
+* [[Lane Connectors]]
+* [[Priority Signs]]
 * [[Traffic Lights]]
 
 ## Select junction
