@@ -2,15 +2,17 @@
 
 ## Overview
 
-Use this tool to set the maximum speed for:
+Use this tool to set custom speed limits for roads and tracks.
+
+## Usage
+
+This tool can be applied to:
 
 * Roads
 * Tram tracks
 * Monorail tracks
 * Metro tracks
 * Train tracks
-
-## Usage
 
 ### Activate
 
