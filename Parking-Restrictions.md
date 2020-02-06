@@ -2,7 +2,7 @@
 
 ## Overview
 
-Use this tool to toggle on-road parking.
+Use this tool to toggle roadside parking lanes on or off.
 
 ## Usage
 
