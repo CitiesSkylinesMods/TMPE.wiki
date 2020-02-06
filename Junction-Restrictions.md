@@ -1,6 +1,17 @@
 > This documentation is under construction
 
+## Overview
+
 Use this tool to customise various features of road junctions.
+
+## Usage
+
+This tool can be applied to junctions of the following networks:
+
+* Roads
+* Tram tracks
+* Rail tracks
+* Level crossings
 
 ### Activate
 
@@ -9,6 +20,10 @@ Choose **Junction Restrictions** on the [[Toolbar]]:
 (todo: image)
  
 > Button missing? Enable **Junction Restrictions** in [[Maintenance]] settings.
+
+### Overlays
+
+(todo)
 
 ### Customise
 
