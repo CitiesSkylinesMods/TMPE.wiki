@@ -6,7 +6,7 @@ Use this tool to customise various features of road junctions.
 
 ## Usage
 
-This tool can be applied at junctions of:
+This tool can be applied to junctions of:
 
 * Roads
 * Tram tracks
