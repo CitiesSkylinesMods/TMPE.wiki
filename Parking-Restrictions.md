@@ -16,7 +16,7 @@ Choose **Parking Restrictions** on the [[Toolbar]]:
 
 ![Parking button](https://imgur.com/JgZQ7ke.png)
 
-> Button missing? Enable **Parking Restrictions** in [[Maintenance]] settings.
+Button missing? Enable **Parking Restrictions** in [[Maintenance]] settings.
 
 ### Overlays
 
