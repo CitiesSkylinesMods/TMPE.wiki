@@ -8,7 +8,7 @@ We have replicated the following bugs and have temporary workarounds:
 
 * [#277](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/277) (vanilla game bug): Vehicles despawning near recently altered roads or rails
     * Caused by a [bug in vanilla game](https://forum.paradoxplaza.com/forum/index.php?threads/cities-skylines-steam-vibrating-node-replicable-bug.1187861/) which CO are investigating
-    * Use the [Broken Nodes Detector](https://steamcommunity.com/sharedfiles/filedetails/?id=1777173984) mod - once you find a broken node, either move it (with Move It mod) or bulldoze it
+    * See: [[How to remove ghost nodes and broken nodes]]
 * [#273](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/273) (vanilla game bug): Tourists unable to leave via 2-way outside connections
     * Try the [Crazy Tourists Fix](https://steamcommunity.com/sharedfiles/filedetails/?id=1759269367) mod
 
