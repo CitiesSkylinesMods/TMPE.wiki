@@ -1,3 +1,5 @@
+> Verified: January 2020 - TM:PE 11.0
+
 ## Symptom
 
 You see an error on-screen or in the [log file](./Share-your-Cities-Skylines-log-file) like this:
@@ -6,15 +8,18 @@ You see an error on-screen or in the [log file](./Share-your-Cities-Skylines-log
 
 ## Cause
 
-It's caused by [Advanced Junction Rule](https://steamcommunity.com/sharedfiles/filedetails/?id=1647686914) mod which integrates with TM:PE - sometimes we update TM:PE and it breaks the integration, so the Advanced Junction Rule mod will need updating to fix that.
+It's caused by [Advanced Junction Rule](https://steamcommunity.com/sharedfiles/filedetails/?id=1647686914) mod which has now been removed from the Steam Workshop.
+
+Unlike assets, when a mod is removed from workshop it doesn't get automatically deleted from your locak hard disk. You will need to remove it manually.
 
 ## Solution
 
-* Disable Advanced Junction Rule mod and exit to desktop, then reload the game
-* Please let author of that mod (pcfantasy) know about the issue so he can update it
+* Open **Main Menu > Content Manager > Mods**
+* Find and remove **Advanced Junction Rule** mod (click small "(x)" button)
+* Exit to desktop, then reload the game
 
 ## Fixed?
 
-If not, please contact **pcfantasy** to let him know of the problem.
+If not, [[Report a bug]].
 
 Other issues? See: [[Troubleshooting]]
