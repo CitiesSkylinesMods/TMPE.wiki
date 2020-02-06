@@ -2,9 +2,9 @@
 
 ## Overview
 
-Use this tool to discourage certain categories of vehicle from using specific roads or tracks.
+Use this tool to discourage certain vehicle types from using specific roads or rails.
 
-> It is _not_ designed to limit service coverage (see [Service Coverage](./Vehicle-Restrictions#service-coverage)).
+A common misconception is that this tool _bans_ vehicles form using a certain lane of road or rail track. What it actually does is impose a _penalty_ during the pathfinding stage, where a vehicle is choosing its route. The penalty amount is determined by [[Vehicle Restriction Aggression]] setting. The penalties are cumulative, and the more of them the vehicle encounters along a given route, the less desirable that route becomes.
 
 ## Usage
 
@@ -38,7 +38,7 @@ When the tool is deactivated, overlays will be removed, unless you make them per
 A row of vehicle icons will be shown for each lane of the road or rail segment:
 
 * **Green outline:** The vehicle is allowed
-* **Red outline and strike:** The vehicle is banned
+* **Red outline and strike:** The vehicle is deterred
 
 To change a restriction, just **click the icon** to toggle its current state.
 
