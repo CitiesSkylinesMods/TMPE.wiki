@@ -37,7 +37,7 @@ When the tool is deactivated overlays will be removed. You can enable a persiste
 
 ### Customise
 
-**Click** on the junction you want to customise. A detailed overlay will show available options and their current state:
+[[Select a junction]] you want to customise; a detailed overlay will show available options and their current state:
 
 (todo: screenshot)
 
