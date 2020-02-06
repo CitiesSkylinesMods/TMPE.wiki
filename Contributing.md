@@ -2,8 +2,6 @@
 
 ### Ideas & Feedback
 
-If you have any ideas for features or improvements, or just feedback or bug reports, please get in touch with us!
-
 * [Discord chat](https://discord.gg/faKUnST)
 * [Suggest an improvement](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/new?labels=feature%2C+triage&template=feature-request.md)
 * [Report a bug](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/wiki/Report-a-Bug)
