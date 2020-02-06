@@ -54,7 +54,7 @@ While editing a road or rail segment:
 
 Roads:
 
-| Allow                                      | Vehicles
+| Icon                                       | Vehicles
 | :---:                                      | ---     
 | ![Bus](https://imgur.com/rLBqNbV.png)      | **Buses** - passenger, sightseeing and evacuation buses
 | ![Taxi](https://imgur.com/FSWQV5Q.png)     | **Taxis**
@@ -67,8 +67,8 @@ Trains:
 
 | Icon                                        | Vehicles
 | ---                                         | ---
-| ![Passenger](https://imgur.com/YSJ9RZI.png) | **Passenger Trains**
-| ![Cargo](https://imgur.com/Mmh9nRV.png)     | **Cargo Trains**
+| ![Passenger](https://imgur.com/YSJ9RZI.png) | **Passenger Trains** - both local and regional
+| ![Cargo](https://imgur.com/Mmh9nRV.png)     | **Cargo Trains** - both local and regional
 
 ### Refresh
 
