@@ -8,6 +8,8 @@ Choose **Priority Signs** on the [[Toolbar]]:
 
 > Button missing? Enable **Priority Signs** in [[Maintenance]] settings.
 
+> Tip: You can set a keyboard shortcut to activate the tool in the [[Keybinds]] [[Settings]].
+
 # Customise
 
 First, [[Select a Junction]] to customise.
