@@ -14,6 +14,15 @@ You could think of this as an arc drawn around the edge of the junction, and dep
 
 ## Usage
 
+This tool can be applied at junctions of the following networks:
+
+* Roads
+* Tram
+* Metro
+* Rail
+* Monorail
+* Level crossings
+
 ### Activate
 
 Choose **Lane Arrows** on the [[Toolbar]]:
