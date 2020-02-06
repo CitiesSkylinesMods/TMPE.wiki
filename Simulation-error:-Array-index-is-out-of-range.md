@@ -1,4 +1,4 @@
-> Article verified: January 2020
+> Article verified: February 2020
 >  
 > **Notes:**
 > * If the error is `IndexOutOfRangeException: Array index is out of range`, it might be caused by [[Broken road assets]] (see that link for solutions).
@@ -109,7 +109,7 @@ If you use More Vehicles mod please note that lots of other mods aren't compatib
 Some array index errors can be fixed using the "Safe Mode" options in Loading Screen Mod:
 
 1. Exit game to desktop
-2. Subscribe and enable Loading Screen Mod (LSM)
+2. Subscribe and enable [Loading Screen Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=667342976) (LSM)
 3. In it's mod options:
     * Enable the optimisation/sharing options to reduce RAM use (will make games load faster)
     * Enable the safe mode options
