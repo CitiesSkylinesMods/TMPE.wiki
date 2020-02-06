@@ -1,5 +1,13 @@
 <p align="center"><img src="https://user-images.githubusercontent.com/16494272/59316295-ee189d00-8c7a-11e9-93a2-266292b6f3e9.png" width="740" height="232" /></p>
 
+### Ideas & Feedback
+
+If you have any ideas for features or improvements, or just feedback or bug reports, please get in touch with us!
+
+* [Discord chat](https://discord.gg/faKUnST)
+* [Suggest an improvement](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/new?labels=feature%2C+triage&template=feature-request.md)
+* [Report a bug](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/wiki/Report-a-Bug)
+
 ### Source code
 
 * GitHub: [krzychu124/Cities-Skylines-Traffic-Manager-President-Edition](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition)
