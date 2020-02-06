@@ -38,21 +38,21 @@ When the tool is deactivated, overlays will be removed. You can enable a persist
 
 ### Customise
 
-When the tool is active, you'll see a floating panel containing available speed options:
+When the tool is active, you'll see a palette containing available speed options:
 
 ![Speed palette](https://i.imgur.com/BcEfb6d.png)
 > The white circle with black stripes means "maximum possible speed".
 
-Applying speeds works a bit like "copy and paste":
+To change speeds, copy them from the palette and paste them on to icons on the map:
 
-* **Click button on panel** to copy its speed
-* **Click icon on map** to paste that speed
+* **Copy:** Click button on panel
+* **Paste:** Click icon on map
 
 > Note: When setting the speed of a tram track that's part of a road, both the road and the tram track will be set to the same speed.
 
 ### Shortcuts
 
-When the tool is active:
+Whith the tool active:
 
 * **Click + Drag** along several segments to paste the speed to each of them in turn
 * **Shift + Click** to paste the speed to all segments between two junctions
@@ -64,7 +64,7 @@ When the tool is active:
 
 ### Extras
 
-The floating panel has some other options:
+The palette has some other options:
 
 * **Default speed limits:** Allows you to set default speed limits for roads and rails.
     > * See [old documentation](https://tmpe.viathinksoft.com/wiki/index.php?title=Speed_limits#Default_speed_limits_per_road_type) for current implementation
