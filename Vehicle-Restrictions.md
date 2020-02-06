@@ -41,7 +41,7 @@ The icon indicates whether the vehicle is allowed or discouraged, for example:
 
 |Allowed Car|Discouraged Car|
 |:---:|:---:|
-|![Allowed](https://imgur.com/cgyOKAp.png)|![Discouraged](https://imgur.com/RvqHa4z.png)|
+|![Allowed](https://imgur.com/jKzwoFH.png)|![Discouraged](https://imgur.com/idivPcu.png)|
 
 * **Green outline:** The vehicle is allowed
 * **Red outline and strike:** The vehicle is deterred
