@@ -37,6 +37,8 @@ When the tool is deactivated overlays will be removed. You can enable a persiste
 
 (todo: screenshot)
 
+> If the icons don't appear, try moving/zooming the camera closer to selected segment.
+
 The icons indicate whether the vehicle type is allowed or discouraged, for example:
 
 |Allowed Car|Discouraged Car|
@@ -47,9 +49,21 @@ The icons indicate whether the vehicle type is allowed or discouraged, for examp
 
 ### Shortcuts
 
-While editing a road or rail segment:
+The following shortcuts are applicable when the Vehicle Restrictions tool is active...
 
-* **Shift+Click an icon** to apply the change to all segments up to the next junction or dead end
+Camera / Overlays:
+
+* **Mouse wheel** - zoom in or out
+    * If you zoom out too far, icons may disappear
+* **PageDown** - underground view
+* **PageUp** - overground view
+
+Basic applicators:
+
+> These change vehicle restrictions to the selected road/rail segment or route its on
+
+* **Click an icon** to toggle it's state between allowed or discouraged
+* **Shift + Click an icon** to toggle it and apply that change along the route
 
 ### Icons
 
