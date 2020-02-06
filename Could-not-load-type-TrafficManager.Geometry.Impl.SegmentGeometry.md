@@ -20,6 +20,6 @@ Unlike assets, when a mod is removed from workshop it doesn't get automatically 
 
 ## Fixed?
 
-If not, [[Report a bug]].
+If not, please [[Report a bug]].
 
 Other issues? See: [[Troubleshooting]]
