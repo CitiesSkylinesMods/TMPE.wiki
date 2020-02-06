@@ -187,6 +187,8 @@ This section describes configuration parameters that are used for [[Priority Sig
 
 > The `MaxYieldVelocity` and `MaxStopVelocity` can be converted to km/h by multiplying their value by `8`. For example, if the specified velocity was `2.5` then that equates to `2.5 * 8` which is `20` km/h. If you want to convert km/h value in to velocity value, just divide the km/h by `8`.
 
+> EDIT: On further investigation it looks like the value above might be `5` (ish) instead of `8`; we need to do more digging in to the code to find out for sure.
+
 ### `TimedTrafficLights`
 
 This section describes configuration parameters that are used by [[Timed Traffic Lights]].
