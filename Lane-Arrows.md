@@ -10,8 +10,6 @@ Unlike [[Lane Connectors]], which explictitly link an incoming lane to one or mo
 
 todo: image
 
-> Tip: You can set a keyboard shortcut to activate the tool in the [[Keybinds]] [[Settings]].
-
 You could think of this as an arc drawn around the edge of the junction, and depending on the lane arrow the arc will be mostly to the left, ahead, right, or a mixture of those. Any road containing outgoing lanes that is within the arc is seen as a valid exit from the junction.
 
 ## Usage
@@ -30,6 +28,8 @@ This tool can be applied at junctions of the following networks:
 Choose **Lane Arrows** on the [[Toolbar]]:
 
 ![Lane arrows tool](https://imgur.com/y9KjHFD.png)
+
+> Tip: You can set a keyboard shortcut to activate the tool in the [[Keybinds]] [[Settings]].
 
 ### Apply
 
