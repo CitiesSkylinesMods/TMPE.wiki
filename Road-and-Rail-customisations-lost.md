@@ -21,7 +21,7 @@ There are other causes, such as incorrectly moving Steam library to a different 
     * Do this from **Content Manager > Mods**, or from **Steam Workshop**
 * Make sure you don't have any [[Incompatible Mods]]
     * If you do, unsubscribe those as well
-* After changing mod subscriptions, always exit the game completely to flush old code from RAM
+* After changing mod subscriptions, always exit the game to desktop to flush old code from RAM
 
 > Note: Mod settings are _per save_, so you'll need to load a save to see them
 
