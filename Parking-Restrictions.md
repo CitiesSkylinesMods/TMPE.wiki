@@ -20,12 +20,12 @@ Choose **Parking Restrictions** on the [[Toolbar]]:
 
 ### Overlays
 
-While the tool is active, icons will appear showing the current state of roadside parking on the map:
+While the tool is active, detailed overlays will show the current state of all roadside parking lanes on the map:
 
 (todo: image)
 > To see the parking state for more distant roads, scroll the camera towards them. Depending on camera position, you might need to zoom in a little.
 
-When the tool is deactivated overlays will be removed, unless you make them persistent in [[Overlays]] [[settings]].
+When the tool is deactivated, overlays will be removed. You can enable a persistent summary overlay, which is visible whenever the [[Toolbar]] is visible, in [[Overlays]] [[settings]].
 
 ### Apply
 
