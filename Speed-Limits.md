@@ -49,17 +49,6 @@ Applying speeds works a bit like "copy and paste":
 
 > Note: When setting the speed of a tram track that's part of a road, both the road and the tram track will be set to the same speed.
 
-### Extras
-
-The floating panel has some other options:
-
-* **Default speed limits:** Allows you to set default speed limits for roads and rails.
-    > * See [old documentation](https://tmpe.viathinksoft.com/wiki/index.php?title=Speed_limits#Default_speed_limits_per_road_type) for current implementation
-    > * See [Issue #12](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/12) for discussion of improvements
-* **Show lane-wise speed limits:** When enabled, you can set the speed for each lane individually.
-* **Display speed limits as MPH instead of km/h:** When enabled, speeds will be shown in miles per hour
-    > You can also customise the icon style in [[General]] [[settings]].
-
 ### Shortcuts
 
 When the tool is active:
@@ -70,6 +59,17 @@ When the tool is active:
     * You can combine this with the other shortcuts above
 * If icons overlap, **click the overlap** to paste the speed to both of them at the same time
     * You can combine this with the other shorcuts above
+
+### Extras
+
+The floating panel has some other options:
+
+* **Default speed limits:** Allows you to set default speed limits for roads and rails.
+    > * See [old documentation](https://tmpe.viathinksoft.com/wiki/index.php?title=Speed_limits#Default_speed_limits_per_road_type) for current implementation
+    > * See [Issue #12](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/12) for discussion of improvements
+* **Show lane-wise speed limits:** When enabled, you can set the speed for each lane individually.
+* **Display speed limits as MPH instead of km/h:** When enabled, speeds will be shown in miles per hour
+    > You can also customise the icon style in [[General]] [[settings]].
 
 ### Deactivate
 
