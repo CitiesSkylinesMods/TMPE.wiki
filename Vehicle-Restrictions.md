@@ -27,9 +27,7 @@ While the tool is active, summary overlays are displayed on the map. To reduce c
 
 (todo: image)
 
-When the tool is deactivated, the summary overlays will be removed. If you want to keep them visible while the [[Toolbar]] is visible, including when other tools are active, you can make them persistent via [[Overlays]] [[settings]].
-
-When editing a road, icons for all vehicles will appear, for each lane...
+When the tool is deactivated, overlays will be removed, unless you make them persistent in [[Overlays]] [[settings]].
 
 ### Apply
 
