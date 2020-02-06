@@ -29,7 +29,7 @@ Choose **Lane Arrows** on the [[Toolbar]]:
 
 ![Lane arrows tool](https://imgur.com/y9KjHFD.png)
 
-> Tip: You can set a keyboard shortcut to activate the tool in the [[Keybinds]] [[Settings]].
+You can set a keyboard shortcut to activate the tool in the [[Keybinds]] [[settings]].
 
 ### Apply
 
