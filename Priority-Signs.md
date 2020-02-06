@@ -44,7 +44,7 @@ When the tool is deactivated, overlays will be removed. You can enable a persist
 
 > If the icons don't appear, try moving/zooming the camera closer to selected segment.
 
-* **Clicking a spot** cycles the signs (Priority > Yield > Stop > Back to Priority...)
+* **Clicking a spot** cycles the signs (Priority > Yield > Stop > back to Priority...)
 * **Click the red X icon** in the middle of the junction to clear signs for that junction.
 
 > ProTip: Start with a side road and set it to **Yield**; all empty spots will get **Priority** signs. 
