@@ -31,7 +31,7 @@ You can set the transparency of overlays in [[General]] [[settings]].
 
 When the tool is deactivated overlays will be removed. You can enable a persistent summary overlay, which is visible whenever the [[Toolbar]] is visible, in [[Overlays]] [[settings]].
 
-### Apply
+### Customise
 
 **Click** the road or rail segment you want to customise to display the full set of vehicle icons:
 
