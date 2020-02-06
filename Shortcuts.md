@@ -8,7 +8,7 @@ To save time, and deal with some common scenarios, TM:PE provides several bulk a
 
 > Note: We need to standardise the keyboard shortcuts so some of these will change in later versions.
 
-Some shortcut keys can be customised in [[Keyboard]] [[settings]].
+Some shortcut keys can be customised in [[Keybinds]] [[settings]].
 
 ## Usage
 
