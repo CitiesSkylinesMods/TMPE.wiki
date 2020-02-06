@@ -62,8 +62,8 @@ Basic applicators:
 
 > These change vehicle restrictions to the selected road/rail segment or route its on
 
-* **Click an icon** to toggle it's state between allowed or discouraged
-* **Shift + Click an icon** to toggle it and apply that change along the route
+* **Click an icon** - toggle state
+* **Shift + Click an icon** - toggle state and apply along to route
 
 ### Icons
 
