@@ -19,8 +19,8 @@ Choose **Vehicle Restrictions** on the [[Toolbar]]:
 The following vehicle types apply to roads:
 
 | Icon                                    | Vehicles        | Notes
-| ---                                     | ---             | ---
-| ![Bus](/img/bus_allowed.png)            | **Busses**      |
+| :---:                                   | ---             | ---
+| ![Bus](/img/bus_allowed.png)            | **Buses**       | Includes passenger, sightseeing and evacuation buses
 | ![Taxi](/img/taxi_allowed.png)          | **Taxis**       | 
 | ![Car](/img/passengercar_allowed.png)   | **Cars**        | Includes motorbikes
 | ![Truck](/img/cargotruck_allowed.png)   | **Trucks**      | Includes Industries DLC trucks
