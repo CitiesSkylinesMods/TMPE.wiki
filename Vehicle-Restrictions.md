@@ -17,7 +17,7 @@ Choose **Vehicle Restrictions** on the [[Toolbar]]:
 
 ![Vehicle Restrictions tool](https://imgur.com/CbeZf0L.png)
 
-Button missing? Enable **Vehicle Restrictions** in [[Maintenance]] settings.
+Button missing? Enable **Vehicle Restrictions** in [[Maintenance]] [[settings]].
 
 ### Overlays
 
