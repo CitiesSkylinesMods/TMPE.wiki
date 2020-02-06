@@ -8,6 +8,11 @@ Use this tool to discourage certain categories of vehicle from using specific ro
 
 ## Usage
 
+This tool can be applied to:
+
+* Roads
+* Rail tracks
+
 ### Activate
 
 Choose **Vehicle Restrictions** on the [[Toolbar]]:
