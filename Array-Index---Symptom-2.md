@@ -13,6 +13,7 @@ In the [**log file**](./Share-your-Cities-Skylines-log-file), you'll see one of 
 * `at PassengerTrainAI.SimulationStep ...`
 * or `at PassengerTrainAI.StartPathFind ...`
 * or something similar starting with `at PassengerTrainAI`
+* or `at MetroOverhaul.Detours.PassengerTrainAIDetour.StartPathFind`
 
 ## Cause
 
@@ -20,7 +21,7 @@ This appears to be caused by the [Metro Overhaul Mod](https://steamcommunity.com
 
 > WARNING: Don't just unsubscribe MOM; go through procedure in the Solution section first.
 
-It appears that MOM is not correctly handling deletion of metro assets or routes (we don't know enough about MOM to say for sure). For background information, see [Issue #82](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/82).
+It appears that MOM is not correctly handling deletion of metro assets or routes (we don't know enough about MOM to say for sure). For background information, see [Issue #82](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/82), also see [Steam discussion](https://steamcommunity.com/app/255710/discussions/0/1750147885670168992/).
 
 > Your log file might also include something like this:
 >  
@@ -34,10 +35,17 @@ It appears that MOM is not correctly handling deletion of metro assets or routes
 
 First, try this:
 
+* Subscribe and enable Loading Screen Mod (LSM)
+* In LSM mod options, enable the "Safe Mode" settings
+* Load your save
+* If it works, save **under new name**, exit game to desktop, then relaunch and it should be fine after that (until MOM breaks again)
+
+If that doesn't work, however:
+
 * Enable **Ghost Mode** in MOM mod options
 * Load the save that has the problem
     * All MOM stuff will be disabled due to Ghost Mode
-* Save the game under new name
+* Save the game **under new name**
 * Exit to desktop
 * Re-launch the game and load the newly created save
 
