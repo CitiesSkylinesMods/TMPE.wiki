@@ -35,9 +35,15 @@ When editing a road, icons for all vehicles will appear, for each lane...
 A row of vehicle icons will be shown for each lane of the road or rail segment:
 
 * **Green outline:** The vehicle is allowed
-* **Red outline and strike:** The vehicle is restricted
+* **Red outline and strike:** The vehicle is banned
 
-To change a restriction, just **click the icon** to toggle its current state...
+To change a restriction, just **click the icon** to toggle its current state.
+
+### Shortcuts
+
+While editing a road or rail segment:
+
+* **Shift+Click an icon** to apply the change to all segments up to the next junction or dead end
 
 ### Icons
 
@@ -58,10 +64,6 @@ To change a restriction, just **click the icon** to toggle its current state...
 | ---                                         | ---
 | ![Passenger](https://imgur.com/YSJ9RZI.png) | **Passenger Trains**
 | ![Cargo](https://imgur.com/Mmh9nRV.png)     | **Cargo Trains**
-
-### Shortcuts
-
-**Shift+Click** to change restrictions on all segments between two junctions.
 
 ### Refresh
 
