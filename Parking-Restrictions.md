@@ -8,7 +8,7 @@ Use this tool to toggle on-road parking.
 
 This tool can be applied to:
 
-* Roads that contain roadside parking lanes
+* Roads which contain roadside parking lanes
 
 ### Activate
 
