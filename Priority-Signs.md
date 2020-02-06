@@ -28,7 +28,7 @@ While the tool is active, summary overlays show which junctions have been custom
 
 (todo: screenshot)
 
-To see customisations for more distant roads and tracks, scroll the camera towards them. Depending on camera position, you might need to zoom in a little.
+To see customisations for more distant roads and tracks, move the camera towards them. Depending on camera position, you might need to zoom in a little.
 
 You can set the transparency of overlays in [[General]] [[settings]].
 
@@ -41,6 +41,8 @@ When the tool is deactivated, overlays will be removed. You can enable a persist
 |Spot|Priority / Main Road|Yield / Give Way|Stop|
 |:---:|:---:|:---:|:---:|
 |![Empty spot](https://imgur.com/xLNF3ZD.png)|![Priority](https://imgur.com/P6OJc3b.png)|![Yield](https://imgur.com/97UNtLt.png)|![Stop](https://imgur.com/QfXBx82.png)|
+
+> If the icons don't appear, try moving/zooming the camera closer to selected segment.
 
 * **Clicking a spot** cycles the signs (Priority > Yield > Stop > Back to Priority...)
 * **Click the red X icon** in the middle of the junction to clear signs for that junction.
@@ -57,13 +59,12 @@ The following shortcuts are applicable when the Priority Signs tool is active...
 
 Camera / Overlays:
 
-* **Mouse wheel** zoom in or out
+* **Mouse wheel** - zoom in or out
     * If you zoom out too far, icons may disappear
-* **PageDown** switches to underground view
-* **PageUp** switches to overground view
-* **Shift** highlights route that the mouse is over
-* **Control** displays [[Junction Restriction]] persistent summary overlay
-    * Note: Clicking while **Control** key is pressed will apply a bulk applicator
+* **PageDown** - underground view
+* **PageUp** - overground view
+* **Shift** - highlight route the mouse is over
+* **Control** - show [[Junction Restrictions]] persistent summary overlay
 
 Basic applicators:
 
@@ -82,8 +83,8 @@ Bulk applicators:
 >  
 > You can customise the rules in [[Policies]] [[settings]]. Also, where applicable, Yield signs will automatically be removed to improve traffic flow.
 
-* **Control + Click a junction** to automatically apply configure
-* **Control + Shift + Click a junction/route** to automatically configure all junctions on the route
+* **Control + Click a junction** - auto-configure junction
+* **Control + Shift + Click a junction/route** - auto-configure all junctions along the route
 
 ### Refresh
 
