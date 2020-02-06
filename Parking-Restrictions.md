@@ -34,10 +34,9 @@ When the tool is deactivated, overlays will be removed. You can enable a persist
 
 **Click an icon** to toggle its state between allowed and denied.
 
-|Icon|Description|
+|Allow|Deny|
 |:---:|:---:|
-|![Allow](https://imgur.com/HXSjolO.png)|Roadside parking **allowed**|
-|![Deny](https://imgur.com/LMf5HwQ.png)|Roadside parking **denied**|
+|![Allow](https://imgur.com/HXSjolO.png)|![Deny](https://imgur.com/LMf5HwQ.png)|
 
 ### Shortcuts
 
