@@ -2,7 +2,7 @@
 
 Solutions to some common problems are listed below.
 
-### Known bugs
+## Known bugs
 
 We have replicated the following bugs and have temporary workarounds:
 
@@ -16,7 +16,7 @@ We are seeking more savegames / log files to try and replicate the following bug
 
 * [#244](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/244): Changing roads (adding junctions, upgrading, etc) breaks nearby transport routes.
 
-### General
+## General
 
 * [[How to remove workshop networks]] -- Roads, tracks, MOM, NExt2, etc.
 * Mods:
@@ -31,7 +31,7 @@ We are seeking more savegames / log files to try and replicate the following bug
 * [[How to remove ghost nodes and broken nodes]]
 * [[How to move the game to a different disk drive]]
 
-### Content manager / Mod options / Settings
+## Content manager / Mod options / Settings
 
 * [[Subscribed mod not showing in game]]
 * [[No Enable button in Content Manager]]
@@ -39,7 +39,7 @@ We are seeking more savegames / log files to try and replicate the following bug
 * [[TMPE mod options lost]] (the mod options screen)
 * [[Road and Rail customisations lost]] (lane arrows, traffic lights, restrictions, etc.)
 
-### Error messages
+## Error messages
 
 * [[ArgumentNullException: Argument cannot be null]]
 * [[Could not get memory for large allocation]]
@@ -63,7 +63,7 @@ We are seeking more savegames / log files to try and replicate the following bug
     * Sometimes shown as `System.IO.IOException: Sharing violation`
 * [[boost filesystem path]]
 
-### Public transport, and Cargo trains
+## Public transport, and Cargo trains
 
 * [[Broken transport routes]]
 * [[Busses are using weird routes]]
@@ -75,12 +75,12 @@ We are seeking more savegames / log files to try and replicate the following bug
 * [[Tracked vehicles not routing or spawning]] -- trains, metros, monorails, trams
 * [[Transport vehicles stuck on boarding]]
 
-### Services
+## Services
 
 * [[Hearses not Spawning]] - dead people not being collected
 * [[Helicopters and trucks from wrong depots]] - eg. fire helicopter spawns from a road-based fire station, or trucks spawning from helipads
 
-### Cims / Vehicles / Outside connections
+## Cims / Vehicles / Outside connections
 
 * [[How do I turn off dummy traffic]] -- the 'fake' traffic that just drives in and out of city
 * [[Outside connections not working]]
@@ -89,7 +89,7 @@ We are seeking more savegames / log files to try and replicate the following bug
 * [[Floating vehicles]]
 * [[Vehicles not spawning]] -- industry, services, public transport
 
-### Roads & Tracks
+## Roads & Tracks
 
 * [[Cars driving through red traffic lights]]
 * [[Change which side traffic drives on]]
@@ -104,7 +104,7 @@ We are seeking more savegames / log files to try and replicate the following bug
 * [[Vehicles driving over medians]]
 * [[Zoning not working on roads]]
 
-### UI (User Interface)
+## UI (User Interface)
 
 * [[Interface text missing]] (usually on the timed traffic lights panel)
 * [[Lane Arrows buttons missing arrows]]
@@ -114,11 +114,11 @@ We are seeking more savegames / log files to try and replicate the following bug
 * [[Road names distorted]]
 * [[Buttons missing in asset editor]]
 
-### Miscellaneous Log File Stuff
+## Miscellaneous Log File Stuff
 
 * `Look rotation viewing vector is zero` - seems to be triggered by Vehicle Effects mod, doesn't seem to cause any issues but might impair performance due to log file spamming while in-game.
 
-### Recently Fixed Bugs
+## Recently Fixed Bugs
 
 These issues should now be fixed (if not, let us know):
 
