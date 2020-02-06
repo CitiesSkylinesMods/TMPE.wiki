@@ -52,14 +52,16 @@ Press **Esc** or switch to any other tool when you're finished.
 ## FAQ
 
 #### Does this affect frame rate or cause lag?
-> No.
+> Not directly, however if it results in cims needing to drive futher to find parking that will create more work for the pathfinder.
 
 #### What happens if I disable all roadside parking?
-> Cims will find it very hard to park (they'll be limited to parking spaces in buildings). If you have enabled [[Parking AI]], it might prevent cims reaching their destination.
+> * Cims will be limited to using parking spaces in buildings
+> * If you have enabled [[Parking AI]], it might prevent cims reaching their destination
+> * A lack of parking near public transport hubs and stations could prevent cims using them
 
 #### Some roads don't have parking icons?
 > * The road has to support in-road parking lanes; there's no way to add parking to roads that don't support it.
-> * Green 'parking allowed' icons aren't shown in the persistent [[Overlays]]; they only appear while the parking restrictions tool is active.
+> * Green 'parking allowed' icons aren't shown in the persistent summary [[Overlays]]; they only appear while the parking restrictions tool is active.
 > * Parking icons disappear if the road is too far from the camera; move the camera closer to the road.
 
 #### Some vehicles still use the parking lanes
@@ -69,15 +71,15 @@ Press **Esc** or switch to any other tool when you're finished.
 > No. They use special 'building props': Use [Find It!](https://steamcommunity.com/sharedfiles/filedetails/?id=837734529) to add, [Move It!](https://steamcommunity.com/sharedfiles/filedetails/?id=1619685021) to move/copy, and bulldozer to delete.
 
 #### Can I remove parking spaces from buildings?
-> No. You can try [Prop It Up](https://steamcommunity.com/sharedfiles/filedetails/?id=878991312), but it only works on parking props, not parking markers (which are what most buildings use).
+> No. You can try [Prop It Up](https://steamcommunity.com/sharedfiles/filedetails/?id=878991312), but it only works on parking props, not parking markers (which are what most buildings use). It also causes lag.
 
-#### Why don't parking meter props appear/disappear?
+#### Why don't parking meter props change?
 > They're randomly placed during road creation or upgrade; they won't change to reflect parking availability.
 
 #### Why don't lane markings change?
 > Lane markings are 'hard coded' in to the road design; they won't change to reflect parking availability.
 
-#### Only local residents are parking here; why?**
+#### Why are only local residents parking here?
 > If the **Old Town** policy is active, non-local residents will avoid the affected roads. See: [[City and District Policies]]
 
 ## See Also
