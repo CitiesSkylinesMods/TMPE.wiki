@@ -138,15 +138,15 @@ If you want to limit coverage of service buildings, use these mods instead:
 > Yes, a little; it adds extra work for the pathfinder especially if you use the feature extensively. If that's a problem, you can disable the feature in [[Maintenance]] settings.
 
 #### Some traffic is unexpectedly avoiding my roads
-> * Check [[lane arrows]], [[lane connectors]], [[traffic lights]], [[speed restrictions]], and [[settings]], all of which affect vehicle route pathfinding.
-> * Fires and disasters will block roads to most traffic.
-> * Some [city & district policies](https://skylines.paradoxwikis.com/Policies) add vehicle restrictions...
+> * Check [[Lane Arrows]], [[Lane Connectors]], [[Traffic Lights]], [[Speed Limits]], and [[Settings]], all of which affect vehicle route pathfinding.
+> * Fires and disasters will block roads to most traffic (emergency services can still get through).
+> * [[City and District Policies]] can impose additional restrictions
 
 #### Which city/district policies cause vehicle restrictions?
 > See: [[City and District Policies]]
 
 #### Pedestrian and cycle paths don't show icons
-> Currently, the mod only supports road and train networks.
+> Currently, this tool only supports road and train networks.
 
 #### Can I block specific vehicle assets?
 > Not with TM:PE, but other mods can control which vehicles will be spawned:
@@ -155,18 +155,18 @@ If you want to limit coverage of service buildings, use these mods instead:
 > * [Improved Public Transport](https://steamcommunity.com/sharedfiles/filedetails/?id=928128676) or [Transport Lines Manager](https://steamcommunity.com/sharedfiles/filedetails/?id=1312767991)
 
 #### Cyclists?
-> * It is being considered, see: [#18](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/18)
-> * **Encourage biking** and/or **Bike ban on sidewalks** [city/district policies](https://skylines.paradoxwikis.com/Policies) provide some control.
+> * No, but it's being considered, see: [Issue #18](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/18)
+> * You can use [[City and District Policies]]: **Encourage biking** and/or **Bike ban on sidewalks**
 
 #### Regional vs. local traffic?
-> * It is being considered, for trains, see: [#158](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/158)
-> * Passenger stations have an "Allow intercity trains" option (on station info panel)
+> * No, but it's being considered, for trains, see: [Issue #158](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/158)
+> * You can use the vanilla **Allow intercity trains** option on Passenger Station info panels
 
 #### Annoyingly large camper vans and caravans?
 > No, the game treats them as normal cars. 😞
 
 #### Differentiate between van, truck, trailer?
-> It is being considered, see: [#141](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/141).
+> No, but it's being considered, see: [Issue #141](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/141).
 
 #### Split out different industries?
 > No, it would cause massive issues for industry supply chains.
