@@ -42,12 +42,12 @@ When the tool is deactivated, overlays will be removed. You can enable a persist
 |:---:|:---:|:---:|:---:|
 |![Empty spot](https://imgur.com/xLNF3ZD.png)|![Priority](https://imgur.com/P6OJc3b.png)|![Yield](https://imgur.com/97UNtLt.png)|![Stop](https://imgur.com/QfXBx82.png)|
 
-> If the icons don't appear, try moving/zooming the camera closer to selected segment.
+> If the icons don't appear, try moving/zooming the camera closer to selected junction
 
 * **Clicking a spot** cycles the signs (Priority > Yield > Stop > back to Priority...)
-* **Click the red X icon** in the middle of the junction to clear signs for that junction.
+* **Click the red X icon** in the middle of the junction to clear signs for that junction
 
-> ProTip: Start with a side road and set it to **Yield**; all empty spots will get **Priority** signs. 
+> ProTip: Start with a side road and set it to **Yield**; all empty spots will get **Priority** signs
 
 If you're not familiar with the signs, see **Notes** section later to learn more.
 
