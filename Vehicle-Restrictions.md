@@ -179,7 +179,7 @@ If you want to limit coverage of service buildings, use these mods instead:
 * [[Policies]] - should bus lanes automatically restrict cars & trucks?
 * [[Overlays]] - toggle persistent overlay
 
-[[Toobar]]:
+[[Toolbar]]:
 
 * [[Parking Restrictions]]
 * [[Junction Restrictions]]
