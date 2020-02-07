@@ -59,6 +59,8 @@ The following shortcuts are applicable when the Priority Signs tool is active...
 
 Camera / Overlays:
 
+> If you click the mouse while **Shift** and/or **Control** are pressed, basic or bulk applicators will be applied
+
 * **Mouse wheel** - zoom in or out
     * If you zoom out too far, icons may disappear
 * **PageDown** - underground view
