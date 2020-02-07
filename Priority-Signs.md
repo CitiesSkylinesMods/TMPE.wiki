@@ -28,7 +28,7 @@ While the tool is active, summary overlays show which junctions have been custom
 
 (todo: screenshot)
 
-To see customisations for more distant roads and tracks, move the camera towards them. Depending on camera position, you might need to zoom in a little. You can set the transparency of overlays in [[General]] [[settings]].
+To see customisations for more distant roads and tracks, move the camera towards them. Depending on camera position, you might need to zoom in a little. You can set the **Overlay Transparency** in [[General]] [[settings]].
 
 When the tool is deactivated, overlays will be removed. You can enable a persistent summary overlay, which is visible whenever the Toolbar is visible, in [[Overlays]] [[settings]].
 
