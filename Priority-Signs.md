@@ -49,7 +49,7 @@ When the tool is deactivated, overlays will be removed. You can enable a persist
 
 > ProTip: Start with a side road and set it to **Yield**; all empty spots will get **Priority** signs. 
 
-If you're not familiar with the various signs, see **Notes** section below which explains each one in more detail.
+If you're not familiar with the signs, see **Notes** section later to learn more.
 
 ### Shortcuts
 
@@ -104,15 +104,22 @@ Press **Esc** or switch to any other tool when you're finished.
 
 > **Confusion** causes hesitation. **Hesitation** causes delays. **Delays** cause traffic jams.
 
-When traffic from multiple roads is entering a junction, there can be confusion over who gets to enter the junction first. On low-volume junctions, it's usually not a problem. But as junctions get busier, that uncertainty starts to cause traffic jams. Priority signs are designed to remove the uncertainty and thus improve traffic flow.
+When traffic from multiple roads is entering a junction, there can be confusion over who gets to enter the junction first. On low-volume junctions, it's usually not a problem. But as junctions get busier, that uncertainty starts to cause traffic jams.
 
-If vehicles drive on the **right**:
+To overcome this issue, there is a general priority rule even when no priority signs are used. It depends on which side of the road traffic drives on:
 
-(todo: need to find a clear way to explain this)
+* Vehicles drive on Left? Traffic approaching from the right has priority.
+* Vehicles drive on the Right? Traffic approaching from the left has priority.
 
-If vehicles drive on the **left**:
+However, these basic traffic rules aren't always sufficient. For exmaple, consider this junction:
 
-(todo: need to find a clear way to explain this)
+(todo: image)
+
+If there's vehiles waiting to enter from each road at the same time, who gets to go first? If _Jim Street_ is a busier route than _Bob Street_, how do we ensure that _Jim_ gets priority over _Bob_? Priority signs remove the confusion:
+
+(todo: image)
+
+Now, taffic can flow much more freely along _Jim Street_ because it knows it has priority. And while _Bob Street_ has to wait a bit longer, there's less traffic on that road so it's not causing any major problems.
 
 ## FAQ
 
@@ -121,6 +128,9 @@ If vehicles drive on the **left**:
 
 #### I Control + Clicked but nothing happened
 > If the tool can't determine which is the main road vs. side roads, it won't do anything
+
+#### What happens if Yield or Stop traffic waits too long?
+> If traffic on a Yield or Stop road is sat waiting too long, they'll eventually get annoyed and just drive in to the junction. If you notice this happening a lot, first try reconfiguring your priority signs to see if that hepls. If it's still not working, it's time to invest in some [[Traffic Lights]]!
 
 #### I altered my roads but customisations didn't update
 > If you make changes to your roads, it's difficult for TM:PE to determine what to do, so it does nothing. It's why we highlight junctions and routes when using the tools - you're actually deciding what to do and the highligts are just visual encouragement for you to do that work ;)
