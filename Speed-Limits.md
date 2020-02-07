@@ -30,7 +30,7 @@ While the tool is active, detailed overlays show the current speeds of all roads
 
 ![Speeds overlay](https://i.imgur.com/NnOCHKP.png)
 
-To see speeds for more distant roads and tracks, scroll the camera towards them. Depending on camera position, you might need to zoom in a little. You can set the transparency of overlays in [[General]] [[settings]].
+To see speeds for more distant roads and tracks, scroll the camera towards them. Depending on camera position, you might need to zoom in a little. You can set the **Overlay Transparency** [[General]] [[settings]].
 
 When the tool is deactivated, overlays will be removed. You can enable a persistent summary overlay, which is visible whenever the [[Toolbar]] is visible, in [[Overlays]] [[settings]].
 
