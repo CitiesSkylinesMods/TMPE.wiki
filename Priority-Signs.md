@@ -120,7 +120,7 @@ If vehicles drive on the **left**:
 > Yes, especially on large cities or slow potato computers. Managing traffic at junctions is computationally expensive.
 
 #### I Control + Clicked but nothing happened
-> If the tool can't identify an obvious priority road, it won't make any changes.
+> If the tool can't determine which is the main road vs. side roads, it won't do anything
 
 #### I altered my roads but customisations didn't update
 > If you make changes to your roads, it's difficult for TM:PE to determine what to do, so it does nothing. It's why we highlight junctions and routes when using the tools - you're actually deciding what to do and the highligts are just visual encouragement for you to do that work ;)
