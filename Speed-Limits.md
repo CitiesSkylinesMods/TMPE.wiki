@@ -49,13 +49,24 @@ To change speeds, copy them from the palette and paste them on to icons on the m
 
 ### Shortcuts
 
-Whith the tool active:
+The following shortcuts are applicable when the Speed Limits tool is active...
 
-* **Click + Drag** along several segments to paste the speed to each of them in turn
-* **Shift + Click** to paste the speed to all segments between two junctions
-* Hold **Control** (or **Cmd** on Macs) to temporarily toggle between direction and lane-wise modes
-    * You can combine this with the other shortcuts above
-* **Click overlap of adjacent icons** to paste the speed to both of them at the same time
+Camera / Overlays:
+
+* **Mouse wheel** - zoom in or out
+    * If you zoom out too far, icons may disappear
+* **PageDown** - underground view
+* **PageUp** - overground view
+* **Ctrl** (or **Cmd** on Macs) - toggle between direction and lane-wise mode
+
+Basic applicators:
+
+> These change speed signs (on the map) for a segment or route
+
+* **Click a sign** - change speed (to whatever you selected on speed palette)
+* **Shift + Click a sign** - change speed and apply to whole route
+* **Click a sign + Drag along road** - change speed for multiple segments
+* **Click overlap of adjacent signs** - change speed of both at same time
     * Zooming out a bit often makes icons overlap ;)
     * You can combine this with the other shorcuts above
 
