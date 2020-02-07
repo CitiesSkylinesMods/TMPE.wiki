@@ -44,6 +44,10 @@ With the tool active:
 
 * **Shift + Click an icon** to apply the change to all segments up to the next junction or dead end
 
+### Refresh
+
+Traffic will automatically adapt to changed speed limits, usually after a few seconds but could be longer on big cities or potato computers.
+
 ### Deactivate
 
 Press **Esc** or switch to any other tool when you're finished.
