@@ -126,13 +126,16 @@ If vehicles drive on the **left**:
 #### Some vehicles seem to ignore the rules!
 > * [[Reckless Drivers]] ignore priority rules
 > * Emergency vehicles, while responding to emergencies, can ignore the rules
-> * If a road or rail segment entering the junction is too short, there isn't enough room for vehicles to slow down properly
+> * Evacuation busses can ignore priority signs if **Evacuation busses may ignore traffic rules** is enabled in [[Policies]] [[settings]]
+> * Traffic lights cause priority signs to be ignored unless **Vehicles follow priority rules at junctions with timed traffic lights** is enabled in [[Policies]] [[settings]]
+> * If a road or rail segment entering the junction is too short, there isn't enough room for vehicles to slow down properly and they will drive in to the junction before AI has time to stop them
 
 ## See Also
 
 [[Settings]]:
 
-* [[Policies]] - customise what the bulk applicator does, and also set how traffic lights interact with priority signs
+* [[Policies]] - basic settings for priority signs
+* [[Global Configuration]] - contains fine-tuning parameters for priority signs
 
 [[Toolbar]]:
 
