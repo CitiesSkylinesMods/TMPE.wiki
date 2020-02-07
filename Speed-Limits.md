@@ -41,7 +41,6 @@ When the tool is deactivated, overlays will be removed. You can enable a persist
 When the tool is active, you'll see a palette containing available speed options:
 
 ![Speed palette](https://i.imgur.com/BcEfb6d.png)
-> The white circle with black stripes means "maximum possible speed".
 
 To change speeds, copy them from the palette and paste them on to icons on the map:
 
