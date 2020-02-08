@@ -77,6 +77,9 @@ Press **Esc** or switch to any other tool when you're finished.
 > * If you have enabled [[Parking AI]], it might prevent cims reaching their destination
 > * A lack of parking near public transport hubs and stations could prevent cims using them
 
+#### Can I repurpose the parking lane in to something else?
+> No, but we are thinking about it. See: [Issue #515](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/515)
+
 #### Some roads don't have parking icons?
 > * The road has to support in-road parking lanes; there's no way to add parking to roads that don't support it.
 > * Green 'parking allowed' icons aren't shown in the persistent summary [[Overlays]]; they only appear while the parking restrictions tool is active.
