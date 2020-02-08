@@ -98,11 +98,6 @@ To apply a decent timed traffic light script with a single click:
     * Junction must have at least 3 exit roads for this to work
     * The generated sequence is editable, just like all timed traffic lights
 
-#### [[Vehicle Restrictions]] Tool
-
-Apply between junctions:
-
-* Hold `Shift` while setting restrictions
 
 #### [[Junction Restrictions]] Tool
 
