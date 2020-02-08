@@ -11,6 +11,14 @@ We have identified some road assets which are broken (the assets themselves are 
 * **[Small four lane road reversed](https://steamcommunity.com/sharedfiles/filedetails/?id=1867586141)** - `NullReferenceException` in the asset deserialiser
 * **[Bridge building station+passJP1L](https://steamcommunity.com/sharedfiles/filedetails/?id=1843040605)** - `NullReferenceException` in the asset deserialiser
 
+### Requires Mass Transit DLC
+
+> These roads will break if you don't have **Mass Transit DLC**; either buy the DLC or unsubscribe the roads
+
+* **[Realist HWY Ramp Project RHT(right hand traffic)](https://steamcommunity.com/sharedfiles/filedetails/?id=1908620939)** - requires Mass Transit DLC
+* **[Realist HWY Ramp Project LHT (left hand traffic)](https://steamcommunity.com/sharedfiles/filedetails/?id=1913487091)** - requires Mass Transit DLC
+* Related error: [[Exception: BuildingInfo ..._Data failed]]
+
 ### Bus Roads
 
 Issues with bus routing or bus stops:
