@@ -74,7 +74,7 @@ Bulk applicators:
 
 > A node must be selected to use these
 
-* **Shift+S** - cycles through **Stay on lane** configurations (this only works non-junction nodes):
+* **Shift+S** - cycles through **Stay on lane** configurations (only on non-junction nodes):
     1. All lanes in both directions can go directly ahead only
     2. Lanes in one direction go directly ahead, the other direction has it's connectors removed
     3. Like 2 above, but with the opposite direction
