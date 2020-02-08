@@ -51,6 +51,7 @@ Camera / Overlays:
 
 * **Mouse wheel** - zoom in or out
 * **PageDown** - underground view
+    * This also activates a simplified version of the [[Traffic Info View]]!
 * **PageUp** - overground view
 
 Selection:
