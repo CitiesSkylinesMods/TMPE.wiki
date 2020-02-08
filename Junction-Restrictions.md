@@ -10,7 +10,6 @@ This tool can be applied to junctions of:
 
 * Roads
 * Tram tracks
-* Rail tracks
 * Level crossings
 
 ### Activate
