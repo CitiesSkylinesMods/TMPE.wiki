@@ -59,6 +59,10 @@ Camera / Overlays:
     * This also activates a simplified version of the [[Traffic Info View]]!
 * **PageUp** - overground view
 
+Selection:
+
+* **Esc** - exit Vehicle Restrictions tool
+
 Basic applicators:
 
 > These change vehicle restrictions to the selected road/rail segment or route its on
