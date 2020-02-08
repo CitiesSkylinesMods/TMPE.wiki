@@ -12,6 +12,10 @@ Or, you might see either on-screen or in your log file an error like:
 
 * `Simulation error: Object reference not set to an instance of an object`
 
+Or:
+
+* `NullReferenceException: Object reference not set to an instance of an object`
+
 ## Cause
 
 Currently, TM:PE is not reported to cause this error.
