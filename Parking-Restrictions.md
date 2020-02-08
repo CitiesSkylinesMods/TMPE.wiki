@@ -46,7 +46,7 @@ With the tool active:
 
 ### Refresh
 
-Traffic will automatically adapt to changed speed limits, usually after a few seconds but could be longer on big cities or potato computers.
+Parking restrictions are applied instantly and any cars already parked there will teleport to other parking spaces nearby. However, some traffic that was planning to park in the area might still try parking, but will quickly notice the changes and look for alternate locations.
 
 ### Deactivate
 
