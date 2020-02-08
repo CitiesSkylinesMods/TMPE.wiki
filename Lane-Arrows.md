@@ -15,6 +15,10 @@ This tool can be applied at junctions on:
 * Monorail tracks
 * Level crossings
 
+### Overlays
+
+(todo)
+
 ### Activate
 
 Choose **Lane Arrows** on the [[Toolbar]]:
