@@ -11,6 +11,7 @@ This tool can be applied to junctions on:
 * Metro tracks
 * Rail tracks
 * Monorail tracks
+* Level Crossings
 
 ### Activate
 
