@@ -18,6 +18,8 @@ This is caused by either of the following mods:
 * [Improved Asset Icons](https://steamcommunity.com/sharedfiles/filedetails/?id=508195208)
 * [Improved Asset Icons (alternative)](https://steamcommunity.com/sharedfiles/filedetails/?id=747836519)
 
+Those mods also cause [[Object reference not set to an instance of an object]] errors.
+
 ## Solution
 
 Completely unsubscribe the mods listed above - they are game breaking.
