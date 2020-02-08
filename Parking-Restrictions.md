@@ -50,6 +50,10 @@ Camera / Overlays:
     * This also activates a simplified version of the [[Traffic Info View]]!
 * **PageUp** - overground view
 
+Selection:
+
+* **Esc** - exit Parking Restrictions tool
+
 Basic applictators:
 
 * **Click an icon** - toggle it on/off
