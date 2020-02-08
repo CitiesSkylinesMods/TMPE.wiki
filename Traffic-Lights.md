@@ -25,4 +25,4 @@ Tools:
 * [[Junction Restrictions]]
 * [[Lane arrows]]
 * [[Lane connectors]]
-* [[Priority, Yield, Stop]]
+* [[Priority Signs]]
