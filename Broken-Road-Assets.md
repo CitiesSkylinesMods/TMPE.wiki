@@ -4,9 +4,10 @@
 
 We have identified some road assets which are broken (the assets themselves are broken).
 
-### Highways
+### General
 
-* **[OST 3-Lane Asymmetrical Highway](https://steamcommunity.com/sharedfiles/filedetails/?id=1672230800)** - corrupt asset, breaks loading stream
+* All roads by [Mr.Yawnee](https://steamcommunity.com/profiles/76561197984456560/myworkshopfiles/?appid=255710) are broken with `NullReferenceException` in the asset deserialiser, unsubscribe them.
+* [Reverse 4 Lane Highway B](https://steamcommunity.com/sharedfiles/filedetails/?id=1802966295) - `NullReferenceException` in the asset deserialiser
 
 ### Bus Roads
 
