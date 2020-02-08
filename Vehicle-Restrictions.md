@@ -61,14 +61,15 @@ Camera / Overlays:
 
 Selection:
 
+* **Click a segment of road/rail** - choose segment to customise
+    * You can now use basic applicators
+* **Right-click anywhere** - deselect current segment
 * **Esc** - exit Vehicle Restrictions tool
 
 Basic applicators:
 
-> These change vehicle restrictions to the selected road/rail segment or route its on
-
-* **Click an icon** - toggle the restriction on/off
-* **Shift + Click an icon** - toggle restriction on/off and apply that change along the route
+* **Click a vehicle icon** - toggle the restriction on/off
+* **Shift + Click a vehicle icon** - toggle restriction on/off and apply that change along the route
 
 ### Icons
 
