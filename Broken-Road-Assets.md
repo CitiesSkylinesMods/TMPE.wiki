@@ -7,7 +7,9 @@ We have identified some road assets which are broken (the assets themselves are 
 ### General
 
 * All roads by [Mr.Yawnee](https://steamcommunity.com/profiles/76561197984456560/myworkshopfiles/?appid=255710) are broken with `NullReferenceException` in the asset deserialiser, unsubscribe them.
-* [Reverse 4 Lane Highway B](https://steamcommunity.com/sharedfiles/filedetails/?id=1802966295) - `NullReferenceException` in the asset deserialiser
+* **[Reverse 4 Lane Highway B](https://steamcommunity.com/sharedfiles/filedetails/?id=1802966295)** - `NullReferenceException` in the asset deserialiser
+* **[Small four lane road reversed](https://steamcommunity.com/sharedfiles/filedetails/?id=1867586141)** - `NullReferenceException` in the asset deserialiser
+* **[Bridge building station+passJP1L](https://steamcommunity.com/sharedfiles/filedetails/?id=1843040605)** - `NullReferenceException` in the asset deserialiser
 
 ### Bus Roads
 
