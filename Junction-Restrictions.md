@@ -59,7 +59,7 @@ Selection:
 * **Click junction** - select the junction
     * Any previously selected junction will be deselected
     * You can now use basic applicators
-* **Right-click anywhere** - deselect the current junction
+* **Right-click anywhere** - deselect current junction
 * **Esc** - exit Junction Restrictions tool
 
 Basic applicators:
