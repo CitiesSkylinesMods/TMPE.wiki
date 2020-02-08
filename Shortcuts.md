@@ -54,6 +54,7 @@ Basic applicators:
 Selection:
 
 * **Click a segment of road/rail** - choose segment to customise
+    * Any previously selected segment will be deselected
     * You can now use basic applicators
 * **Right-click anywhere** - deselect current segment
 
@@ -64,41 +65,68 @@ Basic applicators:
 * **Click a vehicle icon** - toggle the restriction on/off
 * **Shift + Click a vehicle icon** - toggle restriction on/off and apply that change along the route
 
-### [[Priority Signs]]
+### [[Junction Restrictions]]
 
-Apply to entire route:
+Selection:
 
-* Hold `Shift` while changing priority signs
+* **Click junction** - select the junction
+    * Any previously selected junction will be deselected
+    * You can now use basic applicators
+* **Right-click anywhere** - deselect current junction
 
-#### [[Lane Arrows]] tool
+Basic applicators:
 
-Create a dedicated turning lane:
+* **Click a restriction icon** - toggle it on/off
 
-> This feature was introduced in v11-alpha10
+### [[Lane Arrows]]
 
-* Hold `Alt` then click a segment entering a junction
-    * Only works if the road has 2 or more lanes entering junction
-    * If segment has junction at both ends, only one end will be updated (determined by mouse position)
-* Hold `Ctrl` then click a junction
-    * It's like Alt-clicking each road entering the junction
+Selection:
 
-#### [[Lane Connector]] Tool
+* **Click a segment at a junction** - select the segment for editing
+    * Any previously selected segment wil be deselected
+    * You can now use basic applicators
+* **Esc** - exit Lane Arrows tool
 
-To delete all connections at a junction:
+Basic Applicators:
 
-* Select the junction, then press `Delete` key
+* **Click an arrow button** - toggle the direction on/off
+* **Click Reset button** - reset all arrows for the segment to default values
 
-#### [[Timed Traffic Lights]] tool
+Bulk selectors:
 
-To apply a decent timed traffic light script with a single click:
+* **Control + Click a junction** - Give all roads at the junction a turning lane
+* **Alt + Click road entering junction** - Give that specific road a turning lane
 
-> This feature was introduced in v11-alpha11
+### [[Lane Connector]] Tool
 
-* Hold `Ctrl` and click a junction node
+Selection:
+
+* **Click a node** - select node to customise
+    * Any previously selected node will be deselected
+    * You can now use basic and bulk applicators
+* **Right click anywhere** - deselects currently selected lane or node
+* **Esc** - exit Lane Connectors tool
+
+Basic applicators:
+
+* **Click an incoming lane** - select the incoming lane
+    * You can now click outgoing lanes
+* **Click an outgoing lane** - add or remove connector to/from current incoming lane
+
+Bulk applicators:
+
+* **Shift+S** - cycles through **Stay on lane** configurations (only on non-junction nodes):
+    1. All lanes in both directions can go directly ahead only
+    2. Lanes in one direction go directly ahead, the other direction has it's connectors removed
+    3. Like 2 above, but with the opposite direction
+* **Del** or **Backspace** - remove all lane connectors for the selected junction
+
+### [[Timed Traffic Lights]] tool
+
+> This section is incomplete
+
+Bulk applicators:
+
+* **Ctrl + Click a junction node** - apply default timed traffic light sequence
     * Junction must have at least 3 exit roads for this to work
     * The generated sequence is editable, just like all timed traffic lights
-
-
-#### [[Junction Restrictions]] Tool
-
-No shortcuts at present.
