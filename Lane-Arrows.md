@@ -23,7 +23,7 @@ Choose **Lane Arrows** on the [[Toolbar]]:
 
 You can set a keyboard shortcut to activate the tool in the [[Keybinds]] [[settings]].
 
-### Apply
+### Customise
 
 **Click a road segment next to a junction** to select it. A panel appears showing arrows for each lane:
 
