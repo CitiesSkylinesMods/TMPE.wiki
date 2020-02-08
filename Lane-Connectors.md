@@ -1,11 +1,112 @@
-under construction
+> Verified: February 2020 - TM:PE 11.0
+
+## Overview
+
+Use this tool to customise the allowed routes traffic can take at junctions.
+
+> Tip: If you want a simpler alternative, use [[Lane Arrows]] instead.
+
+## Usage
+
+This tool can be applied at junctions on:
+
+* Roads
+* Tram tracks
+* Metro tracks
+* Rail tracks
+* Monorail tracks
+* Level crossings
+
+### Activate
+
+Choose **Lane Arrows** on the [[Toolbar]]:
 
 ![Lane Connector tool](https://imgur.com/fhxfKzv.png)
 
+Button missing? Enable **Parking Restrictions** in [[Maintenance]] [[settings]].
+
+You can set a keyboard shortcut to activate the tool in the [[Keybinds]] [[settings]].
+
+### Overlays
+
+### Customise
+
+### Shortcuts
+
+The following shortcuts are applicable when the Lane Arrows tool is active...
+
+Camera / Overlays:
+
+* **Mouse wheel** - zoom in or out
+* **PageDown** - underground view
+* **PageUp** - overground view
+
+Selection:
+
+* **Click a node** - select node to customise
+* **Esc** - exit Lane Connectors tool
+
+Basic applicators:
+
+> A node must be selected to use these
+
+* **Click an incoming lane** - select the incoming lane
+* **Click an outgoing lane** - add or remove connection to currently selected incoming lane
+* **Right click** - deselects currently selected lane or node
+
+Bulk applicators:
+
+> A node must be selected to use these
+
+* **Shift+S** - cycles through **Stay on lane** configurations (this only works for nodes :
+    1. All lanes in both directions can go directly ahead only
+    2. Lanes in one direction go directly ahead, the other direction has it's connectors removed
+    3. Like 2 above, but with the opposite direction
+* **Del** or **Backspace** - remove all lane connectors for the selected junction
+
 ### Refresh
 
-When you make changes, only vehicles spawned _after_ that point will be aware of them.
+Vehicles calculate their path before starting their journey. As a result, when you make changes to lane connectors, only vehicles spawned _after_ that point will be aware of the changes.
 
-To make existing vehicles aware of changes, enable **Customisations come in to effect immediately** in [[General]] [[settings]]. This may add some momentary lag on old potato computers or on big cities.
+To force a refresh, you can:
 
-Alternatively, you can use the [[Clear Traffic]] tool to remove all existing traffic from the map, leaving only newly spawned traffic that is aware of your changes.
+* Enable **Customisations come in to effect immediately** in [[General]] [[settings]] to force vehicles to automatically recalculate their paths when lane connectors change.
+    * This may add some momentary lag on old potato computers or on big cities.
+* Or use the [[Clear Traffic]] tool to remove all existing traffic from the map, leaving only newly spawned traffic that is aware of your changes. This causes less lag, but you have to do it every time.
+
+### Deactivate
+
+Press **Esc** or switch to any other tool when you're finished.
+
+## Notes
+
+Unlike [[Lane Arrows]], which set a general direction that an incoming lane can exit by, lane connectors explicitly link to one or more outgoing lanes in any direction. Essentially, you are hard-wiring the paths that can be taken through the junction.
+
+If an incoming lane does not connect to any ougoing lanes, it will be treated as a "lane arrow" lane - the game will deicde which outgoing lanes it can connect to.
+
+If an outgoing lane is not connected to any incoming lanes then it is likely that no traffic can enter it, unless there is a suitable "lane arrow" incoming lane. Inaccessible outgoing lanes can wreak havoc in your city if they prevent vehicles reaching a destination.
+
+If you have enabled **Enable highway-specific lane merging/splitting rules** in [[Policies]] [[settings]], and you override a highway junction with lane connectors, the highway rules will automatically be disabled for that junction and it will act like a normal city road junction - for all lanes at the junction, including any that aren't connected. We recommend either connecting all lanes at a highway junction, or no lanes, in order to avoid unexpected vehicle behaviour.
+
+## FAQ
+
+#### Does it affect frame rate or cause lag?
+> Not really. The game already has to route through junctions, we just change the possible routes. However, if you go crazy with the tool you could force vehicles to take longer routes, which means more work for the pathfinder.
+
+#### Can I allow buses to ignore lane connections to avoid them taking detours?
+> No. Unlike [[Lane Arrows]], the lane connectors are very strict and must be obeyed by all buses.
+
+#### Can any vehicles ignore lane connections?
+> * Only emergency vehicles which are _responding to an emergency_ can ignore lane connectors.
+> * All other vehicles, including  [[Reckless Drivers]] and buses, must strictly obey the lane connectors at all times.
+
+## See Also
+
+[[Toolbar]]:
+
+* [[Lane Arrows]] - a simpler and more flexible alternative to lane connectors
+* [[Junction Restrictions]] - additional settings for junctions
+
+[Issue Tracker](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues):
+
+* [LANE ROUTING tag](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/labels/LANE%20ROUTING)
