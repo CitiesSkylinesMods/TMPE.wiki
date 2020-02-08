@@ -42,7 +42,7 @@ We are seeking more savegames / log files to try and replicate the following bug
 ## Error messages
 
 * [[ArgumentNullException: Argument cannot be null]]
-* [[Could not get memory for large allocation]]
+* **[[Could not get memory for large allocation]]** - not enough RAM or pagefile!
 * [[Could not load type TrafficManager.Geometry.Impl.SegmentGeometry]]
 * **[[Could not load type TrafficManager.Traffic.Data.VehicleState]]**
 * [[Exception: BuildingInfo ..._Data failed]] - and also `Custom Assets: ..._Data: NetInfo missing`
