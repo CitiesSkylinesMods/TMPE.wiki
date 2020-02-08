@@ -65,7 +65,7 @@ Basic applicators:
 > These change speed signs (on the map) for a segment or route
 
 * **Click a sign** - change speed (to whatever you selected on speed palette)
-* **Shift + Click a sign** - change speed and apply to whole route
+* **Shift + Click a sign** - change speed and apply that change along the route
 * **Click a sign + Drag along road** - change speed for multiple segments
 * **Click overlap of adjacent signs** - change speed of both at same time
     * Zooming out a bit often makes icons overlap ;)
