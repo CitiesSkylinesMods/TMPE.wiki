@@ -62,6 +62,7 @@ Camera / Overlays:
 Selection:
 
 * **Click a segment of road/rail** - choose segment to customise
+    * Any previously selected segment will be deselected
     * You can now use basic applicators
 * **Right-click anywhere** - deselect current segment
 * **Esc** - exit Vehicle Restrictions tool
