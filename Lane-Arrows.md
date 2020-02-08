@@ -17,7 +17,9 @@ This tool can be applied at junctions on:
 
 ### Overlays
 
-(todo)
+The Lane Arrows tool does not currently have any custom overlays, however most roads and tram tracks have arrow decals which will update to reflect your customisations.
+
+(todo: image)
 
 ### Activate
 
