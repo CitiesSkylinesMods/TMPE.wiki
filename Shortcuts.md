@@ -1,29 +1,68 @@
 > Verified: February 2020 - TM:PE 11.0
 
-> UNDER CONSTRUCTION
+> UNDER CONSTRUCTION:
+> * Some of the shortcuts listed here are for features being developed for v11.1 and v11.2
+> * We need to standardise the keyboard shortcuts so some of these will change in later versions
 
 ## Overview
 
-To save time, and deal with some common scenarios, TM:PE provides several bulk applicators that allow you to apply a tool, or combination of tools, to entire roads.
+This article hopes to collate in one place all the mouse and keyboard interactions of the various TM:PE tools (those on the [[Toolbar]]).
 
-> Note: We need to standardise the keyboard shortcuts so some of these will change in later versions.
-
-Some shortcut keys can be customised in [[Keybinds]] [[settings]].
-
-## Usage
-
-Most tools now support modifier keys (`Shift`, `Ctrl`, `Alt`) that change their behaviour.
+## The list
 
 ### [[Toolbar]]
 
-The toolbar and most tools can be accessed via keyboard shortcuts which are defined in [[Keybinds]] [[settings]].
+Choose your own shortcuts in [[Keybinds]] [[settings]].
+
+### General
+
+> Almost all tools support these shortcuts while the tool is active
+
+* **Mouse wheel** - zoom in or out
+    * If you zoom out too far, icons may disappear
+* **PageDown** - underground view
+    * This also activates a simplified version of the [[Traffic Info View]]!
+* **PageUp** - overground view
+* **Esc** - exit tool
+
+### [[Parking Restrictions]]
+
+Basic applictators:
+
+* **Click a parking icon** - toggle it on/off
+* **Shift + Click a parking icon** - toggle it on/off and apply that change along the route
 
 ### [[Speed Limits]]
 
-While the tool is active:
+The following shortcuts are applicable when the Speed Limits tool is active...
 
-* **Shift + Click a speed sign** to set its speed and propagate that speed to nearest junctions/dead-ends
-* **Ctrl** temporarily toggles between direction and lane mode
+Selection:
+
+* **Ctrl** (or **Cmd** on Macs) - toggle between direction and lane-wise mode
+
+Basic applicators:
+
+* **Click a speed sign** - change speed (to whatever you selected on speed palette)
+* **Shift + Click a speed sign** - change speed and apply that change along the route
+* **Click a speed sign + Drag along road** - change speed for multiple segments
+* **Click overlap of adjacent speed signs** - change speed of both at same time
+    * Zooming out a bit often makes icons overlap ;)
+    * You can combine this with the other shorcuts above
+
+### [[Vehicle Restrictions]]
+
+Selection:
+
+* **Click a segment of road/rail** - choose segment to customise
+    * You can now use basic applicators
+* **Right-click anywhere** - deselect current segment
+
+Basic applicators:
+
+> These change vehicle restrictions to the selected road/rail segment or route its on
+
+* **Click a vehicle icon** - toggle the restriction on/off
+* **Shift + Click a vehicle icon** - toggle restriction on/off and apply that change along the route
 
 ### [[Priority Signs]]
 
@@ -58,12 +97,6 @@ To apply a decent timed traffic light script with a single click:
 * Hold `Ctrl` and click a junction node
     * Junction must have at least 3 exit roads for this to work
     * The generated sequence is editable, just like all timed traffic lights
-
-#### [[Parking Restrictions]] Tool
-
-Apply between junctions:
-
-* Hold `Shift` while setting a restriction
 
 #### [[Vehicle Restrictions]] Tool
 
