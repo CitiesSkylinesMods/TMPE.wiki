@@ -97,7 +97,7 @@ Bulk selectors:
 * **Control + Click a junction** - Give all roads at the junction a turning lane
 * **Alt + Click road entering junction** - Give that specific road a turning lane
 
-### [[Lane Connector]] Tool
+### [[Lane Connectors]]
 
 Selection:
 
