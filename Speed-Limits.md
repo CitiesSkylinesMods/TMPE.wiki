@@ -118,3 +118,7 @@ Press **Esc** or switch to any other tool when you're finished.
 
 * [[Reckless Drivers]]
 * [[Road Conditions]]
+
+[Issue Tracker](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues):
+
+* [SPEED LIMITS tag](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/labels/SPEED%20LIMITS)
