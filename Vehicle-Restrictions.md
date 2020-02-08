@@ -56,14 +56,15 @@ Camera / Overlays:
 * **Mouse wheel** - zoom in or out
     * If you zoom out too far, icons may disappear
 * **PageDown** - underground view
+    * This also activates a simplified version of the [[Traffic Info View]]!
 * **PageUp** - overground view
 
 Basic applicators:
 
 > These change vehicle restrictions to the selected road/rail segment or route its on
 
-* **Click an icon** - toggle state
-* **Shift + Click an icon** - toggle state and apply along to route
+* **Click an icon** - toggle the restriction on/off
+* **Shift + Click an icon** - toggle restriction on/off and apply that change along the route
 
 ### Icons
 
