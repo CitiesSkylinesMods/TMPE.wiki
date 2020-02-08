@@ -66,6 +66,12 @@ Camera / Overlays:
 * **Shift** - highlight route the mouse is over
 * **Control** - show [[Junction Restrictions]] persistent summary overlay
 
+Selection:
+
+* **Click junction** - select the junction
+    * Previous junction will be deselected
+* **Esc** - exit Priority Signs tool
+
 Basic applicators:
 
 > These change priority signs for the selected junction or route its on
