@@ -81,6 +81,10 @@ The palette has some other options:
 * **Display speed limits as MPH instead of km/h:** When enabled, speeds will be shown in miles per hour
     > You can also customise the icon style in [[General]] [[settings]].
 
+### Refresh
+
+Traffic will automatically adapt to changed speed limits, usually after a few seconds but could be longer on big cities or potato computers.
+
 ### Deactivate
 
 Press **Esc** or switch to any other tool when you're finished.
