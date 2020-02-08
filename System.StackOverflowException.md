@@ -13,7 +13,7 @@ We have identified two mods that cause this error:
 
 * Senior Citizens mod
 * Favorite Cims
-* Any mod that causes [[Invlid list detected]] error
+* Any mod that causes [[Invalid list detected]] error
 
 There is also a possibility that Procedual Objects mod can cause the error if there's a malformed font installed, although we haven't been able to confirm that yet.
 
