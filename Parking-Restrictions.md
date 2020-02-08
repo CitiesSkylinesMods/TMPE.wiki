@@ -99,3 +99,7 @@ Press **Esc** or switch to any other tool when you're finished.
 
 * [[Vehicle Restrictions]]
 * [[Junction Restrictions]]
+
+[Issue Tracker](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues):
+
+* [PARKING label](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/labels/PARKING)
