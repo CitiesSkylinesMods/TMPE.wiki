@@ -74,9 +74,9 @@ Roads:
 | ![Bus](https://imgur.com/rLBqNbV.png)      | **Buses** - passenger, sightseeing and evacuation buses
 | ![Taxi](https://imgur.com/FSWQV5Q.png)     | **Taxis**
 | ![Car](https://imgur.com/ghhE9jF.png)      | **Cars**  - passenger cars and motorbikes
-| ![Truck](https://imgur.com/pnJVjwt.png)    | **Trucks** - all types of industry trucks
+| ![Truck](https://imgur.com/pnJVjwt.png)    | **Trucks** - all types of industry trucks and vans
 | ![Service](https://imgur.com/zzRTuHN.png)  | **Services** - all services including emergency services
-| ![Emergency](https://imgur.com/zQqF8SC.png)| **Emergencies** - Emergency vehicles with active sirens
+| ![Emergency](https://imgur.com/zQqF8SC.png)| **Emergencies** - Vehicles responding to emergencies (active sirens)
 
 Trains:
 
