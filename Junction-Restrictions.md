@@ -76,12 +76,17 @@ Press **Esc** or switch to any other tool when you're finished.
 
 * [[Lane Arrows]]
 * [[Lane Connectors]]
-* [[Priority, Yield, Stop]]
+* [[Priority Signs]]
+* [[Traffic Lights]]
 
 [[Settings]]:
 
-* [[Policies and Restrictions]] - set default junction restrictions
+* [[Policies]] - set default junction restrictions
 
 Advanced:
 
 * [[Reckless Drivers]] - they ignore junction restrictions
+
+[Issue Tracker](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues):
+
+* [JUNCTION RESTRICTIONS tag](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/labels/JUNCTION%20RESTRICTIONS)
