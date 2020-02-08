@@ -193,4 +193,4 @@ If you want to limit coverage of service buildings, use these mods instead:
 
 [Issue Tracker](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues):
 
-* [VEHICLE RESTRICTIONS tag](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/labels/VEHICLE%20RESTRICTIONS)
+* [VEHICLE RESTRICTIONS label](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/labels/VEHICLE%20RESTRICTIONS)
