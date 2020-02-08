@@ -1,4 +1,4 @@
-> Article verified: January 2020
+> Article verified: February 2020
 
 ## Symptom
 
