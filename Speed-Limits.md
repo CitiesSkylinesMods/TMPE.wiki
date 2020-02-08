@@ -85,6 +85,8 @@ The palette has some other options:
 
 Traffic will automatically adapt to changed speed limits, usually after a few seconds but could be longer on big cities or potato computers.
 
+Why the delay? To simulate so many vehicles, the game uses a trick called "Leader Vehicles"; when there's a group of vehicles driving the same route, all the computationally expensive calculations of the leader are reused by the followers. So if the leader already drove on the segment(s) at the old speeds, the followers will do the same.
+
 ### Deactivate
 
 Press **Esc** or switch to any other tool when you're finished.
