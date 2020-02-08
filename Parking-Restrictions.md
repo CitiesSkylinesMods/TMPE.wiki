@@ -67,6 +67,9 @@ Press **Esc** or switch to any other tool when you're finished.
 > * Green 'parking allowed' icons aren't shown in the persistent summary [[Overlays]]; they only appear while the parking restrictions tool is active.
 > * Parking icons disappear if the road is too far from the camera; move the camera closer to the road.
 
+#### I have a one way road with parking on both sides, but only get one parking icon
+> This is a known issue which will hopefully be fixed in future update; see: [Issue #516](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/516)
+
 #### Some vehicles still use the parking lanes
 > [[Reckless Drivers]] ignore parking restrictions.
 
