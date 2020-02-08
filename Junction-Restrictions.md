@@ -115,4 +115,4 @@ Advanced:
 
 [Issue Tracker](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues):
 
-* [JUNCTION RESTRICTIONS tag](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/labels/JUNCTION%20RESTRICTIONS)
+* [JUNCTION RESTRICTIONS label](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/labels/JUNCTION%20RESTRICTIONS)
