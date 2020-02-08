@@ -121,7 +121,7 @@ Bulk applicators:
     3. Like 2 above, but with the opposite direction
 * **Del** or **Backspace** - remove all lane connectors for the selected junction
 
-### [[Timed Traffic Lights]] tool
+### [[Timed Traffic Lights]]
 
 > This section is incomplete
 
