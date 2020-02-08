@@ -4,6 +4,10 @@
 
 We have identified some road assets which are broken (the assets themselves are broken).
 
+### Highways
+
+* **[OST 3-Lane Asymmetrical Highway](https://steamcommunity.com/sharedfiles/filedetails/?id=1672230800)** - corrupt asset, breaks loading stream
+
 ### Bus Roads
 
 Issues with bus routing or bus stops:
