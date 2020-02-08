@@ -49,7 +49,7 @@ The following shortcuts are applicable when the Junction Restrictions tool is ac
 Camera / Overlays:
 
 * **Mouse wheel** - zoom in or out
-    * If you zoom out too far, icons may disappear
+    * If you zoom out too far, overlays may disappear
 * **PageDown** - underground view
     * This also activates a simplified version of the [[Traffic Info View]]!
 * **PageUp** - overground view
@@ -57,7 +57,8 @@ Camera / Overlays:
 Selection:
 
 * **Click junction** - select the junction
-    * Previous junction will be deselected
+    * Any previously selected junction will be deselected
+    * You can now use basic applicators
 * **Right-click anywhere** - deselect the current junction
 * **Esc** - exit Junction Restrictions tool
 
