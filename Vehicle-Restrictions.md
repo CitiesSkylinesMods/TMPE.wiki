@@ -87,9 +87,9 @@ Trains:
 
 ### Refresh
 
-When you make changes, only vehicles spawned _after_ that point will be aware of them.
+Vehicles calculate their path before starting their journey. As a result, when you make changes to vehicle restrictions, only vehicles spawned _after_ that point will be aware of the changes.
 
-To make existing vehicles aware of changes, enable **Customisations come in to effect immediately** in [[General]] [[settings]]. This may add some momentary lag on old potato computers or on big cities.
+To make existing vehicles update their paths, enable **Customisations come in to effect immediately** in [[General]] [[settings]]. This may add some momentary lag on old potato computers or on big cities.
 
 Alternatively, you can use the [[Clear Traffic]] tool to remove all existing traffic from the map, leaving only newly spawned traffic that is aware of your changes.
 
@@ -183,3 +183,7 @@ If you want to limit coverage of service buildings, use these mods instead:
 
 * [[Parking Restrictions]]
 * [[Junction Restrictions]]
+
+[Issue Tracker](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues):
+
+* [VEHICLE RESTRICTIONS tag](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/labels/VEHICLE%20RESTRICTIONS)
