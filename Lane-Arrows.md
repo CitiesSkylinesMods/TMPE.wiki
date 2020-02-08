@@ -44,10 +44,9 @@ You can set a keyboard shortcut to activate the tool in the [[Keybinds]] [[setti
 Lane arrows can not be changed if:
 
 * [[Highway Junction Rules]] are applied to the junction (they override lane arrows)
-    * See: **Enable highway-specific lane merging/splitting rules** in [[Policies]] [[settings]].
+    * See: **Enable highway-specific lane merging/splitting rules** in [[Policies]] [[settings]]
+    * If you do need to override, use [[Lane Connectors]] instead
 * [[Lane Connectors]] are applied to the junction (they override lane arrows)
-
-> This might change in future, particularly for highway rules.
 
 ### Shortcuts
 
@@ -58,17 +57,18 @@ Camera / Overlays:
 * **Mouse wheel** - zoom in or out
     * If you zoom out too far, icons may disappear
 * **PageDown** - underground view
+    * This also activates a simplified version of the [[Traffic Info View]]!
 * **PageUp** - overground view
 
 Selection:
 
 * **Click a segment at a junction** - select the segment for editing
-    * Any previously selected segmetn wil be deselected
+    * Any previously selected segment wil be deselected
 * **Esc** - exit Lane Arrows tool
 
 Basic Applicators:
 
-> These change arrows for the selected segment only
+> A segment must be selected to use these
 
 * **Click an arrow button** - toggle the direction on/off
 * **Click Reset button** - reset all arrows for the segment to default values
