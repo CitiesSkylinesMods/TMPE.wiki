@@ -1,4 +1,4 @@
-> Article verified: January 2020
+> Verified: February 2020
 >  
 > Note: **Loading Screen Mod** "Safe Mode" options can sometimes recover from the error - see bottom of this page for details.
 
