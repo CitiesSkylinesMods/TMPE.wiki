@@ -44,7 +44,31 @@ When the tool is deactivated overlays will be removed. You can enable a persiste
 
 ### Shortcuts
 
-todo
+The following shortcuts are applicable when the Junction Restrictions tool is active...
+
+Camera / Overlays:
+
+* **Mouse wheel** - zoom in or out
+    * If you zoom out too far, icons may disappear
+* **PageDown** - underground view
+* **PageUp** - overground view
+
+Selection:
+
+* **Click junction** - select the junction
+    * If you already have a junction selecting, clicking a different junction will move the selection to that junction
+* **Right-click anywhere** - deselect the current junction
+* **Esc** - exit Junction Restrictions tool
+
+Basic applicators:
+
+> These change junction restrictions for the selected junction
+
+* **Click a restriction icon** - toggle it on/off
+
+Bulk applicators:
+
+* [[Priority Signs]] bulk applicators can set/override junction restrictions
 
 ### Icons
 
@@ -68,7 +92,7 @@ Press **Esc** or switch to any other tool when you're finished.
 > Not usually. However, if you start disabling pedestrian crossings, it can cause more work for the pathfinder which may cause performance issues on larger cities.
 
 **I clicked on a rail junction but no icons appear?**
-> Only junctions that contain a road are supported (including **level crossings**). Rail-only junctions are not currently supported.
+> Currently, only **Level Crossings** (a junction where rail tracks intersect a road) are supported.
 
 ## See Also
 
