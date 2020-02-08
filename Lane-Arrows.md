@@ -66,20 +66,15 @@ Selection:
 
 * **Click a segment at a junction** - select the segment for editing
     * Any previously selected segment wil be deselected
+    * You can now use basic applicators
 * **Esc** - exit Lane Arrows tool
 
 Basic Applicators:
 
-> A segment must be selected to use these
-
 * **Click an arrow button** - toggle the direction on/off
 * **Click Reset button** - reset all arrows for the segment to default values
 
-> Bulk selectors
-
-> These automatically separate out a near-side turning lane on roads with two or more lanes entering the junction.
->  
-> A near-side turn is one that does not cut across traffic coming in the opposite direction.
+Bulk applicators:
 
 * **Control + Click a junction** - Give all roads at the junction a turning lane
 * **Alt + Click road entering junction** - Give that road a turning lane
