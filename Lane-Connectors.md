@@ -50,6 +50,7 @@ The following shortcuts are applicable when the Lane Arrows tool is active...
 Camera / Overlays:
 
 * **Mouse wheel** - zoom in or out
+    * If you zoom out too far, overlays may disappear
 * **PageDown** - underground view
     * This also activates a simplified version of the [[Traffic Info View]]!
 * **PageUp** - overground view
