@@ -89,9 +89,11 @@ Trains:
 
 Vehicles calculate their path before starting their journey. As a result, when you make changes to vehicle restrictions, only vehicles spawned _after_ that point will be aware of the changes.
 
-To make existing vehicles update their paths, enable **Customisations come in to effect immediately** in [[General]] [[settings]]. This may add some momentary lag on old potato computers or on big cities.
+To force a refresh, you can:
 
-Alternatively, you can use the [[Clear Traffic]] tool to remove all existing traffic from the map, leaving only newly spawned traffic that is aware of your changes.
+* Enable **Customisations come in to effect immediately** in [[General]] [[settings]] to force vehicles to automatically recalculate their paths when lane connectors change.
+    * This may add some momentary lag on old potato computers or on big cities.
+* Or use the [[Clear Traffic]] tool to remove all existing traffic from the map, leaving only newly spawned traffic that is aware of your changes. This causes less lag, but you have to do it every time.
 
 ### Deactivate
 
