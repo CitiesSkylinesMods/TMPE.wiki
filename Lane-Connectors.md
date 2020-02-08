@@ -66,7 +66,7 @@ Basic applicators:
 
 * **Click an incoming lane** - select the incoming lane
 * **Click an outgoing lane** - add or remove connection to currently selected incoming lane
-* **Right click** - deselects currently selected lane or node
+* **Right click anywhere** - deselects currently selected lane or node
 
 Bulk applicators:
 
