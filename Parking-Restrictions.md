@@ -45,7 +45,7 @@ The following shortcuts are applicable when the Parking Restrictions tool is act
 Camera / Overlays:
 
 * **Mouse wheel** - zoom in or out
-    * If you zoom out too far, icons may disappear
+    * If you zoom out too far, overlays may disappear
 * **PageDown** - underground view
     * This also activates a simplified version of the [[Traffic Info View]]!
 * **PageUp** - overground view
