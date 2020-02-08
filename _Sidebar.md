@@ -17,6 +17,7 @@
 
 ### [[Toolbar]]:
 
+* [[Shortcuts]]
 * Road & Rail:
     * [[Parking Restrictions]]
     * [[Speed Limits]]
@@ -30,7 +31,6 @@
 * Vehicles:
     * [[Clear Traffic]]
     * [[Toggle Despawn]]
-* [[Shortcuts]]
 
 ### [[Settings]]
 
