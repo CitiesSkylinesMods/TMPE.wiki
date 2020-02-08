@@ -2,13 +2,13 @@
 
 ## Overview
 
-Use this tool to customise the allowed routes traffic can take at junctions.
+Use this tool to customise the allowed routes traffic can take at junctions and nodes.
 
 > Tip: If you want a simpler alternative, use [[Lane Arrows]] instead.
 
 ## Usage
 
-This tool can be applied at junctions on:
+This tool can be applied to nodes and junctions on:
 
 * Roads
 * Tram tracks
@@ -23,13 +23,25 @@ Choose **Lane Arrows** on the [[Toolbar]]:
 
 ![Lane Connector tool](https://imgur.com/fhxfKzv.png)
 
-Button missing? Enable **Parking Restrictions** in [[Maintenance]] [[settings]].
+Button missing? Enable **Lane Connectors** in [[Maintenance]] [[settings]].
 
 You can set a keyboard shortcut to activate the tool in the [[Keybinds]] [[settings]].
 
 ### Overlays
 
+While the tool is active, detailed overlays will show all nodes customised with lane connectors:
+
+(todo: image)
+
+To see the lane connectors for more distant nodes, scroll the camera towards them. Depending on camera position, you might need to zoom in a little.
+
+Unlike most other overlays, lane connectors don't currently support transparency settings.
+
+When the tool is deactivated, overlays will be removed. You can enable a persistent detailed overlay, which is visible whenever the [[Toolbar]] is visible, in [[Overlays]] [[settings]].
+
 ### Customise
+
+(todo - see Shortcuts for now as it summarises it)
 
 ### Shortcuts
 
@@ -59,7 +71,7 @@ Bulk applicators:
 
 > A node must be selected to use these
 
-* **Shift+S** - cycles through **Stay on lane** configurations (this only works for nodes :
+* **Shift+S** - cycles through **Stay on lane** configurations (this only works non-junction nodes):
     1. All lanes in both directions can go directly ahead only
     2. Lanes in one direction go directly ahead, the other direction has it's connectors removed
     3. Like 2 above, but with the opposite direction
