@@ -2,25 +2,17 @@
 
 ## Overview
 
-Use this tool to customise the lane arrows on roads entering junctions.
-
-For a given incoming lane, the lane arrows allow you to restrict the choices of exit road for traffic entering the junction via the cusotmised lane.
-
-Unlike [[Lane Connectors]], which explictitly link an incoming lane to one or more outgoing lanes, the lane arrows just set a _general direction_.
-
-todo: image
-
-You could think of this as an arc drawn around the edge of the junction, and depending on the lane arrow the arc will be mostly to the left, ahead, right, or a mixture of those. Any road containing outgoing lanes that is within the arc is seen as a valid exit from the junction.
+Use this tool to customise the lane arrows on roads entering junctions to control which exit routes they can take.
 
 ## Usage
 
-This tool can be applied at junctions of the following networks:
+This tool can be applied at junctions on:
 
 * Roads
-* Tram
-* Metro
-* Rail
-* Monorail
+* Tram tracks
+* Metro tracks
+* Rail tracks
+* Monorail tracks
 * Level crossings
 
 ### Activate
@@ -33,13 +25,12 @@ You can set a keyboard shortcut to activate the tool in the [[Keybinds]] [[setti
 
 ### Apply
 
-**Click** a road segment next to a junction to select it.
-
-Floating panels appear allowing you to edit the directions for each lane.
+**Click a road segment next to a junction** to select it. A panel appears showing arrows for each lane:
 
 (todo: image)
+> In the image above, traffic in the first lane must turn left, while the second lane can go straight ahead or right.
 
-**Click** the buttons to toggle their state:
+**Click the arrows** to toggle their state:
 
 * A **white arrow** means the direction is allowed.
 * A **red arrow** means it's not allowed.
@@ -56,18 +47,41 @@ Lane arrows can not be changed if:
 
 ### Shortcuts
 
-If a road has 2 or more lanes entering a junction, you can dedicate one of those lanes as a "near-side" turning lane. It's just a quick way to set up the lane arrows. A "near-side" turn is one that does not cut across traffic coming in the opposite direction.
+The following shortcuts are applicable when the Lane Arrows tool is active...
 
-Without selecting anything, but with the Lane Arrows tool active:
+Camera / Overlays:
 
-* **Control + Click a junction**: Apply turning lanes to all roads entering the junction
-* **Alt + Click road entering junction**: Apply turning lane to that road
+* **Mouse wheel** - zoom in or out
+    * If you zoom out too far, icons may disappear
+* **PageDown** - underground view
+* **PageUp** - overground view
 
-> Tip: To apply turning lanes (where applicable) to an entire route, or at roundabouts, see the **shortcuts** for [[Priority, Yield, Stop]].
+Selection:
+
+* **Click a segment at a junction** - select the segment for editing
+    * Any previously selected segmetn wil be deselected
+* **Esc** - exit Lane Arrows tool
+
+Basic Applicators:
+
+> These change arrows for the selected segment only
+
+* **Click an arrow button** - toggle the direction on/off
+* **Click Reset button** - reset all arrows for the segment to default values
+
+> Bulk selectors
+
+> These automatically separate out a near-side turning lane on roads with two or more lanes entering the junction.
+>  
+> A near-side turn is one that does not cut across traffic coming in the opposite direction.
+
+* **Control + Click a junction** - Give all roads at the junction a turning lane
+* **Alt + Click road entering junction** - Give that road a turning lane
+* [[Priority Signs]] bulk applicators can add turning lanes for an entire route
 
 ### Refresh
 
-When you make changes, only vehicles spawned _after_ that point will be aware of them.
+Vehicles calculate their path before starting their journey. As a result, when you make changes to lane arrows, only vehicles spawned _after_ that point will be aware of the changes.
 
 To make existing vehicles aware of changes, enable **Customisations come in to effect immediately** in [[General]] [[settings]]. This may add some momentary lag on old potato computers or on big cities.
 
@@ -77,21 +91,28 @@ Alternatively, you can use the [[Clear Traffic]] tool to remove all existing tra
 
 Press **Esc** or switch to any other tool when you're finished.
 
+## Notes
+
+Unlike [[Lane Connectors]], which explictitly link an incoming lane to one or more outgoing lanes, the lane arrows just set a _general direction_.
+
+(todo: image)
+
+You could think of this as an arc drawn around the edge of the junction, and depending on the lane arrow the arc will be mostly to the left, ahead, right, or a mixture of those. Any road containing outgoing lanes that is within the arc is seen as a valid exit from the junction.
+
 ## FAQ
 
 #### Does it affect frame rate or cause lag?
 > No. Vanilla game already has lane arrows, we just change where they point.
 
 #### Vehicles are ignoring the changes I made
-> * The changes will only affect vehicles spawned after you make the changes.
-> * If you want existing vehicles to be updated, enable **Customisations come in to effect immediately** in [[General]] settings.
-> * Emergency vehicles, when responding to emergencies, may ignore lane arrows.
-> * [[Reckless Drivers]] will sometimes ignore lane arrows.
+> * Vehicles responding to emergencies ignore lane arrows
+> * [[Reckless Drivers]] will sometimes ignore lane arrows
+> * Passenger, sightseeing and evacuation buses can ignore lane arrows, if enabled to do so...
 
-#### They are messing up my bus routes...
-> To give buses more flexibility, in [[Policies]] [[settings]]:
-> * For passenger and sightseeing buses, choose **Busses may ignore lane arrows**
-> * For emergency evacuation buses, choose **Evacuation busses may ignore traffic rules**
+#### Can I allow buses to ignore lane arrows to avoid them taking detours?
+> Buses often need extra flexibility to reach their next stop. In [[Policies]] [[settings]]:
+> * Enable **Busses may ignore lane arrows** for passenger and sightseeing buses
+> * Enable **Evacuation busses may ignore traffic rules** for emergency evacuation buses
 
 ## See Also
 
@@ -99,3 +120,11 @@ Press **Esc** or switch to any other tool when you're finished.
 
 * [[Lane Connectors]] -- a more powerful way to control traffic routes through junctions
 * [[Junction Restrictions]] -- additional settings for junctions
+
+[[Settings]]:
+
+* [[Policies]] - allow buses to ignore lane arrows
+
+[Issue Tracker](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues):
+
+* [LANE ROUTING tag](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/labels/LANE%20ROUTING)
