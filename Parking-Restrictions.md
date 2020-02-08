@@ -40,9 +40,20 @@ When the tool is deactivated, overlays will be removed. You can enable a persist
 
 ### Shortcuts
 
-With the tool active:
+The following shortcuts are applicable when the Parking Restrictions tool is active...
 
-* **Shift + Click an icon** to apply the change to all segments up to the next junction or dead end
+Camera / Overlays:
+
+* **Mouse wheel** - zoom in or out
+    * If you zoom out too far, icons may disappear
+* **PageDown** - underground view
+    * This also activates a simplified version of the [[Traffic]] info view!
+* **PageUp** - overground view
+
+Basic applictators:
+
+* **Click an icon** - toggle it on/off
+* **Shift + Click an icon** - toggle it on/off and apply that change along the route
 
 ### Refresh
 
