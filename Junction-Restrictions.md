@@ -56,7 +56,7 @@ Camera / Overlays:
 Selection:
 
 * **Click junction** - select the junction
-    * If you already have a junction selecting, clicking a different junction will move the selection to that junction
+    * Previous junction will be deselected
 * **Right-click anywhere** - deselect the current junction
 * **Esc** - exit Junction Restrictions tool
 
