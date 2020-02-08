@@ -60,6 +60,10 @@ Camera / Overlays:
 * **PageUp** - overground view
 * **Ctrl** (or **Cmd** on Macs) - toggle between direction and lane-wise mode
 
+Selection:
+
+* **Esc** - exit Speed Limits tool
+
 Basic applicators:
 
 > These change speed signs (on the map) for a segment or route
