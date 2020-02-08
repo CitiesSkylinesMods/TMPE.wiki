@@ -22,6 +22,7 @@ We suspect this is caused by the outdated and game-breaking mods, namely:
 
 * **[Building Anarchy](https://steamcommunity.com/sharedfiles/filedetails/?id=912329352)**
 * **[Terraform Tool 0.9](https://steamcommunity.com/sharedfiles/filedetails/?id=411095553)**
+* **[Terrain Generator](https://steamcommunity.com/sharedfiles/filedetails/?id=453425585)**
 
 Other possible causes (not verified but worth conisdering):
 
@@ -30,7 +31,7 @@ Other possible causes (not verified but worth conisdering):
 
 ## Solution
 
-* Completely unsubscribe the **Building Anarchy** and/or **Terraform Tool 0.9** mod(s)
+* Completely unsubscribe **Building Anarchy**, **Terraform Tool** and **Terrain Generator** mods
     * Don't just disable them; they need to be completely removed so unsubscribe them
 * Exit game to desktop
 * Relaunch game and see if the error has gone
