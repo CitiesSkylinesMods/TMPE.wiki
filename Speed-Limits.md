@@ -58,15 +58,13 @@ Camera / Overlays:
 * **PageDown** - underground view
     * This also activates a simplified version of the [[Traffic Info View]]!
 * **PageUp** - overground view
-* **Ctrl** (or **Cmd** on Macs) - toggle between direction and lane-wise mode
 
 Selection:
 
+* **Ctrl** (or **Cmd** on Macs) - toggle between direction and lane-wise mode
 * **Esc** - exit Speed Limits tool
 
 Basic applicators:
-
-> These change speed signs (on the map) for a segment or route
 
 * **Click a sign** - change speed (to whatever you selected on speed palette)
 * **Shift + Click a sign** - change speed and apply that change along the route
