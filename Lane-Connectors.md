@@ -44,6 +44,7 @@ Camera / Overlays:
 Selection:
 
 * **Click a node** - select node to customise
+    * You can now use basic and bulk applicators
 * **Esc** - exit Lane Connectors tool
 
 Basic applicators:
