@@ -56,7 +56,7 @@ Camera / Overlays:
 * **Mouse wheel** - zoom in or out
     * If you zoom out too far, icons may disappear
 * **PageDown** - underground view
-    * This also activates a simplified version of the [[Traffic]] info view!
+    * This also activates a simplified version of the [[Traffic Info View]]!
 * **PageUp** - overground view
 * **Ctrl** (or **Cmd** on Macs) - toggle between direction and lane-wise mode
 
