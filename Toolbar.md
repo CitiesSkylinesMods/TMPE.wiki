@@ -4,34 +4,13 @@ The Toolbar provides access to all the main TM:PE tools, although there's a few 
 
 ## Usage
 
-Click the menu button to display the toolbar:
+Click the menu button to toggle the toolbar on/off:
 
 ![Menu button](https://tmpe.viathinksoft.com/wiki/images/f/f5/Tm-mainbutton.png)
 
-Road & Rail tools:
+Click buttons for more information:
 
-![Parking Restrictions](https://imgur.com/JgZQ7ke.png) = [[Parking Restrictions]], 
-![Speed Limits](https://i.imgur.com/9iZWRpN.png) = [[Speed Limits]], 
-![Vehicle Restrictions tool](https://imgur.com/CbeZf0L.png) = [[Vehicle Restrictions]]
-
-Junction tools:
-
-|Button|Tool name|
-|:---: |:---     |
-|![Junction restrictions](https://imgur.com/KDDmUbj.png)|[[Junction Restrictions]]
-|![Lane arrows tool](https://imgur.com/y9KjHFD.png)|[[Lane Arrows]]
-|![Lane Connector tool](https://imgur.com/fhxfKzv.png)|[[Lane Connectors]]
-|![Priority Signs tool](https://imgur.com/Txc7Oqd.png)|[[Priority Signs]]
-|![Toggle Traffic Lights](https://imgur.com/WPaP08X.png)|[[Toggle Traffic Lights]]
-|![Manual Traffic Lights](https://imgur.com/CsD5YfD.png)|[[Manual Traffic Lights]]
-|![Timed Traffic Lights](https://imgur.com/WxKOlyS.png)|[[Timed Traffic Lights]]
-
-Vehicle tools:
-
-|Button|Tool name|
-|:---: |:---     |
-|![Clear Traffic tool](https://imgur.com/Kt069B0.png)|[[Clear Traffic]]
-|![Toggle Despawn](https://imgur.com/SEBGRVX.png)|[[Toggle Despawn]]
+[![Parking](https://imgur.com/JgZQ7ke.png)](./Parking-Restrictions "Parking Restrictions") [![Speeds](https://i.imgur.com/9iZWRpN.png)](./Speed-Limits "Speed Limits") [![Vehicles](https://imgur.com/CbeZf0L.png)](./Vehicle-Restrictions "Vehicle Restrictions") [![Junctions](https://imgur.com/KDDmUbj.png)](./Junction-Restrictions "Junction Restrictions") [![Arrows](https://imgur.com/y9KjHFD.png)](./Lane-Arrows "Lane Arrows") [![Connectors](https://imgur.com/fhxfKzv.png)](./Lane-Connectors "Lane Connectors") [![Priority](https://imgur.com/Txc7Oqd.png)](./Priority-Signs "Priority Signs") [![Toggle](https://imgur.com/WPaP08X.png)](./Toggle-Traffic Lights "Toggle Traffic Lights") [![Manual](https://imgur.com/CsD5YfD.png)](./Manual-Traffic Lights "Manual Traffic Lights") [![Timed](https://imgur.com/WxKOlyS.png)](./Timed-Traffic Lights "Timed Traffic Lights") [![Clear](https://imgur.com/Kt069B0.png)](./Clear-Traffic "Clear Traffic") [![Despawn](https://imgur.com/SEBGRVX.png)](./Toggle-Despawn "Toggle Despawn") 
 
 Buttons missing? Enable features in [[Maintenance]] [[settings]].
 
