@@ -107,4 +107,4 @@ The tool is very similar to **[Info Views > Traffic Routes > Junctions](https://
 * [[Manual Traffic Lights]]
 * [[Junction Restrictions]]
 * [[Lane Arrows]]
-* [[Lane Connector]]
+* [[Lane Connectors]]
