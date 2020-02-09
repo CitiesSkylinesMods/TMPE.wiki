@@ -7,9 +7,12 @@ By default, when vehicles get stuck in traffic jams some of them will disappear 
 
 ### Usage
 
-Click the **Toggle Despawn** button on the [[Toolbar]] to set the desired state:
+Click the **Toggle Despawn** button on the [[Toolbar]] to toggle it on/off:
 
-(todo: table showing states)
+|Button Icon|Meaning|
+|:---:|:---|
+|![Despawn allowed](https://imgur.com/SEBGRVX.png)|Despawning is allowed|
+|![Despawn prevented](https://imgur.com/gdnZLHp.png)|Despawning is prevented|
 
 # FAQ
 
