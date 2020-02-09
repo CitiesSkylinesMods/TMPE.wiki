@@ -71,11 +71,10 @@ Selection:
 
 * **Click junction** - select the junction
     * Any previously selected junction will be deselected
+    * You can now apply basic applicators
 * **Esc** - exit Priority Signs tool
 
 Basic applicators:
-
-> These change priority signs for the selected junction or route its on
 
 * **Click a spot/sign** - change sign (Priority > Yield > Stop > back to Priority...)
 * **Shift + Click a spot/sign** - change sign and apply to whole route
