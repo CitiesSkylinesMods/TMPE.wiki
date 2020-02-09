@@ -5,9 +5,7 @@
 
 Welcome to TM:PE, a mod for Cities: Skylines which imrpoves lane usage and parking, and provides tools for customising traffic management on roads, rails and junctions!
 
-After [installing and enabling the mod](./Installation), you'll see a button that toggles the [[Toolbar]]:
-
-| |
+|After [installing and enabling the mod](./Installation), you'll see a button that toggles the [[Toolbar]]:|
 |:---:|
 |[![Menu button](https://i.imgur.com/AsTjIFl.png)](./Toolbar "Menu Button")|
 |[![Toolbar](https://i.imgur.com/KHn7ctd.png)](./Toolbar "Toolbar")|
