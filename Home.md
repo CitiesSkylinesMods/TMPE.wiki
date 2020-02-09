@@ -9,12 +9,10 @@ After [installing and enabling the mod](./Installation), you'll see a menu butto
 
 ![Menu button](https://i.imgur.com/AsTjIFl.png)
 
-Clicking the button toggles the main TM:PE toolbar:
+Clicking the button toggles the [[Toolbar]]:
 
 ![Toolbar](https://i.imgur.com/KHn7ctd.png)
 
 Some tools are disabled by default, you can enable them via [[Maintenance]] [[Settings]].
-
-Both the menu button and the toolbar can be clicked and dragged around the screen; once you are happy with their positions you can lock them in [[General]] [[Settings]].
 
 For more information on the tools and other features, click the links in the sidebar -->
