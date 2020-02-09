@@ -1,28 +1,39 @@
-> This documentation is under construction
+> Verified: February 2020 - TM:PE 11.0
 
-Use this to remove all vehicles, or specific vehicles.
+## Overview
 
-### Clear all traffic
+Use this to despawn (remove) all vehicles in your city.
+
+## Usage
+
+When used, this tool will:
+
+* Despawn all active vehicles (see **FAQ** section for a full list)
+* Reset traffic statistics (traffic flows, average lane speeds...)
+
+It does not:
+
+* Despawn parked cars - you can **Remove parked vehicles** in [[Maintenance]] [[settings]]
+* Despawn cims - you can **Reset stuck cims and vehicles** in [[Maintenance]] [[settings]]
+
+### Activate
 
 Click **Clear Traffic** on the [[Toolbar]]:
 
-(todo: image)
+![Clear Traffic tool](https://imgur.com/Kt069B0.png)
 
-This will:
+You will see a confirmation dialog asking if you are sure:
 
-* Instantly remove all vehicles (see list in **FAQs** section below)
-* Reset traffic statistics (traffic flows, average lane speeds...)
-
-And then:
-
-* Vehicles, including public transport, will then gradually respawn
+* If you confirm, the traffic and statistics will be cleared.
+    * Vehicles, including public transport, will then gradually respawn.
+* If you cancel, nothing will happen
 
 ### Clear individual vehicle
 
-1. **Click** the vehicle to display its info panel
-2. **Click** the (todo: image) icon to despawn it
+1. **Click the vehicle** to display its info panel
+2. **Click (todo: image)** to despawn it
 
-# FAQ
+## FAQ
 
 **Does this affect frame rate or cause lag?**
 > Temporarily. There might be some lag if large numbers of vehicles need to respawn (lots of work for pathfinder).
@@ -43,6 +54,13 @@ And then:
 > * Service workers and animals (eg. disaster recovery teams and their dogs, firemen...)
 > * Birds, livestock (farm animals) and other wildlife (deer, dolphins...)
 
-# See Also
+## See Also
 
-* todo
+[[Settings]]:
+
+* [[Gameplay]] - toggle despawn
+* [[Maintenance]] - few additional reset/remove tools
+
+[[Toolbar]]:
+
+* [[Toggle Despawn]]
