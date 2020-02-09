@@ -18,6 +18,7 @@ Road & Rail tools:
 
 Junction tools:
 
+|Button|Tool name|
 |:---: |:---     |
 |![Junction restrictions](https://imgur.com/KDDmUbj.png)|[[Junction Restrictions]]
 |![Lane arrows tool](https://imgur.com/y9KjHFD.png)|[[Lane Arrows]]
@@ -29,6 +30,7 @@ Junction tools:
 
 Vehicle tools:
 
+|Button|Tool name|
 |:---: |:---     |
 |![Clear Traffic tool](https://imgur.com/Kt069B0.png)|[[Clear Traffic]]
 |![Toggle Despawn](https://imgur.com/SEBGRVX.png)|[[Toggle Despawn]]
