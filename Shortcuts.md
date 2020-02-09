@@ -110,7 +110,7 @@ Basic applicators:
 * **Click an incoming lane** - select the incoming lane
     * You can now click outgoing lanes
 * **Click an outgoing lane** - add or remove connector to/from current incoming lane
-* **Del** or **Backspace** - remove all lane connectors for the selected node
+* **Del** or **Backspace** - remove all lane connectors
 
 Bulk applicators:
 
