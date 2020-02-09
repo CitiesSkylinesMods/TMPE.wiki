@@ -6,7 +6,7 @@ Use this tool to quickly toggle traffic lights at a junction.
 
 Choose **Toggle Traffic Lights** on the [[in-game toolbar]]:
 
-(todo: image)
+![Toggle Traffic Lights tool](https://imgur.com/WPaP08X.png)
 
 ### Customise
 
