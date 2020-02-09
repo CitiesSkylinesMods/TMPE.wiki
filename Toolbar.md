@@ -43,7 +43,8 @@ To avoid accidental repositioning, you can lock their positions in [[General]] [
 
 The first time you use the toolbar or a tool, advisor tutorials will be displayed. You can turn them off in [[General]] [[settings]] if desired.
 
-![?](https://imgur.com/9RTQdVd.png) You can redisplay context-sensitive advisor tutorials at any time by clicking the green **(?)** button near the roads menu on the game's menu bar.
+> ![?](https://imgur.com/9RTQdVd.png)  
+> You can redisplay context-sensitive advisor tutorials at any time by clicking the green **(?)** button near the roads menu on the game's menu bar.
 
 ### Persistent Overlays
 
