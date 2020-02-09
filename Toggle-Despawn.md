@@ -20,4 +20,4 @@ Click the **Toggle Despawn** button on the [[Toolbar]] to toggle it on/off:
 > Yes, when despawning is blocked there will be much, much more traffic on your roads.
 
 **I am a lunatic, how can I get bigger traffic jams?**
-> Install the [Real Time](https://steamcommunity.com/sharedfiles/filedetails/?id=1420955187) mod and you will experience spectacular traffic jams during rush hour periods. Also, Real Time tracks if cims get to work on time, so be sure to check for red buildings on the **Traffic Routes** view!
+> Install the [Real Time](https://steamcommunity.com/sharedfiles/filedetails/?id=1420955187) mod and you will experience spectacular traffic jams during rush hour periods. Also, Real Time tracks if cims get to work on time, so be sure to check for red buildings on the [[Traffic Routes Info View]]!
