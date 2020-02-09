@@ -1,14 +1,10 @@
 Three tools are available on the [[toolbar]]:
 
-(todo: image)
-
-For tool-specific information, see:
-
-* [[Toggle Traffic Lights]]
-* [[Manual Traffic Lights]]
-* [[Timed Traffic Lights]]
-
-> Button missing? Enable **Timed Traffic Lights** on the [[Maintenance]] tab.
+|Icon|Tool|
+|:---:|:---|
+|![Togle](https://imgur.com/WPaP08X.png)|[[Toggle Traffic Lights]]|
+|![Manual](https://imgur.com/CsD5YfD.png)|[[Manual Traffic Lights]]|
+|![Timed](https://imgur.com/WxKOlyS.png)|[[Timed Traffic Lights]]|
 
 # FAQ
 
@@ -18,11 +14,11 @@ See pages linked above for tool-specific FAQs.
 
 Settings:
 
-* (todo)
+* [[Maintenance]] - enable traffic light features
 
 Tools:
 
 * [[Junction Restrictions]]
-* [[Lane arrows]]
-* [[Lane connectors]]
+* [[Lane Arrows]]
+* [[Lane Connectors]]
 * [[Priority Signs]]
