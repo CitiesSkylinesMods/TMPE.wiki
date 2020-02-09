@@ -11,8 +11,8 @@ Click the **Toggle Despawn** button on the [[Toolbar]] to toggle it on/off:
 
 |Button Icon|Meaning|
 |:---:|:---|
-|![Despawn allowed](https://imgur.com/SEBGRVX.png)|Despawning is allowed|
 |![Despawn prevented](https://imgur.com/gdnZLHp.png)|Despawning is prevented|
+|![Despawn allowed](https://imgur.com/SEBGRVX.png)|Despawning is allowed|
 
 # FAQ
 
