@@ -119,6 +119,32 @@ Bulk applicators:
     3. Like 2 above, but with the opposite direction
 * **Del** or **Backspace** - remove all lane connectors for the selected junction
 
+### [[Priority Signs]]
+
+Camera / Overlays:
+
+> ⚠️ If you click with **Shift** and/or **Control** pressed, applicators will be applied
+
+* **Shift** - highlight route the mouse is over
+* **Control** - show [[Junction Restrictions]] persistent summary overlay
+
+Selection:
+
+* **Click junction** - select the junction
+    * Any previously selected junction will be deselected
+    * You can now apply basic applicators
+* **Esc** - exit Priority Signs tool
+
+Basic applicators:
+
+* **Click a spot/sign** - change sign (Priority > Yield > Stop > back to Priority...)
+* **Shift + Click a spot/sign** - change sign and apply to whole route
+
+Bulk applicators:
+
+* **Control + Click a junction** - auto-configure junction
+* **Control + Shift + Click a junction/route** - auto-configure all junctions along the route
+
 ### [[Timed Traffic Lights]]
 
 > This section is incomplete
