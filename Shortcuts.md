@@ -60,8 +60,6 @@ Selection:
 
 Basic applicators:
 
-> These change vehicle restrictions to the selected road/rail segment or route its on
-
 * **Click a vehicle icon** - toggle the restriction on/off
 * **Shift + Click a vehicle icon** - toggle restriction on/off and apply that change along the route
 
