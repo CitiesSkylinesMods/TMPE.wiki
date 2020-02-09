@@ -41,7 +41,7 @@ To avoid accidental repositioning, you can lock their positions in [[General]] [
 
 ### Advisor tutorials
 
-The first time you use the toolbar or a tool, advisor tutorials will be displayed. You can turn them off in [[General]] [[settings]] if desired. You can display them again at any time by clicking the (?) button near the roads icon on the main game toolbar.
+The first time you use the toolbar or a tool, advisor tutorials will be displayed. You can turn them off in [[General]] [[settings]] if desired. You can display them again at any time by clicking the ![?](https://imgur.com/9RTQdVd.png) button near the roads icon on the main game toolbar.
 
 ### Persistent Overlays
 
