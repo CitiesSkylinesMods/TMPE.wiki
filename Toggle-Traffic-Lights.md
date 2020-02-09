@@ -69,7 +69,7 @@ Basic applicators:
 
 Bulk applicators:
 
-* **Remove all exising traffic lights** button in [[Maintenance]] [[settings]] - remove all **normal** traffic lights
+* **Remove all exising traffic lights** in [[Maintenance]] [[settings]] - remove all **normal** traffic lights
     * Does _not_ remove [[Timed Traffic Lights]]
 
 ### Deactivate
