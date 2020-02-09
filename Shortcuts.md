@@ -73,6 +73,7 @@ Selection:
 Basic applicators:
 
 * **Click a restriction icon** - toggle it on/off
+* **Delete** or **Backspace** - reset junction to default
 
 ### [[Lane Arrows]]
 
@@ -87,6 +88,7 @@ Basic Applicators:
 
 * **Click an arrow button** - toggle the direction on/off
 * **Click Reset button** - reset all arrows for the segment to default values
+* **Delete** or **Backspace** - reset all arrows for the segment to default values
 
 Bulk selectors:
 
@@ -137,6 +139,7 @@ Basic applicators:
 
 * **Click a spot/sign** - change sign (Priority > Yield > Stop > back to Priority...)
 * **Shift + Click a spot/sign** - change sign and apply to whole route
+* **Click red "X" icon** - reset priority signs to default (no signs)
 
 Bulk applicators:
 
