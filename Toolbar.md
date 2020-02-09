@@ -10,11 +10,9 @@ Click the menu button to display the toolbar:
 
 Road & Rail tools:
 
-|Button|Tool name|
-|:---: |:---     |
-|![Parking Restrictions](https://imgur.com/JgZQ7ke.png)|[[Parking Restrictions]]
-|![Speed Limits](https://i.imgur.com/9iZWRpN.png)|[[Speed Limits]]
-|![Vehicle Restrictions tool](https://imgur.com/CbeZf0L.png)|[[Vehicle Restrictions]]
+![Parking Restrictions](https://imgur.com/JgZQ7ke.png) = [[Parking Restrictions]], 
+![Speed Limits](https://i.imgur.com/9iZWRpN.png) = [[Speed Limits]], 
+![Vehicle Restrictions tool](https://imgur.com/CbeZf0L.png) = [[Vehicle Restrictions]]
 
 Junction tools:
 
