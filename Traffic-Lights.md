@@ -2,7 +2,7 @@ Three tools are available on the [[toolbar]]:
 
 |Icon|Tool|
 |:---:|:---|
-|![Togle](https://imgur.com/WPaP08X.png)|[[Toggle Traffic Lights]]|
+|![Toggle](https://imgur.com/WPaP08X.png)|[[Toggle Traffic Lights]]|
 |![Manual](https://imgur.com/CsD5YfD.png)|[[Manual Traffic Lights]]|
 |![Timed](https://imgur.com/WxKOlyS.png)|[[Timed Traffic Lights]]|
 
