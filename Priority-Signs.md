@@ -69,7 +69,7 @@ Camera / Overlays:
 
 Selection:
 
-* **Click junction** - select the junction
+* **Click a junction** - select the junction
     * Any previously selected junction will be deselected
     * You can now apply basic applicators
 * **Esc** - exit Priority Signs tool
