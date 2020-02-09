@@ -12,8 +12,8 @@ Road & Rail tools:
 
 |Button|Tool name|
 |:---: |:---     |
-|![Parking Restrictions](https://imgur.com/JgZQ7ke.png)|[[Parking Restrictions]]|
-|![[Speed Limits](https://i.imgur.com/9iZWRpN.png)|[[Speed Limits]]
+|![Parking Restrictions](https://imgur.com/JgZQ7ke.png)|[[Parking Restrictions]]
+|![Speed Limits](https://i.imgur.com/9iZWRpN.png)|[[Speed Limits]]
 |![Vehicle Restrictions tool](https://imgur.com/CbeZf0L.png)|[[Vehicle Restrictions]]
 
 Junction tools:
@@ -24,9 +24,9 @@ Junction tools:
 |![Lane arrows tool](https://imgur.com/y9KjHFD.png)|[[Lane Arrows]]
 |![Lane Connector tool](https://imgur.com/fhxfKzv.png)|[[Lane Connectors]]
 |![Priority Signs tool](https://imgur.com/Txc7Oqd.png)|[[Priority Signs]]
-|![Toggle Traffic Lights](https://imgur.com/WPaP08X.png)|[[Toggle Traffic Lights]]|
-|![Manual Traffic Lights](https://imgur.com/CsD5YfD.png)|[[Manual Traffic Lights]]|
-|![Timed Traffic Lights](https://imgur.com/WxKOlyS.png)|[[Timed Traffic Lights]]|
+|![Toggle Traffic Lights](https://imgur.com/WPaP08X.png)|[[Toggle Traffic Lights]]
+|![Manual Traffic Lights](https://imgur.com/CsD5YfD.png)|[[Manual Traffic Lights]]
+|![Timed Traffic Lights](https://imgur.com/WxKOlyS.png)|[[Timed Traffic Lights]]
 
 Vehicle tools:
 
