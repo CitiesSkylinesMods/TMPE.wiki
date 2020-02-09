@@ -1,40 +1,109 @@
+> Verified: February 2020 - TM:PE 11.0
+
+## Overview
+
 Use this tool to quickly toggle traffic lights at a junction.
 
-> It does exactly the same as [Traffic Routes > Junctions](https://skylines.paradoxwikis.com/Roads#Traffic_Routes) info view, without the hassle of opening that info view.
+## Usage
+
+This tool can be applied to:
+
+* Road junction nodes (may also work with transition nodes, but unreliable)
+* Tran junction nodes
+
+Notably, it can _not_ be applied to:
+
+* Level crossings - traffic lights are mandatory
+* Timed traffic lights - they are protected to avoid accidental deletion
 
 ### Activate
 
-Choose **Toggle Traffic Lights** on the [[in-game toolbar]]:
+Choose **Toggle Traffic Lights** on the [[Toolbar]]:
 
 ![Toggle Traffic Lights tool](https://imgur.com/WPaP08X.png)
 
+You can set a keyboard shortcut to activate the tool in the [[Keybinds]] [[settings]].
+
+### Overlays
+
+While the tool is active, suitable junctions will have icons depicting whether junctions have traffic lights:
+
+(todo: image)
+
+To see icons for more distant roads and tracks, scroll the camera towards them. Depending on camera position, you might need to zoom in a little. You can set the **Overlay Transparency** in [[General]] [[settings]].
+
+When the tool is deactivated, overlays will be removed.
+
+You can enable a persistent summary overlay for [[Timed Traffic Lights]], which is visible whenever the [[Toolbar]] is visible, in [[Overlays]] [[settings]].
+
+### Icons
+
+|Icon|Meaning|
+|(todo)|No traffic light|
+|(todo)|Nomral traffic light|
+|(todo)|[[Timed Traffic Lights]]|
+
 ### Customise
 
-While the tool is active, click on any junction to toggle whether it has a traffic light.
+While the tool is active, click on a traffic light to toggle it on/off.
 
-> [[Reckless drivers]] ignore traffic lights!
+> Use the [[Timed Traffic Lights]] tool to add/remove timed traffic lights.
+
+### Shortcuts
+
+Camera / Overlays:
+
+* **Mouse wheel** - zoom in or out
+    * If you zoom out too far, icons may disappear
+* **PageDown** - underground view
+    * This also activates a simplified version of the [[Traffic Info View]]!
+* **PageUp** - overground view
+
+Selection:
+
+* **Esc** - exit Toggle Traffic Lights tool
+
+Basic applicators:
+
+* **Click an icon** - toggle the traffic light on/off
+
+Bulk applicators:
+
+* **Remove all exising traffic lights** button in [[Maintenance]] [[settings]] - remove all **normal** traffic lights
+    * Does _not_ remove [[Timed Traffic Lights]]
 
 ### Deactivate
 
 Press **Esc** or switch to any other tool when you're finished.
 
-# FAQ
+## Notes
 
-**Does it affect frame rare or cause lag?**
+The tool is very similar to **[Info Views > Traffic Routes > Junctions](https://skylines.paradoxwikis.com/Roads#Traffic_Routes)** but with the advantage of not being able to accidentially delete [[Timed Traffic Lights]] which can be time-consuming to program.
+
+> [[Reckless drivers]] ignore traffic lights!
+
+## FAQ
+
+#### Does it affect frame rate or cause lag?
 > No. It's just an easy way to do something the game already does.
 
-**Traffic lights aren't appearing at the junction**
+#### Traffic lights aren't appearing at the junction
 > This can happen on custom road assets if they don't include traffic light props; check with the asset author. Highways, in particular, rarely have traffic lights as they will be expecting on/off ramps instead.
 
-# See Also
+#### There's different styles of traffic lights at my junction!
+> The traffic light props are defined by the road or track asset. If you have two different assets it's possible that they have different traffic light styles.
 
-Settings:
+## See Also
 
-* (todo)
+[[Settings]]:
 
-Tools:
+* [[Policies]] - toggle automatic traffic lights where applicable
+* [[Maintenance]] - bulk delete all normal traffic lights on the map
+
+[[Toolbar]]:
 
 * [[Timed Traffic Lights]]
+* [[Manual Traffic Lights]]
 * [[Junction Restrictions]]
 * [[Lane Arrows]]
 * [[Lane Connector]]
