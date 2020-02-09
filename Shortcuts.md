@@ -34,8 +34,6 @@ Basic applictators:
 
 ### [[Speed Limits]]
 
-The following shortcuts are applicable when the Speed Limits tool is active...
-
 Selection:
 
 * **Ctrl** (or **Cmd** on Macs) - toggle between direction and lane-wise mode
