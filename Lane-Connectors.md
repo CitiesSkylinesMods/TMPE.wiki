@@ -58,21 +58,18 @@ Camera / Overlays:
 Selection:
 
 * **Click a node** - select node to customise
+    * Any previously selected node will be deselected
     * You can now use basic and bulk applicators
+* **Right click anywhere** - deselects currently selected lane or node
 * **Esc** - exit Lane Connectors tool
 
 Basic applicators:
 
-> A node must be selected to use these
-
 * **Click an incoming lane** - select the incoming lane
     * You can now click outgoing lanes
 * **Click an outgoing lane** - add or remove connector to/from current incoming lane
-* **Right click anywhere** - deselects currently selected lane or node
 
 Bulk applicators:
-
-> A node must be selected to use these
 
 * **Shift+S** - cycles through **Stay on lane** configurations (only on non-junction nodes):
     1. All lanes in both directions can go directly ahead only
