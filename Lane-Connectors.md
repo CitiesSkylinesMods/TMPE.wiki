@@ -68,6 +68,7 @@ Basic applicators:
 * **Click an incoming lane** - select the incoming lane
     * You can now click outgoing lanes
 * **Click an outgoing lane** - add or remove connector to/from current incoming lane
+* **Del** or **Backspace** - reset all lane connectors
 
 Bulk applicators:
 
@@ -75,7 +76,6 @@ Bulk applicators:
     1. All lanes in both directions can go directly ahead only
     2. Lanes in one direction go directly ahead, the other direction has it's connectors removed
     3. Like 2 above, but with the opposite direction
-* **Del** or **Backspace** - remove all lane connectors for the selected junction
 
 ### Refresh
 
