@@ -4,34 +4,35 @@ The Toolbar provides access to all the main TM:PE tools, although there's a few 
 
 ## Usage
 
-To open the toolbar, click the menu button:
+Click the menu button to display the toolbar:
 
 ![Menu button](https://tmpe.viathinksoft.com/wiki/images/f/f5/Tm-mainbutton.png)
 
-Here's what the tools do:
+Road & Rail tools:
 
-![Toolbar](https://tmpe.viathinksoft.com/wiki/images/thumb/6/69/Mainmenu-layout.png/900px-Mainmenu-layout.png)
+|Button|Tool name|
+|:---: |:---     |
+|![Parking Restrictions](https://imgur.com/JgZQ7ke.png)|[[Parking Restrictions]]|
+|![[Speed Limits](https://i.imgur.com/9iZWRpN.png)|[[Speed Limits]]
+|![Vehicle Restrictions tool](https://imgur.com/CbeZf0L.png)|[[Vehicle Restrictions]]
+
+Junction tools:
+
+|![Junction restrictions](https://imgur.com/KDDmUbj.png)|[[Junction Restrictions]]
+|![Lane arrows tool](https://imgur.com/y9KjHFD.png)|[[Lane Arrows]]
+|![Lane Connector tool](https://imgur.com/fhxfKzv.png)|[[Lane Connectors]]
+|![Priority Signs tool](https://imgur.com/Txc7Oqd.png)|[[Priority Signs]]
+|![Toggle Traffic Lights](https://imgur.com/WPaP08X.png)|[[Toggle Traffic Lights]]|
+|![Manual Traffic Lights](https://imgur.com/CsD5YfD.png)|[[Manual Traffic Lights]]|
+|![Timed Traffic Lights](https://imgur.com/WxKOlyS.png)|[[Timed Traffic Lights]]|
+
+Vehicle tools:
+|![Clear Traffic tool](https://imgur.com/Kt069B0.png)|[[Clear Traffic]]
+|![Toggle Despawn](https://imgur.com/SEBGRVX.png)|[[Toggle Despawn]]
 
 Buttons missing? Enable features in [[Maintenance]] [[settings]].
 
-The toolbar and most tools can be accessed via keyboard shortcuts, which you can customise in [[Keybinds]] [[settings]]. Tool-specific shortcuts are often listed in the tooltips of buttons on the toolbar.
-
-For detailed documentation on the tools, see:
-
-* Road & Rail:
-    * [[Parking Restrictions]]
-    * [[Speed Limits]]
-    * [[Vehicle Restrictions]]
-* Junctions:
-    * [[Junction Restrictions]]
-    * [[Lane Arrows]]
-    * [[Lane Connectors]]
-    * [[Priority Signs]]
-    * [[Traffic Lights]]
-* Vehicles:
-    * [[Clear Traffic]]
-    * [[Toggle Despawn]]
-* [[Shortcuts]]
+The toolbar and most tools can be accessed via keyboard shortcuts, which you can customise in [[Keybinds]] [[settings]]. See [[Shortcuts]] for a summary of tool-specific keyboard and mouse interactions.
 
 ### Moving the menu button and toolbar
 
