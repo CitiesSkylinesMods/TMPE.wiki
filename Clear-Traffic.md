@@ -28,7 +28,7 @@ You will see a confirmation dialog asking if you are sure:
     * Vehicles, including public transport, will then gradually respawn.
 * If you cancel, nothing will happen
 
-### Clear individual vehicle or cim
+### Despawn individual vehicle or cim
 
 1. **Click the vehicle** - its info panel is displayed
 2. **Click (todo: image)** - despawn the vehicle or cim
