@@ -16,6 +16,8 @@ or
 
 * `Parameter name: index` followed by `at System.Collections.Generic.List ...` (usually occurs when loading a game)
 
+(Thanks to krzychu124 for discovering the cause of these errors!)
+
 ## Cause
 
 These errors are _not_ caused by TM:PE.
