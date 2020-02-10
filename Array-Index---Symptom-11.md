@@ -36,7 +36,11 @@ However, if the log file contains the line below:
 
 * `Parameter name: index` followed by `at System.Collections.Generic.List ...`
 
-...your save game is corrupt and as far as we know there's no way to recover it, sorry. See if there is an earlier save or autosave that you can use instead?
+...your save game is likely broken beyond repair.
+
+However... There is a chance that disabling 81 Tiles mod, but leave it subscribed, will allow you to get your game running again, albeit limted to 9 tiles (or 25 tiles if you use a mod like [Purchase It!](https://steamcommunity.com/sharedfiles/filedetails/?id=1612287735)).
+
+> It might even be possible (not tested) to save under new name, exit to desktop, then relaod Cities: Skylines and re-enable the 81 Tiles mod (make sure to turn any 25 Tiles mods off first though!) and relaod the save? Give it a try and if it works please let us know as it will help lots of people!
 
 ## Fixed?
 
