@@ -1,7 +1,7 @@
 > Verified: February 2020 - TM:PE 11.0
 
 > UNDER CONSTRUCTION:
-> * Some of the shortcuts listed here are for features being developed for v11.1 and v11.2
+> * **Some of the shortcuts listed here are for features being developed for v11.1 and v11.2**
 > * We need to standardise the keyboard shortcuts so some of these will change in later versions
 
 ## Overview
