@@ -12,8 +12,9 @@ If you've not taken screenshots before, here's some guides for different operati
 
 You can also take screenshots using **Steam** and share them to your profile:
 
+> **Mac users:** Don't use Steam Overlay - it causes all sorts of problems
+
 * This requires Steam Overlay to be enabled
-    * Mac users: Don't do it - it causes all sorts of problems
 * With the game running, press **F12** to take a screenshot
     * For more information on getting it working, changing keyboard shortcut, etc., see [this guide](http://www.skylinesplanningguide.com/2015/03/guide-to-taking-screenshot.html)
 
