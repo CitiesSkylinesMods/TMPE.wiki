@@ -16,6 +16,8 @@ Usually both are shown one after the other.
 
 It's the [AutoLineBudget](https://steamcommunity.com/sharedfiles/filedetails/?id=1767246646) mod.
 
+It is possibly due to conflict with another mod that alters transport line budgets, such as an auto-budget mod, or mods such as IPT (Improved Public Transport) or TLM (Transport Lines Manager). However, considering the mod is somehow in the "Cinematic Cameras" category we suspect the error is in the AutoLineBudget mod itself.
+
 ## Solution
 
 * Exit game to desktop
