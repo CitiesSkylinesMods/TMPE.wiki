@@ -39,6 +39,8 @@ Unsubscribe these:
 
 * **[5 way Clover Full Capacity Final](https://steamcommunity.com/workshop/filedetails/?id=932939897)**
     > * `IndexOutOfRangeException: Array index is out of range.`
+* **[Skye's 3 Way Stack Intersection](https://steamcommunity.com/sharedfiles/filedetails/?id=1141090282)**
+    > * `EndOfStreamException: Failed to read past end of stream.`
 
 ### Pedestrian networks
 
