@@ -41,6 +41,7 @@ We are seeking more savegames / log files to try and replicate the following bug
 
 ## Error messages
 
+* [[boost filesystem path]]
 * [[ArgumentNullException: Argument cannot be null]]
 * **[[Could not get memory for large allocation]]** - not enough RAM or pagefile!
 * [[Could not load type TrafficManager.Geometry.Impl.SegmentGeometry]]
@@ -63,7 +64,7 @@ We are seeking more savegames / log files to try and replicate the following bug
 * [[System.StackOverflowException]] (also sometimes without the `System.` bit)
 * [[System.Reflection.TargetInvocationException: ... TMPE.log is denined]] - or any other `TMPE.log` error
     * Sometimes shown as `System.IO.IOException: Sharing violation`
-* [[boost filesystem path]]
+* [[The class PropVehCount.PropVehCount could not be loaded]]
 
 ## Public transport, and Cargo trains
 
