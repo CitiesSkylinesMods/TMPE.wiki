@@ -1,21 +1,21 @@
 **Red links are broken, this wiki is a work in progress**
 
-### Getting Started:
+#### Getting Started:
 
-### [[Installation]]
+#### [[Installation]]
 
 * [[Incompatible mods]]
 * [[Supported Networks]]
 * [[Languages]]
 
-### [[Troubleshooting]]
+#### [[Troubleshooting]]
 
 * **[[Report a Bug]]**
 * [Share Savegame](./Share-your-Savegame-on-Steam)
 * [Share Screenshot](./Share-screenshots)
 * [Share Log file](./Share-your-Cities-Skylines-log-file)
 
-### [[Toolbar]]:
+#### [[Toolbar]]:
 
 * [[Shortcuts]]
 * Road & Rail:
@@ -32,7 +32,7 @@
     * [[Clear Traffic]]
     * [[Toggle Despawn]]
 
-### [[Settings]]
+#### [[Settings]]
 
 * [[General]]
 * [[Gameplay]]
@@ -42,7 +42,7 @@
 * [[Keybinds]]
 * [[Global Configuration]]
 
-### Guides:
+#### Guides:
 
 * Info Views:
     * [Public Transport](./Public-Transport-Info-View)
@@ -78,7 +78,7 @@ Todo:
 * [[U-Turns at Junctions]]
 * [[Unprotected Turns]]
 
-### For Creators:
+#### For Creators:
 
 * [CSL Modding Info](https://cslmodding.info)
 * [[Notes for Asset Creators]]
