@@ -9,7 +9,7 @@ One or both of the following:
 
 # Causes
 
-We have identified two mods that cause this error:
+We have identified several mods that cause this error:
 
 * Senior Citizens mod
 * Favorite Cims
