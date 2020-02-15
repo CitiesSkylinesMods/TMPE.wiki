@@ -16,6 +16,9 @@ In the [**log file**](./Share-your-Cities-Skylines-log-file), you'll see one of 
 
 This error is known to be caused by the [Nursing Homes for Senior Citizens](https://steamcommunity.com/sharedfiles/filedetails/?id=554232266) mod, which also sometimes causes game-breaking [[System.StackOverflowException]] errors.
 
+> ![debug image](https://imgur.com/PNBn2aC.png)
+> Image taken from dnSpy debugger while tracking down source of array index error
+
 ## Solution
 
 * Unsubscribe nursing home assets (they will break without the mod)
