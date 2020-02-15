@@ -14,7 +14,7 @@ In the [**log file**](./Share-your-Cities-Skylines-log-file), you'll see one of 
 
 ## Cause
 
-This error is known to be caused by the [Nursing Homes for Senior Citizens](https://steamcommunity.com/sharedfiles/filedetails/?id=554232266) mod.
+This error is known to be caused by the [Nursing Homes for Senior Citizens](https://steamcommunity.com/sharedfiles/filedetails/?id=554232266) mod, which also sometimes causes game-breaking [[System.StackOverflowException]] errors.
 
 ## Solution
 
