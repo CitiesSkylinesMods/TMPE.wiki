@@ -21,8 +21,9 @@ This error is known to be caused by the [Nursing Homes for Senior Citizens](http
 
 ## Solution
 
-* Unsubscribe nursing home assets (they will break without the mod)
-* Unsubscribe the mod
+* Unsubscribe the [Nursing Homes for Senior Citizens](https://steamcommunity.com/sharedfiles/filedetails/?id=554232266) mod
+* Unsubscribe any assets it uses (retirement homes, nursing homes, hospice, etc)
+* Exit to desktop then restart the game
 
 ## Fixed?
 
