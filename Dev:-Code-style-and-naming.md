@@ -1,5 +1,9 @@
 # Code Style and Naming Guide
 
+We are using spaces, not tabs. Tab width is 8. Indent is 4.
+
+If an inconsistent naming is found, prefer project style, not file style.
+
 ## Type and Namespace Naming
 
 * Use `CamelCase` for enums, classes and structs.
