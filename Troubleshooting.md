@@ -109,13 +109,14 @@ We are seeking more savegames / log files to try and replicate the following bug
 
 ## UI (User Interface)
 
+* [[Buttons missing in asset editor]]
+* [[Electricity lines and water pipes missing]]
 * [[Interface text missing]] (usually on the timed traffic lights panel)
 * [[Lane Arrows buttons missing arrows]]
-* [[TM:PE overlays not showing]]
 * [[No audio]]
 * [[Policies panel missing]]
 * [[Road names distorted]]
-* [[Buttons missing in asset editor]]
+* [[TM:PE overlays not showing]]
 
 ## Miscellaneous Log File Stuff
 
