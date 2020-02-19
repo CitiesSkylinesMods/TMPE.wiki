@@ -41,6 +41,7 @@ Finally, if you are using custom assets, make sure they are:
 ## Fixed?
 
 If not, ask for assistance in discussion forums.
-    * If you find a reason for missing pipes/powerlines not mentioned above, please let us know so we can add to the list.
+
+* If you find a reason for missing pipes/powerlines not mentioned above, please let us know so we can add to the list.
 
 Other issues? See: [[Troubleshooting]]
