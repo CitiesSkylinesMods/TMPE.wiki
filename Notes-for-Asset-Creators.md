@@ -74,6 +74,15 @@ If your road or rails (including tram, metro, monorail) doesn't work with the [[
     * We might add support for bike paths in the future
 
 If your road does not meet the above criteria, the speed limits tool will not recognise it.
+* Property `name` must _not_ be `null` or empty string 📜 
+
+## Parking lanes
+If your road's parking lanes don't work with the [[Parking Restrictions]] tool, ensure the following criteria are met (items marked 📜 are reported in the [[TMPE.log]] file):
+
+* The `m_direction` or `m_finalDirection` must be forward or backward 📜 
+* errors are only logged by `DEBUG` builds with debug switch `2` (`BasicParkingAILog`) enabled
+
+If your road does not meet the above criteria, the parking restrictions tool will not work as expected.
 
 ## See also
 
