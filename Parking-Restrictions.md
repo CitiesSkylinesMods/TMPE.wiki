@@ -72,6 +72,9 @@ Press **Esc** or switch to any other tool when you're finished.
 #### Does this affect frame rate or cause lag?
 > Not directly, however if it results in cims needing to drive futher to find parking that will create more work for the pathfinder.
 
+### The mouse is hovering a parking icon but the lane doesn't highlight
+> This is due to an incorrect setting in the road asset where the author of the road set `direction = Both` rather than `Forward` or `Backward`. Please contact the asset author and ask them to set the direction of the parking lane to the same direction as the adjacent road lane and that will make the lane highlights work. We are planning to make TM:PE auto-correct parking lane directions in future version.
+
 #### What happens if I disable all roadside parking?
 > * Cims will be limited to using parking spaces in buildings
 > * If you have enabled [[Parking AI]], it might prevent cims reaching their destination
