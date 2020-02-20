@@ -55,6 +55,9 @@ Use these settings to enable or disable TM:PE features that appear on the main [
 > * The **Maintenance** buttons do not cause any problems.
 > * The **Activated features** can cause some lag, as each tool adds a little extra workload to the game; see the documentation page of the tool for more details.
 
+### Does disabling a feature remove settings of that feature?
+> No. The settings will be retained and will still be stored in save games. If you later re-enable the tool, it's previous settings will continue to work as before.
+
 #### Some features can't be disabled?
 > Correct, the following features are always enabled (they don't affect frame rate or cause lag):
 > * [[Toggle traffic lights]]
