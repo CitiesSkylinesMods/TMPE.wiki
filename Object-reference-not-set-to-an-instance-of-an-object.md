@@ -68,7 +68,7 @@ What we're interested in is the stuff that appears on the next few lines after t
 
 ## Ploppabe RICO
 
-I've moved this to its own guide: [[Ploppable RICO]]
+I've moved this to its own guide: [[Ploppable RICO errors]]
 
 ## Loading Screen Mod: Safe Mode
 
