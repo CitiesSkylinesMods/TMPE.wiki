@@ -76,12 +76,12 @@ Further up your log file, there will be more `PloppableRICO` errors. We've ident
 
 Variant 1:
 
-> ```csharp
-> InitPrefab Failed920507824.Barn 04 - RICO_Data
+> ```diff
+> + InitPrefab Failed920507824.Barn 04 - RICO_Data
 >  
 > (Filename: C:/buildslave/unity/build/artifacts/generated/common/runtime/DebugBindings.gen.cpp Line: 51)
 > 
-> NullReferenceException: Object reference not set to an instance of an object
+> - NullReferenceException: Object reference not set to an instance of an object
 >   at ToolBase.OnEnable () [0x00000] in <filename unknown>:0 
 > UnityEngine.GameObject:Internal_AddComponentWithType(Type)
 > UnityEngine.GameObject:AddComponent(Type)
@@ -99,12 +99,12 @@ Variant 1:
 
 Variant 2:
 
-> ```csharp
-> 897729711.Savelovskiy_City_Davis_Data Button Destroyed
+> ```diff
+> + 897729711.Savelovskiy_City_Davis_Data Button Destroyed
 >  
 > (Filename: C:/buildslave/unity/build/artifacts/generated/common/runtime/DebugBindings.gen.cpp Line: 51)
 > 
-> NullReferenceException: Object reference not set to an instance of an object
+> - NullReferenceException: Object reference not set to an instance of an object
 >   at PloppableRICO.PloppableCommercial.GetConstructionCost () [0x00000] in <filename unknown>:0 
 >   at BuildingAI.GetLocalizedTooltip () [0x00000] in <filename unknown>:0 
 >   at PrefabInfo.GetLocalizedTooltip () [0x00000] in <filename unknown>:0 
