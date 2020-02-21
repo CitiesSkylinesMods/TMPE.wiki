@@ -36,9 +36,9 @@ What we're interested in is the stuff that appears on the next few lines after t
     * Related error: [[FormatException: Invalid Image Format]]
     * A good alternative is the reliable [Find It](https://steamcommunity.com/sharedfiles/filedetails/?id=837734529) mod.
 * `BuildingAI.CheckUnlocking`
-    * [Seems this is caused](https://steamcommunity.com/app/255710/discussions/0/1639789306556401437/?ctp=4) by the [Ploppable RICO mod](https://steamcommunity.com/sharedfiles/filedetails/?id=586012417) or maybe building assets that require that mod (see **Ploppable RICO** heading further down this page).
-    * It is possible the issue is exacerbated by **Building Anarchy** mod.
-    * See the "Ploppable RICO" section later on this page for details of how to track down and remove the broken RICO assets.
+    * [Usually caused](https://steamcommunity.com/app/255710/discussions/0/1639789306556401437/?ctp=4) by the [Ploppable RICO mod](https://steamcommunity.com/sharedfiles/filedetails/?id=586012417) or maybe building assets that require that mod.
+    * See: [[Ploppable RICO errors]] for how to fix
+    * Make sure you don't have game-breaking **Building Anarchy** mod.
 * `IINS.PROPFINETUNING.PropFineTuner.Done`
     * Unsubscribe [Prop Fine Tune](https://steamcommunity.com/sharedfiles/filedetails/?id=685747254)
     * You could use keyboard shortcuts in [Move It!](https://steamcommunity.com/sharedfiles/filedetails/?id=1619685021) mod options to get similar functionality ;)
