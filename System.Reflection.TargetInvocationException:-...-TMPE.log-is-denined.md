@@ -1,6 +1,6 @@
 > Article verified: June 2019
 
-# Symptom
+## Symptom
 
 This issue is most common on Windows for users who have tried moving the game to a different drive:
 
@@ -28,20 +28,6 @@ System.IO.IOException: Sharing violation on path D:\SteamLibrary\steamapps\commo
 at System.IO.FileStream..ctor (System.String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, Boolean anonymous, FileOptions options) [0x00000] in <filename unknown>:0 
 ```
 
-# Cause
+## Cause & Solution
 
-[#292](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/292): The `System.Exception` error is caused by faulty installation of the game on a different disk drive (ie. not Drive C:).
-
-[#629](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/629): The `System.IO.IOException` error can also be caused by incorrect move of game to different drive (see solution below), but it can sometimes also be caused by running out of disk space (similar issue to [[System.IO.IOException: Win32 IO returned 112]]).
-
-# Solution
-
-First, check your disk drive isn't full. Check both the main disk drive (where your Operating System loads from, usually `C:` on Windows) and also the drive where the game is installed. If it's full, free up room and try again.
-
-See: [[How to move the game to a different disk drive]]
-
-# Fixed?
-
-If not, please let us know: [[Report a bug]]
-
-Other issues? See: [[Troubleshooting]]
+Please see: [[System.IO.IOException]]
