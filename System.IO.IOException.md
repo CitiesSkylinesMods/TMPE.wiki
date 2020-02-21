@@ -42,7 +42,12 @@ Note: A similar error, [[System.IO.IOException: Win32 IO returned 112]], is caus
 
 First, check your disk drive isn't full. Check both the main disk drive (where your Operating System loads from, usually `C:` on Windows) and also the drive where the game is installed. If it's full, free up space and try again.
 
-If it's still not working, it's likely caused by incorrect install or move of game on different drive, see: [[How to move the game to a different disk drive]]
+If it's still not working...
+
+* [Refresh Steam Files](https://support.steampowered.com/kb_article.php?ref=3134-TIAL-4638)
+* [Verify Game Cache](https://support.steampowered.com/kb_article.php?ref=2037-QEUH-3335)
+* You might need to [Change Download Region](https://support.steampowered.com/kb_article.php?ref=9498-WPDF-3220)
+* Did you install / move game to different drive? See: [[How to move the game to a different disk drive]]
 
 ## Fixed?
 
