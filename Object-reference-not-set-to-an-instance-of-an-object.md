@@ -72,7 +72,7 @@ This is specifically for when you have the `at BuildingAI.CheckUnlocking` shown 
 
 As far as we can tell, it's triggered when a Ploppable RICO building asset uses content from a DLC you don't have installed (usually **After Dark** or **Mass Transit**). So how do we find those assets?
 
-Further up your log file, there will be more `PloppableRICO` errors. We've identified two variants of the error as shown below:
+Further up your log file, there will be more `PloppableRICO` errors. We've identified two variants of the error as shown below (ignore the `+` and `-` below, I'm just using them to highlight relevant lines):
 
 Variant 1:
 
