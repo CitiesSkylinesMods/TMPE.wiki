@@ -61,10 +61,11 @@ We are seeking more savegames / log files to try and replicate the following bug
 * [[Simulation error: Division by zero]]
 * [[Simulation error: Object reference not set]] (`RoadBaseAI.CanEnableTrafficLights`)
 * [[System.ArgumentNullException: '' with 1 arguments]]
-* [[System.IO.IOException: Sharing violation]]
-    * See: [[System.Reflection.TargetInvocationException: ... TMPE.log is denined]]
-* [[System.IO.IOException: Win32 IO returned 112]] - `TMPE.log` will be mentioned
-    * On screen  you might see something like `The Mod ... [.dll files] has caused an error`
+* [[System.IO.IOException]] which might be shown as:
+    * `System.IO.IOException: Sharing violation`
+    * `System.Reflection.TargetInvocationException`
+* [[System.IO.IOException: Win32 IO returned 112]]
+    * On screen, you might see something like `The Mod ... [.dll files] has caused an error`
 * [[System.StackOverflowException]] (also sometimes without the `System.` bit)
 * [[System.Reflection.TargetInvocationException: ... TMPE.log is denined]] - or any other `TMPE.log` error
 * [[The class PropVehCount.PropVehCount could not be loaded]]
