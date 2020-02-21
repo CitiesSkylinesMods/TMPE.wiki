@@ -1,4 +1,4 @@
-> Verified: February 2020 - TM:PE 11.0
+> Verified: February 2020 - TM:PE 11.1.1
 
 [[Settings]]: **General** | [[Gameplay]] | [[Policies]] | [[Overlays]] | [[Maintenance]] | [[Keybinds]]
 
@@ -23,9 +23,14 @@ Use these [[settings]] to configure the user interface and simulation.
 
 * If enabled, the position of the button that toggles the [[toolbar]] cannot be changed. Otherwise, you can drag the button around the screen.
 
-#### Compact main menu
+#### UI Scaling
 
-* If enabled the [[toolbar]] will use smaller buttons, making it more compact.
+> TM:PE 11.1.1 replaced the **Compact main menu** option with this UI Scaling option.
+
+* You can use the slider to shrink or grow the size of UI panels
+* Default UI scales so that the main menu button is same size as vanilla Info Views button.
+* The manu menu button is not affected by the UI scaling setting.
+* Note: This feature currently only affects the main menu panel (as of TM:PE 11.1.1)
 
 #### Window transparency
 
