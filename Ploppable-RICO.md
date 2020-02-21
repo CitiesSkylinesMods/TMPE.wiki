@@ -19,9 +19,13 @@ If you don't see those, then it will be some other cause - see: [[Object referen
 
 ## Cause
 
-When you get `BuildingAI.CheckUnlocking` errors in your log file, it's almost certainly caused by Ploppable RICO assets that are missing some required item (usually a prop or road from a DLC such as After Dark or Mass Transit).
+The error is caused by Ploppable RICO assets that are missing some required item - usually a prop or a road.
+
+Most commonly, the asset author used something form a DLC such as Mass Transit or After Dark, and if you don't have the DLC you'll get the error. But it could be any other asset, not just DLC stuff. If you don't have the required asset, the error will occur.
 
 Unfortunately, Ploppable RICO doesn't do a very good job of filtering out missing items; it throws errors instead. The only way to solve the issue is to remove the asset that's not loading properly.
+
+Note that the asset will work fine for any users that have all the props/roads/etc required for the asset. Also, the asset author probably won't even realise that they're using a custom or DLC asset because the asset editor doesn't give any warnings about non-vanilla assets. So they publish the building, that works for them, and it works for anyone who has the required assets... doesn't mean it will work for everyone, including you. Missing asset = it will break.
 
 ## Solution
 
@@ -94,4 +98,8 @@ Using the assets mentioned in the examples above, the URLs would be:
 
 The put the link in your browser and you'll find the broken asset. Unsubscribe it and it should fix the problem.
 
-Note that the asset will work fine for any users that have all the props/roads/etc required for the asset. In most cases the asset author won't even realise that they're using a custom or DLC asset because the asset editor doesn't give any warnings about non-vanilla assets.
+## Fixed?
+
+If not, it's likely a different cause of the error, see: [[Object reference not set to an instance of an object]]
+
+Other issues? See: [[Troubleshooting]]
