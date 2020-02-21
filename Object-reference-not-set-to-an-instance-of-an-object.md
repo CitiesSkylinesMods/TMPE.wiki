@@ -66,13 +66,13 @@ What we're interested in is the stuff that appears on the next few lines after t
 
 > There are reports that **Service Vehicles Manager** also causes object reference errors, although we haven't seen a log file to confirm.
 
-#### Ploppabe RICO
+## Ploppabe RICO
 
-This is specifically for when you have the `at BuildingAI.CheckUnlocking` shown in the error(s) near the end of your log file.
+When you get `BuildingAI.CheckUnlocking` errors in your log file, it's almost certainly caused by Ploppable RICO assets that are missing some required item (usually a prop or road from a DLC such as After Dark or Mass Transit).
 
-As far as we can tell, it's triggered when a Ploppable RICO building asset uses content from a DLC you don't have installed (usually **After Dark** or **Mass Transit**). So how do we find those assets?
+Unfortunately, Ploppable RICO doesn't do a very good job of filtering out missing items; it throws errors instead. The only way to solve the issue is to remove the asset that's not loading properly.
 
-Further up your log file, there will be more `PloppableRICO` errors. We've identified two variants of the error as shown below (ignore the `+` and `-` below, I'm just using them to highlight relevant lines):
+To find the breaking assets, look for errors like those shown below (ignore the `+` and `-` below, I'm just using them to highlight relevant lines):
 
 Variant 1:
 
@@ -132,7 +132,7 @@ The base URL is: `https://steamcommunity.com/sharedfiles/filedetails/?id=`
 
 The long number should be added to the end of that base URL.
 
-For example:
+Using the assets mentioned in the examples above, the URLs would be:
 
 * `InitPrefab Failed920507824.Barn 04 - RICO_Data` becomes:
     > https://steamcommunity.com/sharedfiles/filedetails/?id=920507824
@@ -140,6 +140,8 @@ For example:
     > https://steamcommunity.com/sharedfiles/filedetails/?id=897729711
 
 The put the link in your browser and you'll find the broken asset. Unsubscribe it and it should fix the problem.
+
+Note that the asset will work fine for any users that have all the props/roads/etc required for the asset. In most cases the asset author won't even realise that they're using a custom or DLC asset because the asset editor doesn't give any warnings about non-vanilla assets.
 
 ## Loading Screen Mod: Safe Mode
 
