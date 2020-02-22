@@ -120,7 +120,7 @@ We are seeking more savegames / log files to try and replicate the following bug
 * [[No audio]]
 * [[Policies panel missing]]
 * [[Road names distorted]]
-* [[TM:PE overlays not showing]]
+* [[TMPE overlays not showing]]
 
 ## Miscellaneous Log File Stuff
 
