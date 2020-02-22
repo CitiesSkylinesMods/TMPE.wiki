@@ -42,7 +42,7 @@ We are seeking more savegames / log files to try and replicate the following bug
 ## Error messages
 
 * [[boost filesystem path]]
-* [[ArgumentNullException: Argument cannot be null]]
+* [[ArgumentNullException Argument cannot be null]]
 * **[[Could not get memory for large allocation]]** - not enough RAM or pagefile!
 * [[Could not load type TrafficManager.Geometry.Impl.SegmentGeometry]]
 * **[[Could not load type TrafficManager.Traffic.Data.VehicleState]]**
