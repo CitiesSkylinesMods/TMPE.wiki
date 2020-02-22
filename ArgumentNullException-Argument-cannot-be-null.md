@@ -2,7 +2,7 @@
 
 ## Symptom
 
-> See also: Similar error message: [[System.ArgumentNullException: '' with 1 arguments]]
+> See also: Similar error message: [[System.ArgumentNullException '' with 1 arguments]]
 
 An error is shown on screen or in log file:
 
