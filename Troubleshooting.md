@@ -47,27 +47,27 @@ We are seeking more savegames / log files to try and replicate the following bug
 * [[Could not load type TrafficManager.Geometry.Impl.SegmentGeometry]]
 * **[[Could not load type TrafficManager.Traffic.Data.VehicleState]]**
 * [[Exception: BuildingInfo ..._Data failed]] - and also `Custom Assets: ..._Data: NetInfo missing`
-* [[FileNotFoundException: Could not load file or assembly 'TrafficManager']]
-* [[FormatException: Invalid Image Format]]
-* [[GetColors(): format not supported System.NotImplementedException]]
+* [[FileNotFoundException Could not load file or assembly 'TrafficManager']]
+* [[FormatException Invalid Image Format]]
+* [[GetColors() format not supported System.NotImplementedException]]
 * [[InitD3D11RenderColorSurface]] (VR Device)
 * [[Invalid list detected]]
-* [[KeyNotFoundException: The given key was not present in the dictionary]]
+* [[KeyNotFoundException The given key was not present in the dictionary]]
 * **[[Object reference not set to an instance of an object]]**
     * Sometimes it might say `NullReferenceException` (same error, just logged differently)
     * See also: [[Ploppable RICO errors]]
-* **[[Simulation error: Array index is out of range]]**
-* [[Simulation error: Cannot cast from source type to destination type]]
-* [[Simulation error: Division by zero]]
-* [[Simulation error: Object reference not set]] (`RoadBaseAI.CanEnableTrafficLights`)
-* [[System.ArgumentNullException: '' with 1 arguments]]
+* **[[Simulation error Array index is out of range]]**
+* [[Simulation error Cannot cast from source type to destination type]]
+* [[Simulation error Division by zero]]
+* [[Simulation error Object reference not set]] (`RoadBaseAI.CanEnableTrafficLights`)
+* [[System.ArgumentNullException '' with 1 arguments]]
 * [[System.IO.IOException]] which might be shown as:
     * `System.IO.IOException: Sharing violation`
     * `System.Reflection.TargetInvocationException`
-* [[System.IO.IOException: Win32 IO returned 112]]
+* [[System.IO.IOException Win32 IO returned 112]]
     * On screen, you might see something like `The Mod ... [.dll files] has caused an error`
 * [[System.StackOverflowException]] (also sometimes without the `System.` bit)
-* [[System.Reflection.TargetInvocationException: ... TMPE.log is denined]] - or any other `TMPE.log` error
+* [[System.Reflection.TargetInvocationException TMPE.log is denined]] - or any other `TMPE.log` error
 * [[The class PropVehCount.PropVehCount could not be loaded]]
 
 ## Public transport, and Cargo trains
