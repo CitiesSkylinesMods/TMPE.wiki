@@ -10,11 +10,11 @@
 
 * GitHub: [krzychu124/Cities-Skylines-Traffic-Manager-President-Edition](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition)
 * [Releases & Downloads](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/releases)
-* [Code style and naming]
 
 ### Code changes
 
 * [[Dev Tools]]
+* [[Code style and naming]]
 * [Building from Source](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/blob/master/docs/BUILDING_INSTRUCTIONS.md)
 * [Building from Pull Requests](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/blob/master/docs/PR_REVIEW_INSTRUCTIONS.md)
 
