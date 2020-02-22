@@ -1,3 +1,5 @@
+> Verified: February 2020 - TM:PE 11.1.0
+
 ## Symptom
 
 You get an error mentioning `boost::filesystem`, such as:
