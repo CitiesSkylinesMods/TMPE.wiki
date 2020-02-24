@@ -2,7 +2,7 @@
 
 > UNDER CONSTRUCTION:
 > * **Some of the shortcuts listed here are for features being developed for v11.1 and v11.2**
-> * We need to standardise the keyboard shortcuts so some of these will change in later versions
+> * We need to standardise the keyboard shortcuts so some shortcuts will change in later versions
 
 ## Overview
 
@@ -18,6 +18,10 @@ Choose your own shortcuts in [[Keybinds]] [[settings]].
 
 > Almost all tools support these shortcuts while the tool is active
 
+Camera / Overlays:
+
+* **Shift** - highlight route the mouse is over
+    * Some tools require mouse to be over a sign first
 * **Mouse wheel** - zoom in or out
     * If you zoom out too far, icons may disappear
 * **PageDown** - underground view
@@ -114,7 +118,9 @@ Basic applicators:
 
 Bulk applicators:
 
-* **Shift+S** - cycles through **Stay on lane** configurations (only on non-junction nodes):
+> Note: We will soon be changing `Shift + S` to `Ctrl + S`
+
+* **Shift + S** - cycles through **Stay on lane** configurations (only on non-junction nodes):
     1. All lanes in both directions can go directly ahead only
     2. Lanes in one direction go directly ahead, the other direction has it's connectors removed
     3. Like 2 above, but with the opposite direction
@@ -125,7 +131,6 @@ Camera / Overlays:
 
 > ⚠️ If you click with **Shift** and/or **Control** pressed, applicators will be applied
 
-* **Shift** - highlight route the mouse is over
 * **Control** - show [[Junction Restrictions]] persistent summary overlay
 
 Selection:
@@ -138,7 +143,7 @@ Selection:
 Basic applicators:
 
 * **Click a spot/sign** - change sign (Priority > Yield > Stop > back to Priority...)
-* **Shift + Click a spot/sign** - change sign and apply to whole route
+* **Shift + Click a spot/sign** - change sign and apply that change along the route
 * **Click red "X" icon** - reset priority signs to default (no signs)
 
 Bulk applicators:
