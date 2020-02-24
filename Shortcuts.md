@@ -21,7 +21,7 @@ Choose your own shortcuts in [[Keybinds]] [[settings]].
 Camera / Overlays:
 
 * **Shift** - highlight route the mouse is over
-    * Some tools require mouse to be over a sign first
+    * Some tools require mouse to be over a sign/icon first
 * **Mouse wheel** - zoom in or out
     * If you zoom out too far, icons may disappear
 * **PageDown** - underground view
