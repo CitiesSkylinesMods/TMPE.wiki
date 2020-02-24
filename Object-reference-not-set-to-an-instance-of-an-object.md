@@ -61,8 +61,12 @@ What we're interested in is the stuff that appears on the next few lines after t
     * Otherwise, it's issue with [Vehicle Effects](https://steamcommunity.com/sharedfiles/filedetails/?id=780720853) or [Extra Vehicle Effects](https://steamcommunity.com/sharedfiles/filedetails/?id=815103125) mod(s) trying to apply effects to a vehicle that does not exist. Solution: Remove any unnecessary effects mods (eg. train sound effects or whatever) or find and resubscribe the missing asset. For vanilla or DLC vehicles, check they aren't in `skip.txt` of Loading Screen Mod.
 * `VanillaGarbageBinBlocker.PropManagerDataPatch.Prefix`
     * This error occurs if you have [Garbage Bin Controller](https://steamcommunity.com/sharedfiles/filedetails/?id=1386697922) mod, but you skipped the `Garbage Bin` prefab with Loading Screen Mod's `skip.txt` file. Solution: Don't skip `Garbage Bin`.
-* `at NetTool.TestNodeBuilding`
+* `NetTool.TestNodeBuilding`
     * Possibly a network mod by Elektrix?
+* `RadioPanel.AssignStationToButton`
+    * Nursing Homes for Senior Citizens mod
+* `TreeInstance.PopulateGroupData`
+    * Nursing Homes for Senior Citizens mod
 
 > There are reports that **Service Vehicles Manager** also causes object reference errors, although we haven't seen a log file to confirm.
 
