@@ -33,7 +33,7 @@ What we're interested in is the stuff that appears on the next few lines after t
 
 * `AssetIcons.IconModifier.PatchIcons`
     * Caused by game-breaking [Improved Asset Icons](https://steamcommunity.com/sharedfiles/filedetails/?id=508195208) or [Improved Asset Icons (alternative)](https://steamcommunity.com/sharedfiles/filedetails/?id=747836519) mod - completely unsubscribe it/them.
-    * Related error: [[FormatException: Invalid Image Format]]
+    * Related error: [[FormatException Invalid Image Format]]
     * A good alternative is the reliable [Find It](https://steamcommunity.com/sharedfiles/filedetails/?id=837734529) mod.
 * `BuildingAI.CheckUnlocking`
     * [Usually caused](https://steamcommunity.com/app/255710/discussions/0/1639789306556401437/?ctp=4) by the [Ploppable RICO mod](https://steamcommunity.com/sharedfiles/filedetails/?id=586012417) or maybe building assets that require that mod.
@@ -47,7 +47,7 @@ What we're interested in is the stuff that appears on the next few lines after t
     * A better alternative is [Bulldoze It!](https://steamcommunity.com/sharedfiles/filedetails/?id=1627986403)
 * `RoadBaseAI.CanEnableTrafficLights`
     * Can often be fixed with [Safenets](https://steamcommunity.com/sharedfiles/filedetails/?id=1620588636) mod
-    * More info and fixes: [[Simulation error: Object reference not set]]
+    * More info and fixes: [[Simulation error Object reference not set]]
 * `WaterSimulation.ReleaseWaterWave`
     * Possibly caused by [Ragnarok](https://steamcommunity.com/sharedfiles/filedetails/?id=811352708), [Natural Disasters Overhaul](https://steamcommunity.com/sharedfiles/filedetails/?id=1801953480) or some other mod that alters natural disasters (particularly the tsunami "tidal wave").
     * Solution: Launch a meteorite in to the water where the Tsunami was happening. This has to be the best bug fix ever found. Thanks to steam user Darky for the tip!
