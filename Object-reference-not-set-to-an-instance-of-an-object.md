@@ -35,10 +35,13 @@ What we're interested in is the stuff that appears on the next few lines after t
     * Caused by game-breaking [Improved Asset Icons](https://steamcommunity.com/sharedfiles/filedetails/?id=508195208) or [Improved Asset Icons (alternative)](https://steamcommunity.com/sharedfiles/filedetails/?id=747836519) mod - completely unsubscribe it/them.
     * Related error: [[FormatException Invalid Image Format]]
     * A good alternative is the reliable [Find It](https://steamcommunity.com/sharedfiles/filedetails/?id=837734529) mod.
-* `BuildingAI.CheckUnlocking`
-    * [Usually caused](https://steamcommunity.com/app/255710/discussions/0/1639789306556401437/?ctp=4) by the [Ploppable RICO mod](https://steamcommunity.com/sharedfiles/filedetails/?id=586012417) or maybe building assets that require that mod.
+* `PloppableRICO`, or
+* `ToolBase.OnEnable`, or
+* `BuildingAI.CheckUnlocking`, or
+* `RealTime.Simulation.Statistics`...
+    * [Usually caused](https://steamcommunity.com/app/255710/discussions/0/1639789306556401437/?ctp=4) by the [Ploppable RICO mod](https://steamcommunity.com/sharedfiles/filedetails/?id=586012417) or building assets that have Ploppable RICO definitions.
     * See: [[Ploppable RICO errors]] for how to fix
-    * Make sure you don't have game-breaking **Building Anarchy** mod.
+    * Make sure you don't have game-breaking **Building Anarchy** mod as that can cause similar errors.
 * `IINS.PROPFINETUNING.PropFineTuner.Done`
     * Unsubscribe [Prop Fine Tune](https://steamcommunity.com/sharedfiles/filedetails/?id=685747254)
     * You could use keyboard shortcuts in [Move It!](https://steamcommunity.com/sharedfiles/filedetails/?id=1619685021) mod options to get similar functionality ;)
