@@ -6,23 +6,24 @@ On-screen or in the log file, you'll see errors like one of the following:
 * `Simulation error: Object reference not set to an instance of an object`
 * `NullReferenceException: Object reference not set to an instance of an object`
 
-In the log file, where full error details are shown, look for one or more of these errors in the stack traces:
+In the log file, where full error details are shown, look for _**one or more**_ of these errors in the stack traces:
 
 * `at BuildingAI.CheckUnlocking ....`
 * `at PloppableRICO ....`
 * `at ToolBase.OnEnable ....`
 * `PloppableRICO.PloppableTool ....`
+* `at RealTime.Simulation.Statistics ....`
 
-If you see any of those, then the issue is caused by Ploppable RICO assets.
+If you see _any_ of those, then the issue is caused by Ploppable RICO assets/configurations.
 
-If you don't see those, then it will be some other cause - see: [[Object reference not set to an instance of an object]]
+If you don't see them, then it will be some other cause - see: [[Object reference not set to an instance of an object]]
 
 ## Cause
 
 There are two variants as follows:
 
 1. The error is usually caused by Ploppable RICO assets that are missing some required item - usually a prop or a road. Note that the asset will work fine for any users that have all the props/roads/etc required for the asset.
-2. It can sometimes be caused by incorrectly configured RICO settings for an asset, usually a missing construction cost, which can trigger errors in mods such as Real Time.
+2. It can sometimes be caused by incorrectly configured RICO settings for an asset, usually a missing construction cost, which can trigger errors in mods such as Real Time (you'll likely see `RealTime.Simulation.Statistics` in the error logs).
 
 ## Solution
 
