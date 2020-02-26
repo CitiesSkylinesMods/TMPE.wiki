@@ -4,11 +4,9 @@
 
 ## 1. Subscribe and enable TM:PE
 
-> **IMPORTANT: You can only have one version of TM:PE _subscribed_ at a time.**
+> **Only have one version of TM:PE _subscribed/installed_ at a time.**
 >  
 > Completely unsubscribe/remove all other versions of TM:PE, otherwise you get save/load bugs.
-
-> [TM:PE v10.20 STABLE](https://steamcommunity.com/sharedfiles/filedetails/?id=583429740) is no longer maintained.
 
 You can use TM:PE on the following game portals:
 
