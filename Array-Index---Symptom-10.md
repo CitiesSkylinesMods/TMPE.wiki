@@ -1,6 +1,6 @@
 > Article verified: January 2020
 
-> This is one cause of the [[Simulation error: Array index is out of range]] error.
+> This is one cause of the [[Simulation error Array index is out of range]] error.
 
 ## Symptom
 
