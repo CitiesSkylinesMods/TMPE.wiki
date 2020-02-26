@@ -24,6 +24,7 @@ Which game portal do you use?
     * You will have to manually update the mod each time a new release is made (just follow same process as when you installed it, but with new files)
     * You will need to enable the mod (see next section)
 * **Windows 10 store**: It's actually just a port of the Xbox version of game, which doesn't allow mods :(
+* **GeForce Now**: This service doesn't appear to support mods (you can subscribe, but no way to enable them) :(
 
 ## 2. Enable the mod
 
