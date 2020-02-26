@@ -1,10 +1,10 @@
-> Article verified: December 2019
+> Verified: February 2020 - TM:PE 11.1.1
 
 **Exit the game** first, then follow these steps...
 
 ## 1. Subscribe the TM:PE mod
 
-> IMPORTANT: You can only have one branch of TM:PE subscribed at a time. Every other version must be completely unsubscribed, not just disabled.
+> IMPORTANT: You can only have one branch of TM:PE subscribed at a time. Every other version must be completely unsubscribed (removed from the game), not just disabled.
 
 > [TM:PE v10.20 STABLE](https://steamcommunity.com/sharedfiles/filedetails/?id=583429740) is no longer maintained.
 
