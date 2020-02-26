@@ -1,4 +1,4 @@
-> Article verified: February 2020 - TM:PE 11.1.1
+> Verified: February 2020 - TM:PE 11.1.1
 
 The version of Cities: Skylines on [EA Origin](https://www.origin.com/gbr/en-us/store/cities-skylines/cities-skylines) doesn't have Steam Workshop, so you'll need to manually download and install the mod.
 
