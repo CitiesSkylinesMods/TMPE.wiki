@@ -52,6 +52,6 @@ There might be some left-over side-effects due to faulty terrain glitches or bro
 
 ## Fixed?
 
-If not, see other causes of [[Simulation error: Array index is out of range]].
+If not, see other causes of [[Simulation error Array index is out of range]].
 
 Other issues? See: [[Troubleshooting]]
