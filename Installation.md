@@ -2,7 +2,7 @@
 
 **Exit the game** first, then follow these steps...
 
-## 1. Subscribe the TM:PE mod
+## 1. Subscribe and enable TM:PE
 
 > IMPORTANT: You can only have one branch of TM:PE subscribed at a time. Every other version must be completely unsubscribed (removed from the game), not just disabled.
 
