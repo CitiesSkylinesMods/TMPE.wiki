@@ -10,7 +10,7 @@
 
 You can use TM:PE on the following game portals:
 
-* **Steam**:
+* **Steam** (Windows / Mac / Linux):
     * Subscribe either **[TM:PE v11 STABLE](https://steamcommunity.com/sharedfiles/filedetails/?id=1637663252)** (reocmmended for most users), or **[TM:PE v11 LABS](https://steamcommunity.com/sharedfiles/filedetails/?id=1806963141)**.
     * Enable the mod in **Main Menu > Content Manager > Mods**
 * **EA's Origin**:
