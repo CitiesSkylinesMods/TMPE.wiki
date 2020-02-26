@@ -1,17 +1,32 @@
-If you own [Cities: Skylines via Origin](https://www.origin.com/gbr/en-us/store/cities-skylines/cities-skylines), you won't have Steam Workshop integration so you'll have to manually download and install the mod.
+The version of Cities: Skylines on [EA Origin](https://www.origin.com/gbr/en-us/store/cities-skylines/cities-skylines) doesn't have Steam Workshop, so you'll need to manually download and install the mod.
 
-First, make sure you have the latest version of the game. You can do this by turning on auto-update feature in Origin:
+## Update game
+
+Make sure you have the latest version of the game. You can do this by turning on auto-update feature in Origin:
 
 ![Origin auto-update](https://user-images.githubusercontent.com/1386719/60513570-811f8280-9ccf-11e9-8f34-845aa09e0d56.png)
 
-Next, download the **`TMPE<verison>.zip`** file from our [Releases](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/releases) page (you might need to click **Assets** drop-down, under the list of changes, to see the files). Ignore the `Source code` files, those are for developers.
+## Download TM:PE binary
 
-Unzip the file, then put the `.dll` files in the following folder:
+In your browser, go to our [Releases page](https://github.com/CitiesSkylinesMods/TMPE/releases).
 
-`.../Cities Skylines/Files/Mods/TrafficManager`
+Click the **Assets** link for the latest release and then download the **`TMPE_<verison>.zip`** file to your computer (ignore the `Source code` files, those are for developers).
 
-_Make sure the `.dll` files are directly in that `TrafficManager` folder._
+## Extract files
 
-Load Cities: Skylines, then from the **Main Menu** go in to **Content Manager > Mods**, find **TM:PE** and **Enable** it (you only need to do this once).
+Where your game is installed, look for the folder `...\Cities Skylines\Files\Mods\`, then:
 
-You'll have to repeat this process each time a new version of TM:PE is released.
+* In the `Mods` folder, create a subfolder called `TrafficManager`
+* Unzip the downloaded `TMPE_<version>.zip` file and copy the `.dll` files to the `TrafficManager` folder.
+
+## Enable mod
+
+* Launch **Cities: Skylines**
+* Choose **Main Menu > Content Manager > Mods**
+* Find **TM:PE** and **Enable** it (you only need to do this once)
+
+## Updating the mod
+
+Because there's no Steam Workshop integration, you'll have to manually update the mod - this is particularly important after any updates to Cities: Skylines app.
+
+To update, just download the latest version of TM:PE and copy the new `.dll` files to the `\Cities Skylines\Files\Mods\TrafficManager` folder.
