@@ -1,3 +1,5 @@
+> Article verified: February 2020 - TM:PE 11.1.1
+
 The version of Cities: Skylines on [EA Origin](https://www.origin.com/gbr/en-us/store/cities-skylines/cities-skylines) doesn't have Steam Workshop, so you'll need to manually download and install the mod.
 
 ## Update game
@@ -17,9 +19,10 @@ Click the **Assets** link for the latest release and then download the **`TMPE_<
 Where your game is installed, look for the folder `...\Cities Skylines\Files\Mods\`, then:
 
 * In the `Mods` folder, create a subfolder called `TrafficManager`
-* Unzip the downloaded `TMPE_<version>.zip` file and copy the `.dll` files to the `TrafficManager` folder.
+* Unzip the downloaded `TMPE_<version>.zip` file
+* Copy the `.dll` files to the `...\Cities Skylines\Files\Mods\TrafficManager` folder
 
-## Enable mod
+## Enable the mod
 
 * Launch **Cities: Skylines**
 * Choose **Main Menu > Content Manager > Mods**
