@@ -4,7 +4,8 @@
 
 ## 1. Subscribe and enable TM:PE
 
-> IMPORTANT: You can only have one branch of TM:PE subscribed at a time. Every other version must be completely unsubscribed (removed from the game), not just disabled.
+> IMPORTANT: You can only have one version of TM:PE _subscribed_ at a time.  
+> Completely unsubscribe/remove all other versions of TM:PE (don't just disable), otherwise you get save/load bugs.
 
 > [TM:PE v10.20 STABLE](https://steamcommunity.com/sharedfiles/filedetails/?id=583429740) is no longer maintained.
 
