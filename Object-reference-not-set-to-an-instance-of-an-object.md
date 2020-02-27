@@ -66,8 +66,7 @@ What we're interested in is the stuff that appears on the next few lines after t
     * This error occurs if you have [Garbage Bin Controller](https://steamcommunity.com/sharedfiles/filedetails/?id=1386697922) mod, but you skipped the `Garbage Bin` prefab with Loading Screen Mod's `skip.txt` file. Solution: Don't skip `Garbage Bin`.
 * `NetTool.TestNodeBuilding`
     * Possibly a network mod by Elektrix?
-* `RadioPanel.AssignStationToButton`
-    * Nursing Homes for Senior Citizens mod
+* `RadioPanel.AssignStationToButton`, or
 * `TreeInstance.PopulateGroupData`
     * Nursing Homes for Senior Citizens mod
 
