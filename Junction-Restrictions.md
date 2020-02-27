@@ -115,4 +115,4 @@ Advanced:
 
 [Issue Tracker](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues):
 
-* [JUNCTION RESTRICTIONS label](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/labels/JUNCTION%20RESTRICTIONS)
+* <a href="https://github.com/CitiesSkylinesMods/TMPE/labels/JUNCTION RESTRICTIONS"><img src="https://img.shields.io/github/issues/CitiesSkylinesMods/TMPE/PARKING?label=JUNCTION RESTRICTIONS&logo=github" /></a>
