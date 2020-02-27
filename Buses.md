@@ -189,8 +189,8 @@ Having problems? See these troubleshooting guides:
 
 * [[Vehicle Restrictions]]
 * [[Lane Arrows]]
-* [[Lane Connector]]
-* [[Junction Restrictions]] - enable lane changes at junctions
+* [[Lane Connectors]]
+* [[Junction Restrictions]]
 
 Advanced:
 
