@@ -120,4 +120,4 @@ Press **Esc** or switch to any other tool when you're finished.
 
 [Issue Tracker](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues):
 
-* [SPEED LIMITS label](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/labels/SPEED%20LIMITS)
+* <a href="https://github.com/CitiesSkylinesMods/TMPE/labels/SPEED%20LIMITS"><img src="https://img.shields.io/github/issues/CitiesSkylinesMods/TMPE/SPEED LIMITS?label=Speed%20Limits&logo=github" /></a>
