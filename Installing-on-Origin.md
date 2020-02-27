@@ -32,4 +32,4 @@ Where your game is installed, look for the folder `...\Cities Skylines\Files\Mod
 
 Because there's no Steam Workshop integration, you'll have to manually update the mod - this is particularly important after any updates to Cities: Skylines app.
 
-To update, just download the latest version of TM:PE and copy the new `.dll` files to the `\Cities Skylines\Files\Mods\TrafficManager` folder.
+To update, just download the latest version of TM:PE and copy the new `.dll` files to the `\Cities Skylines\Files\Mods\TrafficManager` folder, overwriting the old files.
