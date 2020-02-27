@@ -13,13 +13,14 @@ You can use TM:PE on the following game portals:
 * **Steam** (Windows / Mac / Linux):
     * Subscribe either **[TM:PE v11 STABLE](https://steamcommunity.com/sharedfiles/filedetails/?id=1637663252)** (reocmmended for most users), or **[TM:PE v11 LABS](https://steamcommunity.com/sharedfiles/filedetails/?id=1806963141)**.
     * Enable the mod in **Main Menu > Content Manager > Mods**
+* **GeForce Now**:
+    * You must launch the game from Steam, not directly (use **Steam** procedure above)
 * **EA's Origin**:
     * See: [[Installing on Origin]]
 
 Unfortunately, the following game portals don't allow code mods:
 
 * **Console** (Xbox, PS4, Switch) - no support for mods
-* **GeForce Now** - you can subscribe mods, but can't enable them
 * **Windows 10 store** - it's a port of the Xbox version of the game
 
 ## 2. Unsubscribe incompatible mods
