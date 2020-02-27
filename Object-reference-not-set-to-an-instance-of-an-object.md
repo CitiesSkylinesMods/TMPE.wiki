@@ -35,6 +35,9 @@ What we're interested in is the stuff that appears on the next few lines after t
     * Caused by game-breaking [Improved Asset Icons](https://steamcommunity.com/sharedfiles/filedetails/?id=508195208) or [Improved Asset Icons (alternative)](https://steamcommunity.com/sharedfiles/filedetails/?id=747836519) mod - completely unsubscribe it/them.
     * Related error: [[FormatException Invalid Image Format]]
     * A good alternative is the reliable [Find It](https://steamcommunity.com/sharedfiles/filedetails/?id=837734529) mod.
+* `Building.PlayAudio`, or
+* `Building.CalculateGroupData`
+    * Caused by game-breaking [Control Building Level Up 0.4](https://steamcommunity.com/sharedfiles/filedetails/?id=410535198) mod - completely unsubscribe the mod
 * `PloppableRICO`, or
 * `ToolBase.OnEnable`, or
 * `BuildingAI.CheckUnlocking`, or
@@ -68,7 +71,7 @@ What we're interested in is the stuff that appears on the next few lines after t
     * Possibly a network mod by Elektrix?
 * `RadioPanel.AssignStationToButton`, or
 * `TreeInstance.PopulateGroupData`
-    * Nursing Homes for Senior Citizens mod
+    * Seems to be caused by Nursing Homes for Senior Citizens mod
 
 > There are reports that **Service Vehicles Manager** also causes object reference errors, although we haven't seen a log file to confirm.
 
