@@ -15,7 +15,7 @@ You can use TM:PE on the following game portals:
     * Enable the mod in **Main Menu > Content Manager > Mods**
 * **GeForce Now**:
     * You must launch the game from Steam within GF Now (use **Steam** procedure above)
-* **EA's Origin**:
+* **EA's Origin** (or similar desktop PC portals):
     * See: [[Installing on Origin]]
 
 Unfortunately, the following game portals don't allow code mods:
