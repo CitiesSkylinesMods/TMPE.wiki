@@ -11,11 +11,12 @@
 You can use TM:PE on the following game portals:
 
 * **Steam** (Windows / Mac / Linux):
-    * Subscribe either **[TM:PE v11 STABLE](https://steamcommunity.com/sharedfiles/filedetails/?id=1637663252)** (reocmmended for most users), or **[TM:PE v11 LABS](https://steamcommunity.com/sharedfiles/filedetails/?id=1806963141)**.
+    * Subscribe either <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1637663252"><img src="https://img.shields.io/github/v/release/CitiesSkylinesMods/TMPE?label=stable&color=7cc17b&logo=steam&logoColor=F5F5F5" /></a> (recommended for most users), or <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1806963141"><img src="https://img.shields.io/github/v/release/CitiesSkylinesMods/TMPE?include_prereleases&label=labs&color=f7b73c&logo=steam&logoColor=F5F5F5" /></a>.
     * Enable the mod in **Main Menu > Content Manager > Mods**
 * **GeForce Now**:
     * You must launch the game from Steam within GF Now (use **Steam** procedure above)
 * **EA's Origin** (or similar desktop PC portals):
+    * <a href="https://github.com/CitiesSkylinesMods/TMPE/releases"><img src="https://img.shields.io/github/v/release/CitiesSkylinesMods/TMPE?label=downloads&include_prereleases&logo=origin" /></a>
     * See: [[Installing on Origin]]
 
 Unfortunately, the following game portals don't allow code mods:
