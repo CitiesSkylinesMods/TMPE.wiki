@@ -14,7 +14,7 @@ You can use TM:PE on the following game portals:
     * Subscribe either **[TM:PE v11 STABLE](https://steamcommunity.com/sharedfiles/filedetails/?id=1637663252)** (reocmmended for most users), or **[TM:PE v11 LABS](https://steamcommunity.com/sharedfiles/filedetails/?id=1806963141)**.
     * Enable the mod in **Main Menu > Content Manager > Mods**
 * **GeForce Now**:
-    * You must launch the game from Steam, not directly (use **Steam** procedure above)
+    * You must launch the game from Steam within GF Now (use **Steam** procedure above)
 * **EA's Origin**:
     * See: [[Installing on Origin]]
 
