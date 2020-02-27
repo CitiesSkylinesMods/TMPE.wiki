@@ -21,7 +21,7 @@ You can use TM:PE on the following game portals:
 Unfortunately, the following game portals don't allow code mods:
 
 * **Console** (Xbox, PS4, Switch) - no support for mods
-* **Windows 10 Edition** (Xbox game pass) - it's the Xbox version of the game
+* **Windows 10 Edition** (Xbox live) - it's the Xbox version of the game
 
 ## 2. Unsubscribe incompatible mods
 
