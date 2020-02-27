@@ -46,10 +46,6 @@ Basic applicators:
 
 * **Click a speed sign** - change speed (to whatever you selected on speed palette)
 * **Shift + Click a speed sign** - change speed and apply that change along the route
-* **Click a speed sign + Drag along road** - change speed for multiple segments
-* **Click overlap of adjacent speed signs** - change speed of both at same time
-    * Zooming out a bit often makes icons overlap ;)
-    * You can combine this with the other shorcuts above
 
 ### [[Vehicle Restrictions]]
 
@@ -118,7 +114,7 @@ Basic applicators:
 
 Bulk applicators:
 
-> Note: We will soon be changing `Shift + S` to `Ctrl + S`
+> Note: We will soon (likely v11.2.0) be changing `Shift + S` to something different.
 
 * **Shift + S** - cycles through **Stay on lane** configurations (only on non-junction nodes):
     1. All lanes in both directions can go directly ahead only
