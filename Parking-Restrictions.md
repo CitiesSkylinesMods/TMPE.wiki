@@ -123,4 +123,4 @@ Press **Esc** or switch to any other tool when you're finished.
 
 [Issue Tracker](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues):
 
-* * <a href="https://github.com/CitiesSkylinesMods/TMPE/labels/PARKING"><img src="https://img.shields.io/github/issues/CitiesSkylinesMods/TMPE/PARKING?label=PARKING&logo=github" /></a>
+* <a href="https://github.com/CitiesSkylinesMods/TMPE/labels/PARKING"><img src="https://img.shields.io/github/issues/CitiesSkylinesMods/TMPE/PARKING?label=PARKING&logo=github" /></a>
