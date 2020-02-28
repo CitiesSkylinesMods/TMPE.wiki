@@ -160,4 +160,4 @@ Now, taffic can flow much more freely along _Jim Street_ because it knows it has
 
 [Issue Tracker](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues):
 
-* [PRIORITY SIGNS label](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/labels/PRIORITY%20SIGNS)
+* <a href="https://github.com/CitiesSkylinesMods/TMPE/labels/PRIORITY SIGNS"><img src="https://img.shields.io/github/issues/CitiesSkylinesMods/TMPE/PRIORITY SIGNS?label=PRIORITY SIGNS&logo=github" /></a>
