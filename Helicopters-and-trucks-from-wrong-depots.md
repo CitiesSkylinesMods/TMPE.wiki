@@ -1,9 +1,10 @@
 ## Symptoms
 
-One or both of the following happen:
+One or more of the following happen:
 
 * Helicopters spawning from fire/police/ambulance stations
 * Trucks spawning from fire/police/ambulance helicopter depots
+* Ships, trains and planes not spawning
 
 ## Causes
 
