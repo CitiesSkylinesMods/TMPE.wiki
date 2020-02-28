@@ -1,6 +1,6 @@
 > Verified: February 2020
 
-> This is one cause of the [[Simulation error: Array index is out of range]] error.
+> This is one cause of the [[Simulation error Array index is out of range]] error.
 
 ## Symptom
 
@@ -46,6 +46,6 @@ However... [There is a chance](https://github.com/krzychu124/Cities-Skylines-Tra
 
 ## Fixed?
 
-If not, see other causes of [[Simulation error: Array index is out of range]].
+If not, see other causes of [[Simulation error Array index is out of range]].
 
 Other issues? See: [[Troubleshooting]]
