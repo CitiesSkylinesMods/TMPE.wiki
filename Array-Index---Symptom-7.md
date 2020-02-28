@@ -1,6 +1,6 @@
 > Article verified: August 2019
 
-> This is one cause of the [[Simulation error: Array index is out of range]] error.
+> This is one cause of the [[Simulation error Array index is out of range]] error.
 
 ## Symptom
 
@@ -23,6 +23,6 @@ This is caused by the [Cargo Info](https://steamcommunity.com/sharedfiles/filede
 
 ## Fixed?
 
-If not, see other causes of [[Simulation error: Array index is out of range]].
+If not, see other causes of [[Simulation error Array index is out of range]].
 
 Other issues? See: [[Troubleshooting]]
