@@ -38,6 +38,7 @@ What we're interested in is the stuff that appears on the next few lines after t
 * `Building.PlayAudio`, or
 * `Building.CalculateGroupData`
     * Caused by game-breaking [Control Building Level Up 0.4](https://steamcommunity.com/sharedfiles/filedetails/?id=410535198) mod - completely unsubscribe the mod
+    * Check if there is a `RoadBaseAI.CanEnableTrafficLights` error in your log file; if so the [Safenets](https://steamcommunity.com/sharedfiles/filedetails/?id=1620588636) mod might fix both errors.
 * `PloppableRICO`, or
 * `ToolBase.OnEnable`, or
 * `BuildingAI.CheckUnlocking`, or
@@ -52,7 +53,10 @@ What we're interested in is the stuff that appears on the next few lines after t
     * Unsubscribe [Automatic Bulldoze Simple Edition](https://steamcommunity.com/sharedfiles/filedetails/?id=1393966192)
     * A better alternative is [Bulldoze It!](https://steamcommunity.com/sharedfiles/filedetails/?id=1627986403)
 * `RoadBaseAI.CanEnableTrafficLights`
+    * This error happens when your save (or a building you have subscribed) contains a road, rail or other transport asset that is not avaialble
+        * Sometimes triggers side-effects, eg. `Building.PlayAudio` or `Building.CalculateGroupData` errors
     * Can often be fixed with [Safenets](https://steamcommunity.com/sharedfiles/filedetails/?id=1620588636) mod
+        * See also [[How to remove workshop networks]]
     * More info and fixes: [[Simulation error Object reference not set]]
 * `WaterSimulation.ReleaseWaterWave`
     * Possibly caused by [Ragnarok](https://steamcommunity.com/sharedfiles/filedetails/?id=811352708), [Natural Disasters Overhaul](https://steamcommunity.com/sharedfiles/filedetails/?id=1801953480) or some other mod that alters natural disasters (particularly the tsunami "tidal wave").
