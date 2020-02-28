@@ -22,6 +22,8 @@ This appears to be caused by [Transport Lines Manager](https://steamcommunity.co
 * Unsubscribe TLM mod
 * Exit to desktop, then relaunch the game
 
+Note: Sometimes the [Broken Nodes Detector](https://steamcommunity.com/sharedfiles/filedetails/?id=1777173984) mod will help fix the problem. Or you could try [Loading Screen Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=667342976) (LSM) [Safe Mode options](https://steamcommunity.com/workshop/filedetails/discussion/667342976/1626286205707786286/).
+
 ## Fixed?
 
 If not, see other causes of [[Simulation error Array index is out of range]].
