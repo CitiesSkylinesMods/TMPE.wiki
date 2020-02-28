@@ -12,13 +12,17 @@ See pages linked above for tool-specific FAQs.
 
 # See Also
 
-Settings:
+[[Settings]]:
 
 * [[Maintenance]] - enable traffic light features
 
-Tools:
+[[Toolbar]]:
 
 * [[Junction Restrictions]]
 * [[Lane Arrows]]
 * [[Lane Connectors]]
 * [[Priority Signs]]
+
+[Issue Tracker](https://github.com/CitiesSkylinesMods/TMPE/issues):
+
+* <a href="https://github.com/CitiesSkylinesMods/TMPE/labels/TRAFFIC LIGHTS"><img src="https://img.shields.io/github/issues/CitiesSkylinesMods/TMPE/TRAFFIC LIGHTS?label=TRAFFIC LIGHTS&logo=github" /></a>
