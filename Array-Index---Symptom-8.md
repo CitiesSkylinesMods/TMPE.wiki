@@ -1,6 +1,6 @@
 > Article verified: September 2019
 
-> This is one cause of the [[Simulation error: Array index is out of range]] error.
+> This is one cause of the [[Simulation error Array index is out of range]] error.
 
 ## Symptom
 
@@ -28,6 +28,6 @@ Failing that, you would need to disable or unsubscribe Network Extensions 2 - th
 
 ## Fixed?
 
-If not, see other causes of [[Simulation error: Array index is out of range]].
+If not, see other causes of [[Simulation error Array index is out of range]].
 
 Other issues? See: [[Troubleshooting]]
