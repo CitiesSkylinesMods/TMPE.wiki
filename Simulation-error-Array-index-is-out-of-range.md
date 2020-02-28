@@ -104,6 +104,12 @@ See: [[Array Index - Symptom 11]]
 
 See: [[Array Index - Symptom 12]]
 
+### Symptom 13
+
+* `at TransportLineAI.CheckNodePosition`
+
+See: [[Array Index - Symptom 13]]
+
 ### Different symptom?
 
 If none of the symptoms above apply, then it's something we've not seen before; please [[Report a bug]] (TM:PE users only, please - we can't help debug other mods, sorry) and we'll investigate.
