@@ -1,6 +1,6 @@
 > Article verified: February 2020
 
-> This is one cause of the [[Simulation error: Array index is out of range]] error.
+> This is one cause of the [[Simulation error Array index is out of range]] error.
 
 ## Symptom
 
@@ -33,6 +33,6 @@ See also: [BoostHungry/SeniorCitizenCenterMod/issues/2](https://github.com/Boost
 
 ## Fixed?
 
-If not, see other causes of [[Simulation error: Array index is out of range]].
+If not, see other causes of [[Simulation error Array index is out of range]].
 
 Other issues? See: [[Troubleshooting]]
