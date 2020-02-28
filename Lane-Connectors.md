@@ -122,4 +122,4 @@ If you have enabled **Enable highway-specific lane merging/splitting rules** in 
 
 [Issue Tracker](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues):
 
-* [LANE ROUTING label](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/labels/LANE%20ROUTING)
+* <a href="https://github.com/CitiesSkylinesMods/TMPE/labels/LANE ROUTING"><img src="https://img.shields.io/github/issues/CitiesSkylinesMods/TMPE/LANE ROUTING?label=LANE ROUTING&logo=github" /></a>
