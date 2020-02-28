@@ -128,4 +128,4 @@ You could think of this as an arc drawn around the edge of the junction, and dep
 
 [Issue Tracker](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues):
 
-* [LANE ROUTING label](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/labels/LANE%20ROUTING)
+* <a href="https://github.com/CitiesSkylinesMods/TMPE/labels/LANE ROUTING"><img src="https://img.shields.io/github/issues/CitiesSkylinesMods/TMPE/LANE ROUTING?label=LANE ROUTING&logo=github" /></a>
