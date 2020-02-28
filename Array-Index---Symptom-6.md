@@ -1,6 +1,6 @@
 > Article verified: January 2020
 
-> This is one cause of the [[Simulation error: Array index is out of range]] error.
+> This is one cause of the [[Simulation error Array index is out of range]] error.
 
 ## Symptom
 
@@ -24,6 +24,6 @@ If highway traffic is not spawning, it could potentially be "Cargo Info" mod.
 
 ## Fixed?
 
-If not, see other causes of [[Simulation error: Array index is out of range]].
+If not, see other causes of [[Simulation error Array index is out of range]].
 
 Other issues? See: [[Troubleshooting]]
