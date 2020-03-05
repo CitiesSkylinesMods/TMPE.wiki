@@ -30,6 +30,8 @@ Also works on:
 * [Electric Roads](https://steamcommunity.com/sharedfiles/filedetails/?id=1689984220)
 * [Solar Highway](https://steamcommunity.com/sharedfiles/filedetails/?id=1615328614)
 * [Air Roads](https://steamcommunity.com/sharedfiles/filedetails/?id=1537917051)
+* [ULTra Personal Rapid Transport](https://steamcommunity.com/sharedfiles/filedetails/?id=2012742906) (they're bus roads)
+* [Guided Bus Way](https://steamcommunity.com/sharedfiles/filedetails/?id=2003910724) (they're bus roads)
 * Invisible roads (from various authors)
 * Pedestrian roads (use vehicle restrictions to make them even better!)
 
