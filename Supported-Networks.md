@@ -4,23 +4,22 @@ This page outlines which TM:PE features can be applied to the various networks t
 >  
 > Items marked with ❤️ are some of our favourite networks. Note, however, they are often large assets which might cause problems on older computers or weak graphics cards.
 
-### Pedestrian paths
+### Pedestrian paths, Bicycle paths/lanes
 
-> **Park Life DLC** is required for Walking Tours (TM:PE version 10.17 or later required)
+> * **After Dark DLC** is required if you want to use bicycle lanes.
+> * **Park Life DLC** is required for Walking Tours (TM:PE version 10.17 or later required)
 
-Supported features:
+**Supported features:**
 
 * None
 
 ### Roads
 
-> **After Dark DLC** is required if you want to use bicycle lanes.
-
-The following features are supported:
+**Supported features:**
 
 * All features
 
-Also works on:
+**Also works on:**
 
 * Road assets from the Steam Workshop
     * Except a small number of [[Broken Road Assets]]
@@ -39,12 +38,12 @@ Also works on:
 
 > **Snowfall DLC** is required for all tram networks.
 
-Supported features:
+**Supported features:**
 
 * Speed restrictions
 * Lane routing
 
-Also works on:
+**Also works on:**
 
 * Tram network assets from the Steam Workshop
 * [Light Rail Network](https://steamcommunity.com/workshop/filedetails/?id=1560202570) ❤️
@@ -53,12 +52,12 @@ Also works on:
 
 ### Metro (Subway)
 
-Supported features:
+**Supported features:**
 
 * Speed restrictions
 * Lane routing
 
-Also works on:
+**Also works on:**
 
 * [Metro Overhaul Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=816260433) ⚠️ ❤️
     * TM:PE v10.17 or above is required for correct operation of 4 lane track assets.
@@ -66,13 +65,13 @@ Also works on:
 
 ### Train
 
-Supported features:
+**Supported features:**
 
 * Speed restrictions
 * Lane routing
 * Vehicle restrictions
 
-Also works on:
+**Also works on:**
 
 * Rail track assets from the Steam Workshop, including:
     * [Funicular Network](https://steamcommunity.com/workshop/filedetails/?id=1251093114) ❤️
@@ -94,12 +93,12 @@ Also works on:
 
 > **Mass Transit DLC** is required to use all Monorail networks
 
-Supported features:
+**Supported features:**
 
 * Speed restrictions
 * Lane routing
 
-Also works on:
+**Also works on:**
 
 * Monorail track assets from Steam Workshop
 * [Suspended Monorail](https://steamcommunity.com/workshop/filedetails/?id=1196037606)
@@ -111,7 +110,7 @@ Also works on:
 > **Natural Disasters DLC** is required to use Helicopters
 > **Industries DLC** is required to use cargo aircraft
 
-Supported features:
+**Supported features:**
 
 * None
 
@@ -119,7 +118,7 @@ Supported features:
 
 > **Mass Transit DLC** is required to use Cable Cars
 
-Supported Features:
+**Supported Features:**
 
 * None
 
@@ -127,6 +126,6 @@ Supported Features:
 
 > **Mass Transit DLC** is required to use Ferries.
 
-Supported features:
+**Supported features:**
 
 * None
