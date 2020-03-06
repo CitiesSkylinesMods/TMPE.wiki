@@ -15,6 +15,7 @@
 
 * [[Dev Tools]]
 * [[Code style and naming]]
+* [How to Write a Git Commit Message](https://chris.beams.io/posts/git-commit/)
 * [Building from Source](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/blob/master/docs/BUILDING_INSTRUCTIONS.md)
 * [Building from Pull Requests](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/blob/master/docs/PR_REVIEW_INSTRUCTIONS.md)
 
