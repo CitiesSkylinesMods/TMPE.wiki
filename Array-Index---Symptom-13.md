@@ -38,9 +38,9 @@ The first thing we need to deal with is the missing networks. You have two choic
 
 You should now be able to load that new save game without too many errors.
 
-#### Fixing the transport lines
+#### Remove broken transport lines
 
-After sorting out the missing networks, you will probably still have some broken transport lines that need fixing:
+After sorting out the missing networks, you will probably still have some broken transport lines that need removing:
 
 * Subscribe and enable [Broken Nodes Detector](https://steamcommunity.com/sharedfiles/filedetails/?id=1777173984) mod
 * Load your city
