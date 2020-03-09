@@ -76,7 +76,12 @@ Use these [[settings]] to configure the user interface and simulation.
 
 #### Simulation accuracy
 
-* This option was removed in TM:PE version 11
+* Sets how much CPU time is allocated to process vehicles approaching junctions with:
+    * [[Timed Traffic Tights]]
+    * [[Junciton Restricitons]]
+    * [[Priority Signs]]
+* The higher the value, the more accurate the simulation but also the higher the CPU workload.
+* High settings may cause lag and performance issues on older computers.
 
 #### Customisations come in to effect immediately
 
