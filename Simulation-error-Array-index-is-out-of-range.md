@@ -76,6 +76,10 @@ Array Index - Symptom 1:
 
 * `at TransportLineAI.CheckNodePosition`
 
+[[Array Index - Symptom 14]]:
+
+* `at EPTUI2.UITransportLineRow.Update`
+
 ## Different symptom?
 
 If none of the symptoms above apply, then it's something we've not seen before; please [[Report a bug]] (TM:PE users only, please - we can't help debug other mods, sorry) and we'll investigate.
