@@ -29,7 +29,7 @@ System.Reflection.TargetInvocationException: Exception has been thrown by the ta
 System.UnauthorizedAccessException: Access to the path "...\Steam\steamapps\common\Cities_Skylines\Cities_Data\TMPE.log" is denied.
 ```
 
-Note: A similar error, [[System.IO.IOException: Win32 IO returned 112]], is caused by running out of disk space.
+Note: A similar error, [[System.IO.IOException Win32 IO returned 112]], is caused by running out of disk space.
 
 ## Cause
 
