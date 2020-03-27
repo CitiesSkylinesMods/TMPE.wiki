@@ -31,51 +31,55 @@ First:
 
 What we're interested in is the stuff that appears on the next few lines after the error message. That stuff will _usually_ be several lines starting with `  at`. Look for any of the following strings in that text: 
 
-* `AssetIcons.IconModifier.PatchIcons`
+* `AssetIcons.IconModifier.PatchIcons`:
     * Caused by game-breaking [Improved Asset Icons](https://steamcommunity.com/sharedfiles/filedetails/?id=508195208) or [Improved Asset Icons (alternative)](https://steamcommunity.com/sharedfiles/filedetails/?id=747836519) mod - completely unsubscribe it/them.
     * Related error: [[FormatException Invalid Image Format]]
     * A good alternative is the reliable [Find It](https://steamcommunity.com/sharedfiles/filedetails/?id=837734529) mod.
 * `Building.PlayAudio`, or
-* `Building.CalculateGroupData`
+* `Building.CalculateGroupData`:
     * Caused by game-breaking [Control Building Level Up 0.4](https://steamcommunity.com/sharedfiles/filedetails/?id=410535198) mod - completely unsubscribe the mod
     * Check if there is a `RoadBaseAI.CanEnableTrafficLights` error in your log file; if so the [Safenets](https://steamcommunity.com/sharedfiles/filedetails/?id=1620588636) mod might fix both errors.
 * `PloppableRICO`, or
 * `ToolBase.OnEnable`, or
 * `BuildingAI.CheckUnlocking`, or
-* `RealTime.Simulation.Statistics`...
+* `RealTime.Simulation.Statistics`...:
     * [Usually caused](https://steamcommunity.com/app/255710/discussions/0/1639789306556401437/?ctp=4) by the [Ploppable RICO mod](https://steamcommunity.com/sharedfiles/filedetails/?id=586012417) or building assets that have Ploppable RICO definitions.
     * See: [[Ploppable RICO errors]] for how to fix
     * Make sure you don't have game-breaking **Building Anarchy** mod as that can cause similar errors.
-* `IINS.PROPFINETUNING.PropFineTuner.Done`
+* `IINS.PROPFINETUNING.PropFineTuner.Done`:
     * Unsubscribe [Prop Fine Tune](https://steamcommunity.com/sharedfiles/filedetails/?id=685747254)
     * You could use keyboard shortcuts in [Move It!](https://steamcommunity.com/sharedfiles/filedetails/?id=1619685021) mod options to get similar functionality ;)
-* `MaZy.AutobulldozeMod`
+* `MaZy.AutobulldozeMod`:
     * Unsubscribe [Automatic Bulldoze Simple Edition](https://steamcommunity.com/sharedfiles/filedetails/?id=1393966192)
     * A better alternative is [Bulldoze It!](https://steamcommunity.com/sharedfiles/filedetails/?id=1627986403)
-* `RoadBaseAI.CanEnableTrafficLights`
+* `RoadBaseAI.CanEnableTrafficLights`:
     * This error happens when your save (or a building you have subscribed) contains a road, rail or other transport asset that is not avaialble
         * Sometimes triggers side-effects, eg. `Building.PlayAudio` or `Building.CalculateGroupData` errors
     * Can often be fixed with [Safenets](https://steamcommunity.com/sharedfiles/filedetails/?id=1620588636) mod
         * See also [[How to remove workshop networks]]
     * More info and fixes: [[Simulation error Object reference not set]]
-* `WaterSimulation.ReleaseWaterWave`
+* `WaterSimulation.ReleaseWaterWave`:
     * Possibly caused by [Ragnarok](https://steamcommunity.com/sharedfiles/filedetails/?id=811352708), [Natural Disasters Overhaul](https://steamcommunity.com/sharedfiles/filedetails/?id=1801953480) or some other mod that alters natural disasters (particularly the tsunami "tidal wave").
     * Solution: Launch a meteorite in to the water where the Tsunami was happening. This has to be the best bug fix ever found. Thanks to steam user Darky for the tip!
-* `Rainfall.Hydraulics.updateDistrictAndDrainageGroup`
+* `Rainfall.Hydraulics.updateDistrictAndDrainageGroup`:
     * Caused by [Rainfall](https://steamcommunity.com/sharedfiles/filedetails/?id=698395457) mod, most likely due to missing [required assets](https://steamcommunity.com/workshop/filedetails/?id=698408622).
     * Could be due to conflicts between Rainfall and other mods (namely any that affect water, weather or disasters).
-* `ColossalFramework.UI.UIComponent.RebuildComponentOrder`
+* `ColossalFramework.UI.UIComponent.RebuildComponentOrder`:
     * If the stack trace in log mentions `at NetPicker`, it's the [Net Picker](https://steamcommunity.com/sharedfiles/filedetails/?id=1612012531) mod
-* `VehicleEffects.VehicleEffectsMod`
+* `VehicleEffects.VehicleEffectsMod`:
     * If the error mentions `OnLevelUnloading` some other mod broke the loading process; not vehicle effects.
     * Otherwise, it's issue with [Vehicle Effects](https://steamcommunity.com/sharedfiles/filedetails/?id=780720853) or [Extra Vehicle Effects](https://steamcommunity.com/sharedfiles/filedetails/?id=815103125) mod(s) trying to apply effects to a vehicle that does not exist. Solution: Remove any unnecessary effects mods (eg. train sound effects or whatever) or find and resubscribe the missing asset. For vanilla or DLC vehicles, check they aren't in `skip.txt` of Loading Screen Mod.
-* `VanillaGarbageBinBlocker.PropManagerDataPatch.Prefix`
+* `VanillaGarbageBinBlocker.PropManagerDataPatch.Prefix`:
     * This error occurs if you have [Garbage Bin Controller](https://steamcommunity.com/sharedfiles/filedetails/?id=1386697922) mod, but you skipped the `Garbage Bin` prefab with Loading Screen Mod's `skip.txt` file. Solution: Don't skip `Garbage Bin`.
-* `NetTool.TestNodeBuilding`
+* `NetTool.TestNodeBuilding`:
     * Possibly a network mod by Elektrix?
 * `RadioPanel.AssignStationToButton`, or
-* `TreeInstance.PopulateGroupData`
+* `TreeInstance.PopulateGroupData`:
     * Seems to be caused by Nursing Homes for Senior Citizens mod
+* `VehicleManager.SimulationStepImpl`:
+    * The save game was created with More Vehicles mod active, which increase vehicle limts.
+    * If More Vehicles mod is later disabled or removed, the save will break
+    * To fix: Re-enable More Vehicles mod.
 
 > There are reports that **Service Vehicles Manager** also causes object reference errors, although we haven't seen a log file to confirm.
 
