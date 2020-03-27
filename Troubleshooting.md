@@ -4,6 +4,18 @@ Solutions to some common problems are listed below.
 
 ## Known bugs
 
+> **If you are getting this error:**
+>  
+> ```
+> Simulation error: Object reference not set to an instance of an object
+> at TransportStationAI.IsIntercity () <0x0019f>
+> ```
+>  
+> It is due to a **game bug in Sunset Harbor update** which conflicts with very old transport building assets (stations, airports, harbours, etc). It's not a TM:PE bug, and it's not a bug with other mods or assets. It's the game itself.
+>  
+> Colossal Order will need to push a game update to properly fix it.
+
+
 We have replicated the following bugs and have temporary workarounds:
 
 * [#277](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/277) (vanilla game bug): Vehicles despawning near recently altered roads or rails
