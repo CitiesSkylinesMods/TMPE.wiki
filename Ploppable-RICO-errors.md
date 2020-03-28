@@ -2,7 +2,7 @@
 
 ## Update
 
-There is now a new _bug fixed_ and improved version of the Ploppable RICO mod: **[RICO revisited](https://steamcommunity.com/sharedfiles/filedetails/?id=2016920607)**.
+**There is now a new _bug fixed_ and improved version of the Ploppable RICO mod: [RICO revisited](https://steamcommunity.com/sharedfiles/filedetails/?id=2016920607)**.
 
 Please try that first as it resolves most Ploppable RICO errors and has many other significant improvements over the older mod!
 
