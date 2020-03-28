@@ -11,9 +11,7 @@ Solutions to some common problems are listed below.
 > at TransportStationAI.IsIntercity () <0x0019f>
 > ```
 >  
-> It is due to a **game bug in Sunset Harbor update** which conflicts with very old transport building assets (stations, airports, harbours, etc). It's not a TM:PE bug, and it's not a bug with other mods or assets. It's the game itself.
->  
-> Colossal Order will need to push a game update to properly fix it.
+> It is due to bug in base game when it encouters old workshop assets. Use [IsIntercity Fix](https://steamcommunity.com/sharedfiles/filedetails/?id=2037862156) mod to fix it for all old assets! CO are aware and will fix it in next game patch.
 
 
 We have replicated the following bugs and have temporary workarounds:
