@@ -31,6 +31,11 @@ First:
 
 What we're interested in is the stuff that appears on the next few lines after the error message. That stuff will _usually_ be several lines starting with `  at`. Look for any of the following strings in that text: 
 
+* `TransportStationAI.IsIntercity`:
+    * Bug in vanilla game due to Sunset Harbor update
+    * Old buildings, that were created before "sub buildings" feature was added to game (mostly those made before 29th November 2016) have a `null` value for their sub buildings property.
+    * Sunset Harbor didn't expect that, so it throws error when it encounters one - every time it encounters one!
+    * You can fix all those buildings with the [IsIntercity Fix](https://steamcommunity.com/sharedfiles/filedetails/?id=2037862156) mod :)
 * `AssetIcons.IconModifier.PatchIcons`:
     * Caused by game-breaking [Improved Asset Icons](https://steamcommunity.com/sharedfiles/filedetails/?id=508195208) or [Improved Asset Icons (alternative)](https://steamcommunity.com/sharedfiles/filedetails/?id=747836519) mod - completely unsubscribe it/them.
     * Related error: [[FormatException Invalid Image Format]]
