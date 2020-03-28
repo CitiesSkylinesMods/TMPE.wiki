@@ -11,7 +11,7 @@ Solutions to some common problems are listed below.
 > at TransportStationAI.IsIntercity () <0x0019f>
 > ```
 >  
-> It is due to bug in base game when it encouters old workshop assets. Use [IsIntercity Fix](https://steamcommunity.com/sharedfiles/filedetails/?id=2037862156) mod to fix it for all old assets! CO are aware and will fix it in next game patch.
+> Use **[IsIntercity Fix](https://steamcommunity.com/sharedfiles/filedetails/?id=2037862156) mod** to fix it for all old assets! CO are aware and will fix it in next game patch. It is due to bug in base game when it encouters old workshop assets; the mod is a temporary fix for the game bug.
 
 
 We have replicated the following bugs and have temporary workarounds:
