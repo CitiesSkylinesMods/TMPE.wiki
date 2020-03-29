@@ -55,6 +55,7 @@ We are seeking more savegames / log files to try and replicate the following bug
 * [[ArgumentException An element with the same key already exists in the dictionary]]
 * [[ArgumentNullException Argument cannot be null]]
 * **[[Could not get memory for large allocation]]** - not enough RAM or pagefile!
+* [[Could not load global config System.TypeLoadException]]
 * [[Could not load type TrafficManager.Geometry.Impl.SegmentGeometry]]
 * **[[Could not load type TrafficManager.Traffic.Data.VehicleState]]**
 * [[Exception BuildingInfo ..._Data failed]] - and also `Custom Assets: ..._Data: NetInfo missing`
