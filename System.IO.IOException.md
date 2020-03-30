@@ -7,32 +7,35 @@ This issue is most common on Windows for users who have tried moving the game to
 * A `System.Exception` error is shown in the game (or sometimes a `System.IO.IOException` error)
 * On inspecting [your log file](./Share-your-Cities-Skylines-log-file), you find something mentioning `TMPE.log is denined`
 
-Example log messages (folder path truncated for sake of brevity):
+Example log messages (folder paths truncated for sake of brevity):
 
 ```
-System.IO.IOException: Sharing violation on path D:\SteamLibrary\steamapps\common\Cities_Skylines\Cities_Data\TMPE.log
-at System.IO.FileStream..ctor (System.String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, Boolean anonymous, FileOptions options) [0x00000] in <filename unknown>:0 
+System.IO.IOException: Sharing violation on path D:\SteamLibrary\steamapps\...\Cities_Data\TMPE.log
+at System.IO.FileStream..ctor (System.String path, FileMode mode, FileAccess access, FileShare share, Int32
+bufferSize, Boolean anonymous, FileOptions options) [0x00000] in <filename unknown>:0 
 ```
 
 or: 
 
 ```
 System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. --->
-System.TypeInitializationException: An exception was thrown by the type initializer for TrafficManager.State.GlobalConfig --->
-System.UnauthorizedAccessException: Access to the path "...\Steam\steamapps\common\Cities_Skylines\Cities_Data\TMPE.log" is denied.
+System.TypeInitializationException: An exception was thrown by the type initializer for
+TrafficManager.State.GlobalConfig --->
+System.UnauthorizedAccessException: Access to the path "...\Steam\steamapps\...\Cities_Data\TMPE.log" is denied.
 ```
 
 or:
 
 ```
 System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. --->
-System.UnauthorizedAccessException: Access to the path "...\Steam\steamapps\common\Cities_Skylines\Cities_Data\TMPE.log" is denied.
+System.UnauthorizedAccessException: Access to the path "...\Steam\steamapps\...\Cities_Data\TMPE.log" is denied.
 ```
 
 or:
 
 ```
-System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.TypeInitializationException: An exception was thrown by the type initializer for TrafficManager.State.GlobalConfig ---> System.UnauthorizedAccessException: Access to the path "/private/var/folders/wr/r9rjlbbd0qjdg71y5p6j6bth0000gn/T/AppTranslocation/1581B0BD-2580-4181-83DD-A50DC144E330/d/Cities.app/Contents/TMPE.log"
+System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.TypeInitializationException: An exception was thrown by the type initializer for TrafficManager.State.GlobalConfig ---> System.UnauthorizedAccessException: Access to the path
+"/private/var/folders/.../Cities.app/Contents/TMPE.log"
 ```
 
 Note: A similar error, [[System.IO.IOException Win32 IO returned 112]], is caused by running out of disk space.
