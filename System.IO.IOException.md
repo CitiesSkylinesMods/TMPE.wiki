@@ -1,11 +1,14 @@
-> Article verified: February 2020 - TM:PE 11.1.0
+> Article verified: March 2020 - TM:PE 11.2.1
 
 ## Symptom
 
-This issue is most common on Windows for users who have tried moving the game to a different drive:
+You might see errors such as:
 
-* A `System.Exception` error is shown in the game (or sometimes a `System.IO.IOException` error)
-* On inspecting [your log file](./Share-your-Cities-Skylines-log-file), you find something mentioning `TMPE.log is denined`
+* `System.Exception`
+* `System.IO.IOException`
+* `System.Reflection.TargetInvocationException`
+
+On inspecting [your log file](./Share-your-Cities-Skylines-log-file), you find something mentioning `TMPE.log`.
 
 Example log messages (folder paths truncated for sake of brevity):
 
@@ -44,9 +47,9 @@ Note: A similar error, [[System.IO.IOException Win32 IO returned 112]], is cause
 
 [#292](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/292): The `System.Exception` error is caused by **faulty installation of the game on a different disk drive** (ie. not Drive C:).
 
-[#629](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/629): The `System.IO.IOException` error can also be caused by **incorrect move of game to different drive** (see solution below)
+[#629](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/629): The `System.IO.IOException` error can also be caused by **incorrect move of game to different drive**.
 
-[#802](https://github.com/CitiesSkylinesMods/TMPE/issues/802): The `System.Reflection.TargetInvocationException` error is caused by insufficient access rights to the folder where the log is being created.
+[#802](https://github.com/CitiesSkylinesMods/TMPE/issues/802): The `System.Reflection.TargetInvocationException` error is caused by **insufficient access rights** to the folder where the log is being created.
 
 ## Solution
 
@@ -54,7 +57,7 @@ First, check your disk drive isn't full. Check both the main disk drive (where y
 
 If it's still not working...
 
-* Try running Cities.exe (or Cities.app on Macs) as Administrator user.
+* Try running **Cities.exe** (or **Cities.app** on Macs) as Administrator user.
 * [Refresh Steam Files](https://support.steampowered.com/kb_article.php?ref=3134-TIAL-4638)
 * [Verify Game Cache](https://support.steampowered.com/kb_article.php?ref=2037-QEUH-3335)
 * You might need to [Change Download Region](https://support.steampowered.com/kb_article.php?ref=9498-WPDF-3220)
