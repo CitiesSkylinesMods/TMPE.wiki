@@ -29,6 +29,12 @@ System.Reflection.TargetInvocationException: Exception has been thrown by the ta
 System.UnauthorizedAccessException: Access to the path "...\Steam\steamapps\common\Cities_Skylines\Cities_Data\TMPE.log" is denied.
 ```
 
+or:
+
+```
+System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.TypeInitializationException: An exception was thrown by the type initializer for TrafficManager.State.GlobalConfig ---> System.UnauthorizedAccessException: Access to the path "/private/var/folders/wr/r9rjlbbd0qjdg71y5p6j6bth0000gn/T/AppTranslocation/1581B0BD-2580-4181-83DD-A50DC144E330/d/Cities.app/Contents/TMPE.log"
+```
+
 Note: A similar error, [[System.IO.IOException Win32 IO returned 112]], is caused by running out of disk space.
 
 ## Cause
@@ -37,6 +43,7 @@ Note: A similar error, [[System.IO.IOException Win32 IO returned 112]], is cause
 
 [#629](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/629): The `System.IO.IOException` error can also be caused by **incorrect move of game to different drive** (see solution below)
 
+[#802](https://github.com/CitiesSkylinesMods/TMPE/issues/802): The `System.Reflection.TargetInvocationException` error is caused by insufficient access rights to the folder where the log is being created.
 
 ## Solution
 
@@ -44,6 +51,7 @@ First, check your disk drive isn't full. Check both the main disk drive (where y
 
 If it's still not working...
 
+* Try running Cities.exe (or Cities.app on Macs) as Administrator user.
 * [Refresh Steam Files](https://support.steampowered.com/kb_article.php?ref=3134-TIAL-4638)
 * [Verify Game Cache](https://support.steampowered.com/kb_article.php?ref=2037-QEUH-3335)
 * You might need to [Change Download Region](https://support.steampowered.com/kb_article.php?ref=9498-WPDF-3220)
