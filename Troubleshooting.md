@@ -2,6 +2,8 @@
 
 Solutions to some common problems are listed below.
 
+[!(Mod Checker)[https://i.imgur.com/r1cot3A.png]](https://steamcommunity.com/sharedfiles/filedetails/?id=2034713132)
+
 ## Known bugs
 
 > **If you are getting this error:**
