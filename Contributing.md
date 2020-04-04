@@ -3,21 +3,21 @@
 ### Ideas & Feedback
 
 * [Discord chat](https://discord.gg/faKUnST)
-* [Suggest an improvement](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/new?labels=feature%2C+triage&template=feature-request.md)
-* [Report a bug](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/wiki/Report-a-Bug)
+* [Suggest an improvement](https://github.com/CitiesSkylinesMods/TMPE/issues/new?labels=feature%2C+triage&template=feature-request.md)
+* [Report a bug](https://github.com/CitiesSkylinesMods/TMPE/wiki/Report-a-Bug)
 
 ### Source code
 
-* GitHub: [krzychu124/Cities-Skylines-Traffic-Manager-President-Edition](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition)
-* [Releases & Downloads](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/releases)
+* GitHub: [https://github.com/CitiesSkylinesMods/TMPE/](https://github.com/CitiesSkylinesMods/TMPE/)
+* [Releases & Downloads](https://github.com/CitiesSkylinesMods/TMPE/releases)
 
 ### Code changes
 
 * [[Dev Tools]]
 * [[Code style and naming]]
 * [How to Write a Git Commit Message](https://chris.beams.io/posts/git-commit/)
-* [Building from Source](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/blob/master/docs/BUILDING_INSTRUCTIONS.md)
-* [Building from Pull Requests](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/blob/master/docs/PR_REVIEW_INSTRUCTIONS.md)
+* [Building from Source](https://github.com/CitiesSkylinesMods/TMPE/blob/master/docs/BUILDING_INSTRUCTIONS.md)
+* [Building from Pull Requests](https://github.com/CitiesSkylinesMods/TMPE/blob/master/docs/PR_REVIEW_INSTRUCTIONS.md)
 
 ### Text changes
 
