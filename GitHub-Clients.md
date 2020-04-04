@@ -16,6 +16,10 @@ https://desktop.github.com/
 
 https://www.gitkraken.com/
 
+## Git Tower
+
+https://www.git-tower.com/
+
 ## SmartGit
 
 > Commercial app?
