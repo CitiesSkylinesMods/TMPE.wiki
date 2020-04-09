@@ -15,6 +15,7 @@ You can use TM:PE on the following game portals:
     * Enable the mod in **Main Menu > Content Manager > Mods**
 * **GeForce Now**:
     * You must launch the game from Steam within GF Now (use **Steam** procedure above)
+    * If the mod doesn't download, [Change Steam Download Region](https://support.steampowered.com/kb_article.php?ref=9498-WPDF-3220) then [Verify Integrity of Game Files](https://support.steampowered.com/kb_article.php?ref=2037-QEUH-3335)
 * **EA's Origin** (or similar desktop PC portals):
     * <a href="https://github.com/CitiesSkylinesMods/TMPE/releases"><img src="https://img.shields.io/github/v/release/CitiesSkylinesMods/TMPE?label=downloads&include_prereleases&logo=origin" /></a>
     * See: [[Installing on Origin]]
