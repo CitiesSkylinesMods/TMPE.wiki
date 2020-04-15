@@ -1,4 +1,4 @@
-> If you want to translate **TM:PE 11.0-alpha7 and earlier**, see [[Localisation (Old Format)]]
+> Verified: April 2020 (TM:PE 11.4.0)
 
 We are hugely appreciative of anyone who can help us translate TM:PE in to other Languages.
 
@@ -81,3 +81,7 @@ You'll see a menu like this:
 > ![TM:PE Menu](https://i.imgur.com/dhKSCA8m.png)
 
 Then click "Open..." and you'll get the list of Language files again.
+
+## See also
+
+* [[Localisation (Old Format)]] - no longer used, but retained for historians
