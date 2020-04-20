@@ -9,6 +9,7 @@
 This problem is _not_ caused by TM:PE. But seeing as you are here...
 
 * [Nemo the fish app (Nahimic 2)](https://steamcommunity.com/app/255710/discussions/0/1649919326323114881/)
+* Voicemeeter
 * Sound settings in the game
 * Mods
 * Outdated drivers
@@ -16,7 +17,7 @@ This problem is _not_ caused by TM:PE. But seeing as you are here...
 
 # Solutions
 
-First check you don't have an app called `Nahimic 2` (or similar) running. It breaks audio in some Unity games; uninstall it.
+First check you don't have an app called `Nahimic 2` or `Voicemeeter` running; they break audio in some Unity games; uninstall them.
 
 Next, check the following:
 
