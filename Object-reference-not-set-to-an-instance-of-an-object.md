@@ -1,4 +1,4 @@
-> Verified: February 2020
+> Verified: April 2020
 >  
 > Note: **Loading Screen Mod** "Safe Mode" options can sometimes recover from the error - see bottom of this page for details.
 
@@ -31,11 +31,6 @@ First:
 
 What we're interested in is the stuff that appears on the next few lines after the error message. That stuff will _usually_ be several lines starting with `  at`. Look for any of the following strings in that text: 
 
-* `TransportStationAI.IsIntercity`:
-    * Bug in vanilla game due to Sunset Harbor update
-    * Old buildings, that were created before "sub buildings" feature was added to game (mostly those made before 29th November 2016) have a `null` value for their sub buildings property.
-    * Sunset Harbor didn't expect that, so it throws error when it encounters one - every time it encounters one!
-    * You can fix all those buildings with the [IsIntercity Fix](https://steamcommunity.com/sharedfiles/filedetails/?id=2037862156) mod :)
 * `AssetIcons.IconModifier.PatchIcons`:
     * Caused by game-breaking [Improved Asset Icons](https://steamcommunity.com/sharedfiles/filedetails/?id=508195208) or [Improved Asset Icons (alternative)](https://steamcommunity.com/sharedfiles/filedetails/?id=747836519) mod - completely unsubscribe it/them.
     * Related error: [[FormatException Invalid Image Format]]
@@ -104,6 +99,15 @@ Sometimes the errors can be fixed using the "Safe Mode" options in Loading Scree
 4. Now load your save - LSM will do everything it can to beat those errors
 
 Sometimes it just won't solve the problem, or it will only save it once but then the error comes back on subsequent loads. If that's the case, it's almost certainly a broken asset, missing asset or broken mod.
+
+## Old causes of error
+
+All these should now be fixed, but just keeping here for reference:
+
+* ~~`TransportStationAI.IsIntercity`:~~
+    * ~~Bug in vanilla game due to Sunset Harbor update~~ FIXED in 1.13.0-f8!
+    * Old buildings, that were created before "sub buildings" feature was added to game (mostly those made before 29th November 2016) have a `null` value for their sub buildings property.
+    * You can fix all those buildings with the [IsIntercity Fix](https://steamcommunity.com/sharedfiles/filedetails/?id=2037862156) mod :)
 
 ## Fixed?
 
