@@ -1,4 +1,4 @@
-> Verified: February 2020 - TM:PE 11.1.1
+> Verified: April 2020 - TM:PE 11.4.0
 >  
 > **Notes:**
 > * If the error is `IndexOutOfRangeException: Array index is out of range`, it might be caused by [[Broken road assets]] (see that link for solutions).
@@ -79,6 +79,11 @@ Array Index - Symptom 1:
 [[Array Index - Symptom 14]]:
 
 * `at EPTUI2.UITransportLineRow.Update`
+
+Array Index - Symptom 15:
+
+* `at TransportLine.GetNextStop`
+* If the stack trace mentions aircraft or helicopters or blimps, it's likely due to building a airport/helipad/depot outside of the central 25 tile area.
 
 ## Different symptom?
 
