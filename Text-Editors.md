@@ -4,9 +4,12 @@ When editing text files, it's critical to use an editor that maintains _plain te
 
 Some example editors that we recommend:
 
-* [Atom](https://atom.io/) (free)
-* [Visual Studio Code](https://code.visualstudio.com/) (free)
-* [Sublime Text](https://www.sublimetext.com/) (paid)
+* [Atom](https://atom.io/) (free, cross-platform)
+* [Brackets](http://brackets.io/) (free, Windows and Mac only)
+* [Notepad++](https://notepad-plus-plus.org/) (free, Windows only)
+* [Sublime Text](https://www.sublimetext.com/) (paid, cross-platform)
+* [TextMate](https://macromates.com/) (free or paid, Mac only)
+* [Visual Studio Code](https://code.visualstudio.com/) (free, cross-platform)
 
 These can be used to edit any of the `.txt`, `.md` and `.cs` files.
 
