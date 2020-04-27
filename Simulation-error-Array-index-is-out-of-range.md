@@ -83,7 +83,7 @@ Array Index - Symptom 1:
 Array Index - Symptom 15:
 
 * `at TransportLine.GetNextStop`
-* If the stack trace mentions aircraft or helicopters or blimps, it's likely due to building a airport/helipad/depot outside of the central 25 tile area.
+* [#867](https://github.com/CitiesSkylinesMods/TMPE/issues/867): If the stack trace mentions aircraft or helicopters or blimps, it's likely due to building a airport/helipad/depot outside of the central 25 tile area.
 
 ## Different symptom?
 
