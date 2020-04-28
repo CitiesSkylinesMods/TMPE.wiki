@@ -8,6 +8,12 @@ If you know of a broken asset that's not on the list, please let us know!!
 
 * [727-200 Freighter UPS](https://steamcommunity.com/sharedfiles/filedetails/?id=1562199538) - broken LOD aci followed by crash to dekstop
 
+### Vehicle LODs Turn White
+
+> It usually happens at night, when vehicle lights come on. This is caused by broken textures in the asset; the asset author will need to recreate their LOD.
+
+* [Retro Trains Pack - West Coast Freight](https://steamcommunity.com/sharedfiles/filedetails/?id=1397356782)
+
 ### Vehicle LODs Turn Black
 
 Troubleshooting guide: [[Shiny Black Vehicle LODs]]
