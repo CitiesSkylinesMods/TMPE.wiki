@@ -11,6 +11,6 @@ Some example editors that we recommend:
 * [TextMate](https://macromates.com/) (free or paid, Mac only)
 * [Visual Studio Code](https://code.visualstudio.com/) (free, cross-platform)
 
-These can be used to edit any of the `.txt`, `.md` and `.cs` files.
+These can be used to view and edit any of the `.txt`, `.md`, `.log`, `.csv`, `.xml` and `.cs` files.
 
-Note, however, they can't compile the source code to DLLs - you'll need an IDE for that, see: [[Dev Tools]]
+Note, however, they can't compile C# source code to DLLs - you'll need an IDE for that, see: [[Dev Tools]]
