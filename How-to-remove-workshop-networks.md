@@ -44,7 +44,7 @@ If your save game fails to load, due to missing networks...
 
 * Subscribe and enable the [Safenets](https://steamcommunity.com/sharedfiles/filedetails/?id=1620588636) mod.
     * This will overcome most issues with missing networks
-    * Specifically, it tries to fix: [[Simulation error: Object reference not set]] (the `RoadBaseAI.CanEnableTrafficLights` error)
+    * Specifically, it tries to fix: [[Simulation error Object reference not set]] (the `RoadBaseAI.CanEnableTrafficLights` error)
 * Subscribe and enable [Loading Screen Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=667342976) (LSM):
     * In it's mod options, enable the **Reporting** options and also the **Safe Mode** options
     * You might find this guide useful: [Finding Broken & Bloated Assets](https://steamcommunity.com/sharedfiles/filedetails/?id=1846793796) - it explains Loading Screen Mod quite well
