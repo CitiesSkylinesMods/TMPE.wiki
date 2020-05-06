@@ -13,7 +13,7 @@
 
 ### Code changes
 
-* [[Reviwing pull request using Visutal studio]]
+* [[Reviewing pull request using Visual studio]]
 * [[GitHub Clients]]
 * [[Dev Tools]]
 * [[Code style and naming]]
