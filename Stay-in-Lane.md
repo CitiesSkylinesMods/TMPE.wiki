@@ -1,10 +1,16 @@
+### Usage
 to use the stay-in-lane feature: Select the [[lane connectors]] tool, select a node and then press the stay-in-lane hotkey (Default Hotkey for stay in lane is `CTRL+S` but hotkey can be modified in options). This cycles trough s the following configurations:
     1. All lanes in both directions can go directly ahead only
     2. (2 way road only) Lanes in one direction go directly ahead, the other direction has it's connectors removed
     3. (2 way road only) Like 2 above, but with the opposite direction
     4. All lane connections are removed
 
-The pictures bellow show several scenarios in which stay in lane is applicable:
+### limitation
+Only nodes with 4 or less segments are supported. 
+
+### Application:
+
+The pictures bellow show several scenarios in which stay in lane is applicable. :
 
 ### Node with two segments:
 ![Screenshot (1018)](https://user-images.githubusercontent.com/26344691/81157548-c10a6280-8f8f-11ea-9cc3-c1d1888ee741.png)
