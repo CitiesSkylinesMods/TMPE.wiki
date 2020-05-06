@@ -24,6 +24,9 @@ The pictures bellow show several scenarios in which stay in lane is applicable. 
 ### highway ramps:
 ![Screenshot (1019)](https://user-images.githubusercontent.com/26344691/81158989-2f9bf000-8f91-11ea-9104-7830723b0628.png)
 
+### highway roundabout Overpass
+![Screenshot (1023)](https://user-images.githubusercontent.com/26344691/81160116-60c8f000-8f92-11ea-9c8b-f4675e6395bc.png)
+
 ### Connected from inner side 
 ![Screenshot (1028)](https://user-images.githubusercontent.com/26344691/81159446-a33dfd00-8f91-11ea-9dd0-e405d5c9e893.png)
 
