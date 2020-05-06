@@ -149,5 +149,5 @@ Bulk applicators:
 Bulk applicators:
 
 * **Ctrl + Click a junction node** - apply default timed traffic light sequence
-    * Junction must have at least 3 exit roads for this to work
+    * Junction must have at least 2 entry roads and 2 exit roads for this to work
     * The generated sequence is editable, just like all timed traffic lights
