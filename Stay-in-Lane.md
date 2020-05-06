@@ -15,5 +15,11 @@ The pictures bellow show several scenarios in which stay in lane is applicable:
 ### Alley to main road/highway intersection:
 ![Screenshot (1025)](https://user-images.githubusercontent.com/26344691/81158612-d2a03a00-8f90-11ea-9405-10afd8e7ee07.png)
 
+### highway ramps:
+![Screenshot (1019)](https://user-images.githubusercontent.com/26344691/81158989-2f9bf000-8f91-11ea-9104-7830723b0628.png)
+
+### Connected from inner side 
+![Screenshot (1028)](https://user-images.githubusercontent.com/26344691/81159446-a33dfd00-8f91-11ea-9dd0-e405d5c9e893.png)
+
 
 
