@@ -114,12 +114,7 @@ Basic applicators:
 
 Bulk applicators:
 
-> Note: We will soon (likely v11.2.0) be changing `Shift + S` to something different.
-
-* **Shift + S** - cycles through **Stay on lane** configurations (only on non-junction nodes):
-    1. All lanes in both directions can go directly ahead only
-    2. Lanes in one direction go directly ahead, the other direction has it's connectors removed
-    3. Like 2 above, but with the opposite direction
+* **Control + S** - cycles through [[Stay on lane]] configurations (now applicable to junctions as well).
 
 ### [[Priority Signs]]
 
@@ -144,8 +139,8 @@ Basic applicators:
 
 Bulk applicators:
 
-* **Control + Click a junction** - auto-configure junction
-* **Control + Shift + Click a junction/route** - auto-configure all junctions along the route
+* **Control + Click a junction** - quicl setup [[high priority road]] for one junction.
+* **Control + Shift + Click a road** - quick setup of [[high priority road]] traffic rules on a road
 
 ### [[Timed Traffic Lights]]
 
