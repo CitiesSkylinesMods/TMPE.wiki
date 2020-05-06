@@ -1,5 +1,5 @@
 ![Screenshot (1029)](https://user-images.githubusercontent.com/26344691/81164743-87d6f000-8f99-11ea-840f-fa8456b22841.png)
-> Note: A very similar feature exists to [[Setup Roundabout]]
+> Note: A very similar feature exists to [[Quick Setup Roundabout]]
 
 In real world when an alley joins a main road the central barrier remain unbroken (as in picture above). TMPE can functionally simulate this by setting the following traffic rules:
 * ban pedestrian crossing on the main road
