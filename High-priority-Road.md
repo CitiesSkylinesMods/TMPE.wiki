@@ -32,7 +32,9 @@ TMPE has bulk edit shortcuts that can apply all the rules above with one click i
 
 Note that in addition to all the rules discussed before, the incoming ramp (see red arrow) does NOT yield or keep clear of the main road. This only happens if [[lane arithmetic]] is observed. It would be fitting to use [[lane connectors]] [[stay in lane]] as well to get the lane connections show in the screenshot.
 
-
+### Notes:
+- High priority road feature bans left turn and pedestrian crossing. This can make it impossible for cars and pedestrians to get around. be careful not to cut your city in half. Always make sure there are collector roads attached to your high priority road every now and then that allows pedestrian crossing and left turn.
+- the road with continues junction median in the first screen shot is from [this asset](https://steamcommunity.com/sharedfiles/filedetails/?id=1319965985&searchtext=continues+junction+median)
 
 
 
