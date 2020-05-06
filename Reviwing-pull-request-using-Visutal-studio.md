@@ -1,5 +1,5 @@
 ![Screenshot (749)](https://user-images.githubusercontent.com/26344691/81138210-05830780-8f6a-11ea-9f08-8101a5bab189.png)
-Github web interface or Github desktop have very limited features for a code review making it very difficult to understand the code in Pull Request. Using IDE like Visual studio to perform the code review can make it much easier to follow the code. 
+Github web interface or Github desktop have very limited features for code review making it very difficult to understand the code in Pull Request. Using IDE like Visual studio to perform the code review can make it much easier to follow the code. 
 
 [these instructions](https://github.com/CitiesSkylinesMods/TMPE/blob/master/docs/BUILDING_INSTRUCTIONS.md) explain in detail hwo to setup your IDE and several ways to clone and build a copy of TMPE repo. The instructions bellow focus on review code using Visual studio and assumes you already have setup you Visual studio environment.
 
