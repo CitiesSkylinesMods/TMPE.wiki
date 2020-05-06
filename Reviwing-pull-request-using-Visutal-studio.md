@@ -4,7 +4,8 @@ Github web interface or Github desktop have very limited features for a code rev
 [these instructions](https://github.com/CitiesSkylinesMods/TMPE/blob/master/docs/BUILDING_INSTRUCTIONS.md) explain in detail hwo to setup your IDE and several ways to clone and build a copy of TMPE repo. The instructions bellow focus on review code using Visual studio and assumes you already have setup you Visual studio environment.
 
 ### Clone source code
-1- Go to TMPE source code : https://github.com/CitiesSkylinesMods/TMPE
+1- Go to TMPE source code : https://github.com/CitiesSkylinesMods/TMPE 
+if you are reviewing code from a fork go to the fork url instead.
 2- click the green "clone or download button" 
 ![Screenshot (910)](https://user-images.githubusercontent.com/26344691/81138024-3dd61600-8f69-11ea-865f-a95c68e0f1f1.png)
 3- click "Open in visual studio"
@@ -21,7 +22,9 @@ To open a pull request for review follow the steps bellow (pay attention to the 
 3- click the fork icon (C) and then choose `krzychu124/cities-Skylines-Traffic-Manager-President-Edition` (or `CitiesSkylines_TMPE`) from the drop down (D). If the pull request is from any other fork choose the appropriate fork name from the drop down.
 4- click on a pull request
 ![Screenshot (748)](https://user-images.githubusercontent.com/26344691/81138232-129ff680-8f6a-11ea-8efa-7d425cad96c6.png)
-5- 
+
+Now you should be able to see a list of file changes. ![Screenshot (1008)](https://user-images.githubusercontent.com/26344691/81146418-e9d72b80-8f80-11ea-854a-186623996fa7.png)
+double click on a file to view diff or right click for more options (C). click on the chat icon (B) to see chat message but it is better to view the chat in github (A). to checkout the code checkout the displayed branch name (D).
 
 ### Work around Visual studio bug
 ![Screenshot (757)](https://user-images.githubusercontent.com/26344691/81138234-129ff680-8f6a-11ea-90da-ef653b4fc140.png)
