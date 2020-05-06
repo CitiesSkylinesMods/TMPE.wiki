@@ -20,7 +20,7 @@ if you are reviewing code from a fork go to the fork url instead.
 
 To open a pull request for review follow the steps bellow (pay attention to the red letter markers in screenshot above):
 1.  Click on the github tab (B) or click on the github icon in the status bar (A) . Alternatively you can go to `menu bar-> View -> other windows-> github`.
-2.  see [Section bellew](https://github.com/CitiesSkylinesMods/TMPE/wiki/_new#work-around-visual-studio-bug) if you see error message "could not resolve a repository with the name TMPE"
+2.  see [Section bellew](https://github.com/CitiesSkylinesMods/TMPE/wiki/Reviwing-pull-request-using-Visutal-studio#work-around-visual-studio-bug) if you see error message "could not resolve a repository with the name TMPE"
 3.  click the fork icon (C) and then choose `krzychu124/cities-Skylines-Traffic-Manager-President-Edition` (or `CitiesSkylines_TMPE`) from the drop down (D). If the pull request is from any other fork choose the appropriate fork name from the drop down.
 4.  click on a pull request
 ![Screenshot (748)](https://user-images.githubusercontent.com/26344691/81138232-129ff680-8f6a-11ea-8efa-7d425cad96c6.png)
