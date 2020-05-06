@@ -72,11 +72,7 @@ Basic applicators:
 
 Bulk applicators:
 
-* [[Stay In Lane]]
-* **Control+S** - cycles through **Stay on lane** configurations:
-    1. All lanes in both directions can go directly ahead only
-    2. Lanes in one direction go directly ahead, the other direction has it's connectors removed
-    3. Like 2 above, but with the opposite direction
+* [[Stay In Lane]] (hot key is **Control+S**)
 
 ### Refresh
 
