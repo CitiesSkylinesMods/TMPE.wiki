@@ -79,7 +79,7 @@ Basic applicators:
 * **Click a spot/sign** - change sign (Priority > Yield > Stop > back to Priority...)
 * **Shift + Click a spot/sign** - change sign and apply to whole route
 
-Bulk applicators:
+[[High priority road ]] Bulk applicators:
 
 > These automatically apply priority signs, junction restrictions and lane arrows where:
 >  
