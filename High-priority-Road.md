@@ -20,6 +20,14 @@ TMPE has bulk edit shortcuts that can apply all the rules above with one click i
 ![Screenshot (992)](https://user-images.githubusercontent.com/26344691/81174381-69c5bb80-8faa-11ea-9eb5-a512e1e5c0f9.png)
 
 ## Applications:
+The image bellow shows 3 applications of High priority road. Clicking on each of the letters gives you more information about that setup.
+
+[![69380638-8ea7ca00-0cbb-11ea-8d89-89d62ceac560](https://user-images.githubusercontent.com/26344691/81378587-34d37900-9110-11ea-901c-a046c6f1beec.png)]()
+[![Screenshot A3](https://user-images.githubusercontent.com/26344691/81378583-33a24c00-9110-11ea-9278-9e85cabee65d.png)]()
+[![screenshot A4](https://user-images.githubusercontent.com/26344691/81378585-343ae280-9110-11ea-8118-df9b4e03f80a.png)]()
+
+
+
 1. alley joins a main road (see screenshot above).
 
 ### Warning: You will need a collector road
