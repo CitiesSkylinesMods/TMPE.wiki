@@ -44,7 +44,7 @@ Now cars can use the collector road to take the far turn and pedestrians can use
 ![Screenshot (1032)](https://user-images.githubusercontent.com/26344691/81173896-71389500-8fa9-11ea-8e05-0fcb2eee9993.png)
 
 ### 3. highway/roundabout overpass
-![Screenshot (1031)](https://user-images.githubusercontent.com/26344691/81173121-384bf080-8fa8-11ea-943d-157863f9f205.png)
+![Screenshot (1030)](https://user-images.githubusercontent.com/26344691/81167529-0766be00-8f9e-11ea-9692-f7362471a2a9.png)
 
 Note that in addition to all the rules discussed before, the incoming ramp (see red arrow) does NOT yield or keep clear of the main road. This only happens if [[lane arithmetic]] is observed. It would be fitting to use [[lane connectors]] [[stay in lane]] as well to get the lane connections show in the screenshot.
 
