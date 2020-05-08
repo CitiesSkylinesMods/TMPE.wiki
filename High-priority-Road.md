@@ -22,13 +22,13 @@ TMPE has bulk edit shortcuts that can apply all the rules above with one click i
 ## Applications:
 The image bellow shows 3 applications of High priority road. Clicking on each of the letters gives you more information about that setup.
 
-[![69380638-8ea7ca00-0cbb-11ea-8d89-89d62ceac560](https://user-images.githubusercontent.com/26344691/81378587-34d37900-9110-11ea-901c-a046c6f1beec.png)]()
+[![69380638-8ea7ca00-0cbb-11ea-8d89-89d62ceac560](https://user-images.githubusercontent.com/26344691/81378587-34d37900-9110-11ea-901c-a046c6f1beec.png)](./1-alley-joins-a-main-road-see-screenshot-above)
 [![Screenshot A3](https://user-images.githubusercontent.com/26344691/81378583-33a24c00-9110-11ea-9278-9e85cabee65d.png)]()
 [![screenshot A4](https://user-images.githubusercontent.com/26344691/81378585-343ae280-9110-11ea-8118-df9b4e03f80a.png)]()
 
 
 
-1. alley joins a main road (see screenshot above).
+### 1. alley joins a main road (see screenshot above).
 
 ### Warning: You will need a collector road
 Be careful not cut your city in half. For example in the screenshot bellow if you set the highlighted road as high priority road, cars to the south (notice the compass in the image) of the main road cannot go west and cars to the north of the main road cannot go east. Also pedestrians cannot cross the highlighted main road. 
@@ -44,10 +44,10 @@ At the intersection of the collector road and main road, remember to remove high
 
 Now cars can use the collector road to take the far turn and pedestrians can use it to cross to the other side.
 
-2. Split road (Fork- Y junction):
+### 2. Split road (Fork- Y junction):
 ![Screenshot (1032)](https://user-images.githubusercontent.com/26344691/81173896-71389500-8fa9-11ea-8e05-0fcb2eee9993.png)
 
-3. highway/roundabout overpass
+### 3. highway/roundabout overpass
 ![Screenshot (1031)](https://user-images.githubusercontent.com/26344691/81173121-384bf080-8fa8-11ea-943d-157863f9f205.png)
 
 Note that in addition to all the rules discussed before, the incoming ramp (see red arrow) does NOT yield or keep clear of the main road. This only happens if [[lane arithmetic]] is observed. It would be fitting to use [[lane connectors]] [[stay in lane]] as well to get the lane connections show in the screenshot.
