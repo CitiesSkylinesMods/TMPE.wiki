@@ -51,5 +51,5 @@ A: allocating dedicated turning lane will cause most cars to drive on the inner 
 A: High priority road feature looks at the road's width/lanes in order to decided which road is high priority and which road is alley. if all the roads are the same size, high priority road gets confused as to which road is the main road. Coming soon: When setting up high priority road along a route, The highlighted path is considered high priority. 
 </details>
 <details><summary>Q: How did you create the continues junction median in the screenshot?</sumarry>
-- the road with continues junction median in the first screen shot is from [this asset](https://steamcommunity.com/sharedfiles/filedetails/?id=1319965985&searchtext=continues+junction+median). I am also working on a future mod to do this automatically on vanilla roads.</summary>
+- the road with continues junction median in the first screen shot is from [this asset](https://steamcommunity.com/sharedfiles/filedetails/?id=1319965985&searchtext=continues+junction+median). I am also working on a future mod to do this automatically on vanilla roads.</details>
 
