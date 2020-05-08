@@ -7,11 +7,12 @@ In real world when an alley joins a main road the central barrier remain unbroke
 * cars entering the main road shall yield.
 * no left turns from/into the alleys.
 
-## Shortcut:
+## How to use:
 TMPE has bulk edit shortcuts that can apply all the rules above with one click in the [[Priority Signs]]. You can modify what traffic rules are influenced by bulk edit in [[Policies]] [[settings]]: 
 * Hold `Control` to see all relevant traffic rules in overlay.
 * `Control+Click` to setup high priority rules to one junction
 * `Control+Shift+Click` same as `Control+Click` but applies to rules to all nodes along a straight road.
+* Alternatively you can use the [[Road Info Panel]] for more control.
 
 ## How rules are applied at road's end
 `Shift+click` short cut - which sets up priority signs - can mess up your roundabout if its resides at road's end.
