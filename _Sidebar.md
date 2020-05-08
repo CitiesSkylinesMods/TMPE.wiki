@@ -17,6 +17,7 @@
 
 * [[Shortcuts]]
 * Road & Rail:
+    * [[Road Selection Panel]]
     * [[Parking Restrictions]]
     * [[Speed Limits]]
     * [[Vehicle Restrictions]]
