@@ -12,7 +12,7 @@ TMPE has bulk edit shortcuts that can apply all the rules above with one click i
 * Hold `Control` to see all relevant traffic rules in overlay.
 * `Control+Click` to setup high priority rules to one junction
 * `Control+Shift+Click` same as `Control+Click` but applies to rules to all nodes along a straight road.
-* Alternatively you can use the [[Road Info Panel]] for more control.
+* Alternatively you can use the [[Road Selection Panel]] for more control.
 
 ## How rules are applied at road's end
 `Shift+click` short cut - which sets up priority signs - can mess up your roundabout if its resides at road's end.
