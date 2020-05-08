@@ -20,9 +20,9 @@ TMPE has bulk edit shortcuts that can apply all the rules above with one click i
 ![Screenshot (992)](https://user-images.githubusercontent.com/26344691/81174381-69c5bb80-8faa-11ea-9eb5-a512e1e5c0f9.png)
 
 ## Applications:
-The image bellow shows 3 applications of High priority road. Clicking on each of the letters gives you more information about that setup.
+The image bellow shows 3 applications of High priority road. Clicking on each part of the Junctions bellow gives you more information about that setup.
 
-[![![screenshot B2](https://user-images.githubusercontent.com/26344691/81387797-f8a81480-911f-11ea-87e8-8b5c29ea94b9.png)](./High-priority-Road#1-alley-joins-a-main-road-see-screenshot-above)[![screenshot B3](https://user-images.githubusercontent.com/26344691/81387796-f8a81480-911f-11ea-95f8-08e418cf6cc2.png))](./High-priority-Road#2-split-road-fork--y-junction)[![screenshot A4](screenshot B4](https://user-images.githubusercontent.com/26344691/81387792-f80f7e00-911f-11ea-9fec-97ff32394a17.png)](./High-priority-Road#3-highwayroundabout-overpass)
+[![screenshot B2](https://user-images.githubusercontent.com/26344691/81387797-f8a81480-911f-11ea-87e8-8b5c29ea94b9.png)](./High-priority-Road#2-split-road-fork--y-junction)[![screenshot B3](https://user-images.githubusercontent.com/26344691/81387796-f8a81480-911f-11ea-95f8-08e418cf6cc2.png)](./High-priority-Road#1-alley-joins-a-main-road-see-screenshot-above)[![screenshot B4](https://user-images.githubusercontent.com/26344691/81387792-f80f7e00-911f-11ea-9fec-97ff32394a17.png)](./High-priority-Road#3-highwayroundabout-overpass)
 
 ### 1. alley joins a main road (see screenshot above).
 
