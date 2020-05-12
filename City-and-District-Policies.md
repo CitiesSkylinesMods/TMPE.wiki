@@ -174,9 +174,9 @@ The [vanilla game and DLC policies](https://skylines.paradoxwikis.com/Policies) 
 
 Info views:
 
-* [[Public Transport]]
-* [[Traffic]]
-* [[Traffic Routes]]
+* [Public Transport](./Public-Transport-Info-View)
+* [Traffic](./Traffic-Info-View)
+* [Traffic Routes](./Traffic-Routes-Info-View)
 
 Mods:
 
