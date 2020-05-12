@@ -94,6 +94,9 @@ The [vanilla game and DLC policies](https://skylines.paradoxwikis.com/Policies) 
     * 20% more visitors to park area
 * **Advertisement campaign (Varsity)** (Campuses in Campus DLC)
     * Draws 20% more visitors to arenas on campus
+* **Airplane Tours** (Sunset Harbor DLC)
+    * Increases entertainment and city attractiveness
+    * Likely to pull in more tourists, also more leisure travel.
 * **Anti-Slip Studs** (Winter maps in Snowfall DLC)
     * Less elderly injuries = fewer ambulances/hearses
 * **Automated toll**
@@ -152,6 +155,8 @@ The [vanilla game and DLC policies](https://skylines.paradoxwikis.com/Policies) 
     * See also: [[Road Conditions]]
 * **Student Healthcare** (Campus areas in Campus DLC)
     * Slightly better health = fewer ambulances/hearses
+* **Tourist Travel Card** (Sunset Harbor DLC)
+    * The city will receive 8% more tourists. 
 * **VIP** (Natural Disasters DLC)
     * Limits emergency shelter use to local cims
 
