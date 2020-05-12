@@ -24,9 +24,7 @@ Then right-click `Cities` and choose **Show Package Options** (Yosemite users: C
 
 **On Linux:**
 
-It's probably in `~/.config/unity3d/Colossal Order/Cities: Skylines/TMPE.log`
-
-_If not, please let us know where it is!_
+> `~/.local/share/Steam/steamapps/common/Cities_Skylines/Cities_Data/TMPE.log`
 
 ## Sharing
 
