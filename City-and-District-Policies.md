@@ -1,6 +1,6 @@
-> Article verified: February 2020
+> Article verified: May2020 TM:PE 11.5.0
 
-> Looking for TM:PE settings? See: [[Policies]]
+> Looking for the TM:PE features? See: [[Policies]] [[Settings]] and/or [[Vehicle Restrictions]].
 
 # Overview
 
