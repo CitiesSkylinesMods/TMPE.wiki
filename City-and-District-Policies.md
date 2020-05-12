@@ -51,7 +51,7 @@ The [vanilla game and DLC policies](https://skylines.paradoxwikis.com/Policies) 
 
 ## Services
 
-> These affect services directly, although their effect is often minimal.
+> These affect services directly, although their effect on traffic is often minimal.
 
 * **Automated Sorting** (Industries DLC)
     * Increase mail capacity by 20%
