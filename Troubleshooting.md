@@ -1,4 +1,4 @@
-> Verified: February 2020 - TM:PE 11.0
+> Verified: May 2020 - TM:PE 11.5.0
 
 Solutions to some common problems are listed below.
 
@@ -6,27 +6,18 @@ Solutions to some common problems are listed below.
 
 ## Known bugs
 
-> **If you are getting this error:**
->  
-> ```
-> Simulation error: Object reference not set to an instance of an object
-> at TransportStationAI.IsIntercity () <0x0019f>
-> ```
->  
-> Use **[IsIntercity Fix](https://steamcommunity.com/sharedfiles/filedetails/?id=2037862156) mod** to fix it for all old assets! CO are aware and will fix it in next game patch. It is due to bug in base game when it encouters old workshop assets; the mod is a temporary fix for the game bug.
-
-
 We have replicated the following bugs and have temporary workarounds:
 
-* [#277](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/277) (vanilla game bug): Vehicles despawning near recently altered roads or rails
+* [#277](https://github.com/CitiesSkylinesMods/TMPE/issues/277) (vanilla game bug): Vehicles despawning near recently altered roads or rails
     * Caused by a [bug in vanilla game](https://forum.paradoxplaza.com/forum/index.php?threads/cities-skylines-steam-vibrating-node-replicable-bug.1187861/) which CO are investigating
-    * See: [[How to remove ghost nodes and broken nodes]]
-* [#273](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/273) (vanilla game bug): Tourists unable to leave via 2-way outside connections
+    * How to fix - see: [[How to remove ghost nodes and broken nodes]]
+* [#273](https://github.com/CitiesSkylinesMods/TMPE/issues/273) (vanilla game bug): Tourists unable to leave via 2-way outside connections
     * Try the [Crazy Tourists Fix](https://steamcommunity.com/sharedfiles/filedetails/?id=1759269367) mod
 
 We are seeking more savegames / log files to try and replicate the following bug(s):
 
-* [#244](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/244): Changing roads (adding junctions, upgrading, etc) breaks nearby transport routes.
+* [#817](https://github.com/CitiesSkylinesMods/TMPE/issues/817) (Linux/Mac): Game crashes while loading, or stuck on pause after loading.
+* [#244](https://github.com/CitiesSkylinesMods/TMPE/issues/244): Changing roads (adding junctions, upgrading, etc) breaks nearby transport routes. We have some reports that Network Extensions 2 might be the cause.
 
 ## General
 
@@ -151,5 +142,5 @@ These issues should now be fixed (if not, let us know):
 * [[Options screen showing wrong options for selected mod]]
 * [[Industry resources collection and delivery issues]]
 * [[Bulldozing road causes vehicles to despawn nearby]]
-* [#259](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/259): "Looking for parking" infinite loop / vehicle stuck in road looking for parking
-* [#225](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/225): Lane changes at toll booths
+* [#259](https://github.com/CitiesSkylinesMods/TMPE/issues/259): "Looking for parking" infinite loop / vehicle stuck in road looking for parking
+* [#225](https://github.com/CitiesSkylinesMods/TMPE/issues/225): Lane changes at toll booths
