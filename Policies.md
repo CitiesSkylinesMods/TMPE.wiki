@@ -77,7 +77,7 @@ These policies set city-wide default customisations. Most of them can be overrid
 
 * Enforce correct merging/splitting rules on all highway roads
     * See: [[Highway Junction Rules]]
-* Override any junction with [[Lane Connector]] tool
+* Override any junction with [[Lane Connectors]] tool
 
 #### Heavy trucks prefer outer lanes on highways
 
