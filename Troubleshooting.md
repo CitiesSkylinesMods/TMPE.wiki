@@ -66,7 +66,7 @@ We are seeking more savegames / log files to try and replicate the following bug
 * [[Simulation error Division by zero]]
 * [[Simulation error EndDeserialize(GameAreaManager) tag mismatch]]
 * [[Simulation error Object reference not set]] (`RoadBaseAI.CanEnableTrafficLights`)
-* [[Simumation failed Deserialisation tag mismatch]]
+* [[Simulation failed Deserialisation tag mismatch]]
 * [[System.ArgumentNullException '' with 1 arguments]]
 * [[System.IO.IOException]] which might be shown as:
     * `System.IO.IOException: Sharing violation`
