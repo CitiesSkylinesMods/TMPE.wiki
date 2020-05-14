@@ -1,20 +1,23 @@
-> Article Verified: February 2020
+> Article Verified: May 2020 - TM:PE 11.5.0
 
-This guide covers **passenger, sightseeing tour, and evacuation bus** services in your city, and looks at how to optimise them using a mixture of TM:PE, vanilla game and DLC features.
+This guide covers the **passenger, sightseeing tour, and evacuation bus** services in your city, and looks at how to optimise them using a mixture of TM:PE, vanilla game and DLC features.
 
 ## Overview
 
-Busses are an important component of any public transport system becuase they are extremely flexible, both in terms of capacity and routing.
+Buses are an important component of any public transport system becuase they are extremely flexible, both in terms of capacity and routing.
 
-In Cities: Skylines, there are three main types of bus:
+> Trivia: [Is it 'Buses' or 'Busses'?](https://www.merriam-webster.com/words-at-play/plural-of-bus)
+
+In Cities: Skylines, there are four main types of bus:
 
 * **Passenger bus** - used by cims and tourists to travel around the city
     * A biofuel bus is just a normal bus that's quieter and more efficient
     * The "School bus" is just a normal passenger bus with a distinctive design
-* **Sightseeing bus** - used by tourists to travel to city attractions (requires Park Life DLC)
-* **Evacuation bus** - used by cims and tourists to travel to emergency shelters (requires Natural Diasters DLC)
+* **Trolleybus** - similar to a bus, can only use roads with overhead wires (Sunset Harbor DLC)
+* **Sightseeing bus** - used by tourists to travel to city attractions (Park Life DLC)
+* **Evacuation bus** - used by cims and tourists to travel to emergency shelters (Natural Diasters DLC)
 
-All busses share some common features:
+All buses share some common features:
 
 * They spawn from a depot and then travel to their bus route
 * They visit each stop on the route in turn, and keep doing that until the end of their shift
@@ -22,82 +25,94 @@ All busses share some common features:
 
 ## Depots
 
-Depots are special buildings which spawn busses. There are three main types, corresponding to the three types of bus:
+Depots are special buildings which spawn buses. There are four main types, corresponding to the three types of bus:
 
-* **Bus and biofuel bus depots** spawn passenger busses
+* **Bus and biofuel bus depots** spawn passenger buses
     * The biofuel depot is just a normal depot that's quieter and more efficient
+* **Trolleybus depots** spawn passenger trolleybuses
+    * The entire route must have overhead wires connecting to the depot
+    * The depot is treated as teh first stop on the route
 * **Sightseeing bus depots** spawn sightseeing busses
 * **Emergency shelters** spawn evacuation busses
-    * The shelter is treated as the first stop on the evacuation bus route
+    * The shelter is treated as the first stop on the route
 
-Busses will always spawn from the depot nearest the first stop on their route.
+Buses will always spawn from the depot nearest the first stop defined on the route. However, once spawned the bus will choose and travel to a random stop on the line (this helps spread out buses at the start of a shift).
 
 ## Routes
 
-Busses loop around a predefined bus route consisting of two or more bus stops, visiting each stop in turn.
+_In this guide, _routes_ means _transport lines_ (not the 'journeys' shown in Traffic Routes info view)._
 
-The route is defined by the order in which you define stops on that route. The last stop must always connect back to the first stop, to ensure the route is a loop. Between each stop the pathfinder finds the best route to the next stop. You can drag stops to move them, or right-click to delete them.
+Buses loop around a predefined route consisting of two or more stops, visiting each stop in turn.
+
+The last stop must always connect back to the first stop, ensuring the route forms a loop. Between each stop the pathfinder finds the best route to the next stop.
+
+> Tip: When editing routes, you can drag stops to move them or right-click to delete them.
 
 Routes have several settings which you can customise:
 
-* **Line color** - Most bus vehicles will change color to match the line color
-* **Type of bus** - The model of bus to use; only one can be chosen per route
+* **Line color** - Most vehicles will change color to match the line color
+* **Type of bus** - Specifies which specific type of bus to use for a given route
 * **Number of busses** - Determined by number of stops, line budget and day/night budgets
-* **Day vs. Night** - A route can operate during daytime, nighttime or both
-
-> Tip: You can use [IPT](https://steamcommunity.com/sharedfiles/filedetails/?id=928128676) or [TLM](https://steamcommunity.com/sharedfiles/filedetails/?id=1312767991) mod (only one, not both) if you need more advanced customisation options.
+* **Day vs. Night** - A route can operate during day, night or both
 
 To customise a route:
 
-* Open **Info Views > Transport Routes** and click the magnifying glass on the bus row
+* Open **Info Views > Transport Routes** and click the magnifying glass on the relevant row
 * Alternatively, click any bus on the road and choose **Line Details** from it's info panel
 
 Note that on the line details screen, you can click individual stops to see more information about them and even rename them.
 
+> **Mods:** Y[IPT](https://steamcommunity.com/sharedfiles/filedetails/?id=928128676) or [TLM](https://steamcommunity.com/sharedfiles/filedetails/?id=1312767991) (only one, not both) provide more advanced route customisation options.
+
 ## Desirable routes
 
-Differnet types of bus service have different definitions of "desirable route":
+Differnet types of bus have different definitions of "desirable route", which in turn determines their popularity:
 
-* Passenger busses should take cims to and from work and shops, and/or connect to other stations (train, metro, etc.)
-    * The [[Public Transport Info View]] shows buildings that are difficult to reach via public transport
-    * Click those buildings and open their [[Traffic Routes Info View]] to find out where cims were travelling from/to
-* Sightseeing busses should help tourists travel between beauty spots in your city
-    * Use the Tourism Info View to find beauty spots
-    * Don't forget to link to some stations where tourists enter and leave the city
-* Evacuation busses should stop near areas where there will be lots of cims
-    * Cims near the shelter will just walk, so no need for stops near the shelter
+#### Passenger bus/trolleybus (residents and tourists):
 
-Tips:
+* Travel between home, work, shops and leisure
+* Connect to other transport routes (bus, train, ferry, etc)
+    * Don't forget to link to stations where tourists enter/leave the city
+* Ideally have two routes along the same path, but going in different directions
+    * Example: Cim travels from home to work, and then from work to home
+* The [[Public Transport Info View]] shows buildings that are difficult to reach via public transport
+* The [[Traffic Routes Info View]] helps find where cims are travelling to
 
-* For passenger busses, it's often advantageous to have two routes along the same path, but going in different directions.
-* Encourage cims to use the bus (and other public transport) by creating shortcut pedestrian paths between bus stops and densely populated and/or often visited areas.
+#### Sightseeing busses (tourists):
+
+* Travel between beauty spots in your city
+* The Tourism Info View shows beauty spots
+
+#### Evacuation busses:
+
+* Collect cims from high population areas
+* Cims near the shelter can walk to shelter; no need for stops near the shelter
+
+> Tip: Use pedestrian/boke paths to create shortcuts for pedestrians and cyclists to reach stops more quickly.
 
 ## Bus jams
 
 > This issue does not apply to evacuation busses, because thier depot (the emergency shelter) only serves a single route.
 
-Passenger and sightseeing bus depots can service multiple bus routes, and each route can have multiple busses on it, so there is a risk of "bus jams" if multiple busses are spawning (or returning) at the same time; the depot can become jammed with busses.
+Passenger and sightseeing bus depots can service multiple bus routes, and each route can have multiple busses on it, so there is a risk of "bus jams" at the start/end of shifts; the depot can become jammed with busses.
 
 There are several ways to overcome such issues:
 
 * Use bus lanes to prevent other road vehicles from delaying busses
-* Build more depots so that differnet routes will use different depot
-* Use mods like [Customize It Extended](https://steamcommunity.com/sharedfiles/filedetails/?id=1806759255) to limit the number of vehicles the depot can spawn, forcing routes to get busses from multiple depots
-* Use [IPT](https://steamcommunity.com/sharedfiles/filedetails/?id=928128676) or [TLM](https://steamcommunity.com/sharedfiles/filedetails/?id=1312767991) mod (only one, not both) to specify which depot each route should use
+* Don't place the first stop of two or more lines in the same spot
+* Spread several depots around your city so they service different lines
+
+> **Mods:** [IPT](https://steamcommunity.com/sharedfiles/filedetails/?id=928128676) or [TLM](https://steamcommunity.com/sharedfiles/filedetails/?id=1312767991) (only one, not both) let you specify which depot to use per line. [Customize It Extended](https://steamcommunity.com/sharedfiles/filedetails/?id=1806759255) can limit the number of buses a depot can spawn.
 
 ## Bus lanes
 
 Bus lanes allow busses (and often taxis, emergency and service vehicles) to avoid getting stuck in traffic jams caused by other road vehicles. The vanilla game has several bus roads, and there are huge numbers of additional roads in the Steam Workshop.
 
-You will sometimes find cars and trucks using bus lanes, particularly near junctions where they might use them as a turning lane; this can disrupt your bus services. To fix that, you can **Ban private cars and trucks on bus lanes** in [[Policies]] settings.
+You will sometimes find cars and trucks using bus lanes, particularly near junctions where they use them as a turning lane; this can disrupt your bus services. To fix that, you can **Ban private cars and trucks on bus lanes** in [[Policies]] settings.
 
-Routes between bus stops will generally prefer road-defined bus lanes over normal lanes, but will somtimes still use normal lanes if they provide a faster route. To fix that:
+Bus lanes are preferred when routing between spots on a bus route. However, if a normal lane provides a much faster/shorter alternative, the bus will use that lane instead. Use [[Vehicle Restrictions]] to discourage buses from using undesirable routes.
 
-* Use the [[Vehicle Restrictions]] tool to 'ban' busses from the normal lanes
-    * It doesn't actually ban them; it imposes a penalty that makes the lane look less desirable
-* Use the [[Speed Limits]] tool; the pathfinder prefers faster lanes more than slower lanes
-
-> Tip: You can use [[Vehicle Restrictions]] to turn any normal lane in to a pseudo bus lane by banning cars and trucks from that lane. Note, however, that the bus routes won't automatically be attracted to pseudo bus lanes like they would with real road-defined bus lanes.
+> Tip: [[Vehicle Restrictions]] can be used to create fake bus lanes (by bannig cars/trucks from a normal lane), however those lanes won't be seen as 'preferred' lanes like proper bus lanes; there's no guarantee that buses will use them.
 
 ## Lane changes
 
@@ -106,13 +121,13 @@ Busses will often need to change lanes several times to achieve the most direct 
 > ![Cumbersome bus route](https://i.imgur.com/3Boqd3y.png)
 > The bus travelling from A to B couldn't change lane, so it had to take a detour!
 
-If [[Lane Arrows]] are preventing passenger and sightseeing busses from taking a more direct route, you can enable **Busses may ignore lane arrows** in [[Policies]] settings; it allows those busses to ignore lane arrows at junctions so they have more freedom to change lanes.
+If [[Lane Arrows]] are causing problems, enable **Busses may ignore lane arrows** in [[Policies]] settings to make bus routing more flexible.
 
-For evacuation busses, you can enable **Evacuation busses may ignore traffic rules** in [[Policies]] settings. This causes evacuation busses to behave like [[Reckless Drivers]] that ignore lane arrows, priority signs, speed limits and even traffic lights - they'll do whatever it takes to reach the next stop as quickly as possible, even if there's collapsing buildings and destroyed roads!
+For evacuation buses, enabling **Evacuation busses may ignore traffic rules** in [[Policies]] settings makes them behave like [[Reckless Drivers]] that ignore lane arrows, priority signs, speed limits and even traffic lights - they'll do whatever it takes to save lives!
 
 You can also provide more places where vehicles can change lanes by adding additional nodes to your road network:
 
-* Add a junction by connecting a road to an existing road; this creates a junction node. Then delete the newly added road; the junction node turns in to a normal node.
+* Add a junction by connecting a road to an existing road; this creates a junction node. Then delete the newly added road; the junction node turns in to a normal node, where vehicles can change lane.
 * Alternatively, and more easily, install [Elektrix's Road Tools](https://steamcommunity.com/sharedfiles/filedetails/?id=1645781000) mod which includes a tool for adding nodes.
 * For more information on nodes, see: [[Nodes, Segments, Lanes]]
 
@@ -121,37 +136,31 @@ You can also provide more places where vehicles can change lanes by adding addit
 Sometimes busses need to turn around and travel back in the opposite direction. There's three ways they can do that:
 
 * At a junction that allows U-turns
-* Driving round the block or roundabout (going through several junctions)
+* Driving round the block or a roundabout (going through several junctions)
 * At the end of a cul-de-sac (dead-end road)
 
-If a bus finds itself on a long stretch of road that doesn't offer any of those turning points, it would potentially have to travel miles/kilometers until it finds one. So, if you notice your bus driving down a long road just to turn round and come back again, add a bit of extra road that allows it to turn around sooner and cut out that excessive journey.
+If a bus has to travel a long way to reach a turning point, it becomes less desirable due to increased travel time. Adding a suitable turning point will make the route shorter, which in turn will make the route more desirable.
 
 ## Waiting times
 
-If cims are left waiting at a bus stop for too long, the bus route will become less popular and cims will start finding alternative routes (often in their cars). To fix that:
+If cims have to wait a long time for the bus, or the bus route is slow at getting them to where they want to go, the popularity of the route will decrease; cims will then find alternatives - cars!
 
-* Optimise your routes using bus lanes and make sure there are enough places to change lanes
-* Delete any unnecessary stops along the route - you can use the Line Details screen to see how many cims are using each stop
+To fix that:
+
+* Reduce travel times with bus lanes, lane changing points and turning points
+* Use the Line Details screen to find under-used stops, then remove them
 * Add more busses to the route (increase budgets) to reduce waiting times
-* Maybe the route is too crowded - busses with bigger passenger capacity might help?
-* The [Real Time](https://steamcommunity.com/sharedfiles/filedetails/?id=1420955187) mod makes cims cancel their journey if the bus takes too long to arrive
-* The [Stops & Stations](https://steamcommunity.com/sharedfiles/filedetails/?id=1776052533) mod can be used to discourage cims from using busy stops
+* Maybe the bus is too crowded - use a bus with higher passenger capacity
 
-Likewise, if the bus just takes too long to get the cim to their destination (for example, due to lack of turning points or big traffic jams), that too will make the route less popular.
+> **Mods:** [Real Time](https://steamcommunity.com/sharedfiles/filedetails/?id=1420955187) causes cims to abandon trips that are taking too long. [Stops & Stations](https://steamcommunity.com/sharedfiles/filedetails/?id=1776052533) discourages cims from using overcrowded stops. [Anxiety Reducer](https://steamcommunity.com/sharedfiles/filedetails/?id=1766839841) reduces the rate at which cims get bored.
 
 ## Bus stations, terminals and hubs
 
-If you want to connect two or more bus routes, there's various ways you can achieve that...
+If you want to connect two or more routes, simply have stops on each route near or at the same location. Note, however, that the patfinder adds a small penalty when a cim or tourist has to change between routes.
 
-The most obvious way is to simply make multiple routes have a bus stop at the exact same place. While the passenger doesn't need to do any walking, it makes it really difficult for you to see which bus they are waiting for - which, in turn, makes it difficult spot stops with long waiting times.
+To remove that penalty, use a bus station building - cims can transfer between bus routes with practically no penalty.
 
-So, you could place several stops close to each other, but not directly on top of each other. This makes it much easier to see what bus cims are waiting for, but it adds some delay to their journeys and can get in the way of roadside parking or cycle lanes.
-
-Alternatively, you could make a custom bus station - several bus-only roads in parallel, maybe with bridges so the cims don't get run over trying to cross the bus roads. This separates out the bus stops from the main road network, and it's great if you like detailing as you can customise it any way you want. However, it also takes up a lot of space!
-
-If you want to shrink a bus station down to a smaller size, you can use bus terminals - buildings that contain several ready-made bus stops. The game has a strong prefernece for these buildings, as it allows cims to change between bus routes with minimal impact on the surrounding traffic.
-
-But what if they want to change from a bus line to some other type of public transport? That's where transport hubs come in - they are similar to a bus terminal, but they include other types of transport too, such as a ferry stop or train stop. Again, the game prefers these hubs because they separate route transfers away from surrounding traffic.
+If you want to transfer between different transport types (eg. bus and ferry), use a transport hub. These are essentially harbors or stations that have an integral bus station.
 
 ## Other guides
 
