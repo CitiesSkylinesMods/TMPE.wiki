@@ -1,14 +1,12 @@
-> Verified: February 2020 - TM:PE 11.0
+> Verified: May 2020 - TM:PE 11.5.0
 
 [[Settings]]: [[General]] | [[Gameplay]] | **Policies** | [[Overlays]] | [[Maintenance]] | [[Keybinds]]
 
 ## Overview
 
-Use these [[settings]] to set transport policies in your city.
+Use these [[settings]] to set transport and road customisation policies in your city.
 
-> Looking for list of traffic-affecting city policies? See: [[City and District policies]]
-
-Most of the policies can be overridden in-game using the [[Toolbar]], so essentially these policies set _what happens by default_ but you can change for specific junctions and roads if desired.
+These policies set city-wide default customisations. Most of them can be overriden for individual lanes, junctions and roads using the features of the [[Toolbar]].
 
 ## Settings
 
@@ -16,80 +14,79 @@ Most of the policies can be overridden in-game using the [[Toolbar]], so essenti
 
 #### Busses may ignore lane arrows
 
-* Sometimes lane arrows causes overly complex bus routes
-* Enable this option to allow more flexible routing of busses
-* For more information, see: [[Buses]]
+* Allow more flexible routing of busses
+    * See: [[Buses]]
 
 #### Vehicles may enter blocked junctions
 
-* Determines whether vehicles can enter blocked junctions
-* You can override the setting for each junction via [[Junction Restrictions]]
-* See: [[Enter Blocked Junctions]]
+* Reduce vehicle hesistation at all junctions
+    * See: [[Enter Blocked Junctions]]
+* Override any junction with [[Junction Restrictions]] tool
 
 #### Vehicles may do U-turns at junctions
 
-* Determines whether vehicles can do U-turns at junctions
-* You can override the setting for each junction via [[Junction Restrictions]]
-* See: [[U-Turns at Junctions]]
+* Allow vehicles to do u-turns at all junctions
+    * See: [[U-Turns at Junctions]]
+* Override any junction with [[Junction Restrictions]] tool
 
 #### Vehicles may turn at red traffic lights
 
-* Commonly known as "Turn on Red"
-* Determines if vehicles can make near-side turns at red traffic lights
-   * A near-side turn does not cut across traffic coming in the opposite direction
-   * If trafifc drives on the right, it's a right turn
-   * If traffic drives on the left, it's a left turn
-* You can override the setting for each junction via [[Junction Restrictions]]
+* Allow vehicles to do near-side turns at red traffic lights:
+   * Depending on which side traffic drives on, it can turn in that direction
+   * Example: If traffic drives on the left, it's a left turn
+* Override any junction with [[Junction Restrictions]] tool
 
 #### Also apply to left & right turns between one-way streets
 
-* Allows traffic to make far-side turns on red light, between one-way roads
-* If enabled:
-    * Cars can cut across oncoming traffic to turn on to a one-way street
+* Allows vehicles to do far-side turns at red traffic lights:
+    * Cars can cut across oncoming traffic to turn in to **one-way streets**
     * They must stop and wait for clear path before making the turn
-* This policy cannot be directly overriden in-game; it will apply to any junction that allows "Turn on Red"
+* Only applied for applicable junctions which allow 'turn at red traffic lights'
 
 #### Vehicles going straight on may change lanes at junctions
 
-* If enabled, vehicles driving straight on at a junction can change their lane during the maneuver
-* You can override this setting for each junction via [[Junction Restrictions]] or the [[Lane Connector]]
-* See: [[Lane Change at Junctions]]
+* Allows vehicles going straight ahead at a junction to switch lanes
+    * See: [[Lane Change at Junctions]]
+* Override any junction with [[Junction Restrictions]] or [[Lane Connector]] tools
 
 #### Vehicles follow priority rules at junctions with timed traffic lights
 
-* This can be used to make vehicles yield at unprotected turning lights.
-* See: [[Priority, Yield, Stop]] and [[Unprotected Turns]]
+* Makes vehicles yield at unprotected turning lights.
+* See: [[Priority Signs]] and [[Unprotected Turns]]
 
 #### Automatically add traffic lights if applicable
 
-* Enable or disable automatic traffic light creation at big junctions
-* You can override this setting for each junction using [[Traffic Lights]] tools.
+* Automatically add traffic lights to junctions with medium/large roads
+* Override any junction with [[Traffic Lights]] tools
 
 ### On Roads
 
 #### Vehicle restrictions aggression
 
-* Determines the pathfinding penalty incurred by [[Vehicle Restrictions]]
+* Set the pathfinding penalty incurred by [[Vehicle Restrictions]]
+    * Setting it too high can cause problems for traffic routing
 * See: [[Vehicle Restriction Aggression]]
 
 #### Ban private cars and trucks on bus lanes
 
-* When enabled, automatically restricts (deters) cars and vans from using bus lanes
-* You can override this setting for individual lanes using [[Vehicle Restrictions]]
-* For more information, see: [[Buses]]
+* Prevent cars and trucks from using bus lanes (even at junctions)
+    * See: [[Buses]]
+* If disabled: Override any bus lanes with [[Vehicle Restrictions]] tool
 
 #### Enable highway-specific lane merging/splitting rules
 
-* Applies correct lane changing rules to traffic joining or leaving highways
-* You can override individual junctions using the [[Lane Connector]]
-* See: [[Highway Junction Rules]]
+* Enforce correct merging/splitting rules on all highway roads
+    * See: [[Highway Junction Rules]]
+* Override any junction with [[Lane Connector]] tool
 
 #### Heavy trucks prefer outer lanes on highways
 
-* Enable this to encourage large trucks to stay in the outside lane on highways
-* See: [[Heavy Truck Highway Rules]]
+* Encourage large trucks to use outside lane on highways
+    * See: [[Heavy Truck Highway Rules]]
 
 ### In Case of Emergency
+
+_These settings apply during an evacuation. Fire, ambulance and police vehicles can always ingore traffic rules when responding to emergencies._
 
 #### Evacuation busses may ignore traffic rules
 
@@ -98,55 +95,81 @@ Most of the policies can be overridden in-game using the [[Toolbar]], so essenti
 
 ### Roundabouts
 
-> Experimental options likely to appear in v11.1 or v11.2; subject to change!
-
-These options configure the bulk applicator tool when applied to roundabouts.
+_These settings are applied when using [[Priority Signs]] quick fix shortcuts, or the roundabout button on [[Road Panel]]._
 
 #### Pedestrians shall not cross to the center of roundabout
 
-* If enabled, removes pedestrian crossings that connect to center of roundabout
-* You can override individual crossings using the [[Junction Restrictions]] tool
+* Removes pedestrian crossings that connect to center of roundabout
+* Override any junction with [[Junction Restrictions]] tool
 
 #### Pedestrians shall not cross the roads approaching the roundabout
 
-* If enabled, removes pedestrian crossings that cross roads entering or leaving the roundabout
-* You can override individual crossings using the [[Junction Restrictions]] tool
+* Removes pedestrian crossings that cross roads entering/leaving the roundabout
+* Override any junction with [[Junction Restrictions]] tool
 
 #### Stay in lane inside the roundabout
 
-* If enabled, forces traffic to not make lane changes inside the roundabout
-* TBC
+* Discourage vehicles from changing lanes in the roundabout
+* Override any junction/node with [[Lane Connectors]] tool
 
 #### Stay in lane on the roads approaching the roundabout
 
-* If enabled, lane changes are restricted on roads entering the roundabout
-    * This forces traffic to get in lane sooner, as it won't be able to change lane near the roundabout
-* TBC
+* Prevent lane changes at nodes close to the roundabout
+* Forces traffic to get in correct lane sooner
+* Override any junction/node with [[Lane Connectors]] tool
 
 #### Allocate dedicated exit lanes
 
-* If enabled, the outer lane of the roundabout is dedicated to leaving at the next exit
+* Dedicate outer lane of roundabout to traffic leaving at next exit
     * This improves lane utilisation and flow inside the roundabout
-* TBC
+* Override any junction/node with [[Lane Connectors]] tool
 
 #### Add priority signs on the roundabout junction
 
-* TBC
+* Vehicles in the roundabout have priority over vehicles entering the roundabout
+* Override any junction with [[Priority Signs]] tool
+
+### Priority roads
+
+_These settings are applied when using [[Priority Signs]] quick fix shortcuts._
+
+#### Allow pedestrian crossings on main road
+
+* Allows pedestrians to cross over the main road
+* If you disable it, remember to give them some alternate route across the road (bridge, traffic lights...)
+
+#### Allow cars to take far turn from/into main road (not recommended)
+
+* Allows cars to cut across oncoming traffic
+* If you disable it, make sure there are alternate routes so vehicles can reach their destination
+
+#### Allow cars on yield road to enter blocked main road
+
+* Allows cars entering via side roads that have Yield signs to enter blocked junctions
+* Helps to reduce delays for traffic on side-roads, but can impair main road traffic flow if roads are busy
+
+#### Use stop signs when entering main road
+
+* Makes vehicles stop and wait until it's safe before entering the main road
 
 ## FAQ
 
 #### Do these settings affect frame rate or cause lag?
 
-> * Not really. These policies just change default values of the various tools on the [[Toolbar]].
-> * For more information, see the FAQ section in the documentation for the tool associated with the option.
+> * Not directly; policies just change global defaults for the [[Toolbar]] tools.
+> * See documentation of each tool for specific details.
 
 #### What happens if I change the policies later in the game?
 
-> * If you have customised a road or junction in-game, then those specific customisations will remain in place.
-> * All other settings for the road or junction will change to reflect your new policy decisions.
+> * Roads, lanes and junctions that are using default values will be updated to the new policies
+> * However, custom settings (via [[Toolbar]]) will be retained
 
 ## See Also
 
-[TM:PE v10.x Wiki](https://tmpe.viathinksoft.com/wiki):
+Guides:
+
+* [[City and District policies]]
+
+[TM:PE v10.x Wiki](https://tmpe.viathinksoft.com/wiki) (old documentation):
 
 * [Policies & Restrictions options](https://tmpe.viathinksoft.com/wiki/index.php?title=Options#Policies_.26_Restrictions)
