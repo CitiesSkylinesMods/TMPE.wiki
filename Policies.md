@@ -95,7 +95,7 @@ _These settings apply during an evacuation. Fire, ambulance and police vehicles 
 
 ### Roundabouts
 
-_These settings are applied when using [[Priority Signs]] quick fix shortcuts, or the roundabout button on [[Road Panel]]._
+_These settings are applied when using [[Priority Signs]] quick fix shortcuts, or the roundabout button on Road Panel._
 
 #### Pedestrians shall not cross to the center of roundabout
 
