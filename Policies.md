@@ -47,7 +47,7 @@ These policies set city-wide default customisations. Most of them can be overrid
 
 * Allows vehicles going straight ahead at a junction to switch lanes
     * See: [[Lane Change at Junctions]]
-* Override any junction with [[Junction Restrictions]] or [[Lane Connector]] tools
+* Override any junction with [[Junction Restrictions]] or [[Lane Connectors]] tools
 
 #### Vehicles follow priority rules at junctions with timed traffic lights
 
