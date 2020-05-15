@@ -50,7 +50,7 @@ Install the **[Watch It](https://steamcommunity.com/sharedfiles/filedetails/?id=
 * **Vehicle limit reached?**
     * TM:PE users: Use the **[[Clear Traffic]]** tool, and also the **Despawn... buttons** found in **[[Maintenance]]** settings. This will eradicate any "stuck vehicles".
     * Use [Rebalanced Industries](https://steamcommunity.com/sharedfiles/filedetails/?id=1562650024) mod to reduce amount of industry traffic, especially in farms and forestry areas.
-    * Use [Cargo Hold Fix](https://steamcommunity.com/sharedfiles/filedetails/?id=1721492498) mod to ensure cargo vehicles are more fully filled with cargo.
+    * Use [Optimised Outside Connections](https://steamcommunity.com/sharedfiles/filedetails/?id=1721492498) mod to ensure cargo vehicles are more fully filled with cargo.
     * Use [Advanced Vehicle Options](https://steamcommunity.com/sharedfiles/filedetails/?id=1548831935) to increase capacity of vehicles. Don't go crazy - AIs get confused if the capacity is too big (see: [[Vanilla Capacities]]).
     * Use [Crazy Tourist Fix](https://steamcommunity.com/sharedfiles/filedetails/?id=1759269367) mod prevent tourists getting stuck in your city.
     * Certain [[City and District Policies]] increase or decrease traffic
