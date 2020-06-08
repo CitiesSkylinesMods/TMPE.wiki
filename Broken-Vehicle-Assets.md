@@ -50,6 +50,7 @@ Troubleshooting guide: [[Vehicle LODs are flashing]]
 > If you still want to use the vehicle, you could try an extreme option: [Disable LODs!](https://steamcommunity.com/sharedfiles/filedetails/?id=1680642819)
 
 * [Royal Mail Van Transit](https://steamcommunity.com/sharedfiles/filedetails/?id=1549566008)
+* [Saab 900 Pack 3 Cars](https://steamcommunity.com/sharedfiles/filedetails/?id=2089434425) (Utoftfighter sadly don't have the source files anymore. Perhaps he will recreate them someday)
 * We'll list more as we find them
 
 ### Distorted LODs:
