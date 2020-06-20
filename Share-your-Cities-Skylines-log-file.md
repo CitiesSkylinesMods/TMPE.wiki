@@ -61,7 +61,7 @@ Log files are too big for Steam, so you'll have to upload the file somewhere. He
 
 Make sure the file is publicly viewable, then share the URL in a comment.
 
-#### In Discourse chat:
+#### In Discord chat:
 
 Drag the file in to the `#support` chat window to attach it. Also tell us why you're sharing the file, otherwise it's just a random file and we have no idea what we're looking for.
 
