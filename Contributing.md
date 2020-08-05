@@ -14,6 +14,7 @@
 ### Code changes
 
 * [[Reviewing pull request using Visual studio]]
+* [[Reviewing pull requesst using CI artefact]] (recommended to include link in all PRs)
 * [[GitHub Clients]]
 * [[Dev Tools]]
 * [[Code style and naming]]
