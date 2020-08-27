@@ -14,6 +14,7 @@ If you know of a broken asset that's not on the list, please let us know!!
 
 * [Retro Trains Pack - West Coast Freight](https://steamcommunity.com/sharedfiles/filedetails/?id=1397356782)
 * [Mercedes-Benz Vito - Posti](https://steamcommunity.com/sharedfiles/filedetails/?id=1650043050)
+* [Supermarket Delivery Trucks + Props No DLC Required v2](https://steamcommunity.com/sharedfiles/filedetails/?id=2185859125)
 
 ### Vehicle LODs Turn Black
 
