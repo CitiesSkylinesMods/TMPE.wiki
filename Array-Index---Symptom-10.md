@@ -21,7 +21,7 @@ or
 We suspect this is caused by the outdated and game-breaking mods, namely:
 
 * **[Building Anarchy](https://steamcommunity.com/sharedfiles/filedetails/?id=912329352)**
-    * Instead of Building Anarchy mod, you should use combination of both [Plop the Growables](https://steamcommunity.com/sharedfiles/filedetails/?id=924884948) and [Find It!](https://steamcommunity.com/sharedfiles/filedetails/?id=837734529) mods.
+    * Instead of Building Anarchy mod, you should use combination of both [Ploppable RICO Revisited](https://steamcommunity.com/sharedfiles/filedetails/?id=2016920607) (activate relevant settings in RICO options before loading a save!) and [Find It!](https://steamcommunity.com/sharedfiles/filedetails/?id=837734529) mods. Alternatively Find It! in combination with [Plop the Growables](https://steamcommunity.com/sharedfiles/filedetails/?id=924884948) also works.
 * **[Terraform Tool 0.9](https://steamcommunity.com/sharedfiles/filedetails/?id=411095553)**
     * Instead of Terraform Tool 0.9 mod, you should use either vanilla terraform tools (in the Landscaping menu in-game), or, optionlly, subscribe and enable the [Extra Lanscaping Tools](https://steamcommunity.com/sharedfiles/filedetails/?id=502750307) mod which adds a few extra features.
 * **[Terrain Generator](https://steamcommunity.com/sharedfiles/filedetails/?id=453425585)**
