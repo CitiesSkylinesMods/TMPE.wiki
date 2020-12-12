@@ -4,7 +4,7 @@ The Toolbar provides access to all the main TM:PE tools, although there's a few 
 
 ## Usage
 
-Click the menu button to toggle the toolbar on/off:
+Click the menu button (a traffic light icon that appears in the upper left area of the screen) to toggle the toolbar on/off:
 
 ![Menu button](https://tmpe.viathinksoft.com/wiki/images/f/f5/Tm-mainbutton.png)
 
