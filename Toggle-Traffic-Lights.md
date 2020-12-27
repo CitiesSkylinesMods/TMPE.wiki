@@ -41,7 +41,7 @@ You can enable a persistent summary overlay for [[Timed Traffic Lights]], which 
 |Icon|Meaning|
 |:---:|:---|
 |(todo)|No traffic light|
-|(todo)|Nomral traffic light|
+|(todo)|Normal traffic light|
 |(todo)|[[Timed Traffic Lights]]|
 
 ### Customise
