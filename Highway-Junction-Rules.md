@@ -17,7 +17,7 @@ Once the feature is enabled, it applies to all highways automatically. However, 
 
 **Lane parity**
 
-At junctions, the number off incoming lanes should equal to the number of outgoing lanes:
+At junctions, the number of incoming lanes should be equal to the number of outgoing lanes:
 
 (todo: image)
 
