@@ -43,7 +43,7 @@ The effect is applied in the pathfinder and, if activated, the [[Advanced Vehicl
 
 The speed a cim drives at is determined by several factors. It can be summarised as: Maximum speed modified by individual driving style. The effect of the individual driving style is dependent on the category of vehicle being driven.
 
-This means that if two cims were to dive the same vehicle asset, on the same road, in the same driving conditions, they would both drive at different speeds.
+This means that if two cims were to drive the same vehicle asset, on the same road, in the same driving conditions, they would both drive at different speeds.
 
 #### Maximum speeds
 
