@@ -92,7 +92,7 @@ Differnet types of bus have different definitions of "desirable route", which in
 
 ## Bus jams
 
-> This issue does not apply to evacuation busses, because thier depot (the emergency shelter) only serves a single route.
+> This issue does not apply to evacuation busses, because their depot (the emergency shelter) only serves a single route.
 
 Passenger and sightseeing bus depots can service multiple bus routes, and each route can have multiple busses on it, so there is a risk of "bus jams" at the start/end of shifts; the depot can become jammed with busses.
 
