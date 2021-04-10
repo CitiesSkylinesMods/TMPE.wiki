@@ -14,10 +14,11 @@ If an inconsistent naming is found, prefer project style, not file style.
 
 * Private fields `camelCase_` (lowercase camel with underscore)
 * All other fields `CamelCase`
-* Functions and get properties to start with `Get`, `Is`, or another verb.
 * Const values `UPPER_CASE`
+* Functions and get properties to start with `Get`, `Is`, or another verb.
+* Other functions to start with a verb, indicating the action they do.
 
 ## Function Args and Variables
 
-* Prefer explicit types over `var`
+* Prefer explicit types over `var`, unless its obvious `LongClassName c = new LongClassName()` is silly, in such case just use var.
 * Arguments and local variables are `camelCase`
