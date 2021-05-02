@@ -139,7 +139,7 @@ Basic applicators:
 
 Bulk applicators:
 
-* **Control + Click a junction** - quicl setup [[high priority road]] for one junction.
+* **Control + Click a junction** - quick setup [[high priority road]] for one junction.
 * **Control + Shift + Click a road** - quick setup of [[high priority road]] traffic rules on a road
 
 ### [[Timed Traffic Lights]]
