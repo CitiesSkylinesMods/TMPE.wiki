@@ -9,7 +9,7 @@ Use this tool to quickly toggle traffic lights at a junction.
 This tool can be applied to:
 
 * Road junction nodes (may also work with transition nodes, but unreliable)
-* Tran junction nodes
+* Train junction nodes
 
 Notably, it can _not_ be applied to:
 
