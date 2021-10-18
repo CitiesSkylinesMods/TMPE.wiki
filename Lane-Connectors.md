@@ -92,7 +92,7 @@ Press **Esc** or switch to any other tool when you're finished.
 
 Unlike [[Lane Arrows]], which set a general direction that an incoming lane can exit by, lane connectors explicitly link to one or more outgoing lanes in any direction. Essentially, you are hard-wiring the paths that can be taken through the junction.
 
-If an incoming lane does not connect to any ougoing lanes, it will be treated as a "lane arrow" lane - the game will deicde which outgoing lanes it can connect to.
+If an incoming lane does not connect to any outgoing lanes, it will be treated as a "lane arrow" lane - the game will deicde which outgoing lanes it can connect to.
 
 If an outgoing lane is not connected to any incoming lanes then it is likely that no traffic can enter it, unless there is a suitable "lane arrow" incoming lane. Inaccessible outgoing lanes can wreak havoc in your city if they prevent vehicles reaching a destination.
 
