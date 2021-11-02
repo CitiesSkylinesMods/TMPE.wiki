@@ -98,7 +98,7 @@ Press **Esc** or switch to any other tool when you're finished.
 > No. They use special 'building props': Use [Find It!](https://steamcommunity.com/sharedfiles/filedetails/?id=837734529) to add, [Move It!](https://steamcommunity.com/sharedfiles/filedetails/?id=1619685021) to move/copy, and bulldozer to delete.
 
 #### Can I remove parking spaces from buildings?
-> No. You can try [Prop It Up](https://steamcommunity.com/sharedfiles/filedetails/?id=878991312), but it only works on parking props, not parking markers (which are what most buildings use). It also causes lag.
+> Not with TM:PE.  You can try [BOB, the Tree and Prop Replacer](https://steamcommunity.com/sharedfiles/filedetails/?id=2197863850) which can remove parking props and parking markers from buildings.
 
 #### Why don't parking meter props change?
 > They're randomly placed during road creation or upgrade; they won't change to reflect parking availability.
