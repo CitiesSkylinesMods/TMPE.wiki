@@ -17,7 +17,7 @@ Use these [[settings]] to perform some maintenance tasks, and also to enable or 
 
 #### Remove parked vehicles
 
-* Instnatly despawns all parked vehicles on the map
+* Instantly despawns all parked vehicles on the map
 
 #### Remove all existing traffic lights
 
