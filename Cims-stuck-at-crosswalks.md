@@ -10,10 +10,11 @@
 # Cause
 
 * A game limitation prevents distant sidewalks from being connected
-    * The issue is most common on huge junctions caused by very large roads, espeically if there is also a highway connected to the junction.
+    * The issue is most common on huge junctions caused by very large roads.
+    * Highways intersecting the junction can cause problems (highways don't have sidewalks).
     * The issue may also arise if you use Node Controller mods to increase junction size.
-    * Asset creators: If your road asset creates junctions that are `64f` or greater in size, it will cause this problem.
-* There are potentially some other causes which are still being investigated.
+    * Asset creators: If your road asset creates junctions that are `64f` or bigger, it will cause this problem.
+* There are potentially some other causes which are still being investigated (see [Issue #1110](https://github.com/CitiesSkylinesMods/TMPE/issues/1110)).
 
 # Solution
 
