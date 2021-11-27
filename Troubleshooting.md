@@ -1,8 +1,8 @@
-> Verified: May 2020 - TM:PE 11.5.0
+> Verified: November 2021 - TM:PE 11.5
 
 Solutions to some common problems are listed below.
 
-[![Mod Checker](https://i.imgur.com/r1cot3A.png)](https://steamcommunity.com/sharedfiles/filedetails/?id=2034713132)
+[![Mod Checker](https://i.imgur.com/r1cot3A.png)](https://steamcommunity.com/sharedfiles/filedetails/?id=2633433869)
 
 ## Known bugs
 
@@ -102,6 +102,7 @@ We are seeking more savegames / log files to try and replicate the following bug
 * [[Red cars everywhere]]
 * [[Floating vehicles]]
 * [[Vehicles not spawning]] -- industry, services, public transport
+* [[Cims stuck at crosswalks]] -- may also cause traffic jams
 
 ## Roads & Tracks
 
