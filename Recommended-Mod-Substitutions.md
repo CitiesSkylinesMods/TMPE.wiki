@@ -1,4 +1,4 @@
-> Article verified: June 2019
+> Article verified: November 2021 - TM:PE 11.5
 
 Use the [Compatibility Report](https://steamcommunity.com/sharedfiles/filedetails/?id=2633433869) mod from Steam Workshop - it scans your mods and will report any that are broken or incompatibile, and also provides suggestions to newer and more reliable/compatibile mods.
 
