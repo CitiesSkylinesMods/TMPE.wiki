@@ -20,7 +20,7 @@ Button missing? Enable **Parking Restrictions** in [[Maintenance]] [[settings]].
 
 ### Overlays
 
-While the tool is active, detailed overlays will show the current state of all roadside parking lanes on the map:
+While the tool is active, icon overlays show the current state of parking lanes near the camera:
 
 (todo: image)
 
@@ -28,11 +28,11 @@ To see the parking state for more distant roads, scroll the camera towards them.
 
 You can set the transparency of overlays in [[General]] [[settings]].
 
-When the tool is deactivated, overlays will be removed. You can enable a persistent summary overlay, which is visible whenever the [[Toolbar]] is visible, in [[Overlays]] [[settings]].
+When the tool is deactivated, overlays will be removed. You can enable a persistent summary overlay, which is visible whenever the [[Toolbar]] is visible, in [[Overlays]] [[Settings]].
 
 ### Customise
 
-**Click an icon** to toggle its state between allowed and denied.
+**Click an icon** to toggle the parking state of the associated lane.
 
 |Allow|Deny|
 |:---:|:---:|
@@ -52,9 +52,9 @@ Camera / Overlays:
 
 Selection:
 
-* **Esc** - exit Parking Restrictions tool
+* **Esc** or **Right mouse click** - exit Parking Restrictions tool
 
-Basic applictators:
+Basic applicators:
 
 * **Click an icon** - toggle it on/off
 * **Shift + Click an icon** - toggle it on/off and apply that change along the route
@@ -65,7 +65,7 @@ Parking restrictions are applied instantly and any cars already parked there wil
 
 ### Deactivate
 
-Press **Esc** or switch to any other tool when you're finished.
+Press **Esc**, or **Right click**, or switch to any other tool when you're finished.
 
 ## FAQ
 
