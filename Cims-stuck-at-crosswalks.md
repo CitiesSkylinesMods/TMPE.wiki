@@ -23,6 +23,8 @@
 * Make a bridge or tunnel:
     * Use pedestrian path networks to create a bridge/tunnel
     * [Automatic Pedestrian Bridge Builder](https://steamcommunity.com/sharedfiles/filedetails/?id=2030755273) mod makes it easy to add bridges (and tunnels!) at junctions
+* Disable crosswalks that are causing problems
+    * Use [[Junction Restrictions]] tool to disable the crosswalks
 * Check for broken nodes, etc.
     * Use the [Broken Nodes Detector](https://steamcommunity.com/sharedfiles/filedetails/?id=1777173984&searchtext=broken+nodes+detector) mod to scan for and fix some common road problems.
     * See guide: [[How to remove ghost nodes and broken nodes]]
