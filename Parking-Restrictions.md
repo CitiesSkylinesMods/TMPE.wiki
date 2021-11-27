@@ -95,16 +95,16 @@ Press **Esc** or switch to any other tool when you're finished.
 > [[Reckless Drivers]] ignore parking restrictions.
 
 #### Does it work on [Parking Lot Roads](https://steamcommunity.com/sharedfiles/filedetails/?id=1285201733)?
-> No. They use special 'building props': Use [Find It!](https://steamcommunity.com/sharedfiles/filedetails/?id=837734529) to add, [Move It!](https://steamcommunity.com/sharedfiles/filedetails/?id=1619685021) to move/copy, and bulldozer to delete.
+> No. They use special 'building props': Use [Find It!](https://steamcommunity.com/sharedfiles/filedetails/?id=837734529) to add, [Move It!](https://steamcommunity.com/sharedfiles/filedetails/?id=1619685021) to move/copy, and bulldozer to delete. For better placement of Parking lots, try the [Parking Lot Snapping](https://steamcommunity.com/sharedfiles/filedetails/?id=2594569657) mod.
 
 #### Can I remove parking spaces from buildings?
 > Not with TM:PE.  You can try [BOB, the Tree and Prop Replacer](https://steamcommunity.com/sharedfiles/filedetails/?id=2197863850) which can remove parking props and parking markers from buildings.
 
 #### Why don't parking meter props change?
-> They're randomly placed during road creation or upgrade; they won't change to reflect parking availability.
+> They're randomly placed during road creation or upgrade; they won't change to reflect parking availability. You can try [BOB, the Tree and Prop Replacer](https://steamcommunity.com/sharedfiles/filedetails/?id=2197863850) which can remove parking meter props from networks.
 
 #### Why don't lane markings change?
-> Lane markings are 'hard coded' in to the road design; they won't change to reflect parking availability.
+> Lane markings are 'hard coded' in to the road design; they won't change to reflect parking availability. If you want full control over lane markings, you could try [Blank Roads 3](https://steamcommunity.com/workshop/filedetails/?id=2625740281) assets along with the [Intersections Marking Tool](https://steamcommunity.com/sharedfiles/filedetails/?id=2140418403) (it can be used on road segments too, not just junctions).
 
 #### Why are only local residents parking here?
 > City/district **Old Town** policy does that; see: [[City and District Policies]]
