@@ -35,4 +35,4 @@
 
 If not, please let us know in [Issue #1110](https://github.com/CitiesSkylinesMods/TMPE/issues/1110).
 
-Other problems? See: [Troubleshooting]
+Other problems? See: [[Troubleshooting]]
