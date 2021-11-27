@@ -18,8 +18,8 @@ There are several variants, each caused by a different mod or sometimes broken w
 
 Array Index - Symptom 1:
 
-* ~~`at WG_PopOnly.CommercialBuildingAIMod ...`~~
-* ~~or something similar starting with `at WG_`~~
+* `at WG_PopOnly.CommercialBuildingAIMod ...`
+* or something similar starting with `at WG_`
 * ~~Symptom 1 has been fixed! Make sure you are using latest version of [WG Configurable Population Modifiers](https://steamcommunity.com/sharedfiles/filedetails/?id=652921941) mod.~~
 * Update November 2021: Use the [Realistic Population Revisited](https://steamcommunity.com/sharedfiles/filedetails/?id=2025147082&searchtext=realistic+population+revived) mod instead.
 
