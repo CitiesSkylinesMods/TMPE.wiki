@@ -1,4 +1,4 @@
-> Article verified: March 2020 - TM:PE 11.2.1
+> Article verified: November 2021 - TM:PE 11.5
 
 ## Symptom
 
@@ -62,6 +62,8 @@ If it's still not working...
 * [Verify Game Cache](https://support.steampowered.com/kb_article.php?ref=2037-QEUH-3335)
 * You might need to [Change Download Region](https://support.steampowered.com/kb_article.php?ref=9498-WPDF-3220)
 * Did you install / move game to different drive? See: [[How to move the game to a different disk drive]]
+
+As of TM:PE 11.6.2 you can specify where the log file should go via command line parameter. For details see [PR #1151](https://github.com/CitiesSkylinesMods/TMPE/pull/1151).
 
 ## Fixed?
 
