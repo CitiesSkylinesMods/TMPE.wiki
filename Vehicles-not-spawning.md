@@ -1,4 +1,4 @@
-> Article verified: January 2020
+> Verified: November 2021
 
 # Symptoms
 
@@ -56,7 +56,7 @@ Install the **[Watch It](https://steamcommunity.com/sharedfiles/filedetails/?id=
     * Certain [[City and District Policies]] increase or decrease traffic
     * If you have a decent computer, you could try [More Vehicles Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=1764208250) which increases the vehicle limit
 * **Citizen limit reached?**
-    * Use [Hide It](https://steamcommunity.com/sharedfiles/filedetails/?id=1591417160) or [Remove All Animals](https://steamcommunity.com/sharedfiles/filedetails/?id=1706704781) mods to despawn animals (which count towards citizen limit)
+    * Use [Hide It, Bobby](https://steamcommunity.com/sharedfiles/filedetails/?id=2513657277) or [Remove All Animals](https://steamcommunity.com/sharedfiles/filedetails/?id=1706704781) mods to despawn animals (which count towards citizen limit)
     * Use [Rebalanced Industries](https://steamcommunity.com/sharedfiles/filedetails/?id=1562650024) mod to reduce number of outdoor workers in industry areas.
     * Use [Crazy Tourist Fix](https://steamcommunity.com/sharedfiles/filedetails/?id=1706337219) mod prevent tourists getting stuck in your city.
     * Certain [[City and District Policies]] increase or decrease number of citizens in your city
@@ -84,6 +84,9 @@ There's also some information in [this Steam discussion](https://steamcommunity.
 * **Ensure buildings are within 2 units (small zoning squares) of a road:**
     * If they are further away, they will not connect to the road.
     * That means the pathfinder won't be able to route vehicles to or from them
+* **Ensure buildings have valid spawn points:**
+    * [Building Spawn Points](https://steamcommunity.com/sharedfiles/filedetails/?id=2511258910) mod allows you to edit spawn point positions, and warns if they are not valid.
+    * [Spawn Points Fix](https://steamcommunity.com/sharedfiles/filedetails/?id=820157360) mod automatically fixes some spawn point issues in train stations and airports
 * **Ensure buildings have residents / employees:**
     * Residential buildings must have people living in them before they will spawn vehicles
     * Industry, office and commercial must have employees before they will become fully operational
@@ -97,6 +100,7 @@ There's also some information in [this Steam discussion](https://steamcommunity.
 ### Still not working? Check budgets, mods and assets:
 
 * Remove any [[Broken Vehicle Assets]] and [[Broken Road Assets]]
+* Use [Compatibility Report](https://steamcommunity.com/sharedfiles/filedetails/?id=2633433869) mod to scan for any broken/outdated mods; it will also suggest better alternatives
 * **Outside connections:**
     * [Cargo Info](https://steamcommunity.com/sharedfiles/filedetails/?id=1072157697) mod is broken since Industries DLC; prevents vehicles spawning on highways and causes [[Array Index - Symptom 7]] error.
     * Non-highway roads require the [Any Road Outside Connections](https://steamcommunity.com/sharedfiles/filedetails/?id=883332136) mod to work (and it will take some minutes after creating the connection before it starts working)
