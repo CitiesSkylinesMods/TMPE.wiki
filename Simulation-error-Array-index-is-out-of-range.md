@@ -1,4 +1,4 @@
-> Verified: April 2020 - TM:PE 11.4.0
+> Verified: November 2021 - TM:PE 11.5
 >  
 > **Notes:**
 > * If the error is `IndexOutOfRangeException: Array index is out of range`, it might be caused by [[Broken road assets]] (see that link for solutions).
@@ -10,15 +10,16 @@ You will see this error on-screen - either while a savegame is loading, or in-ga
 
 * `Simulation error: Array index is out of range.`
 
-There are several variants, each caused by a different mod. You can determine which one you have by searching for the above error message in your [**log file**](./Share-your-Cities-Skylines-log-file) and then checking what is on the next line...
+There are several variants, each caused by a different mod or sometimes broken workshop asset. You can determine which one you have by searching for the above error message in your [**log file**](./Share-your-Cities-Skylines-log-file) and then checking what is on the next line...
 
-> Note: Click `Array Index - Symptom x` links below for solutions to specific error.
+> Note: Click `Array Index - Symptom x` links, where available, for solutions to that specific error. And there are some sections at bottom of this page with additional "generic" solutions, so check those too.
 
 Array Index - Symptom 1:
 
 * ~~`at WG_PopOnly.CommercialBuildingAIMod ...`~~
 * ~~or something similar starting with `at WG_`~~
-* Symptom 1 has been fixed! Make sure you are using latest version of [WG Configurable Population Modifiers](https://steamcommunity.com/sharedfiles/filedetails/?id=652921941) mod.
+* ~~Symptom 1 has been fixed! Make sure you are using latest version of [WG Configurable Population Modifiers](https://steamcommunity.com/sharedfiles/filedetails/?id=652921941) mod.~~
+* Update November 2021: Use the [Realistic Population Revisited](https://steamcommunity.com/sharedfiles/filedetails/?id=2025147082&searchtext=realistic+population+revived) mod instead.
 
 [[Array Index - Symptom 2]]:
 
@@ -85,11 +86,22 @@ Array Index - Symptom 15:
 * `at TransportLine.GetNextStop`
 * [#867](https://github.com/CitiesSkylinesMods/TMPE/issues/867): If the stack trace mentions aircraft or helicopters or blimps, it's likely due to building a airport/helipad/depot outside of the central 25 tile area.
 
+Array Index - Symptom 16:
+
+* `NetManager+Data.Deserialize`
+* [#1195](https://github.com/CitiesSkylinesMods/TMPE/issues/1195): Likely caused by outdated mods or broken road assets.
+* Use LSM "Safe Mode" (detailed further down this page) which can sometimes recover a broken save.
+* Use [Compatibility Report](https://steamcommunity.com/sharedfiles/filedetails/?id=2633433869) mod which can help track dowmn broken mods and suggest better alternatives.
+
 ## Different symptom?
 
 If none of the symptoms above apply, then it's something we've not seen before; please [[Report a bug]] (TM:PE users only, please - we can't help debug other mods, sorry) and we'll investigate.
 
 If you use **More Vehicles mod** please note that lots of other mods aren't compatible as they generally hard-code the vehicle limit. TM:PE versions 10.21.1, 11.0 and later are all compatible with More Vehicles.
+
+## Checking for broken mods
+
+Use [Compatibility Report](https://steamcommunity.com/sharedfiles/filedetails/?id=2633433869) mod from Steam Workshop - it can help track dowmn broken mods and suggest better alternatives.
 
 ## Loading Screen Mod: Safe Mode
 
