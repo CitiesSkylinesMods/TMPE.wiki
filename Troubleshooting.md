@@ -102,7 +102,7 @@ We are seeking more savegames / log files to try and replicate the following bug
 * [[Red cars everywhere]]
 * [[Floating vehicles]]
 * [[Vehicles not spawning]] -- industry, services, public transport
-* [[Cims stuck at crosswalks]] -- may also cause traffic jams
+* [[Cims stuck at crosswalks]]
 
 ## Roads & Tracks
 
