@@ -6,7 +6,7 @@
 
 <p align="center"><img src="https://user-images.githubusercontent.com/16494272/59316295-ee189d00-8c7a-11e9-93a2-266292b6f3e9.png" width="740" height="232" /></p>
 
-[![Mod Checker](https://i.imgur.com/r1cot3A.png)](https://steamcommunity.com/sharedfiles/filedetails/?id=2034713132)
+[![Mod Checker](https://i.imgur.com/r1cot3A.png)](https://steamcommunity.com/sharedfiles/filedetails/?id=2633433869)
 
 Welcome to TM:PE, a mod for Cities: Skylines which improves lane usage and parking, and provides tools for customising traffic management on roads, rails and junctions!
 
