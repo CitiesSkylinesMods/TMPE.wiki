@@ -1,3 +1,5 @@
+> Verified: November 2021 - TM:PE 11.5
+
 ## Overview
 
 The `TMPE.log` is an additional log file that's created when TM:PE is active.
@@ -25,6 +27,13 @@ Then right-click `Cities` and choose **Show Package Options** (Yosemite users: C
 **On Linux:**
 
 > `~/.local/share/Steam/steamapps/common/Cities_Skylines/Cities_Data/TMPE.log`
+
+**Custom log file location:**
+
+> Note: Only tested on Windows, might not work on Linux/Mac?
+
+As of TM:PE 11.6.2 we check for the `-LogFile` command line parameter. If specified, it overrides where the Unity log file goes, and the `TMPE.log` will be also placed in the same folder. For details see [PR #1151](https://github.com/CitiesSkylinesMods/TMPE/pull/1151).
+
 
 ## Sharing
 
