@@ -39,11 +39,11 @@ The game log is called **`Player.log`** and can be found at:
 
 > ```~/.config/unity3d/Colossal Order/Cities: Skylines/Player.log```
 
-#### Customising log file location
+#### Custom log file location
 
 > Note: Only tested on Windows, might not work on Linux/Mac?
 
-As of TM:PE 11.6.2 we check for the `-LogFile` command line parameter which is used to override where the Unity log file goes; the TM:PE log file will be placed in the same folder. For details see [PR #1151](https://github.com/CitiesSkylinesMods/TMPE/pull/1151).
+As of TM:PE 11.6.2 we check for the `-LogFile` command line parameter. If specified, it overrides where the Unity log file goes, and the `TMPE.log` will be also placed in the same folder. For details see [PR #1151](https://github.com/CitiesSkylinesMods/TMPE/pull/1151).
 
 ## Obtaining list of mods
 
