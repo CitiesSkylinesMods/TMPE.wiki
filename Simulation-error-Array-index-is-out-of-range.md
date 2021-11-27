@@ -2,7 +2,7 @@
 >  
 > **Notes:**
 > * If the error is `IndexOutOfRangeException: Array index is out of range`, it might be caused by [[Broken road assets]] (see that link for solutions).
-> * As of October 2019, all versions of Loading Screen Mod include [Safe Mode options](https://steamcommunity.com/workshop/filedetails/discussion/667342976/1626286205707786286/) that can _sometimes_ help recover from the "Array index" errors. See **Loading Screen Mod** section at bottom of this guide for details.
+> * All versions of Loading Screen Mod include [Safe Mode options](https://steamcommunity.com/workshop/filedetails/discussion/667342976/1626286205707786286/) that can _sometimes_ help recover from the "Array index" errors. See **Loading Screen Mod** section at bottom of this guide for details.
 
 ## Symptoms
 
@@ -12,7 +12,7 @@ You will see this error on-screen - either while a savegame is loading, or in-ga
 
 There are several variants, each caused by a different mod or sometimes broken workshop asset. You can determine which one you have by searching for the above error message in your [**log file**](./Share-your-Cities-Skylines-log-file) and then checking what is on the next line...
 
-> Note: Click `Array Index - Symptom x` links, where available, for solutions to that specific error. And there are some sections at bottom of this page with additional "generic" solutions, so check those too.
+> Note: Click `Array Index - Symptom x` links, where available, for solutions to that specific error.
 
 Array Index - Symptom 1:
 
@@ -99,9 +99,11 @@ If none of the symptoms above apply, then it's something we've not seen before; 
 
 If you use **More Vehicles mod** please note that lots of other mods aren't compatible as they generally hard-code the vehicle limit. TM:PE versions 10.21.1, 11.0 and later are all compatible with More Vehicles.
 
-## Checking for broken mods
+## Checking for broken mods and assets
 
 Use [Compatibility Report](https://steamcommunity.com/sharedfiles/filedetails/?id=2633433869) mod from Steam Workshop - it can help track dowmn broken mods and suggest better alternatives.
+
+Also, check the Steam Guide on [Finding Broken and Bloated Workshop Subscriptions](https://steamcommunity.com/sharedfiles/filedetails/?id=1846793796) which can help track down other broken mods and assets.
 
 ## Loading Screen Mod: Safe Mode
 
