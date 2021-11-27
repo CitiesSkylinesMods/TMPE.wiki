@@ -1,4 +1,4 @@
-> Article verified: August 2019
+> Article verified: November 2021
 
 > This is one cause of the [[Simulation error Array index is out of range]] error.
 
@@ -15,9 +15,13 @@ In the [**log file**](./Share-your-Cities-Skylines-log-file), you'll see the fol
 
 ## Cause
 
-This appears to be caused by [Transport Lines Manager](https://steamcommunity.com/sharedfiles/filedetails/?id=1312767991) mod. For background information, see [this topic](https://steamcommunity.com/app/255710/discussions/0/1333474229067283692/).
+This appears to be caused by olver versions of [Transport Lines Manager](https://steamcommunity.com/sharedfiles/filedetails/?id=1312767991) mod. For background information, see [this topic](https://steamcommunity.com/app/255710/discussions/0/1333474229067283692/).
 
 ## Solution
+
+* Make sure you are using latest version of TLM
+
+If that doesn't help:
 
 * Unsubscribe TLM mod
 * Exit to desktop, then relaunch the game
@@ -26,6 +30,6 @@ Note: Sometimes the [Broken Nodes Detector](https://steamcommunity.com/sharedfil
 
 ## Fixed?
 
-If not, see other causes of [[Simulation error Array index is out of range]].
-
-Other issues? See: [[Troubleshooting]]
+* If you are still getting same error, ask for help on TLM workshop page.
+* If you are getting different "Array Index" error, see: [[Simulation error Array index is out of range]].
+* Other issues? See: [[Troubleshooting]]
