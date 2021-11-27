@@ -1,5 +1,13 @@
 > Article verified: June 2019
 
+Use the [Compatibility Report](https://steamcommunity.com/sharedfiles/filedetails/?id=2633433869) mod from Steam Workshop - it scans your mods and will report any that are broken or incompatibile, and also provides suggestions to newer and more reliable/compatibile mods.
+
+----
+
+# OUTDATED
+
+> Content below is no longer maintained; use the Compatibiliy Report mod (above) which contains latest information.
+
 Use this list to substitute older mods for more recent alternatives.
 
 The newer mods are faster, better supported, have more features, and, most importantly, more reliable!
