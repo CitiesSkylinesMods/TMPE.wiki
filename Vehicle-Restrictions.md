@@ -169,13 +169,16 @@ If you want to limit coverage of service buildings, use these mods instead:
 
 #### Regional vs. local traffic?
 > * No, but it's being considered, for trains, see: [Issue #158](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/158)
+> * You can use [Optimised Outside Connections](https://steamcommunity.com/sharedfiles/filedetails/?id=1721492498) and/or [Advanced Outside Connection](https://steamcommunity.com/sharedfiles/filedetails/?id=2053500739) mods to reduce outside traffic
 > * You can use the vanilla **Allow intercity trains** option on Passenger Station info panels
+> * You can use [Intercity Bus Control](https://steamcommunity.com/sharedfiles/filedetails/?id=2499771767) to control whether normal bus stations can accept intercity buses.
 
-#### Annoyingly large camper vans and caravans?
+#### Restrict annoyingly large camper vans and caravans?
 > No, the game treats them as normal cars. 😞
 
 #### Differentiate between van, truck, trailer?
 > No, but it's being considered, see: [Issue #141](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/141).
+> You can gain some control via [No Big Truck](https://steamcommunity.com/sharedfiles/filedetails/?id=2069057130) which controls what sort of buildings a big truck can visit (read description of that mod carefully).
 
 #### Split out different industries?
 > No, it would cause massive issues for industry supply chains.
