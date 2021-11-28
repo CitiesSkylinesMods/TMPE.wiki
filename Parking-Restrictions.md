@@ -72,8 +72,11 @@ Press **Esc**, or **Right click**, or switch to any other tool when you're finis
 #### Does this affect frame rate or cause lag?
 > Not directly, however if it results in cims needing to drive futher to find parking that will create more work for the pathfinder.
 
-### The mouse is hovering a parking icon but the lane doesn't highlight
+#### The mouse is hovering a parking icon but the lane doesn't highlight
 > This is due to road asset that set parking lane `direction` to `Both`, rather than `Forward` or `Backward`. TM:PE settings currently can't handle the `Both` setting, so this is something we need to fix (see [Issue #827](https://github.com/CitiesSkylinesMods/TMPE/issues/827#issuecomment-613203413) for details).
+
+#### When I alter my city, parked cars sometimes move in to disabled parking lanes
+> This is due to the `direction` issue mentioned above. See [Issue #676](https://github.com/CitiesSkylinesMods/TMPE/issues/676) for more details.
 
 #### What happens if I disable all roadside parking?
 > * Cims will be limited to using parking spaces in buildings
