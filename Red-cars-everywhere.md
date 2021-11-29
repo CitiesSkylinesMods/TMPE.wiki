@@ -8,7 +8,7 @@
 
 Known causes:
 
-1. There is a bug in the vanilla **Black Woods** map which, for some reason, includes 327 red cars waiting to be parked (See [Issue #1101](https://github.com/CitiesSkylinesMods/TMPE/issues/1101) for details).
+1. There is a bug in the vanilla **Black Woods** map which, for some reason, includes 327 red cars waiting to be parked (See [Issue #1101](https://github.com/CitiesSkylinesMods/TMPE/issues/1101) for details; CO will need to fix their map).
 2. Default settings of the [Vehicle Wealthizer](https://steamcommunity.com/sharedfiles/filedetails/?id=1633580257) mod use red cars for one of the wealth levels, so you'll see concentrations of red cars in areas associated with that wealth level.
 3. Subscribing lots of car assets from workshop that have red as one of their color options.
 
