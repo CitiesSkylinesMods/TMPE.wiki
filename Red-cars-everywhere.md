@@ -1,4 +1,4 @@
-> Article verified: June 2019
+> Article verified: November 2021
 
 # Symptom
 
@@ -6,20 +6,20 @@
 
 # Cause
 
-It's due to default settings of the [Vehicle Wealthizer](https://steamcommunity.com/sharedfiles/filedetails/?id=1633580257) mod.
+Known causes:
 
-Specifically, the default settings of that mod have mostly red cars for one of the wealth levels so you end up with loads of red cars around areas with that wealth level.
-
-~~We have also had a report that it [might be caused](https://steamcommunity.com/workshop/filedetails/discussion/1637663252/3909619368702297126/?tscn=1576594299) by Real Time mod.~~
+1. There is a bug in the vanilla **Black Woods** map which, for some reason, includes 327 red cars waiting to be parked (See [Issue #1101](https://github.com/CitiesSkylinesMods/TMPE/issues/1101) for details).
+2. Default settings of the [Vehicle Wealthizer](https://steamcommunity.com/sharedfiles/filedetails/?id=1633580257) mod use red cars for one of the wealth levels, so you'll see concentrations of red cars in areas associated with that wealth level.
+3. Subscribing lots of car assets from workshop that have red as one of their color options.
 
 # Solution
 
-If using Vehnicle Wealthizer mod, edit the settings to add more cars to each wealth level.
-
-~~If that doesn't work, and you're using Real Time mod, try disabling Real Time and see if that helps. If it does, please let dymanoid (author of RT mod) know.~~
+1. If using Black Woods vanilla map, just use the despawn tools (in either TM:PE or AVO mods) to despawn all parked cars/vehicles.
+2. If using Vehnicle Wealthizer mod, edit the settings to add more cars to each wealth level.
+3. You can use [Advanced Vehicle Options](https://steamcommunity.com/sharedfiles/filedetails/?id=1548831935) mod to alter the colours of cars.
 
 # Fixed?
 
-If not, please consult the internet - it's not a TM:PE bug.
+If not, it could be some other mod?
 
 Other issues? See: [[Troubleshooting]]
