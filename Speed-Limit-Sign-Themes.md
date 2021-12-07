@@ -2,7 +2,7 @@
 
 This guide explains how to create new country-specific themes for the speed limit icons shown in TM:PE Speed Limits tool and persistent overlays.
 
-* We use 200x200 px size for road signs.
+* We use 200x200 px size for road signs, rectangular shapes are allowed, for example Canadian and US signs are rectangular.
 * If you have the ability and inspiration, you can create road signs in Inkscape (free open source vector editor) and provide that, we will export and take it from there. You can see example of such file in `TLM/TLM/Resources/SpeedLimits/RoadDefaults/roadsigns-default.svg`. Otherwise you will need to edit and create road sign files as follows:
 * We require an icon for each of the speeds supported by TM:PE, named accordingly:
   * `0.png` denotes "unlimited speed" which is represented by a circle with a dash across it (in most countries)
