@@ -32,6 +32,7 @@
 ### Images and animations
 
 * Use PNG format for all textures
+* [[Speed Limit Sign Themes]]
 * [[Creating animated GIFs]]
 
 ### User experience
