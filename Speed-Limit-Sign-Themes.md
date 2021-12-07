@@ -4,7 +4,7 @@ This guide explains how to create new country-specific themes for the speed limi
 
 * We use **200x200 px** size for road signs. Rectangular shapes are allowed, for example Canadian and US signs are rectangular.
 * File formats:
-    * For best results, send us vector images; use [Inkscape](https://inkscape.org/) (free open source vector editor). See [`roadsigns-default.svg`](TLM/TLM/Resources/SpeedLimits/RoadDefaults/roadsigns-default.svg) for an example.
+    * For best results, send us vector images; use [Inkscape](https://inkscape.org/) (free open source vector editor). See [`roadsigns-default.svg`](https://github.com/CitiesSkylinesMods/TMPE/tree/master/TLM/TLM/Resources/SpeedLimits/RoadDefaults/roadsigns-default.svg) for an example.
     * Alternatively, send us PNG files. For exmaples of round signs see [UK theme](https://github.com/CitiesSkylinesMods/TMPE/tree/master/TLM/TLM/Resources/SpeedLimits/Mph_UK), for rectangular signs see [USA theme](https://github.com/CitiesSkylinesMods/TMPE/tree/master/TLM/TLM/Resources/SpeedLimits/Mph_US).
     * You can find all existing themes in our [code repository](https://github.com/CitiesSkylinesMods/TMPE/tree/master/TLM/TLM/Resources/SpeedLimits). 
 * We require an icon for each of the speeds supported by TM:PE, named accordingly:
