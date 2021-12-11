@@ -9,7 +9,7 @@ Traffic on the route is given priority over traffic joining the route; this allo
 
 ## Usage
 
-TM:PE adds several new bulk applicator tools to the games' **Adjust Roads** panel:
+The bulk applicators are accessed from the **Adjust Roads** panel:
 
 ![Adjust Roads Panel](https://imgur.com/J3UAixh.png)
 
@@ -49,12 +49,12 @@ Click the desired button to apply changes along the entire "green bar" route:
 > The features listed in **Customisations** column must be enabled in [[Maintenance]] [[settings]].
 
 | Button | Purpose | Customisations |
-| :---: | --- |
-| ![Delete Button](https://imgur.com/yAZDkkq.png) | Deletes all customisations along the route. | |
-| ![Stop Button](https://imgur.com/FYLtZgW.png) | Applies **Stop** [[Priority Signs]] to all side-roads along the route. | [[Priority Signs]] |
-| ![Yield Button](https://imgur.com/1l6roVW.png) | Applies **Yield** [[Priority Signs]] to all side-roads along the route. | [[Priority Signs]] |
-| ![High Priority Button](https://imgur.com/uxnCXGD.png) | Applies [[Priority Road Policies]] (defined in [[Policies]] [[settings]]) to the route and its side-roads. | [[Priority Signs]], [[Lane Arrows]], [[Junction Restrictions]] |
-| ![Roundabout Button](https://imgur.com/9UKwrmp.png) | Applies [[Roundabout Policies]] (defined in [[Policies]] [[settings]]) to the roundabout and its side-roads. | [[Priority Signs]], [[Lane Arrows]], [[Junction Restrictions]] |
+| :---: | :--- | :--- |
+| ![Delete Button](https://imgur.com/yAZDkkq.png) | Deletes all customisations along the route and its side roads. | |
+| ![Stop Button](https://imgur.com/FYLtZgW.png) | Apply **Stop** [[Priority Signs]] to all side-roads along the route. | [[Priority Signs]] |
+| ![Yield Button](https://imgur.com/1l6roVW.png) | Apply **Yield** [[Priority Signs]] to all side-roads along the route. | [[Priority Signs]] |
+| ![High Priority Button](https://imgur.com/uxnCXGD.png) | Apply [[Priority Road Policies]] to the route and its side-roads. | [[Priority Signs]], [[Lane Arrows]], [[Junction Restrictions]] |
+| ![Roundabout Button](https://imgur.com/9UKwrmp.png) | Apply [[Roundabout Policies]] to the roundabout and its side-roads. | [[Priority Signs]], [[Lane Arrows]], [[Junction Restrictions]] |
 
 > The roundabout button will only be enabled if the route is a loop of one-way roads.
 
