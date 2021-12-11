@@ -14,13 +14,13 @@ Setting up a roundabout in Traffic manager can be tricky. For your convenience T
 ### Hot key
 * pressing `Control+Shift+Click` on roundabout applies all the rules above.
 * pressing `Control+Shift+Click` again undoes all those changes (coming soon)
-* For more control you can use [[Road Selection Panel]]. This is particularly helpful in setting up magic roundabouts.
+* For more control you can use [[Adjust Roads]] panel. This is particularly helpful in setting up magic roundabouts.
 * Hold control to see persistent overlay of all relevant traffic rules across different TMPE tools.
 
 ### Semi Roundabout
 Roundabout is a  one way road that forms a loop. If the oneway road does not form a loop, it is considered a semi roundabout. The traffic rules are similar except there is no dedicated exit lane. You can setup a semi-roundabout using:
 * `Control+Shift+Click` on the semi-roundabout
-* use [[Road Selection Panel]]
+* use [[Adjust Roads]] panel
 * `Control+Click` on each entry of the roundabout.
 
 ![screenshot semi roundabout](https://user-images.githubusercontent.com/26344691/81376912-17e97680-910d-11ea-9279-fa71f263fa71.png)
