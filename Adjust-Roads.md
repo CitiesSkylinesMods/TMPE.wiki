@@ -12,7 +12,7 @@ Use them to apply bulk customisations along a route or roundabout; ideal for:
 
 ## Usage
 
-To use bulk applicators, you'll need to open the games' **Adjust Roads** panel:
+TM:PE adds several new bulk applicator tools to the games' **Adjust Roads** panel:
 
 ![Adjust Roads Panel](https://imgur.com/J3UAixh.png)
 
@@ -47,7 +47,7 @@ Then:
 
 ### Applicators
 
-Click the desired button to apply changes along the entire route:
+Click the desired button to apply changes along the entire "green bar" route:
 
 | Button | Purpose |
 | :---: | --- |
