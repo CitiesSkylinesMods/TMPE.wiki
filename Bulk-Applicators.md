@@ -1,18 +1,22 @@
 ## Overview
 
-Use these tools to apply bulk customisations along a route or roundabout; ideal for:
+These tools can be applied to:
+
+* Roads
+* Roundabouts
+
+Use them to apply bulk customisations along a route or roundabout; ideal for:
 
 * Long or complex priority routes
 * Magic/complex roundabouts
 
 ## Activate
 
-These tools can be applied to:
+To use bulk applicators, you'll need to open the games' **Adjust Roads** panel:
 
-* Roads
-* Roundabouts
+![Adjust Roads Panel](https://imgur.com/J3UAixh.png)
 
-Access them from the games' **Adjust Roads** panel:
+To open the panel:
 
 * Click the _name_ of the road/roundabout on the map
     * This is a shortcut for opening the [Traffic Routes](./Traffic-Routes-Info-View) info view, then selecting the **Adjust Roads** tab, then clicking the road/roundabout you want to customise :)
