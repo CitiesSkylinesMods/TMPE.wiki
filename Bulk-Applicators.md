@@ -57,7 +57,7 @@ Click the desired button to apply changes along the entire route:
 | ![High Priority Button](https://imgur.com/uxnCXGD.png) | Applies [[Priority Road Policies]] (defined in [[Policies]] [[settings]]) to the route and its side-roads. |
 | ![Roundabout Button](https://imgur.com/9UKwrmp.png) | Applies [[Roundabout Policies]] (defined in [[Policies]] [[settings]]) to the roundabout and its side-roads. |
 
-> The roundabout button will only be enabled if the route is a recognisable roundabout (circular-ish, and made entirely of one-way roads).
+> The roundabout button will only be enabled if the route is a recognisable roundabout (a loop consisting of one-way roads).
 
 Press **Esc** or switch to any other tool when you're finished.
 
