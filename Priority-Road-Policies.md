@@ -1,5 +1,5 @@
 ![Screenshot (1029)](https://user-images.githubusercontent.com/26344691/81164743-87d6f000-8f99-11ea-840f-fa8456b22841.png)
-> Note: A very similar feature exists to [[Quick Setup Roundabout]]
+> Note: A similar feature exists for roundabouts, see: [[Roundabout Policies]]
 
 In real world when an alley joins a main road the central barrier remain unbroken (as in picture above). TMPE can functionally simulate this by setting the following traffic rules:
 * ban pedestrian crossing on the main road
@@ -12,7 +12,7 @@ TMPE has bulk edit shortcuts that can apply all the rules above with one click i
 * Hold `Control` to see all relevant traffic rules in overlay.
 * `Control+Click` to setup high priority rules to one junction
 * `Control+Shift+Click` same as `Control+Click` but applies to rules to all nodes along a straight road.
-* Alternatively you can use the [[Road Selection Panel]] for more control.
+* Alternatively you can use the [[Bulk Applicators]] for more control.
 
 ## How rules are applied at road's end
 `Shift+click` short cut - which sets up priority signs - can mess up your roundabout if its resides at road's end.
