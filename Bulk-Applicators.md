@@ -112,7 +112,7 @@ Alternatively, you can use the [[Clear Traffic]] tool to remove all existing tra
 * [[Junction Restrictions]]
 * [[Lane Connectors]]
 * [[Parking Restrictions]]
-* [[Priority Signs]] - shortcuts provide an alternate way to apply policices
+* [[Priority Signs]] - shortcuts can bulk apply policies between junctions, along a road, or to a roundabout
 * [[Speed Limits]]
 
 [[Settings]]:
