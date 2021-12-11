@@ -19,32 +19,10 @@ To open the panel:
     * This is a shortcut for opening the [Traffic Routes](./Traffic-Routes-Info-View) info view, then selecting the **Adjust Roads** tab, then clicking the road/roundabout you want to customise :)
 * Alternatively, open the TM:PE [[Toolbar]], then click the road/roundabout you want to customise.
     * This does the same as above, but doesn't make the map go white.
-    * _The green bar (see below) won't appear unless the mouse hovers one of the applicator buttons._
-
-### Setting the route
-
-You should notice a thick green bar on the map; this shows the route that will be customised:
-
-(todo: image)
-
-If you want to alter the route, click the **Adjust Road** button:
-
-![Adjust Road Button](https://imgur.com/0k5ZaU6.png)
-
-Then:
-
-* Click any road/roundabout to set it as the route
-* Drag the green circles to extend or alter the route:
-    * The circles at the ends of the green bar define start/end points
-    * The other circle, somewhere in the middle, can anchor the route to a specific road
-
-![Example Route](https://user-images.githubusercontent.com/26344691/81401282-ab37a180-9137-11ea-81a8-09b09c8397d2.png)
-
-> All road segments in a route will be given the same road name (vanilla game functionality).
 
 ### Applicators
 
-Click the desired button to apply changes along the entire "green bar" route:
+Click the desired button to apply changes to the route:
 
 | Button | Purpose | Customisations |
 | :---: | :--- | :--- |
@@ -53,12 +31,34 @@ Click the desired button to apply changes along the entire "green bar" route:
 | ![Yield Button](https://imgur.com/1l6roVW.png) | Apply **Yield** [[Priority Signs]] to all side-roads along the route. | [[Priority Signs]] |
 | ![High Priority Button](https://imgur.com/uxnCXGD.png) | Apply [[Priority Road Policies]] to the route + side-roads. | [[Priority Signs]], [[Lane Arrows]], [[Junction Restrictions]] |
 | ![Roundabout Button](https://imgur.com/9UKwrmp.png) | Apply [[Roundabout Policies]] to the roundabout + side-roads. | [[Priority Signs]], [[Lane Arrows]], [[Junction Restrictions]] |
+| ![Adjust Road Button](https://imgur.com/0k5ZaU6.png) | Select/alter the route (see next section) | |
 
 Note:
 
 * The features listed in **Customisations** column must be enabled in [[Maintenance]] [[settings]].
 * The roundabout button will only be enabled if the route is a loop of one-way roads.
 * Clicking the button a second time will remove the customisations.
+
+### Setting the route
+
+The selected route is indicated by a thick green bar along the road or roundabout.
+
+> If you opened the **Adjust Roads** panel via the TM:PE [[Toolbar]], the route will only be shown when the mouse hovers an applicator button.
+
+(todo: image)
+
+If you want to alter the route:
+
+1. Click the **Adjust Road** button:  
+![Adjust Road Button](https://imgur.com/0k5ZaU6.png)
+2. Click any road/roundabout to set it as the route
+3. Drag the green circles to extend or alter the route:
+    * The large circles at the ends of the green bar define start/end points
+    * The smaller circle, somewhere in the middle, can anchor the route to a specific road
+
+![Example Route](https://user-images.githubusercontent.com/26344691/81401282-ab37a180-9137-11ea-81a8-09b09c8397d2.png)
+
+> All road segments in a route will be given the same road name (vanilla game functionality).
 
 ### Shortcuts
 
