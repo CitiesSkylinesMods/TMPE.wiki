@@ -91,7 +91,7 @@ You can set the transparency of overlays in [[General]] [[settings]]. When the *
 
 **Some vehicles ignore the customisations**
 
-> * Enable **Customisations come in to effect immediately** in [[General]] [[settings]] if you want routes of existing vehicles to be updated when changes are made.
+> * Enable **Customisations come in to effect immediately** in [[General]] [[settings]] if you want routes of existing vehicles to be updated when changes are made; this can cause momentary lag on older computers.
 > * Very short road segments entering junctions can confuse the vehicle AIs (eg. vehicle doesn't have time to yeild/stop); use [Broken Nodes Detector](https://steamcommunity.com/sharedfiles/filedetails/?id=1777173984) mod to locate short segments, then make them longer.
 
 **Does it affect frame rate or cause lag?**
