@@ -41,9 +41,9 @@ Then:
     * The circles at the ends of the green bar define start/end points
     * The other circle, somewhere in the middle, can anchor the route to a specific road
 
-Note that modifying the route sets the same road name along the whole route, as shown below:
-
 ![Example Route](https://user-images.githubusercontent.com/26344691/81401282-ab37a180-9137-11ea-81a8-09b09c8397d2.png)
+
+> All road segments in a route will be given the same road name (vanilla game functionality).
 
 ### Applicators
 
