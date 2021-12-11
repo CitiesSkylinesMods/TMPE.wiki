@@ -1,14 +1,14 @@
 ## Overview
 
+Use these features to apply bulk customisations along a route or roundabout; ideal for:
+
+* Long or complex priority routes
+* Magic/complex roundabouts
+
 These features can be applied to:
 
 * Roads
 * Roundabouts
-
-Use them to apply bulk customisations along a route or roundabout; ideal for:
-
-* Long or complex priority routes
-* Magic/complex roundabouts
 
 ## Usage
 
@@ -61,7 +61,7 @@ Click the desired button to apply changes along the entire "green bar" route:
 
 Press **Esc** or switch to any other tool when you're finished.
 
-## Shortcuts
+### Shortcuts
 
 The following shortcuts are applicable when the **Adjust Roads** panel is active...
 
@@ -77,7 +77,7 @@ Selection:
     * You can now use applicators
 * **Esc** - exit **Adjust Roads** panel
 
-## Overlays
+### Overlays
 
 While the **Adjust Roads** panel is open, multiple TM:PE [[Overlays]] will be visible, such as speed limits, lane connectors, and priority signs. To reduce clutter, these overlays only show where changes have been made:
 
@@ -87,15 +87,12 @@ To see overlays for more distant roads, scroll the camera towards them. Dependin
 
 You can set the transparency of overlays in [[General]] [[settings]]. When the **Adjust Roads** panel is closed, overlays will be removed.
 
-## Refresh
-
-When you make changes, only vehicles spawned _after_ that point will be aware of them.
-
-To make existing vehicles aware of changes, enable **Customisations come in to effect immediately** in [[General]] [[settings]]. This may add some momentary lag on old potato computers or on big cities.
-
-Alternatively, you can use the [[Clear Traffic]] tool to remove all existing traffic from the map, leaving only newly spawned traffic that is aware of your changes.
-
 ## FAQ
+
+**Some vehicles ignore the customisations**
+
+> * Enable **Customisations come in to effect immediately** in [[General]] [[settings]] if you want routes of existing vehicles to be updated when changes are made.
+> * Very short road segments entering junctions can confuse the vehicle AIs (eg. vehicle doesn't have time to yeild/stop); use [Broken Nodes Detector](https://steamcommunity.com/sharedfiles/filedetails/?id=1777173984) mod to locate short segments, then make them longer.
 
 **Does it affect frame rate or cause lag?**
 
@@ -112,7 +109,7 @@ Alternatively, you can use the [[Clear Traffic]] tool to remove all existing tra
 * [[Junction Restrictions]]
 * [[Lane Connectors]]
 * [[Parking Restrictions]]
-* [[Priority Signs]] - shortcuts can bulk apply policies between junctions, along a road, or to a roundabout
+* [[Priority Signs]] - contains similar bulk applicators
 * [[Speed Limits]]
 
 [[Settings]]:
