@@ -8,15 +8,16 @@
 ## Getting Started
 
 1. [Install and enable the mod](./Installation) (developers: [download latest dev build](https://ci.appveyor.com/api/projects/krzychu124/tmpe/artifacts/TMPE.zip?branch=master))
-2. Start or load a city - you'll notice a new button which opens the TM:PE [[Toolbar]]:
-
+2. Load your city and locate the TM:PE button:  
 [![Menu button](https://i.imgur.com/AsTjIFl.png)](./Toolbar "Menu Button")
+3. Click that button to open [[Toolbar]]:  
+[![Toolbar](https://imgur.com/dYu75h5.png)](./Toolbar "TM:PE Toolbar")
+
+> Note: Some features are disabled by default; you can enable them via [[Maintenance]] tab on the [[Settings]] screen.
 
 ## Key Features
 
 The main features and where they can be used (see [[Nodes, Segments, Lanes]]) are shown in the table below.
-
-Some features are disabled by default; you can enable them via [[Maintenance]] tab on the [[Settings]] screen.
 
 | Button | Feature | Junction | Transition | Middle | Bend  | Segment |
 | :----: | ------- | :------: | :--------: | :----: | :---: | :-----: |
