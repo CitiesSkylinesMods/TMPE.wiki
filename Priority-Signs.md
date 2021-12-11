@@ -81,6 +81,8 @@ Basic applicators:
 
 Bulk applicatators:
 
+> These apply additional customisations, such as junction restrictions and lane arrows.
+
 * **Control + Click a junction** - apply [[Priority Road Policies]] for the junction
     * Use the shortcut a second time to remove the customisations
 * **Control + Shift + Click a junction** - apply [[Priority Road Policies]] for all junctions along the route
