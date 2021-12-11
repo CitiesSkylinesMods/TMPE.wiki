@@ -7,7 +7,7 @@
 
 ## Getting Started
 
-1. [Install and enable the mod](./Installation) (beta testers: [download latest development build](https://ci.appveyor.com/api/projects/krzychu124/tmpe/artifacts/TMPE.zip?branch=master))
+1. [Install and enable the mod](./Installation) (developers: [download latest development build](https://ci.appveyor.com/api/projects/krzychu124/tmpe/artifacts/TMPE.zip?branch=master))
 2. Start or load a city - you'll notice a new button which opens the TM:PE [[Toolbar]]:
 
 [![Menu button](https://i.imgur.com/AsTjIFl.png)](./Toolbar "Menu Button")
