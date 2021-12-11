@@ -1,19 +1,41 @@
-> This GitHub wiki is still under construction.  
+> Verified: December 2021 - TM:PE 11.5.2
 > You can view the old wiki at: [https://tmpe.viathinksoft.com/wiki/](https://tmpe.viathinksoft.com/wiki/)
 
-| you can download latest TMPE build from this link: https://ci.appveyor.com/api/projects/krzychu124/tmpe/artifacts/TMPE.zip?branch=master |
-|---|
+## Welcome to TM:PE
 
-<p align="center"><img src="https://user-images.githubusercontent.com/16494272/59316295-ee189d00-8c7a-11e9-93a2-266292b6f3e9.png" width="740" height="232" /></p>
+**Traffic Manager: President Edition** is a mod for [Cities: Skylines](https://store.steampowered.com/app/255710/Cities_Skylines), which improves lane usage and parking, and provides tools for customising traffic management on roads, rails and junctions!
 
-[![Mod Checker](https://i.imgur.com/r1cot3A.png)](https://steamcommunity.com/sharedfiles/filedetails/?id=2633433869)
+## Getting Started
 
-Welcome to TM:PE, a mod for Cities: Skylines which improves lane usage and parking, and provides tools for customising traffic management on roads, rails and junctions!
+1. [Installing and enable the mod](./Installation) (beta testers: [download latest development build](https://ci.appveyor.com/api/projects/krzychu124/tmpe/artifacts/TMPE.zip?branch=master))
+2. Start or load a city - you'll notice a new button which opens the TM:PE [[Toolbar]]:
 
-|After [installing and enabling the mod](./Installation), you'll see a traffic light button in the upper left area of the screen that toggles the [[Toolbar]]:|
-|:---:|
-|[![Menu button](https://i.imgur.com/AsTjIFl.png)](./Toolbar "Menu Button")|
-|[![Toolbar](https://i.imgur.com/KHn7ctd.png)](./Toolbar "Toolbar")|
-|Some tools are disabled by default, you can enable them via [[Maintenance]] [[Settings]]|
+[![Menu button](https://i.imgur.com/AsTjIFl.png)](./Toolbar "Menu Button")
 
-For more information on the tools and other features, click the links in the sidebar -->
+## Key Features
+
+The main features and where they can be used (see [[Nodes, Segments, Lanes]]) are shown in the table below.
+
+Some features are disabled by default; you can enable them via [[Maintenance]] tab on the [[Settings]] screen.
+
+| Button | Feature | Junction | Transition | Middle | Bend  | Segment |
+| :----: | ------- | :------: | :--------: | :----: | :---: | :-----: |
+|![Button](https://imgur.com/fhxfKzv.png)| [[Lane Connectors]]        | ✔️ | ✔️ | ✔️ | ✔️ | ❌ |
+|![Button](https://imgur.com/y9KjHFD.png)| [[Lane Arrows]]            | ✔️ | ✔️ | ❌ | ❌ | ❌ |
+|![Button](https://imgur.com/Txc7Oqd.png)| [[Priority Signs]]         | ✔️ | ❔  | ❌ | ❌ | ❌ |
+|![Button](https://imgur.com/WPaP08X.png)| [[Toggle Traffic Lights]]  | ✔️ | ✔️ | ❌ | ❌ | ❌ |
+|![Button](https://imgur.com/CsD5YfD.png)| [[Manual Traffic Lights]]  | ✔️ | ✔️ | ❌ | ❌ | ❌ |
+|![Button](https://imgur.com/WxKOlyS.png)| [[Timed Traffic Lights]]   | ✔️ | ✔️ | ❌ | ❌ | ❌ |
+|![Button](https://imgur.com/KDDmUbj.png)| [[Junction Restrictions]]: | ✔️ | ✔️ | ❌ | ✔️ | ❌ |
+|                                        | - Enter Blocked Junction   | ✔️ | ❔  | ❌ | ❌ | ❌ |
+|                                        | - Pedestrian Crossings     | ✔️ | ✔️ | ❌ | ✔️ | ❌ |
+|                                        | - U-Turns                  | ✔️ | ✔️ | ❌ | ❔  | ❌ |
+|                                        | - Turn on Red              | ✔️ | ❌ | ❌ | ❌ | ❌ |
+|                                        | - Change Lanes             | ✔️ | ❌ | ❌ | ❌ | ❌ |
+|![Button](https://imgur.com/822LJ9P.png)| [[Speed Limits]]           | ❌ | ❌ | ❌ | ❌ | ✔️ |
+|![Button](https://imgur.com/7785e0i.png)| [[Parking Restrictions]]   | ❌ | ❌ | ❌ | ❌ | ✔️ |
+|![Button](https://imgur.com/TmBFsCs.png)| [[Vehicle Restrictions]]   | ❌ | ❌ | ❌ | ❌ | ✔️ |
+|![Button](https://imgur.com/TmBFsCs.png)| [[Vehicle Restrictions]]   | ❌ | ❌ | ❌ | ❌ | ✔️ |
+| [[Toolbar]]                            | Bulk Applicators           | ❌ | ❌ | ❌ | ❌ | ✔️ |
+|![Button](https://imgur.com/gryQItl.png)| [[Clear Traffic]]          | ➖ | ➖ | ➖ | ➖ | ➖ |
+|![Button](https://imgur.com/gdnZLHp.png)| [[Toggle Despawn]]         | ➖ | ➖ | ➖ | ➖ | ➖ |
