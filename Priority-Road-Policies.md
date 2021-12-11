@@ -1,5 +1,31 @@
-![Screenshot (1029)](https://user-images.githubusercontent.com/26344691/81164743-87d6f000-8f99-11ea-840f-fa8456b22841.png)
+> Under construction
+
+## Overview
+
+Priority Road policies determine how bulk applicators will customise priority routes.
+
+![Priority Road Policies](https://imgur.com/LMgl204.png)
+
 > Note: A similar feature exists for roundabouts, see: [[Roundabout Policies]]
+
+These automatically apply priority signs, junction restrictions and lane arrows where:
+
+* small road joins a bigger road (regardless of junction angle)
+* two-way road splits in to two one-way roads (Y-junction or "fork")
+* a road forms a T-junction with a one way road (like a roundabout junction)
+
+You can customise the rules in [[Policies]] [[settings]]. Also, where applicable, Yield signs will automatically be removed to improve traffic flow.
+
+
+
+on the [[Adjust Roads]] panel and the [[Priority Signs]] tool 
+
+
+
+
+
+![Screenshot (1029)](https://user-images.githubusercontent.com/26344691/81164743-87d6f000-8f99-11ea-840f-fa8456b22841.png)
+
 
 In real world when an alley joins a main road the central barrier remain unbroken (as in picture above). TMPE can functionally simulate this by setting the following traffic rules:
 * ban pedestrian crossing on the main road
