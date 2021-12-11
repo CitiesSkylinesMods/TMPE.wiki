@@ -109,7 +109,11 @@ Alternatively, you can use the [[Clear Traffic]] tool to remove all existing tra
 
 [[Toolbar]]:
 
+* [[Junction Restrictions]]
+* [[Lane Connectors]]
+* [[Parking Restrictions]]
 * [[Priority Signs]] - shortcuts provide an alternate way to apply policices
+* [[Speed Limits]]
 
 [[Settings]]:
 
