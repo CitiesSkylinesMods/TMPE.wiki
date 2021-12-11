@@ -1,12 +1,12 @@
-> Verified: November 2021 - TM:PE 11.5  
+> Verified: December 2021 - TM:PE 11.5  
 
 ## Overview
 
 We take every effort to make TM:PE compatible with other mods, but due to the nature of modding conflicts may still occur.
 
-As of TM:PE 11.0, we transitioned to Harmony library which improves compatibility with other mods. For TM:PE 11.6, and later, we switched to the main [Harmony Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=2040656402) which most other mods now use.
+As of TM:PE 11.0, we transitioned to Harmony library which improves compatibility with other mods. For TM:PE 11.6, and later, we use the main [Harmony Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=2040656402) like most other mods.
 
-## Detection of incompatible mods
+## Incompatible mod detection
 
 When it loads, TM:PE performs several automatic checks to detect incompatible mods.
 
@@ -32,4 +32,4 @@ Details of any incompatibilities, whether known or unexpected, can be found in t
 
 For tracking down other broken mods and assets, see this Steam Guide: [Finding Broken & Bloated Workshop Subscriptions](https://steamcommunity.com/sharedfiles/filedetails/?id=1846793796)
 
-We also recommend subscribing and enabling the [Compatibility Report](https://steamcommunity.com/sharedfiles/filedetails/?id=2633433869) mod which helps identify any broken mods you have and suggests better alternatives.
+We also highly recommend subscribing and enabling the [Compatibility Report](https://steamcommunity.com/sharedfiles/filedetails/?id=2633433869) mod which helps identify any other broken mods you have and suggests better alternatives.
