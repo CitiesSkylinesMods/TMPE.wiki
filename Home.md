@@ -37,7 +37,7 @@ The main features and where they can be used (see [[Nodes, Segments, Lanes]]) ar
 |![Button](https://imgur.com/7785e0i.png)| [[Parking Restrictions]]   | ❌ | ❌ | ❌ | ❌ | ✔️ |
 |![Button](https://imgur.com/TmBFsCs.png)| [[Vehicle Restrictions]]   | ❌ | ❌ | ❌ | ❌ | ✔️ |
 |![Button](https://imgur.com/TmBFsCs.png)| [[Vehicle Restrictions]]   | ❌ | ❌ | ❌ | ❌ | ✔️ |
-|![Button](https://imgur.com/0k5ZaU6.png)| [[Road Selection Panel]]:  | ❌ | ❌ | ❌ | ❌ | ✔️ |
+|![Button](https://imgur.com/0k5ZaU6.png)| [[Bulk Applicators]]:      | ❌ | ❌ | ❌ | ❌ | ✔️ |
 |                                        | - Priority Route           | ❌ | ❌ | ❌ | ❌ | ✔️ |
 |                                        | - Roundabout Setup         | ❌ | ❌ | ❌ | ❌ | ✔️ |
 |![Button](https://imgur.com/gryQItl.png)| [[Clear Traffic]]          | ➖ | ➖ | ➖ | ➖ | ➖ |
