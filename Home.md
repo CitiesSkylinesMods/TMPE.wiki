@@ -36,6 +36,8 @@ Some features are disabled by default; you can enable them via [[Maintenance]] t
 |![Button](https://imgur.com/7785e0i.png)| [[Parking Restrictions]]   | ❌ | ❌ | ❌ | ❌ | ✔️ |
 |![Button](https://imgur.com/TmBFsCs.png)| [[Vehicle Restrictions]]   | ❌ | ❌ | ❌ | ❌ | ✔️ |
 |![Button](https://imgur.com/TmBFsCs.png)| [[Vehicle Restrictions]]   | ❌ | ❌ | ❌ | ❌ | ✔️ |
-| [[Toolbar]]                            | Bulk Applicators           | ❌ | ❌ | ❌ | ❌ | ✔️ |
+|![Button](https://imgur.com/0k5ZaU6.png)| [[Road Selection Panel]]:  | ❌ | ❌ | ❌ | ❌ | ✔️ |
+|                                        | - Priority Route           | ❌ | ❌ | ❌ | ❌ | ✔️ |
+|                                        | - Roundabout Setup         | ❌ | ❌ | ❌ | ❌ | ✔️ |
 |![Button](https://imgur.com/gryQItl.png)| [[Clear Traffic]]          | ➖ | ➖ | ➖ | ➖ | ➖ |
 |![Button](https://imgur.com/gdnZLHp.png)| [[Toggle Despawn]]         | ➖ | ➖ | ➖ | ➖ | ➖ |
