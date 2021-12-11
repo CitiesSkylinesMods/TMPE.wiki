@@ -79,18 +79,14 @@ Basic applicators:
 * **Click a spot/sign** - change sign (Priority > Yield > Stop > back to Priority...)
 * **Shift + Click a spot/sign** - change sign and apply to whole route
 
-[[High priority road ]] Bulk applicators:
+Bulk applicatators:
 
-> These automatically apply priority signs, junction restrictions and lane arrows where:
->  
-> * small road joins a bigger road (regardless of junction angle)
-> * two-way road splits in to two one-way roads (Y-junction or "fork")
-> * a road forms a T-junction with a one way road (like a roundabout junction)
->  
-> You can customise the rules in [[Policies]] [[settings]]. Also, where applicable, Yield signs will automatically be removed to improve traffic flow.
-
-* **Control + Click a junction** - auto-configure junction
-* **Control + Shift + Click a junction/route** - auto-configure all junctions along the route
+* **Control + Click a junction** - apply [[Priority Road Policies]] for the junction
+    * Use the shortcut a second time to remove the customisations
+* **Control + Shift + Click a junction** - apply [[Priority Road Policies]] for all junctions along the route
+    * Use the shortcut a second time to remove the customisations
+* **Control + Shift + Click a junction on a roundabout** - apply [[Roundabout Policies]] to the roundabout
+    * Use the shortcut a second time to remove the customisations
 
 ### Refresh
 
