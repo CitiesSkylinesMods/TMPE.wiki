@@ -27,7 +27,7 @@
     * [[Lane Connectors]]
     * [[Priority Signs]]
     * [[Traffic Lights]]
-* [[Despawning]]:
+* Despawning:
     * [[Clear Traffic]]
     * [[Toggle Despawn]]
 
