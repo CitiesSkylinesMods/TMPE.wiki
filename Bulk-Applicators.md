@@ -1,0 +1,100 @@
+## Overview
+
+Use these tools to apply bulk customisations along a route or roundabout, ideal for:
+
+* Long or complex priority routes
+* Magic/complex roundabouts
+
+## Usage
+
+The tools can be applied to:
+
+* Roads
+* Roundabouts
+
+## Activate
+
+The tools are accessed from the games' **Adjust Roads** panel:
+
+* Click the _name_ of the road/roundabout on the map
+    * This is a shortcut for opening the [Traffic Routes](./Traffic-Routes-Info-View) info view, then selecting the **Adjust Roads** tab, then clicking the road/roundabout you want to customise) :)
+* Alternatively, open the TM:PE [[Toolbar]], then click the road/roundabout you want to customise.
+    * This does the same as above, but doesn't make the map go white.
+    * The green bar (see below) won't appear until you hover the applicator buttons.
+
+## Customise
+
+You should notice a thick green bar on the map; this defines the route that will be customised:
+
+> Note:
+
+(todo: image)
+
+### Changing the route
+
+If you need to alter the route, use the **Adjust Road** button:
+
+![Adjust Road Button](https://imgur.com/0k5ZaU6.png)
+
+Then:
+
+* Click any road/roundabout to set it as the route
+* Drag the green circles to extend or alter the route:
+    * The circles at the ends of the green bar define start/end points
+    * The other circle, somewhere in the middle, can anchor the route to a specific road
+
+Note that modifying the route sets the same road name along the whole route, as shown below:
+
+![Example Route](https://user-images.githubusercontent.com/26344691/81401282-ab37a180-9137-11ea-81a8-09b09c8397d2.png)
+
+## Shortcuts
+
+The following shortcuts are applicable when the **Adjust Roads** panel is active...
+
+Camera / Overlays:
+
+* **Mouse wheel** - zoom in or out
+    * If you zoom out too far, overlays may disappear
+
+Selection:
+
+* **Click road/roundabout** - Select route
+    * Any previously selected route will be deselected
+    * You can now use applicators
+* **Esc** - exit **Adjust Roads** panel
+
+## Applicators
+
+Click the desired button to apply changes along the entire route:
+
+> Note: The roundabout button will only be enabled if the route is a recognisable roundabout (circular-ish, and made entirely of one-way roads).
+
+| Button | Purpose |
+| :---: | --- |
+| ![Delete Button](https://imgur.com/yAZDkkq.png) | Deletes all customisations along the route. |
+| ![Stop Button](https://imgur.com/FYLtZgW.png) | Applies **Stop** [[Priority Signs]] to all side-roads along the route. |
+| ![Yield Button](https://imgur.com/1l6roVW.png) | Applies **Yield** [[Priority Signs]] to all side-roads along the route. |
+| ![High Priority Button](https://imgur.com/uxnCXGD.png) | Applies [[Priority Road Policies]] (defined in [[Policies]] [[settings]]) to the route and its side-roads. |
+| ![Roundabout Button](https://imgur.com/9UKwrmp.png) | Applies [[Roundabout Policies]] (defined in [[Policies]] [[settings]]) to the roundabout and its side-roads. |
+
+## Overlays
+
+While the **Adjust Roads** panel is open, multiple TM:PE [[Overlays]] will be visible, such as speed limits, lane connectors, and priority signs. To reduce clutter, these overlays only show where changes have been made:
+
+(todo: image)
+
+To see overlays for more distant roads, scroll the camera towards them. Depending on camera position, you might need to zoom in a little.
+
+You can set the transparency of overlays in [[General]] [[settings]]. When the **Adjust Roads** panel is closed, overlays will be removed.
+
+## Refresh
+
+When you make changes, only vehicles spawned _after_ that point will be aware of them.
+
+To make existing vehicles aware of changes, enable **Customisations come in to effect immediately** in [[General]] [[settings]]. This may add some momentary lag on old potato computers or on big cities.
+
+Alternatively, you can use the [[Clear Traffic]] tool to remove all existing traffic from the map, leaving only newly spawned traffic that is aware of your changes.
+
+## Deactivate
+
+Press **Esc** or switch to any other tool when you're finished.
