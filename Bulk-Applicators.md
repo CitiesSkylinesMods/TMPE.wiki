@@ -1,6 +1,6 @@
 ## Overview
 
-These tools can be applied to:
+These features can be applied to:
 
 * Roads
 * Roundabouts
@@ -10,7 +10,7 @@ Use them to apply bulk customisations along a route or roundabout; ideal for:
 * Long or complex priority routes
 * Magic/complex roundabouts
 
-## Activate
+## Usage
 
 To use bulk applicators, you'll need to open the games' **Adjust Roads** panel:
 
@@ -24,15 +24,13 @@ To open the panel:
     * This does the same as above, but doesn't make the map go white.
     * _The green bar (see below) won't appear unless the mouse hovers one of the applicator buttons._
 
-## Customise
+### Setting the route
 
-You should notice a thick green bar on the map; this defines the route that will be customised:
+You should notice a thick green bar on the map; this shows the route that will be customised:
 
 (todo: image)
 
-### Changing the route
-
-If you need to alter the route, use the **Adjust Road** button:
+If you want to alter the route, click the **Adjust Road** button:
 
 ![Adjust Road Button](https://imgur.com/0k5ZaU6.png)
 
@@ -51,8 +49,6 @@ Note that modifying the route sets the same road name along the whole route, as 
 
 Click the desired button to apply changes along the entire route:
 
-> Note: The roundabout button will only be enabled if the route is a recognisable roundabout (circular-ish, and made entirely of one-way roads).
-
 | Button | Purpose |
 | :---: | --- |
 | ![Delete Button](https://imgur.com/yAZDkkq.png) | Deletes all customisations along the route. |
@@ -61,7 +57,7 @@ Click the desired button to apply changes along the entire route:
 | ![High Priority Button](https://imgur.com/uxnCXGD.png) | Applies [[Priority Road Policies]] (defined in [[Policies]] [[settings]]) to the route and its side-roads. |
 | ![Roundabout Button](https://imgur.com/9UKwrmp.png) | Applies [[Roundabout Policies]] (defined in [[Policies]] [[settings]]) to the roundabout and its side-roads. |
 
-### Deactivate
+> The roundabout button will only be enabled if the route is a recognisable roundabout (circular-ish, and made entirely of one-way roads).
 
 Press **Esc** or switch to any other tool when you're finished.
 
@@ -76,7 +72,7 @@ Camera / Overlays:
 
 Selection:
 
-* **Click road/roundabout** - Select route
+* **Click a road/roundabout** - Select route
     * Any previously selected route will be deselected
     * You can now use applicators
 * **Esc** - exit **Adjust Roads** panel
@@ -98,3 +94,33 @@ When you make changes, only vehicles spawned _after_ that point will be aware of
 To make existing vehicles aware of changes, enable **Customisations come in to effect immediately** in [[General]] [[settings]]. This may add some momentary lag on old potato computers or on big cities.
 
 Alternatively, you can use the [[Clear Traffic]] tool to remove all existing traffic from the map, leaving only newly spawned traffic that is aware of your changes.
+
+## FAQ
+
+**Does it affect frame rate or cause lag?**
+
+> Not directly; the bulk applicators are just alternate ways to apply customisations.
+
+**After changing the route (green bar), my roads disappeared!**
+
+> This is either a game bug, or a something wrong with workshop road assets. For more details, and how to fix, see [[Section of road becomes blue void]].
+
+## See Also
+
+[[Toolbar]]:
+
+* [[Priority Signs]] - shortcuts provide an alternate way to apply policices
+
+[[Settings]]:
+
+* [[Policies]] - customise:
+    * [[Priority Road Policies]]
+    * [[Roundabout Policies]]
+
+Guides:
+
+* [[Roundabouts]]
+
+[Issue Tracker](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues):
+
+* <a href="https://github.com/CitiesSkylinesMods/TMPE/labels/MASS EDIT"><img src="https://img.shields.io/github/issues/CitiesSkylinesMods/TMPE/MASS EDIT?label=MASS EDIT&logo=github" /></a>
