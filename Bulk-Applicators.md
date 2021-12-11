@@ -20,13 +20,11 @@ The tools are accessed from the games' **Adjust Roads** panel:
     * This is a shortcut for opening the [Traffic Routes](./Traffic-Routes-Info-View) info view, then selecting the **Adjust Roads** tab, then clicking the road/roundabout you want to customise :)
 * Alternatively, open the TM:PE [[Toolbar]], then click the road/roundabout you want to customise.
     * This does the same as above, but doesn't make the map go white.
-    * The green bar (see below) won't appear until you hover the applicator buttons.
+    * _The green bar (see below) won't appear until you hover the applicator buttons._
 
 ## Customise
 
 You should notice a thick green bar on the map; this defines the route that will be customised:
-
-> Note:
 
 (todo: image)
 
