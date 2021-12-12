@@ -68,6 +68,8 @@ To change the road name:
 2. Alter the name as desired
 3. Press **Return** to save changes
 
+> You can rename any network this way - including quays, paths and power lines!
+
 ### Shortcuts
 
 The following shortcuts are applicable when the **Adjust Roads** panel is active...
