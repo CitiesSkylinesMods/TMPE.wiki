@@ -83,9 +83,9 @@ Bulk applicatators:
 
 > These apply additional customisations, such as junction restrictions and lane arrows.
 
-* **Control + Click a junction** - apply [[Priority Road Policies]] for the junction
+* **Control + Click a junction** - apply [[High Priority Road Policies]] for the junction
     * Use the shortcut a second time to remove the customisations
-* **Control + Shift + Click a junction** - apply [[Priority Road Policies]] for all junctions along the route
+* **Control + Shift + Click a junction** - apply [[High Priority Road Policies]] for all junctions along the route
     * Use the shortcut a second time to remove the customisations
 * **Control + Shift + Click a junction on a roundabout** - apply [[Roundabout Policies]] to the roundabout
     * Use the shortcut a second time to remove the customisations
