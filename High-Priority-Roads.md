@@ -21,11 +21,7 @@ The result is a route with almost completely uninterrupted traffic flow, much li
 
 ## Usage
 
-The bulk applicators are accessed from either the [[Adjust Roads]] panel or the [[Priority Signs]] tool (see **Applicators** section below).
-
-Traffic rules are applied to junctions and the roads connected to them:
-
-> The related features must be enabled in [[Maintenance]] [[settings]] for them to be applied.
+If you haven't already done so, configure your **High Priority Roads** policies in [[Policies]] [[settings]].
 
 * [[Priority Signs]]:
     * Joining traffic must **Yield** by default
@@ -37,7 +33,7 @@ Traffic rules are applied to junctions and the roads connected to them:
     * Prevent vehicels crossing oncoming traffic by default
     * You will need [[Collector Roads]] to allow vehicles to reach other side of priority road
 
-You can customise the traffic rules via **High Priority Roads** options in [[Policies]] [[settings]].
+> The related features must be enabled in [[Maintenance]] [[settings]] for them to be applied.
 
 ### Applicators
 
