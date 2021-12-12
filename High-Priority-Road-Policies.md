@@ -1,12 +1,33 @@
-> Under construction
+> Under construction  
+>  
+> Note: A similar feature exists for roundabouts, see: [[Roundabout Policies]]
+
+[[Settings]]: [[General]] | [[Gameplay]] |> [[Policies]] <| [[Overlays]] | [[Maintenance]] | [[Keybinds]]
 
 ## Overview
 
-Priority Road policies determine how bulk applicators will customise priority routes.
+[[Priority Routes]] utilise [[Priority Signs]] to minimise disruption caused by joining traffic. But there is an even worse form of disruption: Traffic and pedestrians crossing multiple lanes, including oncoming traffic, to reach the other side of the road.
+
+High Priority Roads tackle those problem head-on:
+
+* They ban 'far-side turns' so vehicles can't cut across oncoming traffic
+    * Use [[Collector Roads]] to allow traffic to reach the other side
+* They ban pedestrian crossings on the road
+    * Use pedestrian bridges/tunnels to allow cims to reach the other side
+
+The result is a route that allows almost uninterrupted traffic flow, much like a highway.
+
+## Policies
+
+The **High Priority Roads** options, in [[Maintenance]] [[settings]], determine how bulk applicators will customise high priority roads:
 
 ![Priority Road Policies](https://imgur.com/LMgl204.png)
 
-> Note: A similar feature exists for roundabouts, see: [[Roundabout Policies]]
+
+
+
+
+
 
 These automatically apply priority signs, junction restrictions and lane arrows where:
 
