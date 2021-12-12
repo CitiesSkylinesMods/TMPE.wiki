@@ -4,7 +4,7 @@
 
 Use these bulk applicators to improve traffic flow along a road by reducing disruptions from entering/crossing traffic.
 
-The customisations are ideal for [[Priority Routes]] and medium/large [[Roundabouts]].
+The customisations are ideal for [[Priority Routes]], [[High Priority Roads]], and medium/large [[Roundabouts]].
 
 ## Usage
 
@@ -28,7 +28,7 @@ Click the desired button to apply changes to the route:
 | ![Delete Button](https://imgur.com/yAZDkkq.png) | Deletes all customisations along the route and its side roads. | |
 | ![Stop Button](https://imgur.com/FYLtZgW.png) | Apply **Stop** [[Priority Signs]] to all side-roads along the route. | [[Priority Signs]] |
 | ![Yield Button](https://imgur.com/1l6roVW.png) | Apply **Yield** [[Priority Signs]] to all side-roads along the route. | [[Priority Signs]] |
-| ![High Priority Button](https://imgur.com/uxnCXGD.png) | Apply [[High Priority Road Policies]] to the route + side-roads. | [[Priority Signs]], [[Lane Arrows]], [[Junction Restrictions]] |
+| ![High Priority Button](https://imgur.com/uxnCXGD.png) | Apply [[High Priority Roads]] policies to the route + side-roads. | [[Priority Signs]], [[Lane Arrows]], [[Junction Restrictions]] |
 | ![Roundabout Button](https://imgur.com/9UKwrmp.png) | Apply [[Roundabout Policies]] to the roundabout + side-roads. | [[Priority Signs]], [[Lane Connectors]], [[Junction Restrictions]], [[Speed Limits]], [[Parking Restrictions]] |
 | ![Adjust Road Button](https://imgur.com/0k5ZaU6.png) | Select/alter the route (see next section) | |
 
