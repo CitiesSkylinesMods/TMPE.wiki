@@ -1,6 +1,8 @@
+> Verified: December 2021 - TM:PE 11.5.2
+
 ## Overview
 
-Use these bulk applicators to quickly create high priority routes; they are ideal for:
+Use these bulk applicators to quickly create high priority routes, which are ideal for:
 
 * Long priority roads
 * Magic roundabouts
@@ -15,10 +17,10 @@ The bulk applicators are accessed from the **Adjust Roads** panel:
 
 To open the panel:
 
-* Click the _name_ of the road/roundabout on the map
+* On the map, click the _name_ of the road/roundabout to select it
     * This is a shortcut for opening the [Traffic Routes](./Traffic-Routes-Info-View) info view, then selecting the **Adjust Roads** tab, then clicking the road/roundabout you want to customise :)
 * Alternatively, open the TM:PE [[Toolbar]], then click the road/roundabout you want to customise.
-    * This does the same as above, but doesn't make the map go white.
+    * This does the same as above, but without the info view (map won't turn white)
 
 ### Applicators
 
@@ -35,9 +37,9 @@ Click the desired button to apply changes to the route:
 
 Note:
 
-* The features listed in **Customisations** column must be enabled in [[Maintenance]] [[settings]].
-* The roundabout button will only be enabled if the route is a loop of one-way roads.
 * Clicking the button a second time will remove the customisations.
+* Tools listed in **Customisations** column must be enabled in [[Maintenance]] [[settings]].
+* The roundabout button will only be enabled if the route is a loop of one-way roads.
 
 ### Setting the route
 
