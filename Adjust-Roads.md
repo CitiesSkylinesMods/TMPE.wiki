@@ -45,8 +45,6 @@ The selected route is indicated by a thick green bar along the road or roundabou
 
 > If you opened the **Adjust Roads** panel via the TM:PE [[Toolbar]], the route will only be shown when the mouse hovers an applicator button.
 
-(todo: image)
-
 If you want to alter the route:
 
 1. Click the **Adjust Road** button:  
