@@ -41,7 +41,7 @@ Use these settings to enable or disable TM:PE features that appear on the main [
 
 > If you are struggling with low frame rate or lag, disabling features could help improve performance.
 
-* Priority signs = [[Stop, Yield, Priority]]
+* [[Priority signs]]
 * [[Timed traffic lights]]
 * [[Speed limits]]
 * [[Vehicle restrictions]]
