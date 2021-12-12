@@ -1,6 +1,6 @@
 > Verified: May 2020 - TM:PE 11.5.0
 
-[[Settings]]: [[General]] | [[Gameplay]] | **Policies** | [[Overlays]] | [[Maintenance]] | [[Keybinds]]
+[[Settings]]: [[General]] | [[Gameplay]] |> Policies <| [[Overlays]] | [[Maintenance]] | [[Keybinds]]
 
 ## Overview
 
