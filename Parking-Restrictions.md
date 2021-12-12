@@ -6,17 +6,42 @@ Use this tool to toggle roadside parking lanes on or off.
 
 ## Usage
 
-This tool can be applied to:
-
-* Roads which contain roadside parking lanes
-
-### Activate
-
 Choose **Parking Restrictions** on the [[Toolbar]]:
 
 ![Parking button](https://imgur.com/JgZQ7ke.png)
 
 Button missing? Enable **Parking Restrictions** in [[Maintenance]] [[settings]].
+
+### Applicators
+
+**Click an icon** to toggle the parking state of the associated lane.
+
+|Allow|Deny |
+|:---:|:---:|
+|![Allow](https://imgur.com/HXSjolO.png)|![Deny](https://imgur.com/LMf5HwQ.png)|
+
+Changes are applied instantly and any cars already parked there will teleport to other parking spaces nearby. However, some traffic that was planning to park in the area might still try parking, but will quickly notice the changes and look for alternate locations.
+
+### Shortcuts
+
+The following shortcuts are available when the Parking Restrictions tool is active...
+
+Camera / Overlays:
+
+* `Mouse wheel` - zoom in or out
+    * If you zoom out too far, overlays may disappear
+* `PageDown` - underground view
+    * This also activates a simplified version of the [[Traffic Info View]]!
+* `PageUp` - overground view
+
+Selection:
+
+* `Esc` or **Right mouse click** - exit Parking Restrictions tool
+
+Basic applicators:
+
+* `Click an icon` - toggle parking lane on/off
+* `Shift + Click an icon` - toggle parking lane on/off for the whole road
 
 ### Overlays
 
@@ -29,43 +54,6 @@ To see the parking state for more distant roads, scroll the camera towards them.
 You can set the transparency of overlays in [[General]] [[settings]].
 
 When the tool is deactivated, overlays will be removed. You can enable a persistent summary overlay, which is visible whenever the [[Toolbar]] is visible, in [[Overlays]] [[Settings]].
-
-### Customise
-
-**Click an icon** to toggle the parking state of the associated lane.
-
-|Allow|Deny|
-|:---:|:---:|
-|![Allow](https://imgur.com/HXSjolO.png)|![Deny](https://imgur.com/LMf5HwQ.png)|
-
-### Shortcuts
-
-The following shortcuts are applicable when the Parking Restrictions tool is active...
-
-Camera / Overlays:
-
-* **Mouse wheel** - zoom in or out
-    * If you zoom out too far, overlays may disappear
-* **PageDown** - underground view
-    * This also activates a simplified version of the [[Traffic Info View]]!
-* **PageUp** - overground view
-
-Selection:
-
-* **Esc** or **Right mouse click** - exit Parking Restrictions tool
-
-Basic applicators:
-
-* **Click an icon** - toggle it on/off
-* **Shift + Click an icon** - toggle it on/off and apply that change along the route
-
-### Refresh
-
-Parking restrictions are applied instantly and any cars already parked there will teleport to other parking spaces nearby. However, some traffic that was planning to park in the area might still try parking, but will quickly notice the changes and look for alternate locations.
-
-### Deactivate
-
-Press **Esc**, or **Right click**, or switch to any other tool when you're finished.
 
 ## FAQ
 
