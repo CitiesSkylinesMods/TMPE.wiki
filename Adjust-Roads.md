@@ -26,9 +26,9 @@ Click the desired button to apply changes to the route:
 | Button | Purpose | Customisations |
 | :---: | :--- | :--- |
 | ![Delete Button](https://imgur.com/yAZDkkq.png) | Deletes all customisations along the route and its side roads. | |
-| ![Stop Button](https://imgur.com/FYLtZgW.png) | Apply **Stop** [[Priority Signs]] to all side-roads along the route. | [[Priority Signs]] |
-| ![Yield Button](https://imgur.com/1l6roVW.png) | Apply **Yield** [[Priority Signs]] to all side-roads along the route. | [[Priority Signs]] |
-| ![High Priority Button](https://imgur.com/uxnCXGD.png) | Apply [[High Priority Roads]] policies to the route + side-roads. | [[Priority Signs]], [[Lane Arrows]], [[Junction Restrictions]] |
+| ![Stop Button](https://imgur.com/FYLtZgW.png) | Add **Stop** signs to side-roads (see [[Priority Routes]]). | [[Priority Signs]] |
+| ![Yield Button](https://imgur.com/1l6roVW.png) | Add **Yield** signs to side-roads (see [[Priority Routes]]). | [[Priority Signs]] |
+| ![High Priority Button](https://imgur.com/uxnCXGD.png) | Apply [[High Priority Roads]] policies to the route and side-roads. | [[Priority Signs]], [[Lane Arrows]], [[Junction Restrictions]] |
 | ![Roundabout Button](https://imgur.com/9UKwrmp.png) | Apply [[Roundabout Policies]] to the roundabout + side-roads. | [[Priority Signs]], [[Lane Connectors]], [[Junction Restrictions]], [[Speed Limits]], [[Parking Restrictions]] |
 | ![Adjust Road Button](https://imgur.com/0k5ZaU6.png) | Select/alter the route (see next section) | |
 
@@ -127,6 +127,8 @@ Guides:
 * Info views:
     * [Traffic Routes](./Traffic-Routes-Info-View)
 * Roads:
+    * [[Priority Routes]]
+    * [[High Priority Roads]]
     * [[Roundabouts]]
 
 [Issue Tracker](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues):
