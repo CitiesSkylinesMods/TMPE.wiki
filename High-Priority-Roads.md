@@ -19,6 +19,8 @@ The result is a route with almost completely uninterrupted traffic flow, much li
 
 ![High Priority Road](https://user-images.githubusercontent.com/26344691/81164743-87d6f000-8f99-11ea-840f-fa8456b22841.png)
 
+> The road pictured above was visually customised with the [Continues Junction Median](https://steamcommunity.com/sharedfiles/filedetails/?id=2104976832) and [Hide TMPE Crosswalks](https://steamcommunity.com/sharedfiles/filedetails/?id=1934023593) mods.
+
 ## Usage
 
 The bulk applicators are accessed from either the [[Adjust Roads]] panel or the [[Priority Signs]] tool (see **Applicators** section below).
