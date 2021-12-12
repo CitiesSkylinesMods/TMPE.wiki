@@ -36,7 +36,7 @@ Camera / Overlays:
 
 Selection:
 
-* `Esc` or **Right mouse click** - exit Parking Restrictions tool
+* `Esc` or `Right mouse click` - exit Parking Restrictions tool
 
 Basic applicators:
 
