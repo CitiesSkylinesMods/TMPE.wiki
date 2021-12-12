@@ -11,62 +11,78 @@
 High Priority Roads tackle those problem head-on:
 
 * They ban 'far-side turns' so vehicles can't cut across oncoming traffic
-    * Use [[Collector Roads]] to allow traffic to reach the other side
+    * Use [[Collector Roads]] or [[Traffic Lights]] to allow traffic to reach the other side
 * They ban pedestrian crossings on the road
     * Use pedestrian bridges/tunnels to allow cims to reach the other side
 
-The result is a route that allows almost uninterrupted traffic flow, much like a highway.
+The result is a route that allows almost completely uninterrupted traffic flow, much like a highway.
 
 ## Policies
 
-The **High Priority Roads** options, in [[Maintenance]] [[settings]], determine how bulk applicators will customise high priority roads:
+The **High Priority Roads** options, in [[Policies]] [[settings]], determine how bulk applicators will customise high priority roads:
 
 ![Priority Road Policies](https://imgur.com/LMgl204.png)
 
+#### Allow pedestrian crossings on main road
 
+* Determines whether pedestrian crosswalks are allowed or not on the priority road
+* If disabled, cims will need another way to cross (bridge, traffic lights...)
+* You can use [[Junction Restrictions]] to modify individual crossings
 
+#### Allow cars to take far turn from/into main road (not recommended)
 
+* Determines whether vehicles can cut across oncoming traffic on the priority road
+* If disabled, vehicles will need another way to reach the other side (traffic lights, [[collector roads]]...)
+* You can use [[Lane Arrows]] or [[Lane Connectors]] to modify individual junctions
 
+#### Allow cars on yield road to enter blocked main road
 
+> This option is ignored if you enable **Use stop signs when entering main road**.
 
-These automatically apply priority signs, junction restrictions and lane arrows where:
+* Determines whether traffic entering via **Yield** sign can enter a blocked junction
+* If enabled, reduces congestion on side-roads, but disrupts priority road traffic
+* _Note: Vehicles on the priority road can always enter blocked junctions_
+* You can use [[Junction Restrictions]] to modify individual junctions
 
-* small road joins a bigger road (regardless of junction angle)
-* two-way road splits in to two one-way roads (Y-junction or "fork")
-* a road forms a T-junction with a one way road (like a roundabout junction)
+#### Use stop signs when entering main road
 
-You can customise the rules in [[Policies]] [[settings]]. Also, where applicable, Yield signs will automatically be removed to improve traffic flow.
+* Determines whether side-roads use **Stop** signs instead of **Yield** signs
+* If enabled, reduces disruption of priority road traffic, but increases congestion on side-roads
+* You can use [[Junction Restrictions]] to modify individual junctions
 
+## Bulk Applicators
 
+Choose the applicator that best suits your needs...
 
-on the [[Adjust Roads]] panel and the [[Priority Signs]] tool 
+### Adjust Roads panel
 
+The [[Adjust Roads]] panel (see link for details) allows you to define your own route.
 
+1. Select/customise a route
+2. Click the **High Priority Road** button to apply your policies to the route  
+![High Priority Button](https://imgur.com/uxnCXGD.png)
+    * Click the button a second time to remove the customisations
 
+### Priority Signs tool
 
+The [[Priority Signs]] tool chooses the route for you (see **Route Detection** section below):
 
-![Screenshot (1029)](https://user-images.githubusercontent.com/26344691/81164743-87d6f000-8f99-11ea-840f-fa8456b22841.png)
+* `Control`+`Click a junction` - applies your policies to the selected junction only
+    * Use the shortcut a second time to remove the customisations
+* `Control`+`Shift`+`Click a junction` - applies you policies along the entire route
+    * Use the shortcut a second time to remove the customisations
+    * If the junction is on a roundabout, it will apply [[Roundabout Policies]] instead.
 
+### Route Detection
 
-In real world when an alley joins a main road the central barrier remain unbroken (as in picture above). TMPE can functionally simulate this by setting the following traffic rules:
-* ban pedestrian crossing on the main road
-* cars in the main road can enter blocked junction while cars on the alley need to keep clear.
-* cars entering the main road shall yield.
-* no left turns from/into the alleys.
+When using the Priority Signs shortcuts, the route will be determined based on the roads connected to the junction:
 
-## How to use:
-TMPE has bulk edit shortcuts that can apply all the rules above with one click in the [[Priority Signs]]. You can modify what traffic rules are influenced by bulk edit in [[Policies]] [[settings]]: 
-* Hold `Control` to see all relevant traffic rules in overlay.
-* `Control+Click` to setup high priority rules to one junction
-* `Control+Shift+Click` same as `Control+Click` but applies to rules to all nodes along a straight road.
-* Alternatively you can use the [[Adjust Roads]] panel for more control over the route.
+* A small road joins a bigger road (regardless of junction angle)
+* A two-way road splits in to two one-way roads (Y-junction or "fork")
+* A road forms a T-junction with a one way road (like a roundabout junction)
 
-## How rules are applied at road's end
-`Shift+click` short cut - which sets up priority signs - can mess up your roundabout if its resides at road's end.
-`Ctrl+Shift+Click` does NOT have this problem. As you can see from the screenshot bellow it understands there is a roundabout at roads end and does not mess up the roundabout. The two nodes at road ends marked by red circle in the screenshot bellow are treated differently than the intermediate nodes so as to avoid said problem.
-![Screenshot (992)](https://user-images.githubusercontent.com/26344691/81174381-69c5bb80-8faa-11ea-9eb5-a512e1e5c0f9.png)
+Also, where applicable, Yield signs will automatically be removed to improve traffic flow.
 
-## Applications:
 The image bellow shows 3 applications of High priority road. Clicking on each part of the image bellow gives you more information about that setup.
 
 [![screenshot B2](https://user-images.githubusercontent.com/26344691/81387797-f8a81480-911f-11ea-87e8-8b5c29ea94b9.png)](./High-priority-Road#2-split-road-fork--y-junction)[![screenshot B3](https://user-images.githubusercontent.com/26344691/81387796-f8a81480-911f-11ea-95f8-08e418cf6cc2.png)](./High-priority-Road#1-alley-joins-a-main-road-see-screenshot-above)[![screenshot B4](https://user-images.githubusercontent.com/26344691/81387792-f80f7e00-911f-11ea-9fec-97ff32394a17.png)](./High-priority-Road#3-highwayroundabout-overpass)
@@ -94,6 +110,12 @@ Now cars can use the collector road to take the far turn and pedestrians can use
 ![Screenshot (1030)](https://user-images.githubusercontent.com/26344691/81167529-0766be00-8f9e-11ea-9692-f7362471a2a9.png)
 
 Note that in addition to all the rules discussed before, the incoming ramp (see red arrow) does NOT yield or keep clear of the main road. This only happens if [[lane arithmetic]] is observed. It would be fitting to use [[lane connectors]] [[stay in lane]] as well to get the lane connections show in the screenshot.
+
+## How rules are applied at road's end
+`Shift+click` short cut - which sets up priority signs - can mess up your roundabout if its resides at road's end.
+`Ctrl+Shift+Click` does NOT have this problem. As you can see from the screenshot bellow it understands there is a roundabout at roads end and does not mess up the roundabout. The two nodes at road ends marked by red circle in the screenshot bellow are treated differently than the intermediate nodes so as to avoid said problem.
+![Screenshot (992)](https://user-images.githubusercontent.com/26344691/81174381-69c5bb80-8faa-11ea-9eb5-a512e1e5c0f9.png)
+
 
 ### FAQ:
 <details><summary>Q: Why Roundabout offers dedicated turning lane but high priority road does not?</summary>
