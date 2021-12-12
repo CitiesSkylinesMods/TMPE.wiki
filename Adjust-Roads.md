@@ -73,15 +73,15 @@ The following shortcuts are applicable when the **Adjust Roads** panel is active
 
 Camera / Overlays:
 
-* **Mouse wheel** - zoom in or out
+* `Mouse wheel` - zoom in or out
     * If you zoom out too far, overlays may disappear
 
 Selection:
 
-* **Click a road/roundabout** - Select route
+* `Click a road/roundabout` - Select route
     * Any previously selected route will be deselected
     * You can now use applicators
-* **Esc** - exit **Adjust Roads** panel
+* `Esc` - exit **Adjust Roads** panel
 
 ### Overlays
 
