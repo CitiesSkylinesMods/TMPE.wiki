@@ -15,42 +15,31 @@ High Priority Roads tackle those problem head-on:
 * They ban pedestrian crossings on the road
     * Use pedestrian bridges/tunnels to allow cims to reach the other side
 
-The result is a route that allows almost completely uninterrupted traffic flow, much like a highway.
+The result is a route with almost completely uninterrupted traffic flow, much like a highway.
 
-## Policies
+![High Priority Road](https://user-images.githubusercontent.com/26344691/81164743-87d6f000-8f99-11ea-840f-fa8456b22841.png)
 
-The **High Priority Roads** options, in [[Policies]] [[settings]], determine how bulk applicators will customise high priority roads:
+## Usage
 
-![Priority Road Policies](https://imgur.com/LMgl204.png)
+The bulk applicators are accessed from either the [[Adjust Roads]] panel or the [[Priority Signs]] tool (see **Applicators** section below).
 
-#### Allow pedestrian crossings on main road
+Traffic rules are applied to junctions and the roads connected to them:
 
-* Determines whether pedestrian crosswalks are allowed or not on the priority road
-* If disabled, cims will need another way to cross (bridge, traffic lights...)
-* You can use [[Junction Restrictions]] to modify individual crossings
+> The related features must be enabled in [[Maintenance]] [[settings]] for them to be applied.
 
-#### Allow cars to take far turn from/into main road (not recommended)
+* [[Priority Signs]]:
+    * Joining traffic must **Yield** by default
+    * Priority road traffic always has **Priority**
+* [[Junction Restrictions]]:
+    * **Pedestrian crossings** - disallowed by default (build some pedestrian bridges!)
+    * **Enter blocked junction** - disallowed by default for side-roads (always allowed for vehicles on the priority road)
+* [[Lane Arrows]]:
+    * Prevent vehicels crossing oncoming traffic by default
+    * You will need [[Collector Roads]] to allow vehicles to reach other side of priority road
 
-* Determines whether vehicles can cut across oncoming traffic on the priority road
-* If disabled, vehicles will need another way to reach the other side (traffic lights, [[collector roads]]...)
-* You can use [[Lane Arrows]] or [[Lane Connectors]] to modify individual junctions
+You can customise the traffic rules via **High Priority Roads** options in [[Policies]] [[settings]].
 
-#### Allow cars on yield road to enter blocked main road
-
-> This option is ignored if you enable **Use stop signs when entering main road**.
-
-* Determines whether traffic entering via **Yield** sign can enter a blocked junction
-* If enabled, reduces congestion on side-roads, but disrupts priority road traffic
-* _Note: Vehicles on the priority road can always enter blocked junctions_
-* You can use [[Junction Restrictions]] to modify individual junctions
-
-#### Use stop signs when entering main road
-
-* Determines whether side-roads use **Stop** signs instead of **Yield** signs
-* If enabled, reduces disruption of priority road traffic, but increases congestion on side-roads
-* You can use [[Junction Restrictions]] to modify individual junctions
-
-## Bulk Applicators
+### Applicators
 
 Choose the applicator that best suits your needs...
 
