@@ -52,9 +52,9 @@ The [[Adjust Roads]] panel (see link for details) allows you to define your own 
 
 The [[Priority Signs]] tool chooses the route for you (see **Route Detection** section below):
 
-* `Control`+`Click a junction` - applies your policies to the selected junction only
+* `Ctrl/Cmd`+`Click a junction` - applies your policies to the selected junction only
     * Use the shortcut a second time to remove the customisations
-* `Control`+`Shift`+`Click a junction` - applies you policies along the entire route
+* `Ctrl/Cmd`+`Shift`+`Click a junction` - applies you policies along the entire route
     * Use the shortcut a second time to remove the customisations
     * If the junction is on a roundabout, it will apply [[Roundabout Policies]] instead.
 
