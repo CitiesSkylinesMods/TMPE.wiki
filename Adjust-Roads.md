@@ -103,7 +103,7 @@ You can set the transparency of overlays in [[General]] [[settings]]. When the *
 
 **Does it affect frame rate or cause lag?**
 
-> Not directly; the bulk applicators are just alternate ways to apply customisations.
+> Not directly; the bulk applicators are just alternate ways to apply customisations. Some of those customisations, however, might cause a little lag (see their wiki pages for more details).
 
 **After changing the route (green bar), my roads disappeared!**
 
