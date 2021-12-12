@@ -41,7 +41,7 @@ Selection:
 Basic applicators:
 
 * `Click an icon` - toggle parking lane on/off
-* `Shift + Click an icon` - toggle parking lane on/off for the whole road
+* `Shift`+`Click an icon` - toggle parking lane on/off for the whole road
 
 ### Overlays
 
