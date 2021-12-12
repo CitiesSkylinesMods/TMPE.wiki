@@ -13,7 +13,7 @@ High Priority Roads tackle those problem head-on:
 * They ban pedestrian crossings on the road
     * Use pedestrian bridges/tunnels to allow cims to reach the other side
 
-The result is a route with almost completely uninterrupted traffic flow, much like a highway.
+The result is essentially an arterial road capable of carrying moderate-to-large volumes of traffic at fairly high speed:
 
 ![High Priority Road](https://user-images.githubusercontent.com/26344691/81164743-87d6f000-8f99-11ea-840f-fa8456b22841.png)
 
