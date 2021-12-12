@@ -1,4 +1,4 @@
-> Verified: November 2021 - TM:PE 11.5
+> Verified: December 2021 - TM:PE 11.5
 
 ## Overview
 
@@ -110,7 +110,7 @@ Press **Esc**, or **Right click**, or switch to any other tool when you're finis
 > Lane markings are 'hard coded' in to the road design; they won't change to reflect parking availability. If you want full control over lane markings, you could try [Blank Roads 3](https://steamcommunity.com/workshop/filedetails/?id=2625740281) assets along with the [Intersections Marking Tool](https://steamcommunity.com/sharedfiles/filedetails/?id=2140418403) (it can be used on road segments too, not just junctions).
 
 #### Why are only local residents parking here?
-> City/district **Old Town** policy does that; see: [[City and District Policies]]
+> The **Old Town** [[City and District Policies]] cause that to happen.
 
 ## See Also
 
