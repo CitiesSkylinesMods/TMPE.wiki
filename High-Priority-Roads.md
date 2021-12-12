@@ -117,3 +117,25 @@ A: High priority road feature looks at the road's width/lanes in order to decide
 - the road with continues junction median in the first screen shot is from [this asset](https://steamcommunity.com/sharedfiles/filedetails/?id=1319965985&searchtext=continues+junction+median). I am also working on a future mod to do this automatically on vanilla roads.
 </details>
 
+## See Also
+
+[[Toolbar]]:
+
+* [[Junction Restrictions]]
+* [[Lane Arrows]]
+* [[Priority Signs]]
+
+[[Settings]]:
+
+* [[Policies]] - configure high priority road policies
+
+Guides:
+
+* Roads:
+    * [[Priority Routes]]
+    * [[High Priority Roads]]
+    * [[Roundabouts]]
+
+[Issue Tracker](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues):
+
+* <a href="https://github.com/CitiesSkylinesMods/TMPE/labels/MASS EDIT"><img src="https://img.shields.io/github/issues/CitiesSkylinesMods/TMPE/MASS EDIT?label=MASS EDIT&logo=github" /></a>
