@@ -131,9 +131,34 @@ _These settings are applied when using [[Priority Signs]] quick fix shortcuts, o
 
 ### High priority roads
 
-* These policies configure how bulk applicators create high priority roads.
-* _Alternate routes are required to allow cims/vehicles to reach the other side of the road._
-* For more information, see: [[High Priority Road Policies]]
+> These affect bulk applicators for [[High Priority Roads]]. You will likely require [[Collector Roads]] to enable cims and vehicles to reach the other side of the high priority road.
+
+#### Allow pedestrian crossings on main road
+
+* Determines whether pedestrian crosswalks are allowed or not on the priority road
+* If disabled, cims will need another way to cross (bridge, traffic lights...)
+* You can use [[Junction Restrictions]] to modify individual crossings
+
+#### Allow cars to take far turn from/into main road (not recommended)
+
+* Determines whether vehicles can cut across oncoming traffic on the priority road
+* If disabled, vehicles will need another way to reach the other side (traffic lights, [[collector roads]]...)
+* You can use [[Lane Arrows]] or [[Lane Connectors]] to modify individual junctions
+
+#### Allow cars on yield road to enter blocked main road
+
+> This option is ignored if you enable **Use stop signs when entering main road**.
+
+* Determines whether traffic entering via **Yield** sign can enter a blocked junction
+* If enabled, reduces congestion on side-roads, but disrupts priority road traffic
+* _Note: Vehicles on the priority road can always enter blocked junctions_
+* You can use [[Junction Restrictions]] to modify individual junctions
+
+#### Use stop signs when entering main road
+
+* Determines whether side-roads use **Stop** signs instead of **Yield** signs
+* If enabled, reduces disruption of priority road traffic, but increases congestion on side-roads
+* You can use [[Junction Restrictions]] to modify individual junctions
 
 ## FAQ
 
