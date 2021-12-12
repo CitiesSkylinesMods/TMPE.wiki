@@ -1,6 +1,8 @@
 > Verified: December 2021 - TM:PE 11.5.2
 
->⚠️This documentation is for **TM:PE 11.5.2 and earlier**. If you are using **TM:PE 11.6 or later**, please refer to the new documentation: [[Speed Limits]]
+> # This documentation is for **TM:PE 11.5.2 and earlier**.  
+>  
+> If you are using **TM:PE 11.6 or later**, please refer to the new documentation: [[Speed Limits]]
 
 ## Overview
 
