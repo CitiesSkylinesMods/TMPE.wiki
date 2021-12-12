@@ -50,6 +50,7 @@
 * Roads:
     * [[Nodes, Segments, Lanes]]
     * [[Collector Roads]]
+    * [[High Priority Roads]]
     * [[Priority Routes]]
     * [[Road Conditions]]
     * [[Roundabouts]]
