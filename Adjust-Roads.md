@@ -110,7 +110,7 @@ You can set the transparency of overlays in [[General]] [[settings]]. When the *
 * [[Junction Restrictions]]
 * [[Lane Connectors]]
 * [[Parking Restrictions]]
-* [[Priority Signs]] - contains similar bulk applicators
+* [[Priority Signs]] - has additional bulk applicators
 * [[Speed Limits]]
 
 [[Settings]]:
