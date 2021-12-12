@@ -129,28 +129,11 @@ _These settings are applied when using [[Priority Signs]] quick fix shortcuts, o
 * Vehicles in the roundabout have priority over vehicles entering the roundabout
 * Override any junction with [[Priority Signs]] tool
 
-### Priority roads
+### High priority roads
 
-_These settings are applied when using [[Priority Signs]] quick fix shortcuts._
-
-#### Allow pedestrian crossings on main road
-
-* Allows pedestrians to cross over the main road
-* If you disable it, remember to give them some alternate route across the road (bridge, traffic lights...)
-
-#### Allow cars to take far turn from/into main road (not recommended)
-
-* Allows cars to cut across oncoming traffic
-* If you disable it, make sure there are alternate routes so vehicles can reach their destination
-
-#### Allow cars on yield road to enter blocked main road
-
-* Allows cars entering via side roads that have Yield signs to enter blocked junctions
-* Helps to reduce delays for traffic on side-roads, but can impair main road traffic flow if roads are busy
-
-#### Use stop signs when entering main road
-
-* Makes vehicles stop and wait until it's safe before entering the main road
+* These policies configure how bulk applicators create high priority roads.
+* _Alternate routes are required to allow cims/vehicles to reach the other side of the road._
+* For more information, see: [[High Priority Road Policies]]
 
 ## FAQ
 
