@@ -15,12 +15,12 @@ The bulk applicators are accessed from the **Adjust Roads** panel:
 
 ![Adjust Roads Panel](https://imgur.com/J3UAixh.png)
 
-To open the panel:
+To open the panel, either:
 
-* On the map, click the _name_ of the road/roundabout to select it
+* Open the TM:PE [[Toolbar]], then click the road/roundabout you want to customise
+    * This only works if none of the TM:PE tools are active; if you are in a tool, exit it first.
+* Or, click the _name_ of the road/roundabout you want to customise
     * This is a shortcut for opening the [Traffic Routes](./Traffic-Routes-Info-View) info view, then selecting the **Adjust Roads** tab, then clicking the road/roundabout you want to customise :)
-* Alternatively, open the TM:PE [[Toolbar]], then click the road/roundabout you want to customise.
-    * This does the same as above, but without the info view (map won't turn white)
 
 ### Applicators
 
