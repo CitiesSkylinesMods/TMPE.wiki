@@ -2,8 +2,6 @@
 >  
 > Note: A similar feature exists for roundabouts, see: [[Roundabout Policies]]
 
-[[Settings]]: [[General]] | [[Gameplay]] |> [[Policies]] <| [[Overlays]] | [[Maintenance]] | [[Keybinds]]
-
 ## Overview
 
 [[Priority Routes]] utilise [[Priority Signs]] to minimise disruption caused by joining traffic. But there is an even worse form of disruption: Traffic and pedestrians crossing multiple lanes, including oncoming traffic, to reach the other side of the road.
