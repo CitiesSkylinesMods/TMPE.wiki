@@ -21,16 +21,16 @@ The result is a route with almost completely uninterrupted traffic flow, much li
 
 ## Usage
 
-If you haven't already done so, configure your **High Priority Roads** policies in [[Policies]] [[settings]].
+The default **High Priority Roads** traffic policies are listed below; you can change them in [[Policies]] [[settings]]:
 
 * [[Priority Signs]]:
-    * Joining traffic must **Yield** by default
+    * Joining traffic must **Yield** (you can change to **Stop**)
     * Priority road traffic always has **Priority**
 * [[Junction Restrictions]]:
-    * **Pedestrian crossings** - disallowed by default (build some pedestrian bridges!)
-    * **Enter blocked junction** - disallowed by default for side-roads (always allowed for vehicles on the priority road)
+    * **Pedestrian crossings** - disallowed (build some pedestrian bridges!)
+    * **Enter blocked junction** - disallowed for side-roads (always allowed for vehicles on the priority road)
 * [[Lane Arrows]]:
-    * Prevent vehicels crossing oncoming traffic by default
+    * Prevent vehicels crossing oncoming traffic
     * You will need [[Collector Roads]] to allow vehicles to reach other side of priority road
 
 > The related features must be enabled in [[Maintenance]] [[settings]] for them to be applied.
