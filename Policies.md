@@ -1,12 +1,12 @@
 > Verified: May 2020 - TM:PE 11.5.0
 
-[[Settings]]: [[General]] | [[Gameplay]] |> Policies <| [[Overlays]] | [[Maintenance]] | [[Keybinds]]
+[[Settings]]: [[General]] | [[Gameplay]] | **Policies** | [[Overlays]] | [[Maintenance]] | [[Keybinds]]
 
 ## Overview
 
 Use these [[settings]] to set transport and road customisation policies in your city.
 
-These policies set city-wide default customisations. Most of them can be overriden for individual lanes, junctions and roads using the features of the [[Toolbar]].
+Most policies can be overriden for individual lanes, junctions and roads using the features of the [[Toolbar]].
 
 ## Settings
 
