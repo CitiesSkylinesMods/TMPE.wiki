@@ -97,8 +97,12 @@ You can set the transparency of overlays in [[General]] [[settings]]. When the *
 
 **Some vehicles ignore the customisations**
 
-> * Enable **Customisations come in to effect immediately** in [[General]] [[settings]] if you want routes of existing vehicles to be updated when changes are made; this can cause momentary lag on older computers.
-> * Very short road segments entering junctions can confuse the vehicle AIs (eg. vehicle doesn't have time to yeild/stop); use [Broken Nodes Detector](https://steamcommunity.com/sharedfiles/filedetails/?id=1777173984) mod to locate short segments, then make them longer.
+> * [[Reckless Drivers]] ignore most traffic policies.
+> * Vehicles which are already driving aren't notified about changes by default:
+>     * Enable **Customisations come in to effect immediately** in [[General]] [[settings]] if you want immediate updates.
+> * Short road segments entering junctions can confuse the vehicle AIs (eg. not enough time to yeild/stop):
+>     * Use [Broken Nodes Detector](https://steamcommunity.com/sharedfiles/filedetails/?id=1777173984) mod to locate them
+>     * Increasing the length of the segment usually fixes it, and setting a lower speed for the segment also sometimes works
 
 **Does it affect frame rate or cause lag?**
 
@@ -106,7 +110,7 @@ You can set the transparency of overlays in [[General]] [[settings]]. When the *
 
 **After changing the route (green bar), my roads disappeared!**
 
-> This is either a game bug, or a something wrong with workshop road assets. For more details, and how to fix, see [[Section of road becomes blue void]].
+> This is either a game bug or broken workshop road assets. For more details, and how to fix, see: [[Section of road becomes blue void]].
 
 ## See Also
 
