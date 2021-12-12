@@ -56,9 +56,15 @@ If you want to alter the route:
 
 ![Example Route](https://user-images.githubusercontent.com/26344691/81401282-ab37a180-9137-11ea-81a8-09b09c8397d2.png)
 
-> All segments of the route will be given the same road name, which is shown in the title bar of the **Adjust Roads** panel.
->  
-> To change the road name: Click the title of the panel, alter the name, then press **Return** to save changes.
+### Renaming the route
+
+All segments of the route are given the same road name, which is shown in the _title bar_ of the **Adjust Roads** panel.
+
+To change the road name:
+
+1. Click the current name in the title bar
+2. Alter the name as desired
+3. Press **Return** to save changes
 
 ### Shortcuts
 
