@@ -49,6 +49,8 @@
     * [Traffic Routes](./Traffic-Routes-Info-View)
 * Roads:
     * [[Nodes, Segments, Lanes]]
+    * [[Collector Roads]]
+    * [[Priority Routes]]
     * [[Road Conditions]]
     * [[Roundabouts]]
     * [[Vehicle Restriction Aggression]]
