@@ -120,9 +120,7 @@ You can set the transparency of overlays in [[General]] [[settings]]. When the *
 
 [[Settings]]:
 
-* [[Policies]] - customise:
-    * [[High Priority Road Policies]]
-    * [[Roundabout Policies]]
+* [[Policies]] - configure high priority road and roundabout policies
 
 Guides:
 
