@@ -46,7 +46,7 @@ These buttons choose the speed to be applied.
 | (todo) | Set speed to specific value. <br /><br /> For more information, see **Setting Speeds** section below. |
 | (todo) | Set unlimited speed. <br /><br /> For more information, see **Unlimited Speed** section below. |
 
-#### Setting Speeds
+### Setting Speeds
 
 Lane and segment speed overrides are shown in your chosen speed icon theme (see **Icon Themes** section for details):
 
