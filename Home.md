@@ -7,7 +7,7 @@
 ## Getting Started
 
 1. [Install and enable the mod](./Installation) (developers: [download latest dev build](https://ci.appveyor.com/api/projects/krzychu124/tmpe/artifacts/TMPE.zip?branch=master))
-2. Load your city and locate the TM:PE button:  
+2. Load your city and locate the TM:PE button (usually top-left of screen):  
 [![Menu button](https://i.imgur.com/AsTjIFl.png)](./Toolbar "Menu Button")
 3. Click that button to open [[Toolbar]]:  
 [![Toolbar](https://imgur.com/dYu75h5.png)](./Toolbar "TM:PE Toolbar")
