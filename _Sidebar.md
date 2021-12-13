@@ -15,7 +15,7 @@
 
 #### [[Toolbar]]:
 
-* [[Shortcuts]]
+* [[Hints Panel]]
 * Road & Rail:
     * [[Adjust Roads]]
     * [[Parking Restrictions]]
