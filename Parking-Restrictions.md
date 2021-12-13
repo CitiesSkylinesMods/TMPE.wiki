@@ -41,7 +41,7 @@ Camera / Overlays:
 * `Mouse wheel` - zoom in or out
     * If you zoom out too far, overlays may disappear
 * `PageDown` - underground view
-    * This also activates a simplified version of the [[Traffic Info View]]!
+    * This also activates a simplified version of the [[Traffic Info View]]
 * `PageUp` - overground view
 
 ### Overlays
