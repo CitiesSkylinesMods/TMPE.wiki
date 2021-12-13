@@ -2,6 +2,7 @@
 
 #### [[Installation]]
 
+* [[Unified UI]]
 * [[Incompatible mods]]
 * [[Supported Networks]]
 * [[Languages]]
