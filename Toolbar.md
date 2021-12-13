@@ -4,7 +4,7 @@ To display the Toolbar, click the TM:PE menu button (usually top-left of screen)
 
 ![Menu button](https://tmpe.viathinksoft.com/wiki/images/f/f5/Tm-mainbutton.png)
 
-Use the Toolbar to access all the main features of TM:PE.
+Use the Toolbar to access all the main features of TM:PE:
 
 ![Toolbar buttons](https://user-images.githubusercontent.com/1386719/145763155-d9901ae7-b44b-4e12-b50a-4d1ad2e0c199.png)
 
