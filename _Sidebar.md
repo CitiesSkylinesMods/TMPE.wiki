@@ -1,20 +1,19 @@
 **Red links are broken, this wiki is a work in progress**
 
-[[Home]]
+#### [[Home]]
 
-#### [[Installation]]
+#### Getting Started
 
+* [[Installation]]
 * [[Unified UI]]
 * [[Incompatible mods]]
 * [[Supported Networks]]
 * [[Languages]]
-
-#### [[Troubleshooting]]
-
-* **[[Report a Bug]]**
-* [Share Savegame](./Share-your-Savegame-on-Steam)
-* [Share Screenshot](./Share-screenshots)
-* [Share Log file](./Share-your-Cities-Skylines-log-file)
+* [[Troubleshooting]]
+    * **[[Report a Bug]]**
+    * [Share Savegame](./Share-your-Savegame-on-Steam)
+    * [Share Screenshot](./Share-screenshots)
+    * [Share Log file](./Share-your-Cities-Skylines-log-file)
 
 #### [[Toolbar]]:
 
