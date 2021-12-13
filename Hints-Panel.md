@@ -22,7 +22,7 @@ You can adjust the scaling and transparency of the TM:PE user interface in [[Gen
 
 Note that the content of the hints panel will update depending on what you're doing.
 
-For exmaple, there are several layers of interaction in the [[Lane Connectors]] tool, and the hints panel guides you ever step of the way:
+For exmaple, there are several layers of interaction in the [[Lane Connectors]] tool, and the hints panel guides you every step of the way:
 
 ![Stage 1](https://user-images.githubusercontent.com/1386719/145759627-fbde3381-bed1-4e6a-a364-5b6df6e3b8e2.png)
 
