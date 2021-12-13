@@ -32,7 +32,7 @@ You can set a keyboard shortcut to activate the tool in the [[Keybinds]] [[setti
 |![Stop](https://imgur.com/QfXBx82.png)|**Stop** - traffic on this route must always stop and wait for gap in traffic before entering the junction.|
 |(todo: icon)|**Reset** - clears all the priority signs at the junction.|
 
-> ProTip: Start with a side road and set it to **Yield**; all empty spots will get **Priority** signs
+> ProTip: Start by setting a side road to **Yield**; all empty spots will get **Priority** signs
 
 ### Shortcuts
 
