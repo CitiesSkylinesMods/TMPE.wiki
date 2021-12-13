@@ -4,9 +4,11 @@ The Toolbar provides access to all the main TM:PE tools, although there's a few 
 
 ## Usage
 
-Click the menu button (a traffic light icon that appears in the upper left area of the screen) to toggle the toolbar on/off:
+Click the menu button (usually in near the top-left of the screen) to toggle the toolbar on/off:
 
 ![Menu button](https://tmpe.viathinksoft.com/wiki/images/f/f5/Tm-mainbutton.png)
+
+### Tools
 
 Click buttons for more information:
 
@@ -18,9 +20,11 @@ The toolbar and most tools can be accessed via keyboard shortcuts, which you can
 
 ### Moving the menu button and toolbar
 
-You can drag the menu button and toolbar to reposition them anywhere on the screen.
+You can drag the menu button and toolbar around the screen with the left mouse button.
 
 To avoid accidental repositioning, you can lock their positions in [[General]] [[settings]].
+
+If you want to declutter your screen, you can move the activation buttons of multiple mods - including TM:PE - in to the [[Unified UI]] panel.
 
 ### Advisor tutorials
 
