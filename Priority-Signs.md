@@ -1,27 +1,78 @@
+> Verified: December 2021 - TM:PE 11.5.2
+
 ## Overview
 
 Use priority signs to define who has right of way at a junction.
 
+This allows you improve traffic flow on a busy route, at the expense of increased congestion/disruption to the other routes at the junction.
+
+The tool can be used on roads, tracks, and level crossings.
+
 ## Usage
-
-This tool can be applied to junctions on:
-
-* Roads
-* Tram tracks
-* Metro tracks
-* Rail tracks
-* Monorail tracks
-* Level Crossings
-
-### Activate
 
 Choose **Priority Signs** on the [[Toolbar]]:
 
 ![Priority Signs tool](https://imgur.com/Txc7Oqd.png)
 
-Button missing? Enable **Priority Signs** in [[Maintenance]] settings.
+> Button missing? Enable **Priority Signs** in [[Maintenance]] settings.
 
 You can set a keyboard shortcut to activate the tool in the [[Keybinds]] [[settings]].
+
+### Applicators
+
+[[Select a Junction]] to customise. You'll see a spot over each road entering the junction:
+
+> If the icons don't appear, try moving/zooming the camera closer to selected junction
+
+| Icon  | Purpose |
+| :---: | :---    |
+|![Empty spot](https://imgur.com/xLNF3ZD.png)|Placeholder for a priority sign. <br /><br /> Click to cycle through the signs (Priority > Yield > Stop > back to Priority...) |
+|![Priority](https://imgur.com/P6OJc3b.png)|**Priority** - traffic on this route has right of way when entering the junction.|
+|![Yield](https://imgur.com/97UNtLt.png)|**Yield / Give Way** - traffic on this route must slow down before entering the junction.|
+|![Stop](https://imgur.com/QfXBx82.png)|**Stop** - traffic on this route must always stop and wait for gap in traffic before entering the junction.|
+|(todo: icon)|**Reset** - clears all the priority signs at the junction.|
+
+> ProTip: Start with a side road and set it to **Yield**; all empty spots will get **Priority** signs
+
+### Shortcuts
+
+The following shortcuts are applicable when the Priority Signs tool is active...
+
+Selection:
+
+* `Click a junction` - select the junction
+    * Any previously selected junction will be deselected
+    * You can now apply basic applicators
+* `Esc` or `Right mouse click` - exit Priority Signs tool
+    * This returns focus to the [[Toolbar]] and enables its [[Adjust Roads]] mode.
+
+Applicators:
+
+* `Click a spot` - cycle through priority signs (Priority > Yield > Stop > back to Priority...)
+* `Shift + Click a spot` - same as above, but updates all junctions along the route
+
+Bulk applicatators:
+
+> These apply additional customisations, such as junction restrictions and lane arrows.
+
+* `Control`+`Click a junction` - apply [[High Priority Roads]] policies to the junction
+    * Use the shortcut a second time to remove the customisations
+* `Control`+`Shift`+`Click a junction` - apply [[High Priority Roads]] policies for all junctions along the route
+    * Use the shortcut a second time to remove the customisations
+    * If a roundabout is encountered, the junction with the roundabout will have [[Roundabout Policies]] applied
+* `Control`+`Shift`+`Click a junction on a roundabout` - apply [[Roundabout Policies]] to the roundabout
+    * Use the shortcut a second time to remove the customisations
+
+Camera / Overlays:
+
+> If you click with `Shift` and/or `Control` pressed, applicators will be applied (see above).
+
+* `Mouse wheel` - zoom in or out
+    * If you zoom out too far, icons may disappear
+* `PageDown` - underground view
+* `PageUp` - overground view
+* `Shift` - highlight route the mouse is over
+* `Control` - show [[Junction Restrictions]] persistent summary overlay
 
 ### Overlays
 
@@ -33,63 +84,6 @@ To see customisations for more distant roads and tracks, move the camera towards
 
 When the tool is deactivated, overlays will be removed. You can enable a persistent summary overlay, which is visible whenever the Toolbar is visible, in [[Overlays]] [[settings]].
 
-### Customise
-
-[[Select a Junction]] to customise. You'll see a spot over each road entering the junction:
-
-|Spot|Priority / Main Road|Yield / Give Way|Stop|
-|:---:|:---:|:---:|:---:|
-|![Empty spot](https://imgur.com/xLNF3ZD.png)|![Priority](https://imgur.com/P6OJc3b.png)|![Yield](https://imgur.com/97UNtLt.png)|![Stop](https://imgur.com/QfXBx82.png)|
-
-> If the icons don't appear, try moving/zooming the camera closer to selected junction
-
-* **Clicking a spot** cycles the signs (Priority > Yield > Stop > back to Priority...)
-* **Click the red X icon** in the middle of the junction to clear signs for that junction
-
-> ProTip: Start with a side road and set it to **Yield**; all empty spots will get **Priority** signs
-
-If you're not familiar with the signs, see **Notes** section later to learn more.
-
-### Shortcuts
-
-> Note: Some of these shortcuts are being added in v11.1
-
-The following shortcuts are applicable when the Priority Signs tool is active...
-
-Camera / Overlays:
-
-> ⚠️ If you click with **Shift** and/or **Control** pressed, applicators will be applied
-
-* **Mouse wheel** - zoom in or out
-    * If you zoom out too far, icons may disappear
-* **PageDown** - underground view
-* **PageUp** - overground view
-* **Shift** - highlight route the mouse is over
-* **Control** - show [[Junction Restrictions]] persistent summary overlay
-
-Selection:
-
-* **Click a junction** - select the junction
-    * Any previously selected junction will be deselected
-    * You can now apply basic applicators
-* **Esc** - exit Priority Signs tool
-
-Basic applicators:
-
-* **Click a spot/sign** - change sign (Priority > Yield > Stop > back to Priority...)
-* **Shift + Click a spot/sign** - change sign and apply to whole route
-
-Bulk applicatators:
-
-> These apply additional customisations, such as junction restrictions and lane arrows.
-
-* **Control + Click a junction** - apply [[High Priority Road Policies]] for the junction
-    * Use the shortcut a second time to remove the customisations
-* **Control + Shift + Click a junction** - apply [[High Priority Road Policies]] for all junctions along the route
-    * Use the shortcut a second time to remove the customisations
-* **Control + Shift + Click a junction on a roundabout** - apply [[Roundabout Policies]] to the roundabout
-    * Use the shortcut a second time to remove the customisations
-
 ### Refresh
 
 When you make changes, only vehicles spawned _after_ that point will be aware of them.
@@ -97,10 +91,6 @@ When you make changes, only vehicles spawned _after_ that point will be aware of
 To make existing vehicles aware of changes, enable **Customisations come in to effect immediately** in [[General]] [[settings]]. This may add some momentary lag on old potato computers or on big cities.
 
 Alternatively, use the [[Clear Traffic]] tool to delete all existing vehicles; it puts less strain on CPU so it's faster than the option above if you have potato computer or big city.
-
-### Deactivate
-
-Press **Esc** or switch to any other tool when you're finished.
 
 ## Notes
 
@@ -121,12 +111,12 @@ If there's vehiles waiting to enter from each road at the same time, who gets to
 
 (todo: image)
 
-Now, taffic can flow much more freely along _Jim Street_ because it knows it has priority. And while _Bob Street_ has to wait a bit longer, there's less traffic on that road so it's not causing any major problems.
+Now, taffic can flow much more freely along _Jim Street_ because it knows it has priority. Although _Bob Street_ has to wait a bit longer, we've improved overall traffic flow for the majority of vehicles in the area.
 
 ## FAQ
 
 #### Does this affect frame rate or cause lag?
-> Yes, especially on large cities or slow potato computers. Managing traffic at junctions is computationally expensive.
+> Yes, especially on large cities or old computers. Managing traffic at junctions is computationally expensive.
 
 #### I Control + Clicked but nothing happened
 > If the tool can't determine which is the main road vs. side roads, it won't do anything
@@ -146,15 +136,24 @@ Now, taffic can flow much more freely along _Jim Street_ because it knows it has
 
 ## See Also
 
-[[Settings]]:
-
-* [[Policies]] - basic settings for priority signs
-* [[Global Configuration]] - contains fine-tuning parameters for priority signs
-
 [[Toolbar]]:
 
+* [[Adjust Roads]] - has similar bulk applicators
 * [[Traffic Lights]]
 * [[Junction Restrictions]]
+
+[[Settings]]:
+
+* [[Policies]]
+* [[Overlays]]
+* [[Global Configuration]] - contains fine-tuning parameters for priority signs
+
+Guides:
+
+* Roads:
+    * [[Priority Routes]]
+    * [[High Priority Roads]]
+    * [[Roundabouts]]
 
 [Issue Tracker](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues):
 
