@@ -32,9 +32,9 @@ These buttons determine how speeds are applied.
 
 | Button | Purpose |
 | :---:  | :---    |
-| ![Segment mode](https://imgur.com/jeEDwJU.png) ![Lane mode](https://imgur.com/2e3pq27.png) | Toggles between **Segment** vs. **Lane** mode. <br /><br /> The button shows the current mode; clicking it changes to the other mode. <br /><br /> See **Setting Speeds** section for more details. |
-| ![Override mode](https://imgur.com/u2cCTm7.png) ![Default mode](https://imgur.com/CJ3INDR.png) | Toggles between **Speed Overrides** vs. **Default Speeds** mode. <br /><br /> The button shows the current mode; clicking it changes to the other mode. <br /><br /> See **Default Speeds** section for more details. |
-| ![MPH](https://imgur.com/E8Vhg5m.png) ![km/h](https://imgur.com/jcClHfS.png) | Toggles between **Miles Per Hour** (MPH) and **Kilometers per Hour** (km/h) mode. <br /><br /> See **Icon Themes** section for more details. |
+| ![Segment mode](https://imgur.com/jeEDwJU.png) ![Lane mode](https://imgur.com/2e3pq27.png) | Toggles between **Segment** vs. **Lane** mode. <br /><br /> The button shows the current mode; clicking it changes to the other mode. <br /><br /> See **Setting Speeds** section for details. |
+| ![Override mode](https://imgur.com/u2cCTm7.png) ![Default mode](https://imgur.com/CJ3INDR.png) | Toggles between **Speed Overrides** vs. **Default Speeds** mode. <br /><br /> The button shows the current mode; clicking it changes to the other mode. <br /><br /> See **Default Speeds** section for details. |
+| ![MPH](https://imgur.com/E8Vhg5m.png) ![km/h](https://imgur.com/jcClHfS.png) | Toggles between **Miles Per Hour** (MPH) and **Kilometers per Hour** (km/h) mode. <br /><br /> See **Icon Themes** section for details. |
 
 #### Speed bar buttons
 
@@ -42,9 +42,9 @@ These buttons choose the speed to be applied.
 
 | Button | Purpose |
 | :---:  | :---    |
-| (todo) | Reset speed to default. <br /><br /> See **Reset Speeds** section for more details. |
-| (todo) | Set speed to specific value. <br /><br /> For more information, see **Setting Speeds** section below. |
-| (todo) | Set unlimited speed. <br /><br /> For more information, see **Unlimited Speed** section below. |
+| (todo) | Reset speed to default. <br /><br /> See **Reset Speeds** section for details. |
+| (todo) | Choose speed to apply. <br /><br /> See **Setting Speeds** section for details. |
+| (todo) | Choose unlimited speed. <br /><br /> See **Unlimited Speed** section for details. |
 
 ### Setting Speeds
 
