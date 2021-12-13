@@ -32,14 +32,14 @@ To avoid accidental repositioning, you can lock their positions in [[General]] [
 
 If you want to declutter your screen, you can move the activation buttons of multiple mods - including TM:PE - in to the [[Unified UI]] panel.
 
-### Advisor tutorials
+## Advisor tutorials
 
 The first time you use the toolbar or a tool, advisor tutorials will be displayed. You can turn them off in [[General]] [[settings]] if desired.
 
 > ![?](https://imgur.com/9RTQdVd.png)  
 > You can redisplay context-sensitive advisor tutorials at any time by clicking the green **(?)** button near the roads menu on the game's menu bar.
 
-### Persistent Overlays
+## Persistent Overlays
 
 Most tools have an accompanying persistent summary overlay which visualies customisations of that tool on the map. The persistent overlays will be visible whenever the Toolbar is visible, regardless of which tool is active.
 
