@@ -1,4 +1,8 @@
-> Verified: February 2020 - TM:PE 11.0
+> Verified: December 2021 - TM:PE 11.6
+
+> ### This documentation is for **TM:PE 11.6 and later**
+>  
+> If you are using TM:PE 11.5.2 or earlier, please refer to the old documentation: [[Speed Limits 11.5]]
 
 ## Overview
 
@@ -6,94 +10,150 @@ Use this tool to set custom speed limits for roads and tracks.
 
 ## Usage
 
-This tool can be applied to:
-
-* Roads
-* Tram tracks
-* Monorail tracks
-* Metro tracks
-* Train tracks
-
-### Activate
-
 Choose **Speed Limits** on the [[Toolbar]]:
 
 ![Speed limit button](https://i.imgur.com/9iZWRpN.png)
 
-Button missing? Enable **Speed Limits** in [[Maintenance]] [[settings]].
+> Button missing? Enable **Speed Limits** in [[Maintenance]] [[settings]].
 
 You can set a keyboard shortcut to activate the tool in the [[Keybinds]] [[settings]].
 
-### Overlays
+### Applicators
 
-While the tool is active, detailed overlays show the current speeds of all roads and tracks on the map:
+The speed palette controlls the various modes of the speed limits tool, and determines what speed will be set when clicking speed icons on the map.
 
-![Speeds overlay](https://i.imgur.com/NnOCHKP.png)
+(todo: new speed palette)
 
-To see speeds for more distant roads and tracks, scroll the camera towards them. Depending on camera position, you might need to zoom in a little. You can set the **Overlay Transparency** in [[General]] [[settings]].
+> You can change the size and opacity of the palette in [[General]] [[settings]]
 
-When the tool is deactivated, overlays will be removed. You can enable a persistent summary overlay, which is visible whenever the [[Toolbar]] is visible, in [[Overlays]] [[settings]].
+#### Mode buttons
 
-### Customise
+These buttons determine how speeds are applied.
 
-When the tool is active, you'll see a palette containing available speed options:
+| Button | Purpose |
+| :---:  | :---    |
+| ![Segment mode](https://imgur.com/jeEDwJU.png) ![Lane mode](https://imgur.com/2e3pq27.png) | Toggles between **Segment** vs. **Lane** mode. <br /><br /> The button shows the current mode; clicking it changes to the other mode. <br /><br /> See **Setting Speeds** section for more details. |
+| ![Override mode](https://imgur.com/u2cCTm7.png) ![Default mode](https://imgur.com/CJ3INDR.png) | Toggles between **Speed Overrides** vs. **Default Speeds** mode. <br /><br /> The button shows the current mode; clicking it changes to the other mode. <br /><br /> See **Default Speeds** section for more details. |
+| ![MPH](https://imgur.com/E8Vhg5m.png) ![km/h](https://imgur.com/jcClHfS.png) | Toggles between **Miles Per Hour** (MPH) and **Kilometers per Hour** (km/h) mode. <br /><br /> See **Icon Themes** section for more details. |
 
-![Speed palette](https://i.imgur.com/BcEfb6d.png)
+#### Speed bar buttons
 
-To change speeds, copy them from the palette and paste them on to icons on the map:
+These buttons choose the speed to be applied.
 
-* **Copy:** Click button on panel
-* **Paste:** Click icon on map
+| Button | Purpose |
+| :---:  | :---    |
+| (todo) | Reset speed to default. <br /><br /> See **Reset Speeds** section for more details. |
+| (todo) | Set speed to specific value. <br /><br /> For more information, see **Setting Speeds** section below. |
+| (todo) | Set unlimited speed. <br /><br /> For more information, see **Unlimited Speed** section below. |
+
+#### Setting Speeds
+
+Lane and segment speed overrides are shown in your chosen speed icon theme (see **Icon Themes** section for details):
+
+(todo: image)
+
+To change a speed:
+
+1. Choose **Segment** or **Lane** mode  
+![Segment mode](https://imgur.com/jeEDwJU.png) ![Lane mode](https://imgur.com/2e3pq27.png)
+2. Select desired speed on the Speed Bar
+3. Click a speed icon on the map to apply that speed
 
 > Note: When setting the speed of a tram track that's part of a road, both the road and the tram track will be set to the same speed.
+
+### Default Speeds
+
+Default speeds are represented by green circular speed icons:
+
+![Default speed icon](https://imgur.com/oGHZmMY.png)
+
+Default speeds are defined by the network assets, but you can customise them if desired:
+
+1. Activate default speeds mode (button lit)  
+![Default mode](https://imgur.com/CJ3INDR.png)
+2. Select desired speed on the Speed Bar
+3. Click a speed icon on the map to apply that speed
+
+This will set the default speed for all elevations (ground, elevated, bridge, slope, tunnel) of that network asset.
+
+### Unlimited Speed
+
+Setting a network, segment or lane to this speed removes its speed limit, allowing vehicles to reach their maximum speed.
+
+This is particularly useful if you're using high speed train tracks.
+
+> You can customise vehicle speeds using [Advanced Vehicle Options](https://steamcommunity.com/sharedfiles/filedetails/?id=1548831935) or [Customise It Extended](https://steamcommunity.com/sharedfiles/filedetails/?id=1806759255) mod.
+
+### Reset Speeds
+
+To reset customised speeds to default values:
+
+1. Select the **Reset** button on the speed bar  
+(todo: image)
+2. Click a speed icon on the map to revert it to default speed
+
+> If you are in default speeds mode, resetting will restore the speed defined by the network asset.
+
+### Icon Themes
+
+(todo)
+
+> Want to contribute an icon theme for your country? See: [[Speed Limit Sign Themes]]
 
 ### Shortcuts
 
 The following shortcuts are applicable when the Speed Limits tool is active...
 
-Camera / Overlays:
+Modes:
 
-* **Mouse wheel** - zoom in or out
-    * If you zoom out too far, icons may disappear
-* **PageDown** - underground view
-    * This also activates a simplified version of the [[Traffic Info View]]!
-* **PageUp** - overground view
+> You can still set speeds when using temporary mode toggles.
+
+* `Ctrl/Cmd` - temporarily toggle between segment vs. lane mode
+* `Alt` - temporarily toggle between default vs. override mode
+
+Speeds:
+
+> These select or change speed on the speed bar.
+
+* `Alt`+`0-9` - choose speed (eg. `Alt`+`1` = 10, `Alt`+`6` = 60, etc.)
+* `-` or `Numpad -` - reduce speed (eg. if speed bar is `50`, it will change to `45`)
+* `=` or `Numpad +` - increase speed
+* `/` - choose unlimited speed
+* `Delete` or `Backspace` - choose speed reset
+
+Applicators:
+
+* `Click a speed icon` - change network/segment/lane speed to the speedbar speed
+* `Shift`+`Click a speed icon` - change speed and apply that change along the route
+   * This is only applicable in segment/lane speed override mode.
 
 Selection:
 
-* **Ctrl** (or **Cmd** on Macs) - toggle between direction and lane-wise mode
-* **Esc** - exit Speed Limits tool
+* `Esc` or `Right mouse click` - exit Speed Limits tool
+    * This returns focus to the [[Toolbar]] and enables its [[Adjust Roads]] mode.
 
-Basic applicators:
+Camera / Overlays:
 
-* **Click a sign** - change speed (to whatever you selected on speed palette)
-* **Shift + Click a sign** - change speed and apply that change along the route
+* `Mouse wheel` - zoom in or out
+    * If you zoom out too far, icons may disappear
+* `PageDown` - underground view
+    * This also activates a simplified version of the [[Traffic Info View]]
+* `PageUp` - overground view
 
-### Extras
+### Overlays
 
-The palette has some other options:
+While the tool is active, detailed overlays show the current speeds:
 
-* **Default speed limits:** Allows you to set default speed limits for roads and rails.
-    > * See [old documentation](https://tmpe.viathinksoft.com/wiki/index.php?title=Speed_limits#Default_speed_limits_per_road_type) for current implementation
-    > * See [Issue #12](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/12) for discussion of improvements
-* **Show lane-wise speed limits:** When enabled, you can set the speed for each lane individually.
-* **Display speed limits as MPH instead of km/h:** When enabled, speeds will be shown in miles per hour
-    > You can also customise the icon style in [[General]] [[settings]].
+![Speeds overlay](https://i.imgur.com/NnOCHKP.png)
 
-### Refresh
+To see speeds for more distant roads and tracks, scroll the camera towards them. Depending on camera position, you might need to zoom in a little. You can set the **Overlay Transparency** in [[General]] [[settings]].
 
-Traffic will automatically adapt to changed speed limits, usually after a few seconds but could be longer on big cities or potato computers.
-
-Why the delay? To simulate so many vehicles, the game uses a trick called "Leader Vehicles"; when there's a group of vehicles driving the same route, all the computationally expensive calculations of the leader are reused by the followers. So if the leader already drove on the segment(s) at the old speeds, the followers will do the same.
-
-### Deactivate
-
-Press **Esc** or switch to any other tool when you're finished.
+When the tool is deactivated, overlays will be removed. You can enable a persistent summary overlay, which is shown whenever the [[Toolbar]] is visible, in [[Overlays]] [[settings]].
 
 ## FAQ
 
 #### Does it affect framerate or cause lag?
-> No. The vanilla game already has to check road and rail speeds for each network segment, TM:PE just redirects those checks to a different list.
+> No. The vanilla game already has to check speeds for each network segment; this tool just alters the speeds.
 
 #### Some drivers ignore speed limits
 > The following vehicles can ignore speed limits:
