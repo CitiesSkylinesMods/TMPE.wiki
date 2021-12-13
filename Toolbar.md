@@ -10,8 +10,6 @@ Use the Toolbar to access all the main features of TM:PE:
 
 > Buttons missing? Enable features in [[Maintenance]] [[settings]].
 
-## Tools
-
 For documentation on any button, click the icons below:
 
 [![Parking](https://imgur.com/JgZQ7ke.png)](./Parking-Restrictions "Parking Restrictions") [![Speeds](https://i.imgur.com/9iZWRpN.png)](./Speed-Limits "Speed Limits") [![Vehicles](https://imgur.com/CbeZf0L.png)](./Vehicle-Restrictions "Vehicle Restrictions") [![Junctions](https://imgur.com/KDDmUbj.png)](./Junction-Restrictions "Junction Restrictions") [![Arrows](https://imgur.com/y9KjHFD.png)](./Lane-Arrows "Lane Arrows") [![Connectors](https://imgur.com/fhxfKzv.png)](./Lane-Connectors "Lane Connectors") [![Priority](https://imgur.com/Txc7Oqd.png)](./Priority-Signs "Priority Signs") [![Toggle](https://imgur.com/WPaP08X.png)](./Toggle-Traffic-Lights "Toggle Traffic Lights") [![Manual](https://imgur.com/CsD5YfD.png)](./Manual-Traffic-Lights "Manual Traffic Lights") [![Timed](https://imgur.com/WxKOlyS.png)](./Timed-Traffic-Lights "Timed Traffic Lights") [![Clear](https://imgur.com/Kt069B0.png)](./Clear-Traffic "Clear Traffic") [![Despawn](https://imgur.com/gdnZLHp.png)](./Toggle-Despawn "Toggle Despawn") 
