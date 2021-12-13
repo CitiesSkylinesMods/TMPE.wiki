@@ -1,8 +1,6 @@
 **Red links are broken, this wiki is a work in progress**
 
-#### [[Home]]
-
-#### Getting Started
+#### [Getting Started](./Home):
 
 * [[Installation]]
 * [[Unified UI]]
