@@ -1,5 +1,4 @@
-> Verified: December 2021 - TM:PE 11.5.2  
-> You can view the old wiki at: [https://tmpe.viathinksoft.com/wiki/](https://tmpe.viathinksoft.com/wiki/)
+> Verified: December 2021 - TM:PE 11.5.2
 
 ## Welcome to TM:PE
 
@@ -42,3 +41,11 @@ The main features and where they can be used (see [[Nodes, Segments, Lanes]]) ar
 |                                        | - [[Roundabout Policies]]    | ❌ | ❌ | ❌ | ❌ | ✔️ |
 |![Button](https://imgur.com/gryQItl.png)| [[Clear Traffic]]            | ➖ | ➖ | ➖ | ➖ | ➖ |
 |![Button](https://imgur.com/gdnZLHp.png)| [[Toggle Despawn]]           | ➖ | ➖ | ➖ | ➖ | ➖ |
+
+## See also
+
+* [[Contributing]] - TM:PE is open source, help us improve it!
+* [Old Wiki (TM:PE 10.x and earlier)](https://tmpe.viathinksoft.com/wiki/)
+* [Cities Skylines Wiki](https://skylines.paradoxwikis.com/Cities:_Skylines_Wiki)
+* [Steam guides for Cities Skylines](https://steamcommunity.com/app/255710/guides/)
+* Reddit: [Cities Skylines](https://www.reddit.com/r/CitiesSkylines/), [Cities Skylines Modding](https://www.reddit.com/r/CitiesSkylinesModding/)
