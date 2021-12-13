@@ -4,9 +4,9 @@
 
 Use priority signs to define who has right of way at a junction.
 
-This allows you improve traffic flow on a busy route, at the expense of increased congestion/disruption to the other routes at the junction.
+This allows you improve traffic flow on a busy route, at the expense of increased congestion/disruption to the other routes at the junction. For more information, see [[Priority Routes]].
 
-The tool can be used on roads, tracks, and level crossings.
+Priority Signs can be used on roads, tracks, and level crossings.
 
 ## Usage
 
@@ -78,7 +78,7 @@ Camera / Overlays:
 
 While the tool is active, summary overlays show which junctions have been customised:
 
-(todo: screenshot)
+![Priority Signs](https://user-images.githubusercontent.com/1386719/145757519-a3dea2d4-5b14-4e8f-bf79-5e2f1e104943.png)
 
 To see customisations for more distant roads and tracks, move the camera towards them. Depending on camera position, you might need to zoom in a little. You can set the **Overlay Transparency** in [[General]] [[settings]].
 
