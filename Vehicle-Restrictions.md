@@ -69,19 +69,19 @@ Roads:
 
 | Icon                                       | Vehicles
 | :---:                                      | ---     
-| ![Bus](https://imgur.com/rLBqNbV.png)      | **Buses** - passenger, sightseeing and evacuation buses
-| ![Taxi](https://imgur.com/FSWQV5Q.png)     | **Taxis**
-| ![Car](https://imgur.com/ghhE9jF.png)      | **Cars**  - passenger cars and motorbikes
-| ![Truck](https://imgur.com/pnJVjwt.png)    | **Trucks** - all types of industry trucks and vans
-| ![Service](https://imgur.com/zzRTuHN.png)  | **Services** - all services including emergency services
-| ![Emergency](https://imgur.com/zQqF8SC.png)| **Emergencies** - Vehicles responding to emergencies (active sirens)
+| ![Bus](https://imgur.com/R97DqGw.png)      | **Buses** - passenger, sightseeing and evacuation buses
+| ![Taxi](https://imgur.com/cKEIIXb.png)     | **Taxis**
+| ![Car](https://imgur.com/ZMWihtV.png)      | **Cars**  - passenger cars and motorbikes
+| ![Truck](https://imgur.com/kgSv0IM.png)    | **Trucks** - all types of industry trucks and vans
+| ![Service](https://imgur.com/bNzEW56.png)  | **Services** - all services including emergency services
+| ![Emergency](https://imgur.com/eObYv2z.png)| **Emergencies** - Vehicles responding to emergencies (active sirens)
 
 Trains:
 
 | Icon                                        | Vehicles
 | ---                                         | ---
-| ![Passenger](https://imgur.com/YSJ9RZI.png) | **Passenger Trains** - both local and regional
-| ![Cargo](https://imgur.com/Mmh9nRV.png)     | **Cargo Trains** - both local and regional
+| ![Passenger](https://imgur.com/EIkaiTa.png) | **Passenger Trains** - both local and regional
+| ![Cargo](https://imgur.com/XNGltEP.png)     | **Cargo Trains** - both local and regional
 
 ### Refresh
 
