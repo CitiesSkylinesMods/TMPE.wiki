@@ -6,7 +6,7 @@
 
 ## Overview
 
-Use this tool to set custom speed limits for roads and tracks.
+Use this tool to set speed limits for **road** and **tracked** (metro, train, monorail, tram, trolleybus) networks.
 
 ## Usage
 
