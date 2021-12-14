@@ -1,10 +1,8 @@
-> Verified: February 2020 - TM:PE 11.0
+> Verified: December 2021 - TM:PE 11.5.2
 
 ## Overview
 
-Use this tool to discourage certain vehicle types from using specific roads or rails.
-
-This tool can be applied to roads and train tracks.
+Use this tool to separate vehicle categories in to different lanes on your **roads** and **train tracks**.
 
 ## Usage
 
@@ -14,21 +12,19 @@ Choose **Vehicle Restrictions** on the [[Toolbar]]:
 
 > Button missing? Enable **Vehicle Restrictions** in [[Maintenance]] [[settings]].
 
-### Customise
+### Applicators
 
-**Click a road or rail segment** to edit the restrictions. Each lane will have a row of vehicle icons:
+**Click a road or rail segment** to edit the vehicle restrictions for each lane:
 
-(todo: screenshot)
+![Vehicle Restrictions](https://user-images.githubusercontent.com/1386719/146057746-56a6f2e1-28d6-4e8a-8615-9ad346b7a161.png)
 
 > If the icons don't appear, try moving/zooming the camera closer to selected segment.
 
-The icons indicate whether the vehicle type is allowed or discouraged, for example:
+Clicking the icons toggle between **allowed** vs. **discouraged** states, for example:
 
 |Allowed Car|Discouraged Car|
 |:---:|:---:|
 |![Allowed](https://imgur.com/jKzwoFH.png)|![Discouraged](https://imgur.com/idivPcu.png)|
-
-**Click the icon** to toggle its current state.
 
 ### Shortcuts
 
@@ -59,13 +55,11 @@ Camera / Overlays:
 
 ### Overlays
 
-While the tool is active, summary overlays are displayed on the map. To reduce clutter, these overlays only show where changes have been made:
+While the tool is active, summary overlays are displayed on the map. To reduce clutter, these overlays only show the restricted vehicles:
 
-(todo: image)
+![Summary Icons](https://user-images.githubusercontent.com/1386719/146060897-4b2ffb50-e262-4fda-a5fb-bf9bd84fdc70.png)
 
-To see the restrictions for more distant roads and rails, scroll the camera towards them. Depending on camera position, you might need to zoom in a little.
-
-You can set the transparency of overlays in [[General]] [[settings]].
+To see the restrictions for more distant roads and rails, scroll the camera towards them. Depending on camera position, you might need to zoom in a little. You can set the transparency of overlays in [[General]] [[settings]].
 
 When the tool is deactivated overlays will be removed. You can enable a persistent summary overlay, which is visible whenever the [[Toolbar]] is visible, in [[Overlays]] [[settings]].
 
