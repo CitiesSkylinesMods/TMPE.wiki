@@ -4,32 +4,15 @@
 
 Use this tool to discourage certain vehicle types from using specific roads or rails.
 
+This tool can be applied to roads and train tracks.
+
 ## Usage
-
-This tool can be applied to:
-
-* Roads
-* Rail tracks
-
-### Activate
 
 Choose **Vehicle Restrictions** on the [[Toolbar]]:
 
 ![Vehicle Restrictions tool](https://imgur.com/CbeZf0L.png)
 
-Button missing? Enable **Vehicle Restrictions** in [[Maintenance]] [[settings]].
-
-### Overlays
-
-While the tool is active, summary overlays are displayed on the map. To reduce clutter, these overlays only show where changes have been made:
-
-(todo: image)
-
-To see the restrictions for more distant roads and rails, scroll the camera towards them. Depending on camera position, you might need to zoom in a little.
-
-You can set the transparency of overlays in [[General]] [[settings]].
-
-When the tool is deactivated overlays will be removed. You can enable a persistent summary overlay, which is visible whenever the [[Toolbar]] is visible, in [[Overlays]] [[settings]].
+> Button missing? Enable **Vehicle Restrictions** in [[Maintenance]] [[settings]].
 
 ### Customise
 
@@ -51,26 +34,40 @@ The icons indicate whether the vehicle type is allowed or discouraged, for examp
 
 The following shortcuts are applicable when the Vehicle Restrictions tool is active...
 
-Camera / Overlays:
-
-* **Mouse wheel** - zoom in or out
-    * If you zoom out too far, icons may disappear
-* **PageDown** - underground view
-    * This also activates a simplified version of the [[Traffic Info View]]!
-* **PageUp** - overground view
-
 Selection:
 
-* **Click a segment of road/rail** - choose segment to customise
+* `Click a segment of road/rail` - choose segment to customise
     * Any previously selected segment will be deselected
     * You can now use basic applicators
-* **Right-click anywhere** - deselect current segment
-* **Esc** - exit Vehicle Restrictions tool
+* `Right-click anywhere` - deselect current segment
+    * If no segment selected, it will exit the Vehicle Restrictions tool as if you pressed `Esc`
+* `Esc` - exit Vehicle Restrictions tool
+    * This returns focus to the [[Toolbar]] and enables its [[Adjust Roads]] mode.
 
 Basic applicators:
 
-* **Click a vehicle icon** - toggle the restriction on/off
-* **Shift + Click a vehicle icon** - toggle restriction on/off and apply that change along the route
+* `Click a vehicle icon` - toggle the restriction on/off
+* `Shift`+`Click a vehicle icon` - toggle restriction on/off and apply that change along the route
+
+Camera / Overlays:
+
+* `Mouse wheel` - zoom in or out
+    * If you zoom out too far, icons may disappear
+* `PageDown` - underground view
+    * This also activates a simplified version of the [[Traffic Info View]]!
+* `PageUp` - overground view
+
+### Overlays
+
+While the tool is active, summary overlays are displayed on the map. To reduce clutter, these overlays only show where changes have been made:
+
+(todo: image)
+
+To see the restrictions for more distant roads and rails, scroll the camera towards them. Depending on camera position, you might need to zoom in a little.
+
+You can set the transparency of overlays in [[General]] [[settings]].
+
+When the tool is deactivated overlays will be removed. You can enable a persistent summary overlay, which is visible whenever the [[Toolbar]] is visible, in [[Overlays]] [[settings]].
 
 ### Icons
 
@@ -101,10 +98,6 @@ To force a refresh, you can:
 * Enable **Customisations come in to effect immediately** in [[General]] [[settings]] to force vehicles to automatically recalculate their paths when lane connectors change.
     * This may add some momentary lag on old potato computers or on big cities.
 * Or use the [[Clear Traffic]] tool to remove all existing traffic from the map, leaving only newly spawned traffic that is aware of your changes. This causes less lag, but you have to do it every time.
-
-### Deactivate
-
-Press **Esc** or switch to any other tool when you're finished.
 
 ## Notes
 
