@@ -26,6 +26,12 @@ Clicking the icons toggle between **allowed** vs. **discouraged** states, for ex
 |:---:|:---:|
 |![Allowed](https://imgur.com/jKzwoFH.png)|![Discouraged](https://imgur.com/idivPcu.png)|
 
+### Vehicle Routing
+
+Vehicles calculate their route _before_ starting their journey. As a result, when you change restrictions, only vehicles spawned _after_ that point will be aware of your changes.
+
+To force existing vehicles to calculate new routes when you make changes, enable **Customisations come in to effect immediately** in [[General]] [[settings]].
+
 ### Shortcuts
 
 The following shortcuts are applicable when the Vehicle Restrictions tool is active...
@@ -83,16 +89,6 @@ Trains:
 | ![Passenger](https://imgur.com/EIkaiTa.png) | **Passenger Trains** - both local and regional
 | ![Cargo](https://imgur.com/XNGltEP.png)     | **Cargo Trains** - both local and regional
 
-### Refresh
-
-Vehicles calculate their path before starting their journey. As a result, when you make changes to vehicle restrictions, only vehicles spawned _after_ that point will be aware of the changes.
-
-To force a refresh, you can:
-
-* Enable **Customisations come in to effect immediately** in [[General]] [[settings]] to force vehicles to automatically recalculate their paths when lane connectors change.
-    * This may add some momentary lag on old potato computers or on big cities.
-* Or use the [[Clear Traffic]] tool to remove all existing traffic from the map, leaving only newly spawned traffic that is aware of your changes. This causes less lag, but you have to do it every time.
-
 ## Notes
 
 This tool is designed to provide fine tuning of traffic restrictions, for example:
@@ -118,15 +114,14 @@ Remember to provide alternate routes for vehicles, otherwise they might not be a
 
 ### Service Coverage
 
+> Note: Some of these mods might be out of date; use [Compatibility Report](https://steamcommunity.com/sharedfiles/filedetails/?id=2633433869) to check.
+
 If you want to limit coverage of service buildings, use these mods instead:
 
-* [Service Radius Adjuster](https://steamcommunity.com/sharedfiles/filedetails/?id=785237088) or [Customize It!](https://steamcommunity.com/sharedfiles/filedetails/?id=1369729955):
+* [Service Radius Adjuster](https://steamcommunity.com/sharedfiles/filedetails/?id=785237088) or [Customize It: Extended!](https://steamcommunity.com/sharedfiles/filedetails/?id=1806759255):
     * Control the travel distance a building will service
-* [District Service Limit 3.0](https://steamcommunity.com/sharedfiles/filedetails/?id=1181352643) (or similar):
-    * Control which districts a building will service
-    * Important: Only enable the first option in its mod settings; the others are game breaking
 * [Real Time](https://steamcommunity.com/sharedfiles/filedetails/?id=1420955187):
-    * Lets you control where cims shop, etc.
+    * Lets you control where cims shop (eg. local to where they live/work), etc.
 
 ## FAQ
 
