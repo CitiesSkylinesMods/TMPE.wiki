@@ -142,13 +142,13 @@ Camera / Overlays:
 
 ### Overlays
 
-While the tool is active, detailed overlays show the current speeds:
+While the tool is active, icons indicate speeds (relevant to current tool mode) of nearby roads and tracks:
 
 ![Speeds overlay](https://i.imgur.com/NnOCHKP.png)
 
-To see speeds for more distant roads and tracks, scroll the camera towards them. Depending on camera position, you might need to zoom in a little. You can set the **Overlay Transparency** in [[General]] [[settings]].
+To see icons for distant roads/tracks, move the camera towards them. **Overlay transparency** can be set in [[General]] [[settings]].
 
-When the tool is deactivated, overlays will be removed. You can enable a persistent summary overlay, which is shown whenever the [[Toolbar]] is visible, in [[Overlays]] [[settings]].
+When the tool is deactivated, overlays will be removed. A persistent overlay, which shows speed limits whenever the [[Toolbar]] is visible, can be enabled in [[Overlays]] [[settings]].
 
 ## FAQ
 
