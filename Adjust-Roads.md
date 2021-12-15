@@ -2,9 +2,7 @@
 
 ## Overview
 
-Use these bulk applicators to improve traffic flow along a road by reducing disruptions from entering/crossing traffic.
-
-The customisations are ideal for [[Priority Routes]], [[High Priority Roads]], and medium/large [[Roundabouts]].
+Use these tools to create [[Priority Routes]], [[High Priority Roads]], and optimise medium/large [[Roundabouts]].
 
 ## Usage
 
