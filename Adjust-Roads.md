@@ -23,18 +23,18 @@ Click the desired button to apply changes to the route:
 
 | Button | Purpose | Customisations |
 | :---: | :--- | :--- |
-| ![Delete Button](https://imgur.com/yAZDkkq.png) | Deletes all customisations along the route and its side roads. | |
-| ![Stop Button](https://imgur.com/FYLtZgW.png) | Add **Stop** signs to side-roads (see [[Priority Routes]]). | [[Priority Signs]] |
-| ![Yield Button](https://imgur.com/1l6roVW.png) | Add **Yield** signs to side-roads (see [[Priority Routes]]). | [[Priority Signs]] |
-| ![High Priority Button](https://imgur.com/uxnCXGD.png) | Apply [[High Priority Roads]] policies to the route and side-roads. | [[Priority Signs]], [[Lane Arrows]], [[Junction Restrictions]] |
-| ![Roundabout Button](https://imgur.com/9UKwrmp.png) | Apply [[Roundabout Policies]] to the roundabout + side-roads. | [[Priority Signs]], [[Lane Connectors]], [[Junction Restrictions]], [[Speed Limits]], [[Parking Restrictions]] |
+| ![Delete Button](https://imgur.com/yAZDkkq.png) | Deletes all customisations along the route. | |
+| ![Stop Button](https://imgur.com/FYLtZgW.png) | Toggle **Stop** signs on/off along [[Priority Routes]]. | [[Priority Signs]] |
+| ![Yield Button](https://imgur.com/1l6roVW.png) | Toggle **Yield** signs on/off along [[Priority Routes]]. | [[Priority Signs]] |
+| ![High Priority Button](https://imgur.com/uxnCXGD.png) | Toggle [[High Priority Roads]] policies on/off along a route. | [[Priority Signs]], [[Lane Arrows]], [[Junction Restrictions]] |
+| ![Roundabout Button](https://imgur.com/9UKwrmp.png) | Toggle [[Roundabout Policies]] on/off on a roundabout. | [[Priority Signs]], [[Lane Connectors]], [[Junction Restrictions]], [[Speed Limits]], [[Parking Restrictions]] |
 | ![Adjust Road Button](https://imgur.com/0k5ZaU6.png) | Select/alter the route (see next section) | |
 
 Note:
 
 * Clicking the button a second time will remove the customisations.
-* The roundabout button will only be enabled if the route is a loop of one-way roads.
-* To ensure customisations are applied, the related feature must be enabled in [[Maintenance]] [[settings]].
+* The roundabout button will only be enabled if the route consists entirely of one-way road.
+* To ensure customisations are applied, the features must be enabled in [[Maintenance]] [[settings]].
 
 ### Setting the route
 
