@@ -26,6 +26,26 @@ Clicking the icons toggle between **allowed** vs. **discouraged** states, for ex
 |:---:|:---:|
 |![Allowed](https://imgur.com/jKzwoFH.png)|![Discouraged](https://imgur.com/idivPcu.png)|
 
+### Icons
+
+Roads:
+
+| Icon                                       | Vehicles
+| :---:                                      | ---     
+| ![Bus](https://imgur.com/R97DqGw.png)      | **Buses** - passenger, sightseeing and evacuation buses
+| ![Taxi](https://imgur.com/cKEIIXb.png)     | **Taxis**
+| ![Car](https://imgur.com/ZMWihtV.png)      | **Cars**  - passenger cars and motorbikes
+| ![Truck](https://imgur.com/kgSv0IM.png)    | **Trucks** - all types of industry trucks and vans
+| ![Service](https://imgur.com/bNzEW56.png)  | **Services** - all services including emergency services
+| ![Emergency](https://imgur.com/eObYv2z.png)| **Emergencies** - Vehicles responding to emergencies (active sirens)
+
+Trains:
+
+| Icon                                        | Vehicles
+| ---                                         | ---
+| ![Passenger](https://imgur.com/EIkaiTa.png) | **Passenger Trains** - both local and regional
+| ![Cargo](https://imgur.com/XNGltEP.png)     | **Cargo Trains** - both local and regional
+
 ### Vehicle Routing
 
 Vehicles calculate their route _before_ starting their journey. As a result, when you change restrictions, only vehicles spawned _after_ that point will be aware of your changes.
@@ -68,26 +88,6 @@ While the tool is active, icons summarise vehicle restrictions on nearby roads/t
 To see icons for distant roads/tracks, move the camera towards them. **Overlay transparency** can be set in [[General]] [[settings]].
 
 When the tool is deactivated overlays will be removed. A persistent overlay, which summarises vehicle restrictions whenever the [[Toolbar]] is visible, can be enabled in [[Overlays]] [[settings]].
-
-### Icons
-
-Roads:
-
-| Icon                                       | Vehicles
-| :---:                                      | ---     
-| ![Bus](https://imgur.com/R97DqGw.png)      | **Buses** - passenger, sightseeing and evacuation buses
-| ![Taxi](https://imgur.com/cKEIIXb.png)     | **Taxis**
-| ![Car](https://imgur.com/ZMWihtV.png)      | **Cars**  - passenger cars and motorbikes
-| ![Truck](https://imgur.com/kgSv0IM.png)    | **Trucks** - all types of industry trucks and vans
-| ![Service](https://imgur.com/bNzEW56.png)  | **Services** - all services including emergency services
-| ![Emergency](https://imgur.com/eObYv2z.png)| **Emergencies** - Vehicles responding to emergencies (active sirens)
-
-Trains:
-
-| Icon                                        | Vehicles
-| ---                                         | ---
-| ![Passenger](https://imgur.com/EIkaiTa.png) | **Passenger Trains** - both local and regional
-| ![Cargo](https://imgur.com/XNGltEP.png)     | **Cargo Trains** - both local and regional
 
 ## Notes
 
