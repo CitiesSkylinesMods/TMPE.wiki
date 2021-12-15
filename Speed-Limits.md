@@ -2,7 +2,7 @@
 
 > ### This documentation is for **TM:PE 11.6 and later**
 >  
-> If you are using TM:PE 11.5.2 or earlier, please refer to the old documentation: [[Speed Limits 11.5]]
+> If you are using TM:PE 11.5.2 STABLE (or TM:PE 11.6.1 TEST), or earlier versions, please refer to the old documentation: [[Speed Limits 11.5]]
 
 ## Overview
 
