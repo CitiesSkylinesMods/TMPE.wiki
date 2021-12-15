@@ -61,13 +61,13 @@ Camera / Overlays:
 
 ### Overlays
 
-While the tool is active, summary overlays are displayed on the map. To reduce clutter, these overlays only show the restricted vehicles:
+While the tool is active, icons indicate which vehicles are restricted on nearby roads/tracks:
 
 ![Summary Icons](https://user-images.githubusercontent.com/1386719/146060897-4b2ffb50-e262-4fda-a5fb-bf9bd84fdc70.png)
 
-To see the restrictions for more distant roads and rails, scroll the camera towards them. Depending on camera position, you might need to zoom in a little. You can set the transparency of overlays in [[General]] [[settings]].
+To see icons for distant roads/tracks, move the camera towards them. **Overlay transparency** can be set in [[General]] [[settings]].
 
-When the tool is deactivated overlays will be removed. You can enable a persistent summary overlay, which is visible whenever the [[Toolbar]] is visible, in [[Overlays]] [[settings]].
+When the tool is deactivated overlays will be removed. A persistent overlay, which shows applied restrictions whenever the [[Toolbar]] is visible, can be enabled in [[Overlays]] [[settings]].
 
 ### Icons
 
