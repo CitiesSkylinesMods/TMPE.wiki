@@ -18,7 +18,7 @@ You can set a keyboard shortcut to activate the tool in the [[Keybinds]] [[Setti
 
 [[Select a junction]] you want to customise; a detailed overlay will show available options and their current state:
 
-(todo: screenshot)
+![Junction Restrictions](https://user-images.githubusercontent.com/1386719/146278228-bfabe0aa-d588-4734-9e0f-1692e4b4a4ee.png)
 
 **Click an icon** to toggle its current state (on or off).
 
