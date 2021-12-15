@@ -14,13 +14,23 @@ Choose **Junction Restrictions** on the [[Toolbar]]:
 
 You can set a keyboard shortcut to activate the tool in the [[Keybinds]] [[Settings]].
 
-### Customise
+### Applicators
 
 [[Select a junction]] you want to customise; a detailed overlay will show available options and their current state:
 
 ![Junction Restrictions](https://user-images.githubusercontent.com/1386719/146278228-bfabe0aa-d588-4734-9e0f-1692e4b4a4ee.png)
 
 **Click an icon** to toggle its current state (on or off).
+
+### Icons
+
+| Icon  | Purpose |
+| :---: | :---    |
+| | Allow/Deny **Enter Blocked Junction**. |
+| | Allow/Deny **Can Switch Lanes**. |
+| | Allow/Deny **U-turn allowed**. |
+| | Allow/Deny **Pedestrian crossing**. |
+| | Allow/Deny **Turn on red**. |
 
 ### Shortcuts
 
@@ -65,16 +75,6 @@ To see the restrictions for more distant roads and rails, scroll the camera towa
 You can set the transparency of overlays in [[General]] [[settings]].
 
 When the tool is deactivated overlays will be removed. You can enable a persistent summary overlay, which is visible whenever the [[Toolbar]] is visible, in [[Overlays]] [[settings]].
-
-### Icons
-
-| Icon  | Purpose |
-| :---: | :---    |
-| | Toggles **Enter Blocked Junction** on/off. |
-| | Toggles **Can Switch Lanes** on/off. |
-| | Toggles **U-turn allowed** on/off. |
-| | Toggles **Pedestrian crossing** on/off. |
-| | Toggles **Turn on red** on/off. |
 
 ### Refresh
 
