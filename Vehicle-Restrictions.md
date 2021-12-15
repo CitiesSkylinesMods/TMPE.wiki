@@ -32,9 +32,9 @@ Roads:
 
 | Icon                                       | Vehicles
 | :---:                                      | ---     
+| ![Car](https://imgur.com/ZMWihtV.png)      | **Cars**  - passenger cars and motorbikes
 | ![Bus](https://imgur.com/R97DqGw.png)      | **Buses** - passenger, sightseeing and evacuation buses
 | ![Taxi](https://imgur.com/cKEIIXb.png)     | **Taxis**
-| ![Car](https://imgur.com/ZMWihtV.png)      | **Cars**  - passenger cars and motorbikes
 | ![Truck](https://imgur.com/kgSv0IM.png)    | **Trucks** - all types of industry trucks and vans
 | ![Service](https://imgur.com/bNzEW56.png)  | **Services** - all services including emergency services
 | ![Emergency](https://imgur.com/eObYv2z.png)| **Emergencies** - Vehicles responding to emergencies (active sirens)
