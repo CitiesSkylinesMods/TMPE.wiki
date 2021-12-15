@@ -46,15 +46,13 @@ Camera / Overlays:
 
 ### Overlays
 
-While the tool is active, icon overlays show the current state of parking lanes near the camera:
+While the tool is active, icons show the state of nearby parking lanes:
 
 (todo: image)
 
-To see the parking state for more distant roads, scroll the camera towards them. Depending on camera position, you might need to zoom in a little.
+To see icons for distant roads, move the camera towards them. **Overlay transparency** can be set in [[General]] [[settings]].
 
-You can set the transparency of overlays in [[General]] [[settings]].
-
-When the tool is deactivated, overlays will be removed. You can enable a persistent summary overlay, which is shown whenever the [[Toolbar]] is visible, in [[Overlays]] [[Settings]].
+When the tool is deactivated, overlays will be removed. A persistent overlay, which shows where parking is restricted whenever the [[Toolbar]] is visible, can be enabled in [[Overlays]] [[settings]].
 
 ## FAQ
 
