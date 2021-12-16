@@ -24,7 +24,7 @@ Before you can use this feature, you have to enable **Junction Restrictions** in
 
 If you want to customise individual junctions, use the [[Junction Restrictions]] tool.
 
-To allow vehicles to enter blocked junctions across the entire map, enable **Vehicles may enter blocked junctions** in [[Policies and Restrictions]] settings. You can still override individual junctions if you want to.
+To allow vehicles to enter blocked junctions across the entire map, enable **Vehicles may enter blocked junctions** in [[Policies]] [[settings]]. You can still override individual junctions if you want to.
 
 # FAQ
 
@@ -33,4 +33,14 @@ To allow vehicles to enter blocked junctions across the entire map, enable **Veh
 
 # See Also
 
+[[Toolbar]]:
+
 * [[Junction Restrictions]]
+* [[Priority Signs]]
+
+Guides:
+
+* Roads:
+    * [[High Priority Roads]]
+    * [[Priority Routes]]
+    * [[Roundabouts]]
