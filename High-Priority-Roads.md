@@ -30,7 +30,7 @@ The default **High Priority Roads** traffic policies are listed below; you can c
     * **Pedestrian crossings** - disallowed (build some pedestrian bridges!)
     * **Enter blocked junction** - disallowed for side-roads (always allowed for vehicles on the priority road)
 * [[Lane Arrows]]:
-    * Prevent vehicels crossing oncoming traffic
+    * Prevent vehicles crossing oncoming traffic
     * You will need [[Collector Roads]] to allow vehicles to reach other side of priority road
 
 > The related features must be enabled in [[Maintenance]] [[settings]] for them to be applied.
