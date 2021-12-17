@@ -2,11 +2,9 @@
 
 ## Overview
 
-Use priority signs to define who has right of way at a junction.
+Use priority signs to define who has right of way at junctions of roads, tracks, and level crossings.
 
 This allows you improve traffic flow on a busy route, at the expense of increased congestion/disruption to the other routes at the junction. For more information, see [[Priority Routes]].
-
-Priority Signs can be used on roads, tracks, and level crossings.
 
 ## Usage
 
