@@ -21,6 +21,8 @@
 * [How to Write a Git Commit Message](https://chris.beams.io/posts/git-commit/)
 * [Building from Source](https://github.com/CitiesSkylinesMods/TMPE/blob/master/docs/BUILDING_INSTRUCTIONS.md)
 * [Building from Pull Requests](https://github.com/CitiesSkylinesMods/TMPE/blob/master/docs/PR_REVIEW_INSTRUCTIONS.md)
+* Random info snippets:
+    * [[Vehicle Flags]] - some info on `Vehicle.Flags`
 
 ### Text changes
 
