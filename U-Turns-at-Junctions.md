@@ -1,12 +1,18 @@
 ## Overview
 
-U-turns occur when a road vehicle does a 180° turn at a junction in order to travel back the way it came.
+Use these features to control where vehicles can make U-turns (180° turn, allowing them to travel back the way they came).
 
-In the vanilla game, this manoeuvre will only occur at the end of "dead end" cul-de-sac roads. TM:PE allows you to extend this functionality to any or all junctions if desired.
+* In the vanilla game, U-turns are only allowed at the end of "dead end" cul-de-sac roads.
+* TM:PE enables U-turns to happen at junctions, if configured to do so
 
-If used wisely, U-turns can greatly reduce travel times by facilitating much shorter routes.
+U-turns can help simplify vehicle routes, but at junctions they can disrupt oncoming traffic.
 
-## Enable
+## Usage
+
+There are two ways to enable U-turns at junctions:
+
+* [[Junction Restrictions]], or
+* [[Lane Connectors]] (create a link from an incoming lane to an outgoing lane on the same road)
 
 To enable U-turns, activate either **Junction Restrictions** and/or **Lane Connector** in [[Maintenance]] [[Settings]].
 
@@ -31,7 +37,7 @@ As a U-turn is technically always `1` lane change, vehicles would always U-turn 
 # FAQ
 
 **Does this affect frame rate or cause lag?**
-> No, it merely makes additional paths available to the path finder. As it will often enable vehicles to take shorter paths, it might actually yield a small performance improvement in some cases.
+> No. Although the pathfinder has to do a few additional checks (for u-turn settings) the increased availability of u-turn locations helps many vehicles find shorter paths to their destination.
 
 **My city is a grid layout, should I use U-turns?**
 > Grid layout provides lots of opportunities for vehicles to turn round, however U-turns might still be useful on some arterial routes - particularly in locations where there might be few alternate opportunities for vehicles to turn around.
