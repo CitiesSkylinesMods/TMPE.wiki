@@ -28,8 +28,8 @@ You can set a keyboard shortcut to activate the tool in the [[Keybinds]] [[setti
 | :---: | :---    |
 |![Empty spot](https://imgur.com/xLNF3ZD.png)|Placeholder for a priority sign. <br /><br /> Click to cycle through the signs (Priority > Yield > Stop > back to Priority...) |
 |![Priority](https://imgur.com/P6OJc3b.png)|**Priority** - traffic on this route has right of way when entering the junction.|
-|![Yield](https://imgur.com/97UNtLt.png)|**Yield / Give Way** - traffic on this route must slow down before entering the junction.|
-|![Stop](https://imgur.com/QfXBx82.png)|**Stop** - traffic on this route must always stop and wait for gap in traffic before entering the junction.|
+|![Yield](https://imgur.com/97UNtLt.png)|**Yield / Give Way** - traffic must slow down and only enter the junction if there are no priority vehicles waiting to enter.|
+|![Stop](https://imgur.com/QfXBx82.png)|**Stop** - similar to Yield, but traffic must _always_ come to a complete stop even if the junction is clear.|
 |(todo: icon)|**Reset** - clears all the priority signs at the junction.|
 
 > ProTip: Start by setting a side road to **Yield**; all empty spots will get **Priority** signs
