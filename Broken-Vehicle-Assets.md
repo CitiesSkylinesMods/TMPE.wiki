@@ -1,8 +1,15 @@
-> Article verified: November 2021
+> Article verified: December 2021 - TM:PE 11.5.2
 
 > If you haven't already done so, subscribe and enable [Loading Screen Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=667342976) - it loads maps much faster, reduces RAM consumption for better in-game performance, and fixes a load of common workshop bugs.
 
-If you know of a broken asset that's not on the list, please let us know!!
+### Finding broken assets
+
+We've listed several known broken assets in the sections below, but if you want to check yourself see this Steam guide: [Finding Broken & Bloated Workshop Subscriptions](https://steamcommunity.com/sharedfiles/filedetails/?id=1846793796).
+
+* The [Loading Screen Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=667342976) has an option to **Check assets for errors** which is very useful for finding broken assets!
+* To find bloated vehicle assets, which can reduce frame rate and cause lag, use the [Mesh Info mod](https://steamcommunity.com/sharedfiles/filedetails/?id=453956891).
+
+If you find additional broken assets, please edit this wiki page and add them to the relevant section.
 
 ### Potentially game breaking
 
@@ -101,8 +108,3 @@ If vehicles stop spawning ([Issue #317](https://github.com/krzychu124/Cities-Sky
 There are many other cuases of vehicles not spawning:
 
 * [[Vehicles not spawning]]
-
-## Tips
-
-* The [Loading Screen Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=667342976) has an option to **Check assets for errors** which is very useful for finding broken assets!
-* To find bloated vehicle assets, which can reduce frame rate and cause lag, use the [Mesh Info mod](https://steamcommunity.com/sharedfiles/filedetails/?id=453956891).
