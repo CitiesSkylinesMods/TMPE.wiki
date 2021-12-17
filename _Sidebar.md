@@ -47,13 +47,13 @@
     * [Public Transport](./Public-Transport-Info-View)
     * [Traffic](./Traffic-Info-View)
     * [Traffic Routes](./Traffic-Routes-Info-View)
-* Roads:
+* Roads/Tracks:
     * [[Nodes, Segments, Lanes]]
     * [[Collector Roads]]
     * [[Enter Blocked Junctions]]
     * [[High Priority Roads]]
     * [[Highway Junction Rules]]
-    * [[Lane Change at Junctions]]
+    * [[Lane Changes]]
     * [[Priority Routes]]
     * [[Road Conditions]]
     * [[Roundabouts]]
