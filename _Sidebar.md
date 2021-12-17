@@ -52,6 +52,8 @@
     * [[Collector Roads]]
     * [[Enter Blocked Junctions]]
     * [[High Priority Roads]]
+    * [[Highway Junction Rules]]
+    * [[Lane Change at Junctions]]
     * [[Priority Routes]]
     * [[Road Conditions]]
     * [[Roundabouts]]
@@ -61,9 +63,10 @@
     * [[Buses]]
     * [[Taxis]]
     * [[Trams]]
-    * [[Trains]]
-    * [[Metros]]
     * [[Monorails]]
+    * [[Metros]]
+    * [[Trains]]
+    * [[Prevent Unnecessary Transfers]]
 * Vehicles:
     * [[Dynamic Lane Selection]] (DLS)
     * [[Individual Driving Styles]]
@@ -74,12 +77,7 @@
 Todo:
 
 * [[City and District Policies]]
-* [[Enter Blocked Junctions]]
 * [[Heavy Truck Highway Rules]]
-* [[Highway Junction Rules]]
-* [[Lane Change at Junctions]]
-* [[Prevent Unnecessary Transfers]]
-* [[U-Turns at Junctions]]
 * [[Unprotected Turns]]
 
 #### For Creators:
