@@ -24,13 +24,22 @@ You can set a keyboard shortcut to activate the tool in the [[Keybinds]] [[Setti
 
 ### Icons
 
+All junctions:
+
 | Icon  | Purpose |
 | :---: | :---    |
-| | Allow/Deny **Enter Blocked Junction**. |
-| | Allow/Deny **Can Switch Lanes**. |
-| | Allow/Deny **U-turn allowed**. |
-| | Allow/Deny **Pedestrian crossing**. |
-| | Allow/Deny **Turn on red**. |
+| ![Enter Junction](https://imgur.com/0eVCJuH.png) | Allow/Deny [[Enter Blocked Junctions]]. |
+| ![Switch Lanes](https://imgur.com/chCdtd7.png) | Allow/Deny **Can Switch Lanes**. |
+| ![U-Turn](https://imgur.com/WrcpoKL.png) | Allow/Deny **U-turn allowed**. |
+
+Any node (including junctions) with a pedestrian crossing:
+
+| ![Pedestrian Crossing](https://imgur.com/3pHHufv.png)| Allow/Deny **Pedestrian crossing**. |
+
+Junctions with traffic lights (icon shown depends on which side of the road traffic drives on):
+
+| ![Turn Left on Red](https://imgur.com/TkeYuJG.png) | Allow/Deny **Turn Left on red** (LHT/RHD). |
+| ![Turn Right on Red](https://imgur.com/GYo4GqF.png) | Allow/Deny **Turn Right on red** (RHT/LHD). |
 
 ### Shortcuts
 
