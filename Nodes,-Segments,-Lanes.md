@@ -1,21 +1,29 @@
-> This is a work in progress
+> Under construction
 
 ## Overview
 
-> todo: brief summary of segments, lanes (incoming, outgoing), nodes
+In Cities: Skylines, vehicles and cims travel along routes (roads, tracks, etc.) which have been placed on the map:
+
+* Routes consist of one or more **Segments**
+* Segments contain one or more **Lanes**
+* Segments are joined togehter by **Nodes**
+
+This article explains some of the nuances and terminology relating to them.
 
 ## Segments
 
-Segments are pieces of road or track. Each segment has a node at both ends, and may curve and/or elevate between those two nodes.
+Each route consists of one or more segments, joined by nodes. Each segment has a node at both ends, even if not joined to other segments, and may curve and/or elevate between those two nodes.
+
+> Mods such as [Node Controller](https://steamcommunity.com/sharedfiles/filedetails/?id=2085403475) and [Node Controller Renewal](https://steamcommunity.com/sharedfiles/filedetails/?id=2472062376) also allow the ends of segments to be _twisted_ and _stretched_.
 
 ![Segment with node either end](https://imgur.com/gXKfyae.png)
 
-Depending on the road or track asset used, there will be several styles of segment available:
+Depending on the asset, there will be several segment styles ("elevations" / "prefabs") available:
 
 * **Ground** (G) - segment follows or flattens the terrain
 * **Elevated** (E) - small raised section or short bridge
 * **Bridge** (B) - robust bridge, can span long distances
-* **Slope** (S) - transition between ground and tunnel
+* **Slope** (S) - transition between tunnel and other elevations (ie. it's the tunnel entrance)
 * **Tunnel** (T) - fully underground
 
 > Tip: For great looking bridges, try this sequence of segments: GEBEG (depends on the particular road as to how well it works)
@@ -34,49 +42,48 @@ There are three configurations for lanes:
 
 ## Nodes
 
-A node is a point on a route connected to one or more segments.
+A node is a point on a route between one or more segments.
 
 ### Ghost nodes
 
-Nodes should always be connected to at least one segment. However, due to issues with some mods (usually anarchy mods), it's possible to get nodes that aren't connected to anything. These are known as "orphan nodes" or "ghost nodes".
+Nodes should always be connected to at least one segment. However, due to issues with some mods (usually outdated anarchy mods), it's possible to get nodes that aren't connected to anything. These are known as "orphan nodes" or "ghost nodes".
 
 ![Ghost node](https://imgur.com/1KcJ8Vo.png)
 
-Ghost nodes are problematic because most mods don't expect them to exist, so they'll crash the game (or spam annoying `Array index` erors) if they encounter one.
-
-Use [Broken Nodes Detector](https://steamcommunity.com/sharedfiles/filedetails/?id=1777173984) mod to find and automatically remove ghost nodes.
+Ghost nodes are problematic because mods assume there will always be a segment attached; this can cause crashes or annoying `Array index` errors. Use [Broken Nodes Detector](https://steamcommunity.com/sharedfiles/filedetails/?id=1777173984) mod to remove ghost nodes.
 
 ### Terminal nodes
 
-A flat node connected to only one segment:
+A flat end-node connected to only one segment:
 
 ![Terminal node](https://i.imgur.com/PqesVmW.png)
 
+Routes which end in a terminal node are called '[dead-ends](https://en.wikipedia.org/wiki/Dead_end_(street))' or 'cul-de-sacs'.
+
 Roads:
 
-* Roads between a terminal node and a junction are referred to as 'dead-ends' or 'cul-de-sacs'
-* When cars reach the dead-end, they will perform a u-turn
-* Cars can choose any outgoing lane at the u-turn, regardless of the lane they entered from
+* [[U-Turns]] can always be performed on terminal nodes
 * Pedestrians can cross the road at terminal nodes
 
 Tracks:
 
-* Trains cannot currently navigate tracks between a junction (or station) and a dead-end
-* Any train on a dead-end track will eventually despawn
-* This also applies to monorail, tram, and metro
+* Trains can't use dead-end tracks
+* Any train on a dead-end track will ultimately despawn
+* This also applies to monorail, tram, trolleybus, and metro
 
-### Segment nodes
+> You could use "empty" or "blank" station assets, which contain a station but no building, to give appearance of tracked vehicles using dead-end tracks.
 
-Segment nodes seamlessly connect two segments together, with no visible break in the road.
+### Middle / Segment nodes
+
+Middle nodes (sometimes called "Segment nodes") seamlessly connect two segments together, with no visible break in the road.
 
 ![Seamless node](https://imgur.com/dLPpayd.png)
 
 Roads:
 
-* Vehicles can change lanes at these nodes
-* By default, they can change in to any lane going in the same direction
-* Use the [[Lane Arrows]] or [[Lane Connector]] tool to modify this behaviour
-* todo: check if pedestrians can cross
+* Vehicles can [[Change Lanes]] at these nodes
+    * [[Lane Connectors]] can control which lanes
+* Pedestrians can easily join nearby paths from these nodes
 
 Tracks:
 
@@ -84,11 +91,11 @@ Tracks:
 
 ### Bend nodes
 
-When two segments join at sharp angles, they can form either a junction node (see later) or a bend node. The choice is pre-defined by the particular road or track asset being constructed.
+When two segments join at sharp angles, they sometimes create a **bend node** (depends on settings of the road asset).
 
 ![Bend node](https://imgur.com/s9eXb9m.png)
 
-At first glance, a bend node is similar to a seamless node. However, on closer inspection, you will see that the node is replaced by a virtual segment of the road or track (rather than a seamless transition between the two original segments):
+At first glance, a **bend node** is similar to a **middle node**. However, on closer inspection, you will see that the node is visually replaced by a _virtual segment_ of the road or track:
 
 * To accommodate the virtual segment, the two real segments are shortened slightly to make room
 * The virtual segment is not selectable (as it's just a node pretending to be a segment)
@@ -96,13 +103,13 @@ At first glance, a bend node is similar to a seamless node. However, on closer i
 
 Roads:
 
-* Bend nodes are treated much like seamless nodes
-* Some [[Junction Restrictions]] can be applied at bend nodes
+* Bend nodes behave like middle nodes
+* However, they allow (unmarked) pedestrian crossings
 
 Tracks:
 
 * AVOID!!
-* With the possible exception of trams, bend nodes are likely to break tracked vehicle AIs
+* Bend nodes are likely to break the vehicle AIs
 
 ### Transition nodes
 
@@ -124,7 +131,7 @@ Transitions:
 
 ### Asymetric nodes
 
-Asymetric nodes are a special type of transition node that occurs where asymmetric roads change direction.
+Asymetric nodes occure where asymmetric roads change direction (basically a stylised middle node):
 
 > todo: image
 
@@ -147,7 +154,11 @@ Junction nodes occur at the confluence of three or more segments of road or trac
 
 Roads:
 
-* todo
+* Vehicles entering the junction can leave by any outgoing lane
+    * Except those on the road it entered from (unless [[U-turns]] are enabled)
+* Pedestrians can cross each road at the junction
+    * Customise with [[Junction Restrictions]]
+* Traffic Lights and Stop Signs can be used for additional control
 
 Tracks:
 
