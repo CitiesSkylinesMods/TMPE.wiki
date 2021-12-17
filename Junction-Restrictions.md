@@ -30,7 +30,7 @@ All junctions:
 | :---: | :---    |
 | ![Allow Enter Blocked Junction](https://imgur.com/0eVCJuH.png) ![Deny Enter Blocked Junction](https://imgur.com/duJO1QZ.png) | Allow/Deny [[Enter Blocked Junctions]]. |
 | ![Allow Switch Lanes](https://imgur.com/chCdtd7.png) ![Deny Switch Lanes](https://imgur.com/ogINO6r.png) | Allow/Deny **Can Switch Lanes**. |
-| ![Allow U-Turn](https://imgur.com/WrcpoKL.png) ![Deny U-Turn](https://imgur.com/Rfqca7L.png) | Allow/Deny [U-Turns](./U-Turns-at-Junctions). |
+| ![Allow U-Turn](https://imgur.com/WrcpoKL.png) ![Deny U-Turn](https://imgur.com/Rfqca7L.png) | Allow/Deny [[U-Turns]]. |
 
 Any node with a pedestrian crossing:
 
