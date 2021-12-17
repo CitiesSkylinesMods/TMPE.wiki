@@ -34,10 +34,14 @@ All junctions:
 
 Any node (including junctions) with a pedestrian crossing:
 
+| Icon  | Purpose |
+| :---: | :---    |
 | ![Pedestrian Crossing](https://imgur.com/3pHHufv.png)| Allow/Deny **Pedestrian crossing**. |
 
 Junctions with traffic lights (icon shown depends on which side of the road traffic drives on):
 
+| Icon  | Purpose |
+| :---: | :---    |
 | ![Turn Left on Red](https://imgur.com/TkeYuJG.png) | Allow/Deny **Turn Left on red** (LHT/RHD). |
 | ![Turn Right on Red](https://imgur.com/GYo4GqF.png) | Allow/Deny **Turn Right on red** (RHT/LHD). |
 
