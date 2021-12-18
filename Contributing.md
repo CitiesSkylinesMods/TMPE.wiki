@@ -33,7 +33,8 @@
 
 ### Images and animations
 
-* Use PNG format for all textures
+> Use PNG format for all textures, unless stated otherwise in the guide...
+
 * [[Speed Limit Sign Themes]]
 * [[Timed Traffic Light Buttons]]
 * [[Creating animated GIFs]]
