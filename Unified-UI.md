@@ -4,7 +4,7 @@ The [Unified UI](https://steamcommunity.com/sharedfiles/filedetails/?id=22552190
 
 ## Usage
 
-TM:PE is fully compatible with UUI. To move the TM:PE button in to the UUI window, follow these steps:
+To move the TM:PE button in to the UUI window, follow these steps:
 
 1. Subscribe and enable UUI mod
 2. In TM:PE [[General]] [[settings]], enable **Use UnifiedUI**:  
@@ -13,3 +13,33 @@ TM:PE is fully compatible with UUI. To move the TM:PE button in to the UUI windo
 ![UUI Panel](https://user-images.githubusercontent.com/1386719/145761227-fa7631c6-c426-42f8-a3b5-e54152e2e521.png)
 
 Clicking the button will open the TM:PE [[Toolbar]] as normal.
+
+## FAQ
+
+#### Can I still lock the TM:PE menu button like before?
+
+> No, the **Lock main menu button position** option in [[General]] [[settings]] has no effect if the menu button is inside UUI panel.
+
+#### Can I still lock the TM:PE toolbar position like before?
+
+> Yes, the **Lock main menu position** option in [[General]] [[settings]], which determines if TM:PE [[Toolbar]] can be repositioned, still functions as normal.
+
+#### I disabled the **Use UnifiedUI** option but the button is still in UnifiedUI
+
+> If you previously used the UUI **Grabber** tool to force the TM:PE menu button in to UUI, it is likely still "grabbed". To fix:
+> 1. Open Unified UI window
+> 2. Click the UUI **Grabber** button (to activate button grabber tool)
+> 3. Right-click the TM:PE menu button to release it from UUI
+> 4. Click the UUI **Grabber** button again (to deactivate the button grabber tool)
+
+## See also
+
+* [[Toolbar]]
+
+Settings:
+
+* [[General]] - options to control menu button, toolbar, etc.
+
+GitHub:
+
+* [UnifiedUI](https://github.com/kianzarrin/UnifiedUI) - source code and issue tracker
