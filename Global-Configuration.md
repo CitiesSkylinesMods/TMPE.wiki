@@ -201,6 +201,10 @@ This section describes configuration parameters that are used by [[Timed Traffic
 
 ## See also
 
+[[Settings]]:
+
+* [[Maintenance]] - has options to reload/reset the global configuration
+
 Old wiki:
 
 * [Global Configuration](https://tmpe.viathinksoft.com/wiki/index.php?title=Global_configuration)
