@@ -1,4 +1,4 @@
-> Verified: May 2020 - TM:PE 11.5.0
+> Verified: December 2021 - TM:PE 11.5.2
 
 [[Settings]]: [[General]] | [[Gameplay]] | **Policies** | [[Overlays]] | [[Maintenance]] | [[Keybinds]]
 
@@ -26,7 +26,7 @@ Most policies can be overriden for individual lanes, junctions and roads using t
 #### Vehicles may do U-turns at junctions
 
 * Allow vehicles to do u-turns at all junctions
-    * See: [[U-Turns at Junctions]]
+    * See: [[U-Turns]]
 * Override any junction with [[Junction Restrictions]] tool
 
 #### Vehicles may turn at red traffic lights
@@ -46,7 +46,7 @@ Most policies can be overriden for individual lanes, junctions and roads using t
 #### Vehicles going straight on may change lanes at junctions
 
 * Allows vehicles going straight ahead at a junction to switch lanes
-    * See: [[Lane Change at Junctions]]
+    * See: [[Lane Changes]]
 * Override any junction with [[Junction Restrictions]] or [[Lane Connectors]] tools
 
 #### Vehicles follow priority rules at junctions with timed traffic lights
