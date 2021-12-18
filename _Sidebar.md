@@ -60,6 +60,7 @@
     * [[Roundabouts]]
     * [[Turn on Red]]
     * [[U-Turns]]
+    * [[Unprotected Turns]]
     * [[Vehicle Restriction Aggression]]
 * Public Transport:
     * [[Buses]]
@@ -80,7 +81,6 @@ Todo:
 
 * [[City and District Policies]]
 * [[Heavy Truck Highway Rules]]
-* [[Unprotected Turns]]
 
 #### For Creators:
 
