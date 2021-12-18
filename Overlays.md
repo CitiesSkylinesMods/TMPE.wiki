@@ -1,4 +1,4 @@
-> Verified: February 2020 - TM:PE 11.0
+> Verified: December 2021 - TM:PE 11.5.2
 
 [[Settings]]: [[General]] | [[Gameplay]] | [[Policies]] | **Overlays** | [[Maintenance]] | [[Keybinds]]
 
@@ -16,8 +16,8 @@ Use these [[settings]] to create persistent overlays:
 
 > The corresponding tool must be enabled in [[Maintenance]] settings for the overlay to work!
 
-* Priority Signs = [[Priority, Yield, Stop]]
-* Timed [[Traffic Lights]]
+* [[Priority Signs]]
+* [[Timed Traffic Lights]]
 * [[Speed Limits]]
 * [[Vehicle Restrictions]]
 * [[Parking Restrictions]]
@@ -26,18 +26,20 @@ Use these [[settings]] to create persistent overlays:
 
 #### Debug overlays:
 
-> These are more advanced overlays used for development and debugging. They are not meant for normal gaming use.
+> These are only used for mod development and debugging. They show information about [[Nodes, Segments, Lanes]].
 
-* Nodes and Segments
-* Lanes
+* Nodes and Segments - displays IDs of nodes and segments on the map
+* Lanes - displays IDs and other details of lanes on the map
 
 ## FAQ
 
 **Do they affect framerate or cause lag?**
-> Yes, they can severely affect performance. The debug overlays in particular are very slow.
+> Yes, but only while the [[Toolbar]] is visible. The debug overlays, in particular, are extremely slow.
 
 **An enabled overlay doesn't show**
-> Ensure corresponding features are enabled in [[Maintenance]]. Also, the [[toolbar]] must be visible to see the overlays.
+> * Ensure corresponding features are enabled in [[Maintenance]].
+> * The [[Toolbar]] must be visible to see the overlays.
+> * Distant overlays are hidden; move camera closer to reveal them.
 
 **Some icons disappear from overlays if associated tool is not active**
 > Only non-default customisations are shown, to reduce clutter and reduce lag. Anything using default values is hidden.
