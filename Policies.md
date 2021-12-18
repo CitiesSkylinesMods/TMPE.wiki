@@ -31,22 +31,23 @@ Most policies can be overriden for individual lanes, junctions and roads using t
 
 #### Vehicles may turn at red traffic lights
 
-* Allow vehicles to do near-side turns at red traffic lights:
-   * Depending on which side traffic drives on, it can turn in that direction
-   * Example: If traffic drives on the left, it's a left turn
-* Override any junction with [[Junction Restrictions]] tool
+* Allow vehicles to [[Turn on Red]] in to a _near-side_ road:
+    * Depending on which side traffic drives on, it can turn in that direction
+    * Example: If traffic drives on the left, it's a left turn
+* Override roads at any junction with [[Junction Restrictions]] tool
 
 #### Also apply to left & right turns between one-way streets
 
-* Allows vehicles to do far-side turns at red traffic lights:
-    * Cars can cut across oncoming traffic to turn in to **one-way streets**
+* Allows vehicles to [[Turn on Red]] in to a _far-side_ road:
+    * Depending on which side traffic drives on, it can turn in the opposite direction
+    * Example: If traffic drives on the left, it's a right turn
+    * Only allowed if the destination is a **one-way road**
     * They must stop and wait for clear path before making the turn
-* Only applied for applicable junctions which allow 'turn at red traffic lights'
+* Requires the incoming road to have **Turn on Red** enabled
 
 #### Vehicles going straight on may change lanes at junctions
 
-* Allows vehicles going straight ahead at a junction to switch lanes
-    * See: [[Lane Changes]]
+* Allows vehicles going straight ahead at a junction to make [[Lane Changes]]
 * Override any junction with [[Junction Restrictions]] or [[Lane Connectors]] tools
 
 #### Vehicles follow priority rules at junctions with timed traffic lights
