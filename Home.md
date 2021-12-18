@@ -27,11 +27,11 @@ The main features and where they can be used (see [[Nodes, Segments, Lanes]]) ar
 |![Button](https://imgur.com/CsD5YfD.png)| 🔲[[Manual Traffic Lights]]  | ✔️ | ✔️ | ❌ | ❌ | ❌ |
 |![Button](https://imgur.com/WxKOlyS.png)| 🔲[[Timed Traffic Lights]]   | ✔️ | ✔️ | ❌ | ❌ | ❌ |
 |![Button](https://imgur.com/KDDmUbj.png)| 🔲[[Junction Restrictions]]: | ✔️ | ✔️ | ❌ | ✔️ | ❌ |
-|                                        | - [[Enter Blocked Junction]] | ✔️ | ❔  | ❌ | ❌ | ❌ |
+|                                        | - [[Enter Blocked Junctions]]| ✔️ | ❔  | ❌ | ❌ | ❌ |
 |                                        | - [[Pedestrian Crossings]]   | ✔️ | ✔️ | ❌ | ✔️ | ❌ |
 |                                        | - [[U-Turns]]                | ✔️ | ✔️ | ❌ | ❔  | ❌ |
 |                                        | - [[Turn on Red]]            | ✔️ | ❌ | ❌ | ❌ | ❌ |
-|                                        | - [[Change Lanes]]           | ✔️ | ❌ | ❌ | ❌ | ❌ |
+|                                        | - [[Lane Changes]]           | ✔️ | ❌ | ❌ | ❌ | ❌ |
 |![Button](https://imgur.com/822LJ9P.png)| 🔲[[Speed Limits]]           | ❌ | ❌ | ❌ | ❌ | ✔️ |
 |![Button](https://imgur.com/7785e0i.png)| 🔲[[Parking Restrictions]]   | ❌ | ❌ | ❌ | ❌ | ✔️ |
 |![Button](https://imgur.com/TmBFsCs.png)| 🔲[[Vehicle Restrictions]]   | ❌ | ❌ | ❌ | ❌ | ✔️ |
