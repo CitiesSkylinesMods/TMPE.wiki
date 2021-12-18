@@ -54,6 +54,7 @@
     * [[High Priority Roads]]
     * [[Highway Junction Rules]]
     * [[Lane Changes]]
+    * [[Pedestrian Crossings]]
     * [[Priority Routes]]
     * [[Road Conditions]]
     * [[Roundabouts]]
