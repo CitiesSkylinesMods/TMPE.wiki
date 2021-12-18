@@ -11,7 +11,7 @@ Use this feature to allow vehicles to perform unprotected near-side turns while 
 
 Brief guide (will add detail later):
 
-* Enable Junction Restrictions in maintenance settings
+* Enable Junction Restrictions & Turn on Red in maintenance settings
 * Choose Junction Restrictions tool on toolbar
 * Select junction with traffic lights
 * Click the right-angle arrow icon to toggle 'turn on red'
