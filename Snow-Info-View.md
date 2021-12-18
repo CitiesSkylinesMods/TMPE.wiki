@@ -39,7 +39,7 @@ To help vehicles drive faster:
 Guides:
 
 * [[Road Conditions]] - how vehicle speed is affected by conditions
-* [[Reckles Drivers]] - can drive faster than speed limit
+* [[Reckless Drivers]] - can drive faster than speed limit
 
 [Cities: Skylines wiki](https://skylines.paradoxwikis.com/):
 
