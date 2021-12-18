@@ -1,8 +1,12 @@
-> Article Under Construction (roadsigns-default.svg link pending)
+> Verified: December 2021 - TM:PE 11.6.1 TEST
 
-This guide explains how to create new country-specific themes for the speed limit icons shown in TM:PE Speed Limits tool and persistent overlays.
+## Overview
 
-* We use **200x200 px** size for road signs. Rectangular shapes are allowed, for example Canadian and US signs are rectangular.
+This guide explains how to create new country-specific themes for icons shown in TM:PE [[Speed Limits]] tool and persistent [[overlays]].
+
+## Icons
+
+* Icons are **200 x 200 px**. Rectangular shapes are allowed, for example Canadian and US signs are rectangular.
 * File formats:
     * For best results, send us vector images; use [Inkscape](https://inkscape.org/) (free open source vector editor). See [`roadsigns-default.svg`](https://github.com/CitiesSkylinesMods/TMPE/tree/master/TLM/TLM/Resources/SpeedLimits/RoadDefaults/roadsigns-default.svg) for an example.
     * Alternatively, send us PNG files. For exmaples of round signs see [UK theme](https://github.com/CitiesSkylinesMods/TMPE/tree/master/TLM/TLM/Resources/SpeedLimits/Mph_UK), for rectangular signs see [USA theme](https://github.com/CitiesSkylinesMods/TMPE/tree/master/TLM/TLM/Resources/SpeedLimits/Mph_US).
@@ -13,4 +17,19 @@ This guide explains how to create new country-specific themes for the speed limi
     * For **kilometres per hour**, the signs come in **5..140** range, named like `5.png`, `10.png`, .. `140.png` in steps of 5 km/h.
 * A theme can be marked as supporting MPH or km/h, or both if applicable.
 
-Once you've made your icons, compress them in a zip file (in recent versions of Windows, you can select the files, right-click and choose `Send To` > `Compressed (Zipped) Folder`). Next, either [create a translation issue](https://github.com/CitiesSkylinesMods/TMPE/issues/new/choose) and drag the `.zip` file in to the message box, or get in touch with us via our [Discord chat](https://discord.gg/faKUnST) if you need any help.
+Once you've made your icons, compress them in a zip file (in recent versions of Windows, you can select the files, right-click and choose `Send To` > `Compressed (Zipped) Folder`).
+
+## Send us the file / get help
+
+Once you're done, or if you need any help, let us know via [Discord chat](https://discord.gg/faKUnST), or [create a **Translation** issue](https://github.com/CitiesSkylinesMods/TMPE/issues/new/choose) in our tracker (if you have `.zip` file, drag it in to the message box to upload it).
+
+## See also
+
+[[Settings]]:
+
+* [[General]] - select language to use
+
+[[Contributing]]:
+
+* [[Localisation]] - help us localise TM:PE
+* [[Timed Traffic Light Buttons]] - localise UI for [[Timed Traffic Lights]]
