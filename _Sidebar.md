@@ -3,10 +3,10 @@
 #### [Getting Started](./Home):
 
 * [[Installation]]
-* [[Unified UI]]
-* [[Incompatible mods]]
-* [[Supported Networks]]
-* [[Languages]]
+    * [[Unified UI]]
+    * [[Incompatible mods]]
+    * [[Supported Networks]]
+    * [[Languages]]
 * [[Troubleshooting]]
     * **[[Report a Bug]]**
     * [Share Savegame](./Share-your-Savegame-on-Steam)
