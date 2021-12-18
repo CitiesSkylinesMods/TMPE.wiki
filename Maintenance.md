@@ -1,4 +1,4 @@
-> Verified: February 2020 - TM:PE 11.0
+> Verified: December 2021 - TM:PE 11.5.2
 
 [[Settings]]: [[General]] | [[Gameplay]] | [[Policies]] | [[Overlays]] | **Maintenance** | [[Keybinds]]
 
@@ -39,7 +39,7 @@ Use these [[settings]] to perform some maintenance tasks, and also to enable or 
 
 Use these settings to enable or disable TM:PE features that appear on the main [[Toolbar]].
 
-> If you are struggling with low frame rate or lag, disabling features could help improve performance.
+> If you are struggling with low frame rate or lag, disabling unused features could help improve performance.
 
 * [[Priority signs]]
 * [[Timed traffic lights]]
@@ -47,13 +47,13 @@ Use these settings to enable or disable TM:PE features that appear on the main [
 * [[Vehicle restrictions]]
 * [[Parking restrictions]]
 * [[Junction restrictions]]
-* [[Lane connector]]
+* [[Lane connectors]]
 
 ## FAQ
 
 #### Do these settings affect frame rate or cause lag?
 > * The **Maintenance** buttons do not cause any problems.
-> * The **Activated features** can cause some lag, as each tool adds a little extra workload to the game; see the documentation page of the tool for more details.
+> * The **Activated features** can cause some lag, as each tool adds a little extra workload to the game; see the documentation pages of the tools for more details.
 
 ### Does disabling a feature remove settings of that feature?
 > No. The settings will be retained and will still be stored in save games. If you later re-enable the tool, it's previous settings will continue to work as before.
