@@ -1,4 +1,4 @@
-> Verified: December 2021 - TM:PE 11.5.2
+> Verified: December 2021 - TM:PE 11.5.2 STABLE / 11.6.1 TEST
 
 [[Settings]]: [[General]] | [[Gameplay]] | **Policies** | [[Overlays]] | [[Maintenance]] | [[Keybinds]]
 
@@ -29,12 +29,16 @@ Most policies can be overriden for individual lanes, junctions and roads using t
 
 #### Vehicles may turn at red traffic lights
 
+> Enable **Turn on Red** option in [[Maintenance]] [[settings]] to use this feature.
+
 * Allow vehicles to [[Turn on Red]] in to a _near-side_ road:
     * Depending on which side traffic drives on, it can turn in that direction
     * Example: If traffic drives on the left, it's a left turn
-* Override roads at any junction with [[Junction Restrictions]] tool
+* Override any junction with [[Junction Restrictions]] tool
 
 #### Also apply to left & right turns between one-way streets
+
+> Enable **Turn on Red** option in [[Maintenance]] [[settings]] to use this feature.
 
 * Allows vehicles to [[Turn on Red]] in to a _far-side_ road:
     * Depending on which side traffic drives on, it can turn in the opposite direction
@@ -58,6 +62,10 @@ Most policies can be overriden for individual lanes, junctions and roads using t
 * Automatically add traffic lights to junctions with medium/large roads
 * Override any junction with [[Traffic Lights]] tools
 
+#### Dedicated turning lanes
+
+* ?
+
 ### On Roads
 
 #### Vehicle restrictions aggression
@@ -78,10 +86,16 @@ Most policies can be overriden for individual lanes, junctions and roads using t
     * See: [[Highway Junction Rules]]
 * Override any junction with [[Lane Connectors]] tool
 
-#### Heavy trucks prefer outer lanes on highways
+#### Heavy vehicles prefer outer lanes on highways
 
-* Encourage large trucks to use outside lane on highways
+* Encourage large vehicles to use outside lane on highways
     * See: [[Heavy Truck Highway Rules]]
+
+#### At a segment to segment transition, only the smaller segment gets crossings
+
+* Normally **transition nodes** will get two pedestrian crossings, one for each segment
+* If enabled, this option removes the crossing from the larger road
+* If both roads at the same size... ?
 
 ### In Case of Emergency
 
@@ -94,7 +108,7 @@ _These settings apply during an evacuation. Fire, ambulance and police vehicles 
 
 ### Roundabouts
 
-_These settings are applied when using [[Priority Signs]] quick fix shortcuts, or the roundabout button on Road Panel._
+> These settings affect bulk applicators for [[Roundabout Policies]]. Also, if [[High Priority Roads]] bulk applicators encounter a roundabout, they'll use these settings at that junction.
 
 #### Pedestrians shall not cross to the center of roundabout
 
@@ -128,9 +142,37 @@ _These settings are applied when using [[Priority Signs]] quick fix shortcuts, o
 * Vehicles in the roundabout have priority over vehicles entering the roundabout
 * Override any junction with [[Priority Signs]] tool
 
+#### Yielding vehicles keep clear of blocked roundabout
+
+> New in TM:PE 11.6.1
+
+* If priority signs are added, traffic entering via **Yield** sign will not be able to enter blocked junctions
+* See: [[Enter Blocked Junctions]], [[Priority Signs]]
+
+#### Assign realistic speed limits to roundabouts
+
+> New in TM:PE 11.6.1
+
+* If enabled, the speed limits on roundabouts will be adjusted based on road curvature
+    * This is just to make roundabout traffic look more realistic
+
+#### Put parking ban inside roundabouts
+
+> New in TM:PE 11.6.1
+
+* If enabled, any parking lanes inside the roundabout will be disabled
+* See: [[Parking Restrictions]]
+
+#### Put parking bans on roundabout branches
+
+> New in TM:PE 11.6.1
+
+* If enabled, parking lanes on roads at junctions on the roundabout will be disabled
+* See: [[Parking Restrictions]]
+
 ### High priority roads
 
-> These affect bulk applicators for [[High Priority Roads]]. You will likely require [[Collector Roads]] to enable cims and vehicles to reach the other side of the high priority road.
+> These settings affect bulk applicators for [[High Priority Roads]]. You will likely require [[Collector Roads]] to enable cims and vehicles to reach the other side of the high priority road.
 
 #### Allow pedestrian crossings on main road
 
