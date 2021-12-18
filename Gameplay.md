@@ -1,4 +1,4 @@
-> Verified: February 2020 - TM:PE 11.0
+> Verified: December 2021 - TM:PE 11.5.2
 
 [[Settings]]: [[General]] | **Gameplay** | [[Policies]] | [[Overlays]] | [[Maintenance]] | [[Keybinds]]
 
@@ -10,23 +10,29 @@ Use these [[settings]] to make traffic more realistic.
 
 ### Vehicle Behaviour
 
-#### Reckless driving
+#### Reckless drivers percentage
 
 * Determines the percentage of vehicles that become [[Reckless Drivers]]
 * Set to Holy City (0%) to disable
 
 #### Individual driving styles
 
+> In TM:PE v10.20 and earlier, this option was called [[Realistic Speeds]].
+
 * When enabled, each driver will have a slightly different driving style:
     * They may drive slightly faster or slower than the speed limit
     * They will choose different places to make lane changes
 * For best results with lane changes, enable the **Advanced Vehicle AI** and set **Dynamic Lane Selection** slider to a non-zero value.
-* See: [[Realistic Speeds]]
+* See: [[Individual Driving Styles]]
 
 #### Road condition has a bigger impact on vehicle speed
 
-* Poorly maintained roads will cause vehicles to slow down
-* See: [[Road Conditions]]
+> This feature requires **Snowfall DLC**
+
+* When enabled:
+    * Poorly maintained roads will cause vehicles to slow down (all biomes)
+    * Wet/flooded roads will cause vehicles to slow down (non-winter biomes)
+* See: [[Road Conditions]], [[Snow Info View]], [[Road Maintenance Info View]]
 
 #### Disable despawning
 
@@ -66,19 +72,14 @@ Use these [[settings]] to make traffic more realistic.
 ## FAQ
 
 #### Do these settings affect frame rate or cause lag?
-> Yes, some of them:
-> * **Reckless drivers** (more vehicles = more workload for CPU)
-> * **Dynamic lane selection** (more vehicles = more workload for CPU)
-> * **Parking AI** puts strain on CPU (more passenger cars = more strain)
+> The following settings, if enabled, can cause lag on old computers or big cities with lots of vehicles:
+> * **Dynamic lane selection**
+> * **Parking AI**
 
 #### Which settings are best for full lane usage?
 > Use **Individual driving styles**, **Advanced vehicle AI** and non-zero **Dynamic lane selection**.
 
 ## See Also
-
-[TM:PE v10.x Wiki](https://tmpe.viathinksoft.com/wiki):
-
-* [Gameplay options](https://tmpe.viathinksoft.com/wiki/index.php?title=Options#Gameplay)
 
 [[Settings]]:
 
@@ -87,5 +88,10 @@ Use these [[settings]] to make traffic more realistic.
 
 [[Toolbar]]:
 
+* [[Parking Restrictions]]
 * [[Speed Limits]]
 * [[Toggle Despawn]]
+
+[TM:PE v10.x Wiki](https://tmpe.viathinksoft.com/wiki):
+
+* [Gameplay options](https://tmpe.viathinksoft.com/wiki/index.php?title=Options#Gameplay)
