@@ -1,3 +1,5 @@
+> Verified: December 2021 - TM:PE 11.5.2
+
 ## Obsolete
 
 In TM:PE 10.20 and earlier, this feature caused each vehicle, when spawned, to be given a random speed adjustment. For more details, see [old TMPE documentation](https://tmpe.viathinksoft.com/wiki/index.php?title=Realistic_speeds).
