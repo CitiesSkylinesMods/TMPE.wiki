@@ -1,34 +1,40 @@
-> Verified: February 2020 - TM:PE 11.0
+> Verified: December 2021 - TM:PE 11.5.2
 
 [[Settings]]: [[General]] | [[Gameplay]] | [[Policies]] | [[Overlays]] | [[Maintenance]] | **Keybinds**
 
 ## Overview
 
-Use these [[settings]] to customise the keyboard shortcuts used to access TM:PE features.
-
-> Tip: While in-game, you can hover over buttons to see what shortcut they use.
-
-For more information on tool-specific shortcuts, view the documentation pages for the various tools on the [[Toolbar]].
+Use these [[settings]] to customise the keyboard shortcuts.
 
 ## Settings
 
-Usage:
+To edit a shortcut:
 
-* To **set or change** a shortcut, click the shortcut button then press the key (or combination of keys) you want to use
-* To **clear (disable)** a shortcut, either click the small ( x ) button next to it, or click the shortcut button then press `Esc` key
+1. `Click shortcut button`
+2. Press the key (or combination of keys) you want to use
+
+To delete a shortcut, either:
+
+* `Click the (x) button`, or
+* `Click shortcut button` then press `Esc` key
 
 ### Keybinds
 
 #### Global keys
 
-* The **exit** shortcut will exit, as applicable, from the current selection, the tool or the toolbar
-    * You can usually also exit from selections and tools with right-click of the mouse
-* The **main menu** shortcut toggles the [[Toolbar]]
-* The **tool** shortcuts will activate a tool, but only if the [[Toolbar]] is visible
+* The **Exit** shortcut will exit, as applicable, from the current selection, the tool or the toolbar
+    * You can often use `Right click` to do the same
+* The **Main Menu** shortcut toggles the [[Toolbar]]
+    * If you're using [[Unified UI]], this will only work if the `UnifiedUI` panel is open
+* The **Tool** shortcuts will activate a tool, but only if the [[Toolbar]] is visible
+    * Tip: Hover the mouse over a button on the toolbar to see the shortcut
 
 #### Tool-specific shortcuts
 
-Many tools have additional shortcuts; for more information see the documentation page for the tool.
+Most tools provide one or more shortcuts, but not all are editable:
+
+* For a full list of shortcuts and what they do, refer to the **Shortcuts** section in the documentation
+* The context-sensitive [[Hints Panel]] lists important shorcuts for the selected tool
 
 ## Notes
 
@@ -41,4 +47,6 @@ If you use the [More Shortcuts](https://steamcommunity.com/sharedfiles/filedetai
 
 ## See also
 
-* (todo)
+[[Toolbar]]:
+
+* [[Hints Panel]]
