@@ -77,7 +77,7 @@
     * [[Individual Driving Styles]]
     * [[Parking AI]]
     * [[Reckless Drivers]]
-    * [[Vehicle AI]]
+    * [[Advanced AI]]
 
 Todo:
 
