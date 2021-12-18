@@ -1,8 +1,8 @@
-> Verified: February 2020 - TM:PE 11.0
+> Verified: December 2021 - TM:PE 11.5.2 STABLE / 11.6.1 TEST
 
-TM:PE has been translated to multiple languages (click image for more details):
+TM:PE has been translated to [multiple languages](https://crowdin.com/project/tmpe):
 
-> [![Click to view current translation progress](https://i.imgur.com/y7U6JPQm.png)](https://crowdin.com/project/tmpe)  
+> [![Click to view current translation progress](https://imgur.com/Xr55vNX.png)](https://crowdin.com/project/tmpe)  
 > [![Crowdin](https://badges.crowdin.net/tmpe/localized.svg)](https://crowdin.com/project/tmpe)
 
 It defaults to same language as game, but you can select different langauge via [[General]] [[Settings]]. It's compatible with several game language mods.
