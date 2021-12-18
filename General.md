@@ -1,4 +1,4 @@
-> Verified: February 2020 - TM:PE 11.1.1
+> Verified: Dcember 2021 - TM:PE 11.5.2 STABLE / 11.6.1 TEST
 
 [[Settings]]: **General** | [[Gameplay]] | [[Policies]] | [[Overlays]] | [[Maintenance]] | [[Keybinds]]
 
@@ -13,28 +13,35 @@ Use these [[settings]] to configure the user interface and simulation.
 #### Language
 
 * Defaults to same language as the game, but you can choose a different language if desired
-* For a list of current translations, see: [[Languages]]. To contribute translations, see: [[Localisation]].
+* For a list of current translations, see: [[Languages]].
+* To contribute translations, see: [[Localisation]].
 
 #### Lock main menu position
 
-* If enabled, the position of the [[toolbar]] cannot be changed. Otherwise, you can drag the toolbar around the screen.
+* If enabled, the position of the [[Toolbar]] cannot be changed. Otherwise, you can drag the toolbar around the screen.
 
 #### Lock main menu button position
 
-* If enabled, the position of the button that toggles the [[toolbar]] cannot be changed. Otherwise, you can drag the button around the screen.
+* If enabled, it locks the position of the button that shows/hides the [[Toolbar]]. Otherwise, you can drag it around the screen.
+* Has no effect if you've put the button in [[Unified UI]].
+
+#### Use UnifiedUI
+
+> This option added in TM:PE 11.6.1. For earlier verisons, you can use the "Grabber" tool in Unified UI mod.
+
+* When selected, the main menu button moves in to the [[Unified UI]] panel (requires [UnifiedUI mod](https://steamcommunity.com/sharedfiles/filedetails/?id=2255219025))
 
 #### UI Scaling
 
-> TM:PE 11.1.1 replaced the **Compact main menu** option with this UI Scaling option.
+> TM:PE v11.1.1 replaced the **Compact main menu** option with this **UI Scaling** option. Subsequent versions made more panels respect the setting, including the [[Speed Limits]] panel in v11.6.2. As of v11.6.1 TM:PE is also fully compatible with [UI Resolution mod](https://steamcommunity.com/sharedfiles/filedetails/?id=2487213155).
 
 * You can use the slider to shrink or grow the size of UI panels
-* Default UI scales so that the main menu button is same size as vanilla Info Views button.
-* The manu menu button is not affected by the UI scaling setting.
-* Note: This feature currently only affects the main menu panel (as of TM:PE 11.1.1)
+* The main menu button size is always set the same size as the vanilla Info Views button.
+    * Unless you've moved it in to [[Unified UI]] in which case its size is controlled by UUI mod.
 
 #### Window transparency
 
-* Use this slider to set transparency of all TM:PE panels and windows, including the [[toolbar]].
+* Use this slider to set transparency of all TM:PE panels and windows, including the [[Toolbar]].
 
 #### Overlay transparency
 
@@ -45,6 +52,7 @@ Use these [[settings]] to configure the user interface and simulation.
 
 * If enabled, advisor tutorials will be shown the first time you use each tool on the [[Toolbar]]
 * You can still click the "(?)" advisor help button in-game to show tutorials at any time
+* See also: [[Hints Panel]]
 
 #### Notify me if there is an unexpected mod conflict
 
@@ -85,23 +93,28 @@ Use these [[settings]] to configure the user interface and simulation.
 
 #### Customisations come in to effect immediately
 
-* If enabled, any existing vehicles that would be affected by the change will be updated accordingly. Otherwise, only subsequently spawned vehicles will be affected.
-* This setting only applies to the following tools:
+* If enabled, the routes of _existing_ vehicles will be recalculated (from their current position) whenever you alter:
     * [[Junction Restrictions]]
     * [[Lane Arrows]]
     * [[Lane Connectors]]
     * [[Vehicle Restrictions]]
-* Notably, it does not apply to:
-    * [[Highway Junction Rules]]
+    * Notably, it doesn't apply to [[Highway Junction Rules]] or [[Speed Limits]].
+* If disabled, vehicles will continue along their route as normal without being notified of changes:
+    * If they run in to a problem (eg. desired lane change no longer available), their route will be recalculated at that point.
+    * Vehicles spawned _after_ you make changes will always be aware of those changes.
 
 ## FAQ
 
 #### Do these settings alter frame rate or cause lag?
 
 > * Generally, no, these options have no effect at all on performance.
-> * However, if enabled, **Customisations come in to effect immediately** option may cause momentary lag when you use tools on the [[Toolbar]] if you have a big city.
+> * However, if enabled, **Customisations come in to effect immediately** option may cause momentary lag on older computers or big cities.
 
 ## See Also
+
+[[Settings]]:
+
+* [[Global Configuration]] - advanced fine-tuning of TM:PE
 
 [TM:PE v10.x Wiki](https://tmpe.viathinksoft.com/wiki):
 
