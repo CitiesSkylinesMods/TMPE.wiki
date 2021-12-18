@@ -2,10 +2,14 @@
 
 Use these features to control where vehicles can make U-turns (180° turn, allowing them to travel back the way they came).
 
-* In the vanilla game, U-turns are only allowed at the end of [dead ends / cul-de-sacs](https://en.wikipedia.org/wiki/Dead_end_(street))
-* TM:PE enables U-turns to happen at junctions, if configured to do so
+Vehicels can do a U-turn at:
 
-U-turns can help simplify vehicle routes, but at junctions they can disrupt oncoming traffic.
+* The end of [dead ends / cul-de-sacs](https://en.wikipedia.org/wiki/Dead_end_(street))
+    * This is vanilla game functionality, and is always enabled
+* Junctions
+    * This optional TM:PE functionality can be applied city-wide, and/or customised for each road at a junction
+
+U-turns can help simplify and shorten vehicle routes, but at junctions they can disrupt oncoming traffic.
 
 ## Usage
 
@@ -14,9 +18,9 @@ There are two ways to enable U-turns at junctions:
 * [[Junction Restrictions]], or
 * [[Lane Connectors]] (create a link from an incoming lane to an outgoing lane on the same road)
 
-To enable U-turns, activate either **Junction Restrictions** and/or **Lane Connector** in [[Maintenance]] [[Settings]].
+> To use them, the features must be enabled in [[Maintenance]] [[Settings]].
 
-## Customise
+## Applicators
 
 If you want to customise individual junctions, use either the [[Junction Restrictions]] or [[Lane Connectors]] tool.
 
