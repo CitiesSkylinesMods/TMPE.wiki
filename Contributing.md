@@ -35,6 +35,7 @@
 
 * Use PNG format for all textures
 * [[Speed Limit Sign Themes]]
+* [[Timed Traffic Lights Icons]]
 * [[Creating animated GIFs]]
 
 ### User experience
