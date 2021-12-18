@@ -5,7 +5,16 @@ TM:PE has been translated to [multiple languages](https://crowdin.com/project/tm
 > [![Click to view current translation progress](https://imgur.com/Xr55vNX.png)](https://crowdin.com/project/tmpe)  
 > [![Crowdin](https://badges.crowdin.net/tmpe/localized.svg)](https://crowdin.com/project/tmpe)
 
-It defaults to same language as game, but you can select different langauge via [[General]] [[Settings]]. It's compatible with several game language mods.
+It defaults to same language as game, but you can select different langauge via [[General]] [[settings]].
+
+## Language mods
+
+TM:PE is compatible with other language mods:
+
+* Game languages - TM:PE should recognise the locale and set its language accordingly  
+* Custom Name Lists
+
+> TM:PE devs: Custom game locales are handled in [`SetCurrentLanguageToGameLanguage()`](https://github.com/CitiesSkylinesMods/TMPE/blob/master/TLM/TLM/UI/Localization/Translation.cs)
 
 ## Help us translate!
 
@@ -14,3 +23,13 @@ Translations are contributed via our project on the Crowdin website.
 If you want to help us translate TM:PE, please read our [Localisation Guidelines](./Localisation) first.
 
 Note: The game currently doesn't have proper support for RTL languages, such as Arabic, however we are working on our own custom UI system which could support that in future.
+
+## See also
+
+[[Settings]]:
+
+* [[General]] - select language to use
+
+[[Contributing]]:
+
+* [[Speed Limit Sign Themes]] - country-specific speed limit icons
