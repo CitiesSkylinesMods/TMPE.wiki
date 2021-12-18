@@ -24,7 +24,7 @@ There are two ways to enable U-turns at junctions:
 
 If you want to customise individual junctions, use either the [[Junction Restrictions]] or [[Lane Connectors]] tool.
 
-If you want to set the default for all junctions, use the **Vehicles may do U-turns at junctions** option in [[Policies and Restrictions]] [[Settings]].
+If you want to set the default for all junctions, use the **Vehicles may do U-turns at junctions** option in [[Policies]] [[settings]].
 
 Realistically, U-turns are impractical on smaller roads (which usually require a [three point turn](https://en.wikipedia.org/wiki/Three-point_turn)). U-turns are best suited to medium/large roads, particularly those with a central median.
 
