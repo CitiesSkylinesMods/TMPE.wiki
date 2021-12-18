@@ -18,7 +18,7 @@ Once your account is setup, navigate to the [main project page](https://crowdin.
 
 Your preferred languages (as defined in your user account) are donated with a ⭐️ icon and should appear at the top of the list, for example:
 
-> [![TM:PE Languages](https://i.imgur.com/4FlulOFm.png)](https://crowdin.com/project/tmpe)
+> [![TM:PE Languages](https://imgur.com/Xr55vNX.png)](https://crowdin.com/project/tmpe)
 >  
 > _If your langauge isn't listed yet, contact us via [Discord Chat](https://discord.gg/faKUnST) or leave a comment on the TM:PE workshop page._
 
