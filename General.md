@@ -10,20 +10,19 @@ Use these [[settings]] to configure the user interface and simulation.
 
 ### General
 
-#### Language
+#### Select language
 
 * Defaults to same language as the game, but you can choose a different language if desired
-* For a list of current translations, see: [[Languages]].
-* To contribute translations, see: [[Localisation]].
-
-#### Lock main menu position
-
-* If enabled, the position of the [[Toolbar]] cannot be changed. Otherwise, you can drag the toolbar around the screen.
+* For a list of current translations, see: [[Languages]]. To contribute translations, see: [[Localisation]].
 
 #### Lock main menu button position
 
 * If enabled, it locks the position of the button that shows/hides the [[Toolbar]]. Otherwise, you can drag it around the screen.
 * Has no effect if you've put the button in [[Unified UI]].
+
+#### Lock main menu position
+
+* If enabled, the position of the [[Toolbar]] cannot be changed. Otherwise, you can drag the toolbar around the screen.
 
 #### Use UnifiedUI
 
@@ -31,7 +30,7 @@ Use these [[settings]] to configure the user interface and simulation.
 
 * When selected, the main menu button moves in to the [[Unified UI]] panel (requires [UnifiedUI mod](https://steamcommunity.com/sharedfiles/filedetails/?id=2255219025))
 
-#### UI Scaling
+#### User interface scale
 
 > TM:PE v11.1.1 replaced the **Compact main menu** option with this **UI Scaling** option. Subsequent versions made more panels respect the setting, including the [[Speed Limits]] panel in v11.6.2. As of v11.6.1 TM:PE is also fully compatible with [UI Resolution mod](https://steamcommunity.com/sharedfiles/filedetails/?id=2487213155).
 
@@ -39,14 +38,16 @@ Use these [[settings]] to configure the user interface and simulation.
 * The main menu button size is always set the same size as the vanilla Info Views button.
     * Unless you've moved it in to [[Unified UI]] in which case its size is controlled by UUI mod.
 
-#### Window transparency
+#### Window opacity
 
-* Use this slider to set transparency of all TM:PE panels and windows, including the [[Toolbar]].
+* Use this slider to set opacity of all TM:PE panels and windows, including the [[Toolbar]].
+* Lower value = more transparent, higher value = more solid.
 
 #### Overlay transparency
 
-* Use this option to set the transparency of tool overlay icons (both active and persistent).
-* Persistent overlays can be enabled via the [[Overlays]] settings.
+* Use this option to set the transparency of icon overlays that appear on the map
+* Lower value = less transparent, higher value = more transparent.
+* See also: [[Overlays]] [[settings]].
 
 #### Enable tutorial messages
 
@@ -91,7 +92,9 @@ Use these [[settings]] to configure the user interface and simulation.
 * The higher the value, the more accurate the simulation but also the higher the CPU workload.
 * High settings may cause lag and performance issues on older computers.
 
-#### Customisations come in to effect immediately
+#### Apply AI changes right away
+
+> This option was previously called **Customisations come in to effect immediately**.
 
 * If enabled, the routes of _existing_ vehicles will be recalculated (from their current position) whenever you alter:
     * [[Junction Restrictions]]
