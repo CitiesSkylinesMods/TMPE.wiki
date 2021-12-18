@@ -14,8 +14,7 @@ Most policies can be overriden for individual lanes, junctions and roads using t
 
 #### Busses may ignore lane arrows
 
-* Allow more flexible routing of busses
-    * See: [[Buses]]
+* Allow more flexible routing of [[Buses]]
 
 #### Vehicles may enter blocked junctions
 
@@ -25,8 +24,7 @@ Most policies can be overriden for individual lanes, junctions and roads using t
 
 #### Vehicles may do U-turns at junctions
 
-* Allow vehicles to do u-turns at all junctions
-    * See: [[U-Turns]]
+* Allow vehicles to do [[U-Turns]] at all junctions
 * Override any junction with [[Junction Restrictions]] tool
 
 #### Vehicles may turn at red traffic lights
