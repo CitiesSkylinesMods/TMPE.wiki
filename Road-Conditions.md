@@ -10,14 +10,14 @@ The **Snowfall DLC** introduced new game mechanics relating to road condition: M
 
 * Road Maintenance depot sends out trucks to maintain your roads
 * Well maintained roads allow vehicles to travel _slightly faster_
-* [Road Maintenance info view](https://skylines.paradoxwikis.com/Info_views#Road_maintenance) shows road state
+* [[Road Maintenance Info View]] shows road state
 
 #### Snow Coverage (only Winter biomes):
 
 * Snow covered roads cause vehicles to travel _more slowly_
     * Studded Tires policy reduces the speed penalty
 * Snow Dumps send out trucks to clear away the snow
-* [Snow info view](https://skylines.paradoxwikis.com/Info_views#Snow) shows road state
+* [[Snow Info View]] shows road state
 
 There are, however, two notable features missing:
 
@@ -26,17 +26,12 @@ There are, however, two notable features missing:
 
 You can instruct TM:PE to add those missing features...
 
-## Activate
+## Usage
 
-Choose the **Road condition has a bigger impact on vehicle speed** in [[Gameplay]] [[settings]].
+Choose the **Road condition has a bigger impact on vehicle speed** in [[Gameplay]] [[settings]]:
 
-## Customise
-
-Once activated, the feature is automatically applied to all roads on the map.
-
-## Deactivate
-
-The feature can be disabled at any time by turning off the option in Gameplay settings.
+* Once activated, the feature is automatically applied to all roads on the map.
+* The feature can be disabled at any time by turning off the option in Gameplay settings.
 
 ## Notes
 
@@ -51,7 +46,7 @@ The maximum speed for a road segment is based on [[Speed limits]] which are then
 | Dry          | Unmaintained   | -25 %, max. 80 km/h      |
 | Wet          | Unmaintained   | -43.75 %, max. 80 km/h   |
 
-You can reduce road wetness using the Water Pumping service, and improve road condition using the Road Maintenance service.
+You can reduce road wetness using the **Pumping** service, and improve road condition using the **Road Maintenance** service.
 
 #### Winter biome
 
@@ -64,7 +59,7 @@ You can reduce road wetness using the Water Pumping service, and improve road co
 | Covered       | Unmaintained   | Enabled             | -43.75%, max. 40 km/h    |
 | Covered       | Unmaintained   | Enabled             | -43.75%, max. 20 km/h    |
 
-You can reduce snow coverage using the Snow Plough service, and improve road condition using the Road Maintenance service.
+You can reduce snow coverage using the **Snow Plough** service, and improve road condition using the **Road Maintenance** service.
 
 #### Individual driving styles
 
@@ -90,6 +85,15 @@ If [[Individual Driving Styles]] is enabled, its speed calculations are applied 
 > Not directly, but by changing speeds it affects the amount of breaking and acceleration required by vehicles.
 
 ## See also
+
+[[Settings]]:
+
+* [[Gamplay]] - option: **Road condition has a bigger impact on vehicle speed**
+
+Info Views:
+
+* [Road Maintenance](./Road-Maintenance-Info-View)
+* [Snow](./Snow-Info-View)
 
 Cities: Skylines official wiki:
 
