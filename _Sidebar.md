@@ -45,6 +45,8 @@
 
 * Info Views:
     * [Public Transport](./Public-Transport-Info-View)
+    * [Road Maintenance](./Road-Maintenance-Info-View)
+    * [Snow](./Snow-Info-View)
     * [Traffic](./Traffic-Info-View)
     * [Traffic Routes](./Traffic-Routes-Info-View)
 * Roads/Tracks:
