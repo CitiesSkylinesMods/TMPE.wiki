@@ -64,7 +64,9 @@ Most policies can be overriden for individual lanes, junctions and roads using t
 
 #### Dedicated turning lanes
 
-* ?
+* If enabled, roads entering junctions will be given dedicated turning lanes, where feasible
+    * See: [[Dedicated Turning Lanes]]
+* Override any junction with [[Lane Arrows]] or [[Lane Connectors]] tools
 
 ### On Roads
 
@@ -160,15 +162,15 @@ _These settings apply during an evacuation. Fire, ambulance and police vehicles 
 
 > New in TM:PE 11.6.1
 
-* If enabled, any parking lanes inside the roundabout will be disabled
-* See: [[Parking Restrictions]]
+* If enabled, any parking lanes on the roundabout itself (1-way roads) will be disabled
+* Override any segment with [[Parking Restrictions]] tool
 
 #### Put parking bans on roundabout branches
 
 > New in TM:PE 11.6.1
 
 * If enabled, parking lanes on roads at junctions on the roundabout will be disabled
-* See: [[Parking Restrictions]]
+* Override any segment with [[Parking Restrictions]] tool
 
 ### High priority roads
 
