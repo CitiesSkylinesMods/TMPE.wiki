@@ -29,21 +29,21 @@ All junctions:
 | Icon  | Purpose |
 | :---: | :---    |
 | ![Allow Enter Blocked Junction](https://imgur.com/0eVCJuH.png) ![Deny Enter Blocked Junction](https://imgur.com/duJO1QZ.png) | Allow/Deny [[Enter Blocked Junctions]]. |
-| ![Allow Switch Lanes](https://imgur.com/chCdtd7.png) ![Deny Switch Lanes](https://imgur.com/ogINO6r.png) | Allow/Deny **Can Switch Lanes**. |
+| ![Allow Switch Lanes](https://imgur.com/chCdtd7.png) ![Deny Switch Lanes](https://imgur.com/ogINO6r.png) | Allow/Deny [[Lane Changes]]. |
 | ![Allow U-Turn](https://imgur.com/WrcpoKL.png) ![Deny U-Turn](https://imgur.com/Rfqca7L.png) | Allow/Deny [[U-Turns]]. |
 
 Any node with a pedestrian crossing:
 
 | Icon  | Purpose |
 | :---: | :---    |
-| ![Allow Crossing](https://imgur.com/3pHHufv.png) ![Deny Crossing](https://imgur.com/907BIzf.png) | Allow/Deny **Pedestrian crossing**. |
+| ![Allow Crossing](https://imgur.com/3pHHufv.png) ![Deny Crossing](https://imgur.com/907BIzf.png) | Allow/Deny [[Pedestrian Crossings]]. |
 
 Junctions with traffic lights (icon shown depends on which side of the road traffic drives on):
 
 | Icon  | Purpose |
 | :---: | :---    |
-| ![Allow Turn Left on Red](https://imgur.com/TkeYuJG.png) ![Deny Turn Left on Red](https://imgur.com/15IuDg3.png) | Allow/Deny **Turn Left on red** (LHT/RHD). |
-| ![Allow Turn Right on Red](https://imgur.com/GYo4GqF.png) ![Deny Turn Right on Red](https://imgur.com/BxJDYLT.png) | Allow/Deny **Turn Right on red** (RHT/LHD). |
+| ![Allow Turn Left on Red](https://imgur.com/TkeYuJG.png) ![Deny Turn Left on Red](https://imgur.com/15IuDg3.png) | Allow/Deny **Left** [[Turn on Red]] (LHT/RHD). |
+| ![Allow Turn Right on Red](https://imgur.com/GYo4GqF.png) ![Deny Turn Right on Red](https://imgur.com/BxJDYLT.png) | Allow/Deny **Right** [[Turn on Red]] (RHT/LHD). |
 
 ### Shortcuts
 
