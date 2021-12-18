@@ -14,7 +14,10 @@ Red roads are poorly maintained.
 
 Vehicles can drive slightly faster on well maintained roads.
 
-However, if you have enabled **Road condition has a bigger impact on vehicle speed** in [[Gameplay]] [[settings]], unmaintained roads will incur speed penalties.
+However, if you have enabled **Road condition has a bigger impact on vehicle speed** in [[Gameplay]] [[settings]]:
+
+* Unmaintained roads are slower
+* Wet/flooded roads will be significantly slower
 
 For detailed information, see: [[Road Conditions]]
 
@@ -23,6 +26,7 @@ For detailed information, see: [[Road Conditions]]
 To help vehicles drive faster:
 
 * Use the **Road Maintenance** service to improve **road condition**
+* Use the **Pumping** service to remove **water/flooding**
 
 ## See also
 
