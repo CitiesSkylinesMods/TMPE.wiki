@@ -84,4 +84,15 @@ Then click "Open..." and you'll get the list of Language files again.
 
 ## See also
 
+[[Settings]]:
+
+* [[General]] - select language to use
+
+[[Contributing]]:
+
+* [[Speed Limit Sign Themes]] - country-specific speed limit icons
+* [[Timed Traffic Lights Icons]] - language specific icons
+
+Old stuff:
+
 * [[Localisation (Old Format)]] - no longer used, but retained for historians
