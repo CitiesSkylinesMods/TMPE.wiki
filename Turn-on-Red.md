@@ -68,4 +68,4 @@ To also allow **far-side turns** between **one-way roads**:
 
 Wikipedia:
 
-* [[Turn on Red]](https://en.wikipedia.org/wiki/Turn_on_red)
+* [Turn on Red](https://en.wikipedia.org/wiki/Turn_on_red)
