@@ -1,4 +1,4 @@
-> Article is currently under construction and may contain errors.
+> Verified: December 2021 - TM:PE 11.5.2
 
 Use this feature to make road conditions have a bigger impact on traffic speed.
 
@@ -88,7 +88,7 @@ If [[Individual Driving Styles]] is enabled, its speed calculations are applied 
 
 [[Settings]]:
 
-* [[Gamplay]] - option: **Road condition has a bigger impact on vehicle speed**
+* [[Gameplay]] - option: **Road condition has a bigger impact on vehicle speed**
 
 Info Views:
 
