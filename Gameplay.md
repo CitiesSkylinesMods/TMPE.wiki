@@ -26,7 +26,6 @@ Use these [[settings]] to make traffic more realistic.
 #### Road condition has a bigger impact on vehicle speed
 
 * Poorly maintained roads will cause vehicles to slow down
-* Requires [Snowfall DLC](https://store.steampowered.com/app/420610/Cities_Skylines__Snowfall/)
 * See: [[Road Conditions]]
 
 #### Disable despawning
