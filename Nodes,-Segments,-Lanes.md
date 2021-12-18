@@ -1,4 +1,4 @@
-> Under construction
+> Verified: December 2021 - TM:PE 11.5.2
 
 ## Overview
 
@@ -30,11 +30,15 @@ Depending on the asset, there will be several segment styles ("elevations" / "pr
 
 ## Lanes
 
-Segments contain one or more lanes, on which vehicles can travel.
+**Segments** contain one or more **Lanes**, on which vehicles can travel.
 
 ![Lanes](https://imgur.com/b3c9bC9.png)
 
-There are three configurations for lanes:
+> Technically, there can also be non-vehicle lanes, upon which nothing can travel, for example road-side prop lanes, tree lanes, medians, etc.
+
+[[Lane Changes]] cannot occur in the middle of a segment; they can only occur at nodes. While _road vehicles_ can change lanes at each node along a route, _tracked vehicles_ can only change lanes at junctions and stations.
+
+There are three common lane configurations within segments:
 
 * **One-way** - all lanes travel in one direction
 * **Two-way** - equal number of lanes in each direction
@@ -46,7 +50,7 @@ A node is a point on a route between one or more segments.
 
 ### Ghost nodes
 
-Nodes should always be connected to at least one segment. However, due to issues with some mods (usually outdated anarchy mods), it's possible to get nodes that aren't connected to anything. These are known as "orphan nodes" or "ghost nodes".
+Nodes should always be connected to at least one segment. However, due to issues with some mods (like old anarchy mods), it's possible to get nodes that aren't connected to anything. These are known as **Ghost nodes** (sometimes also referred to as **Orphan nodes**).
 
 ![Ghost node](https://imgur.com/1KcJ8Vo.png)
 
@@ -54,7 +58,7 @@ Ghost nodes are problematic because mods assume there will always be a segment a
 
 ### Terminal nodes
 
-A flat end-node connected to only one segment:
+**Terminal nodes** occur at the unconnected end(s) of a segment:
 
 ![Terminal node](https://i.imgur.com/PqesVmW.png)
 
@@ -63,7 +67,7 @@ Routes which end in a terminal node are called '[dead-ends](https://en.wikipedia
 Roads:
 
 * [[U-Turns]] can always be performed on terminal nodes
-* Pedestrians can cross the road at terminal nodes
+* [[Pedestrian Crossings]] (no road markings) are always enabled
 
 Tracks:
 
@@ -75,36 +79,37 @@ Tracks:
 
 ### Middle / Segment nodes
 
-Middle nodes (sometimes called "Segment nodes") seamlessly connect two segments together, with no visible break in the road.
+**Middle nodes** (sometimes called **Segment nodes**) seamlessly connect two segments together:
 
 ![Seamless node](https://imgur.com/dLPpayd.png)
 
 Roads:
 
-* Vehicles can [[Change Lanes]] at these nodes
-    * [[Lane Connectors]] can control which lanes
-* Pedestrians can easily join nearby paths from these nodes
+* [[Lane Changes]] can occur
+* Pedestrians can join nearby pedestrian paths from these nodes
 
 Tracks:
 
-* Tracked vehicles must go straight-ahead at these nodes
+* Trains must go straight-ahead at these nodes
+* This also applies to monorail, tram, trolleybus, and metro
 
 ### Bend nodes
 
-When two segments join at sharp angles, they sometimes create a **bend node** (depends on settings of the road asset).
+When two segments join at sharp angles, they sometimes create a **Bend Node** (depends on settings of the road asset):
 
 ![Bend node](https://imgur.com/s9eXb9m.png)
 
-At first glance, a **bend node** is similar to a **middle node**. However, on closer inspection, you will see that the node is visually replaced by a _virtual segment_ of the road or track:
+At first glance, a **bend node** looks like a **middle node**. However, on closer inspection that's not the case:
 
-* To accommodate the virtual segment, the two real segments are shortened slightly to make room
-* The virtual segment is not selectable (as it's just a node pretending to be a segment)
-* The virtual segment is flat, and it copies the style of one of the adjacent segments
+* The node acts like a virtual segment:
+    * It copies the style of one of the adjacent segments
+    * It's still a node, even though it looks like a segment
+* The two segments either side are shortened slightly to accommodate the virtual segment
 
 Roads:
 
-* Bend nodes behave like middle nodes
-* However, they allow (unmarked) pedestrian crossings
+* [[Lane Changes]] can occur
+* [[Pedestrian Crossings]] (no road makrings) are enabled by default
 
 Tracks:
 
@@ -113,21 +118,20 @@ Tracks:
 
 ### Transition nodes
 
-These occur when one type of road transitions to a different type of road. Generally, if there are different number of lanes, or the other road is different size or elevation, it will result in a transition node:
+**Transition nodes** (sometimes called **Stretch nodes**) occur between segments of different kinds of road. Generally, if there are different number of lanes, or the other road is different size or elevation, you'll get a transition node:
 
 > todo: image
 
-Transition nodes are _usually_ easy to spot due to the presence of a pedestrian crossing. However, some roads won't display the striped lines (it depends on the road being used).
-
 Roads:
 
-* Pedestrians can cross at these nodes by default
-* Vehicles can change lanes at these roads by default
-* U-turns are disabled by default, unless one of the segments is 1-way
+* [[Lane Changes]] can occur
+* [[Pedestrian Crossings]] (with road markings) are enabled by default
+* [[U-turns]] are disabled by default
+    * Unless one of the segments is one-way; otherwise there is no way to reach the other side of the two-way road
 
-Transitions:
+Tracks:
 
-* Tracked transition nodes behave just like seamless nodes
+* Every incoming lane will be connected to every outgoing lane of the other segment
 
 ### Asymetric nodes
 
@@ -137,14 +141,15 @@ Asymetric nodes occure where asymmetric roads change direction (basically a styl
 
 Roads:
 
-* Vehicles in the lane that ends must merge in to the remaining lane(s)
-* Vehicles going in the other direction may choose to move in to the extra lane.
-* Pedestrian crossings are disabled by default, but can be enabled
-* U-turns are disabled by default, but can be enabled (maybe a bug?)
+* [[Lane Changes]] can occur
+    * Vehicles in the terminated lane _must_ merge in to one of the remaining lanes
+* [[Pedestrian Crossings]] are disabled by default
+* [[U-Turns]] are disabled by default
 
 Tracks:
 
 * Currently there are no asymmetric tracks available
+* They would likely behave the same as tracked transition nodes
 
 ### Junction nodes
 
@@ -154,27 +159,49 @@ Junction nodes occur at the confluence of three or more segments of road or trac
 
 Roads:
 
-* Vehicles entering the junction can leave by any outgoing lane
-    * Except those on the road it entered from (unless [[U-turns]] are enabled)
-* Pedestrians can cross each road at the junction
-    * Customise with [[Junction Restrictions]]
-* Traffic Lights and Stop Signs can be used for additional control
+* [[Lane Changes]] can occur
+    * Vehicles can change to any outgoing lane
+* [[U-turns]] can optionally be allowed
+* [[Pedestrian Crossings]] (with road markings) are enabled by default
+* Vanilla: Traffic Lights and Stop Signs can be used for additional control
 
 Tracks:
 
-* todo
+* [[Lane Changes]] can occur
+* Vanilla: Stop signs can control right-of-way
 
 ### Level crossing nodes
 
-Level crossing nodes are similar to junction nodes, however they only occur at ground level and must include both road and track segments:
+**Level Crossings** are **Junction Nodes** with both _road_ and _tracked_ segments; they can only occur at ground level:
 
 > todo: image
 
-Level crossings get a special traffic light that is combined with a barrier. Only one type of traffic can flow at a time, either the road vehicles or the tracked vehicles. When tracked vehicles are given right of way, the barriers close and road traffic must stop.
+Only one type of traffic can use the junction at a time; either road vehicles or trains. To enfore that, level crossings have barriers that block road traffic from entering the junction while a train is approaching or crossing the junction. The barrier will only lift once the train has fully cleared the junction (it's no longer on a tracked segment either side of the junction).
 
-### Nodeless junctions
+Roads:
 
-These are special junctions which are only available with Steam Workshop assets. Their primary benefit is that they don't try and distort (stretch, blend, etc) segments connected to the junction; it's as if the junction is a seamless node. That opens up lots of possibilities for determined asset creators and users alike.
+* [[Lane Changes]] can occur
+    * Vehicles can change to any outgoing _road_ lane
+    * Vehicles cannot cross the tracks while barrier is down
+* [[U-turns]] are disabled
+* [[Pedestrian Crossings]] (no road markings) are enabled by default
+    * Pedestrians cannot cross the tracks while barrier is down
+
+Tracks:
+
+* Trains must go straight ahead at the junction
+    * _I have no idea what happens if someone tries adding 3+ tracks to the junction_
+
+## Nodeless networks
+
+As mentioned at the start of this guide, segments always have a node at each end. Well, _that's not entirely true_.
+
+Some workshop road and track assets provide **Nodeless networks** which allow segments to connect to junctions without the side-effects of having a node:
+
+* The benefit is that the end of the segment won't be distored by the junction node; this facilitates some innovative design opportunities for asset creators and detailers
+* The downside is that some traffic management features, such as stop signs and traffic lights, aren't available on the nodeless networks.
+
+### Nodeless Examples
 
 The [RWY](https://steamcommunity.com/sharedfiles/filedetails/?id=1569088356) project uses nodeless tracks to achieve much nicer-looking junctions (top is normal junction, bottom is nodeless):
 
@@ -184,12 +211,13 @@ The [LRT](https://steamcommunity.com/workshop/filedetails/?id=1560202570) projec
 
 ![Nodeless tram tracks](https://imgur.com/ybiEesx.png)
 
-The [CSUR](https://steamcommunity.com/workshop/filedetails/?id=1959216109) project offers pick-and-mix road nodeless networks to achieve extremely flexible urban roads:
+The [CSUR](https://steamcommunity.com/workshop/filedetails/?id=1959216109) project offers pick-and-mix nodeless networks to achieve extremely flexible urban roads:
 
 [![Nodeless CSUR roads](http://img.youtube.com/vi/C_QHwUnh430/0.jpg)](http://www.youtube.com/watch?v=C_QHwUnh430 "Watch on Youtube")
 
 ## See also
 
-* [[Lane changes]]
+* [[Enter Blocked Junctions]]
+* [[Lane Changes]]
 * [[Pedestrian Crossings]]
 * [[U-turns]]
