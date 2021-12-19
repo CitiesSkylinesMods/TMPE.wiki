@@ -50,7 +50,7 @@ Trains:
 
 Vehicles calculate their route _before_ starting their journey. As a result, when you change restrictions, only vehicles spawned _after_ that point will be aware of your changes.
 
-To force existing vehicles to calculate new routes when you make changes, enable **Customisations come in to effect immediately** in [[General]] [[settings]].
+To force existing vehicles to calculate new routes when you make changes, enable **Apply AI changes right away** in [[General]] [[settings]].
 
 ### Shortcuts
 
