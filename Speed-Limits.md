@@ -127,19 +127,23 @@ Modes:
 
 Speeds:
 
-> These select or change speed on the speed bar.
+> These select/change speed on the speed bar.
 
-* `Alt`+`0-9` - choose speed (eg. `Alt`+`1` = 10, `Alt`+`6` = 60, etc.)
-* `-` or `Numpad -` - reduce speed (eg. if speed bar is `50`, it will change to `45`)
-* `=` or `Numpad +` - increase speed
-* `/` - choose unlimited speed
-* `Delete` or `Backspace` - choose speed reset
+* `Alt`+`0-9` - pick speed (eg. `Alt`+`1` = 10, `Alt`+`6` = 60, etc.)
+* `-` or `Numpad -` - reduce picked speed (eg. if speed bar is `50`, it will change to `45`)
+* `=` or `Numpad +` - increase picked speed
+* `/` - pick unlimited speed
+* `Delete` or `Backspace` - pick speed resetter
 
 Applicators:
 
 * `Click a speed icon` - change network/segment/lane speed to the speedbar speed
 * `Shift`+`Click a speed icon` - change speed and apply that change along the route
    * This is only applicable in segment/lane speed override mode.
+
+Bulk Applicators:
+
+* [[Roundabout Policies]] - set speed, based on curvature, for entire roundabout
 
 Camera / Overlays:
 
