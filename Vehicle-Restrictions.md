@@ -60,13 +60,14 @@ Selection:
 
 * `Click a segment of road/rail` - choose segment to customise
     * Any previously selected segment will be deselected
-    * You can now use basic applicators
 * `Right-click anywhere` - deselect current segment
-    * If no segment selected, it will exit the Vehicle Restrictions tool as if you pressed `Esc`
-* `Esc` - exit Vehicle Restrictions tool
-    * This returns focus to the [[Toolbar]] and enables its [[Adjust Roads]] mode.
+    * If no segment selected: Exit the **Vehicle Restrictions** tool as if you pressed `Esc`
+* `Esc` - exit **Vehicle Restrictions** tool
+    * Returns focus to the [[Toolbar]] and enables its [[Adjust Roads]] mode.
 
 Basic applicators:
+
+> These are applied to the currently selected segment.
 
 * `Click a vehicle icon` - toggle the restriction on/off
 * `Shift`+`Click a vehicle icon` - toggle restriction on/off and apply that change along the route
@@ -76,7 +77,7 @@ Camera / Overlays:
 * `Mouse wheel` - zoom in or out
     * If you zoom out too far, icons may disappear
 * `PageDown` - underground view
-    * This also activates a simplified version of the [[Traffic Info View]]!
+    * This activates a simplified version of the [[Traffic Info View]]
 * `PageUp` - overground view
 
 ### Overlays
@@ -110,7 +111,7 @@ Remember to provide alternate routes for vehicles, otherwise they might not be a
 * Penalties are cumulative for a route
 * Pathfinder tries to avoid incurring penalties
 * If penalty is too high, and no alternative routes, the route is cancelled
-    > This prevents vehicle spawning (or, if already spawned, the vehicle will despawn)
+    * This prevents vehicle spawning (or, if already spawned, the vehicle will despawn)
 
 ### Service Coverage
 
@@ -167,16 +168,16 @@ If you want to limit coverage of service buildings, use these mods instead:
 
 ## See also
 
+[[Toolbar]]:
+
+* [[Parking Restrictions]]
+* [[Junction Restrictions]]
+
 [[Settings]]:
 
 * [[General]] - should changes take effect immediately?
 * [[Policies]] - should bus lanes automatically restrict cars & trucks?
 * [[Overlays]] - toggle persistent overlay
-
-[[Toolbar]]:
-
-* [[Parking Restrictions]]
-* [[Junction Restrictions]]
 
 [Issue Tracker](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues):
 
