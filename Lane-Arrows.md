@@ -32,8 +32,6 @@ Lane arrows can't be changed on junctions using:
     * See: **Enable highway-specific lane merging/splitting rules** in [[Policies]] [[settings]]
     * You can use [[Lane Connectors]] to override such junctions
 
-Note also that the arrows painted on the road surface are determined by the road asset, not TM:PE. Some roads have missing arrows, or don't show arrows at all.
-
 ### Vehicle Routing
 
 Vehicles calculate their route _before_ starting their journey. As a result, when you change lane arrows, only vehicles spawned _after_ that point will be aware of your changes.
@@ -98,10 +96,21 @@ You could think of this as an arc drawn around the edge of the junction, and dep
 > * [[Reckless Drivers]] will sometimes ignore lane arrows
 > * Passenger, sightseeing and evacuation buses can ignore lane arrows, if enabled to do so...
 
-#### Can I allow buses to ignore lane arrows to avoid them taking detours?
+#### Lane arrows are causing buses to take strange routes
 > Buses often need extra flexibility to reach their next stop. In [[Policies]] [[settings]]:
 > * Enable **Busses may ignore lane arrows** for passenger and sightseeing buses
 > * Enable **Evacuation busses may ignore traffic rules** for emergency evacuation buses
+
+#### Painted road arrows are not reflecting my changes
+> The arrows painted on the road surface are determined by the road asset, not TM:PE. Some roads have missing arrows, or don't show arrows at all.
+
+#### Can I customise the painted road arrows?
+> Yes, use [BOB, the Tree and Prop Replacer](https://steamcommunity.com/sharedfiles/filedetails/?id=2197863850) mod (or similar):
+> 1. Open BOB and select a road
+> 2. Set replacements for the arrows:  
+>     ![Arrow Decals](https://user-images.githubusercontent.com/1386719/146689817-030b086a-aa30-4b31-bf7b-c58753009b8e.png)
+>  
+> Note that some roads may have different names for the arrows (the arrows are toggled by hidden flags, not by name).
 
 ## See Also
 
