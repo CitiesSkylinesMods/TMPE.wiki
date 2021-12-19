@@ -1,7 +1,7 @@
 **Red links are broken, this wiki is a work in progress**
 
-#### [Getting Started](./Home):
-
+<details><summary>Getting Started</summary>
+* [[Home]]
 * [[Installation]]
     * [[Unified UI]]
     * [[Incompatible mods]]
@@ -12,6 +12,7 @@
     * [Share Savegame](./Share-your-Savegame-on-Steam)
     * [Share Screenshot](./Share-screenshots)
     * [Share Log file](./Share-your-Cities-Skylines-log-file)
+</details>
 
 #### [[Toolbar]]:
 
