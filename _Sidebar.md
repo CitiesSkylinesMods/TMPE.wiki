@@ -1,6 +1,6 @@
 **Red links are broken, this wiki is a work in progress**
 
-<details><summary>Getting Started</summary>
+<details><summary>Getting Started (click to open)</summary>
 
 * [[Home]]
 * [[Installation]]
