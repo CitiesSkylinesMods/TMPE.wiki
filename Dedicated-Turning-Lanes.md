@@ -22,6 +22,7 @@ stuff to cover:
 - per junction (ctrl+click)
 - cycle alternatives https://github.com/CitiesSkylinesMods/TMPE/pull/755#issue-573092480
 - per route: priority bulk app, adjust roads bulk app, roundabout bulk app, etc.
+- bus lane restrictions issue #1106
 
 ## FAQs
 
@@ -53,4 +54,5 @@ stuff to cover:
 * [[Lane Changes]]
 * [[Roundabouts]]
 * [[Roundabout Policies]]
+* [[Stay in Lane]]
 * [[U-Turns]]
