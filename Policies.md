@@ -59,7 +59,7 @@ Most policies can be overriden for individual lanes, junctions and roads using t
 
 #### Automatically add traffic lights if applicable
 
-* Automatically add traffic lights to junctions with medium/large roads
+* If enabled, traffic lights will automatically be added to big junctions
 * Override any junction with [[Traffic Lights]] tools
 
 #### Dedicated turning lanes
