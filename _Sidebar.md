@@ -1,4 +1,4 @@
-**Red links are broken, this wiki is a work in progress**
+> **Red links are broken, this wiki is a work in progress**
 
 <details><summary>Getting Started (click to open)</summary>
 
