@@ -9,7 +9,7 @@ This feature implements two key changes to the way your highways work:
 
 ### Enable
 
-Activate **Enable highway specific lane merging/splitting rules** in the [[Policies and Restrictions]] settings.
+Activate **Enable highway specific lane merging/splitting rules** in the [[Policies]] [[settings]].
 
 ### Customise
 
