@@ -1,8 +1,8 @@
 > Under construction
-
-> ### This documentation is for **TM:PE 11.6 and later**
 >  
-> If you are using TM:PE 11.5.2 STABLE (or TM:PE 11.6.1 TEST), or earlier versions, please refer to the old documentation: [[Speed Limits 11.5]]
+> ### This documentation is for **TM:PE 11.6.2 and later**
+>  
+> If you are using TM:PE 11.5.2 STABLE, or TM:PE 11.6.1 TEST, or older versions, please refer to the old documentation: [[Speed Limits 11.5]]
 
 ## Overview
 
@@ -96,7 +96,16 @@ To reset customised speeds to default values:
 
 ### Icon Themes
 
-(todo)
+Speed limits can be set in either `km/h` (kilometers per hour) or `MPH` (miles per hour) scale.
+
+> The game uses it's own speed units, which are neither `km/h` or `mph`. See [`Constants.cs`](https://github.com/CitiesSkylinesMods/TMPE/blob/master/TLM/TLM/Constants.cs) for details on how we convert between game units and real units.
+
+The scale determines which icon themes are available for use in the overlay (these are purely visual, they don't alter road signs):
+
+| Germany | UK | US | Canada |
+| :---: | :---: | :---: | :---: |
+| ![German](https://imgur.com/2uISL75.png) | ![British](https://imgur.com/C6flCEc.png) | ![American](https://imgur.com/z9aLcTa.png) | ![Canadian](https://imgur.com/dzEdUFg.png) |
+| km/h & MPH | MPH | MPH | km/h |
 
 > Want to contribute an icon theme for your country? See: [[Speed Limit Sign Themes]]
 
@@ -104,9 +113,14 @@ To reset customised speeds to default values:
 
 The following shortcuts are applicable when the Speed Limits tool is active...
 
+Selection:
+
+* `Esc` or `Right mouse click` - exit Speed Limits tool
+    * Returns focus to the [[Toolbar]] and enables its [[Adjust Roads]] mode.
+
 Modes:
 
-> You can still set speeds when using temporary mode toggles.
+> You can set speeds while using temporary mode toggles.
 
 * `Ctrl/Cmd` - temporarily toggle between segment vs. lane mode
 * `Alt` - temporarily toggle between default vs. override mode
@@ -126,11 +140,6 @@ Applicators:
 * `Click a speed icon` - change network/segment/lane speed to the speedbar speed
 * `Shift`+`Click a speed icon` - change speed and apply that change along the route
    * This is only applicable in segment/lane speed override mode.
-
-Selection:
-
-* `Esc` or `Right mouse click` - exit Speed Limits tool
-    * This returns focus to the [[Toolbar]] and enables its [[Adjust Roads]] mode.
 
 Camera / Overlays:
 
