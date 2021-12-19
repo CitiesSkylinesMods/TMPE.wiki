@@ -15,12 +15,6 @@ This tool can be applied at junctions on:
 * Monorail tracks
 * Level crossings
 
-### Overlays
-
-The Lane Arrows tool does not currently have any custom overlays, however most roads and tram tracks have arrow decals which will update to reflect your customisations.
-
-(todo: image)
-
 ### Activate
 
 Choose **Lane Arrows** on the [[Toolbar]]:
@@ -54,31 +48,46 @@ Lane arrows can not be changed if:
 
 The following shortcuts are applicable when the Lane Arrows tool is active...
 
-Camera / Overlays:
-
-* **Mouse wheel** - zoom in or out
-    * If you zoom out too far, icons may disappear
-* **PageDown** - underground view
-    * This also activates a simplified version of the [[Traffic Info View]]!
-* **PageUp** - overground view
-
 Selection:
 
-* **Click a segment at a junction** - select the segment for editing
+* `Click a segment entering a junction` - select the segment for editing
     * Any previously selected segment wil be deselected
-    * You can now use basic applicators
-* **Esc** - exit Lane Arrows tool
+* `Right-click anywhere` - deselect current segment
+    * If no segment selected: Exits the **Lane Arrows** tool as if you pressed `Esc`
+* `Esc` - exit **Lane Arrows** tool
+    * Returns focus to the [[Toolbar]] and enables its [[Adjust Roads]] mode.
 
 Basic Applicators:
 
-* **Click an arrow button** - toggle the direction on/off
-* **Click Reset button** - reset all arrows for the segment to default values
+> These are applied to the currently selected segment.
+
+* `Click an arrow button` - toggle the direction on/off
+* `Delete` or `Backspace` - reset selected segment arrows to default state
 
 Bulk applicators:
 
-* **Control + Click a junction** - Give all roads at the junction a turning lane
-* **Alt + Click road entering junction** - Give that road a turning lane
+> See [[Dedicated Turning Lanes]] guide for more information.
+
+* `Alt`+`Click segment entering a junction` - Automatially configure turning lanes for that segment
+    * Repeat the shortcut to cycle through alternate configurations
+* `Control`+`Click a junction` - Give all roads at the junction a turning lane
+    * Same as `Alt`+`Click`, but configures all segments entering the junction
+    * Repeat the shortcut to cycle through alternate configurations
 * [[Priority Signs]] bulk applicators can add turning lanes for an entire route
+
+Camera / Overlays:
+
+* `Mouse wheel` - zoom in or out
+    * If you zoom out too far, icons may disappear
+* `PageDown` - underground view
+    * This activates a simplified version of the [[Traffic Info View]]
+* `PageUp` - overground view
+
+### Overlays
+
+The Lane Arrows tool does not currently have any custom overlays, however most roads and tram tracks have arrow decals which will update to reflect your customisations.
+
+(todo: image)
 
 ### Refresh
 
@@ -119,12 +128,18 @@ You could think of this as an arc drawn around the edge of the junction, and dep
 
 [[Toolbar]]:
 
+* [[Priority Signs]] -- bulk applicators can set lane arrows
 * [[Lane Connectors]] -- a more powerful way to control traffic routes through junctions
 * [[Junction Restrictions]] -- additional settings for junctions
 
 [[Settings]]:
 
 * [[Policies]] - allow buses to ignore lane arrows
+
+Guides:
+
+* [[Nodes, Segments, Lanes]]
+* [[Dedicated Turning Lanes]]
 
 [Issue Tracker](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues):
 
