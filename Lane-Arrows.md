@@ -50,10 +50,10 @@ The following shortcuts are applicable when the Lane Arrows tool is active...
 
 Selection:
 
-* `Click a segment entering a junction` - select the segment for editing
+* `Click a segment entering a junction` - choose segment to customise
     * Any previously selected segment wil be deselected
 * `Right-click anywhere` - deselect current segment
-    * If no segment selected: Exits the **Lane Arrows** tool as if you pressed `Esc`
+    * If no segment selected: Exit the **Lane Arrows** tool as if you pressed `Esc`
 * `Esc` - exit **Lane Arrows** tool
     * Returns focus to the [[Toolbar]] and enables its [[Adjust Roads]] mode.
 
