@@ -2,20 +2,11 @@
 
 ## Overview
 
-Use this tool to customise the lane arrows on roads entering junctions to control which exit routes they can take.
+Lane arrows can be used to organise traffic flow across road junctions and level crossings.
+
+> Arrows only affect normal road traffic. To customise tracked junctions, use [[Lane Connectors]] instead.
 
 ## Usage
-
-This tool can be applied at junctions on:
-
-* Roads
-* Tram tracks
-* Metro tracks
-* Rail tracks
-* Monorail tracks
-* Level crossings
-
-### Activate
 
 Choose **Lane Arrows** on the [[Toolbar]]:
 
@@ -23,17 +14,16 @@ Choose **Lane Arrows** on the [[Toolbar]]:
 
 You can set a keyboard shortcut to activate the tool in the [[Keybinds]] [[settings]].
 
-### Customise
+### Applicators
 
 **Click a road segment next to a junction** to select it. A panel appears showing arrows for each lane:
 
 (todo: image)
 > In the image above, traffic in the first lane must turn left, while the second lane can go straight ahead or right.
 
-**Click the arrows** to toggle their state:
+**Click the arrows** to toggle their state. Lit (white with blue background) arrows indicate allowed directions.
 
-* A **white arrow** means the direction is allowed.
-* A **red arrow** means it's not allowed.
+> The arrows painted on the road surface are determined by the road asset; some roads have missing arrows, or don't show arrows at all. 
 
 ### Limitations
 
@@ -41,8 +31,14 @@ Lane arrows can not be changed if:
 
 * [[Highway Junction Rules]] are applied to the junction (they override lane arrows)
     * See: **Enable highway-specific lane merging/splitting rules** in [[Policies]] [[settings]]
-    * If you do need to override, use [[Lane Connectors]] instead
+    * If you need to override a junction, use [[Lane Connectors]] instead
 * [[Lane Connectors]] are applied to the junction (they override lane arrows)
+
+### Vehicle Routing
+
+Vehicles calculate their route _before_ starting their journey. As a result, when you change lane arrows, only vehicles spawned _after_ that point will be aware of your changes.
+
+To force existing vehicles to calculate new routes when you make changes, enable **Apply AI changes right away** in [[General]] [[settings]].
 
 ### Shortcuts
 
@@ -88,18 +84,6 @@ Camera / Overlays:
 The Lane Arrows tool does not currently have any custom overlays, however most roads and tram tracks have arrow decals which will update to reflect your customisations.
 
 (todo: image)
-
-### Refresh
-
-Vehicles calculate their path before starting their journey. As a result, when you make changes to lane arrows, only vehicles spawned _after_ that point will be aware of the changes.
-
-To make existing vehicles aware of changes, enable **Customisations come in to effect immediately** in [[General]] [[settings]]. This may add some momentary lag on old potato computers or on big cities.
-
-Alternatively, you can use the [[Clear Traffic]] tool to remove all existing traffic from the map, leaving only newly spawned traffic that is aware of your changes.
-
-### Deactivate
-
-Press **Esc** or switch to any other tool when you're finished.
 
 ## Notes
 
