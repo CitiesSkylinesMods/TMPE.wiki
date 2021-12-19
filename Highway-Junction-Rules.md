@@ -1,3 +1,5 @@
+> Under construction
+
 Use this feature to make highway traffic more realistic.
 
 ### Overview
@@ -19,7 +21,7 @@ Once the feature is enabled, it applies to all highways automatically. However, 
 
 At junctions, the number of incoming lanes should be equal to the number of outgoing lanes:
 
-(todo: image)
+(todo: images)
 
 In the image above:
 
@@ -52,7 +54,7 @@ As vehicles drive up an entry ramp, their speed should increase. As they drive d
 > Due to the large amount of traffic on highways, a decision was made not to instantly update it (it would cause huge numbers of path finder operations). So you'll have to wait a while for new vehicles to spawn to see the effects. Alternatively, you could [[Clear Traffic]] to remove all the existing traffic that's using the old rules.
 
 **Why can't I use the [[Lane Arrows]] tool?**
-> When highway rules are active, the lane arrows are automatically set and can't be changed. However, you can still use [[Lane Connectors]] and/or the [[Lane Change at Junctions]] features if you need to apply some further customisations.
+> When highway rules are active, the lane arrows are automatically set and can't be changed. However, you can still use [[Lane Connectors]] and/or the [[Lane Changes]] features if you need to apply some further customisations.
 
 **Where can I highways with different numbers of lanes?**
 > There are many highway, expressway, motorway and national road assets in the Steam Workshop. Some of our favourites are:
@@ -64,4 +66,19 @@ As vehicles drive up an entry ramp, their speed should increase. As they drive d
 
 # See Also
 
+[[Toolbar]]:
+
+* [[Lane Arrows]]
+* [[Lane Connectors]]
+* [[Junction Restrictions]]
+
+[[Settings]]:
+
+* [[Policies]]
+
+Guides:
+
+* [[Dedicated Turning Lanes]]
 * [[Heavy Truck Highway Rules]]
+* [[High Priority Roads]]
+* [[Roundabout Policies]]
