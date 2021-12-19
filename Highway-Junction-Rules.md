@@ -56,13 +56,19 @@ As vehicles drive up an entry ramp, their speed should increase. As they drive d
 **Why can't I use the [[Lane Arrows]] tool?**
 > When highway rules are active, the lane arrows are automatically set and can't be changed. However, you can still use [[Lane Connectors]] and/or the [[Lane Changes]] features if you need to apply some further customisations.
 
-**Where can I highways with different numbers of lanes?**
-> There are many highway, expressway, motorway and national road assets in the Steam Workshop. Some of our favourites are:
+**Vanilla highway roads are somewhat limited, what are the alternatives?**
+> There are many highway, expressway, motorway, freeway, and national road assets in the Steam Workshop; notably, many have fully rendered tunnels and asymmetric variants for entry/exit lanes. Some of our favourites are:
+> * [Vanilla+ Roads: Highways](https://steamcommunity.com/workshop/filedetails/?id=2124252245) (these match perfectly the style of vanilla highways)
 > * [Highway over a concrete wall](https://steamcommunity.com/workshop/filedetails/?id=1336987320)
+> * [Concrete Highways](https://steamcommunity.com/workshop/filedetails/?id=1888581095)
 > * [中国高速 Langshao China Expressway](https://steamcommunity.com/workshop/filedetails/?id=1292187026)
 > * [CSUR](https://steamcommunity.com/workshop/filedetails/?id=1423096565) (advanced users only!)
 > * [UK Road Project: Motorways](https://steamcommunity.com/sharedfiles/filedetails/?id=1718180429)
 > * [Euro Highways](https://steamcommunity.com/sharedfiles/filedetails/?id=2682923095)
+> * [Mike's Expressways](https://steamcommunity.com/workshop/filedetails/?id=2536122197)
+> * [Hangang Expressway](https://steamcommunity.com/workshop/filedetails/?id=2017707792)
+> * [North American Freeways](https://steamcommunity.com/workshop/filedetails/?id=2277553422)
+
 # See Also
 
 [[Toolbar]]:
