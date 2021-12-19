@@ -16,23 +16,23 @@ You can set a keyboard shortcut to activate the tool in the [[Keybinds]] [[setti
 
 ### Applicators
 
-**Click a road segment next to a junction** to select it. A panel appears showing arrows for each lane:
-
-(todo: image)
-> In the image above, traffic in the first lane must turn left, while the second lane can go straight ahead or right.
-
-**Click the arrows** to toggle their state. Lit (white with blue background) arrows indicate allowed directions.
-
-> The arrows painted on the road surface are determined by the road asset; some roads have missing arrows, or don't show arrows at all. 
+1. **Click a road segment at a junction** to edit it.
+2. A panel appears showing arrows for each lane:  
+    ![Lane Arrows](https://user-images.githubusercontent.com/1386719/146688808-4f8882a7-ba22-4073-9d41-7eca7034c335.png)  
+    > In the image above, traffic entering from **Lane 1** must turn left, while **Lane 2** can go straight ahead or right.
+3. **Click arrow buttons** to toggle direction on/off for the associated lane.
 
 ### Limitations
 
-Lane arrows can not be changed if:
+Lane arrows can't be changed on junctions using:
 
-* [[Highway Junction Rules]] are applied to the junction (they override lane arrows)
+* [[Lane Connectors]]
+    * Lane connectors take precedence over lane arrows.
+* [[Highway Junction Rules]]
     * See: **Enable highway-specific lane merging/splitting rules** in [[Policies]] [[settings]]
-    * If you need to override a junction, use [[Lane Connectors]] instead
-* [[Lane Connectors]] are applied to the junction (they override lane arrows)
+    * You can use [[Lane Connectors]] to override such junctions
+
+Note also that the arrows painted on the road surface are determined by the road asset, not TM:PE. Some roads have missing arrows, or don't show arrows at all.
 
 ### Vehicle Routing
 
@@ -73,17 +73,12 @@ Bulk applicators:
 
 Camera / Overlays:
 
+> The Lane Arrows tool does not have any overlays.
+
 * `Mouse wheel` - zoom in or out
-    * If you zoom out too far, icons may disappear
 * `PageDown` - underground view
     * This activates a simplified version of the [[Traffic Info View]]
 * `PageUp` - overground view
-
-### Overlays
-
-The Lane Arrows tool does not currently have any custom overlays, however most roads and tram tracks have arrow decals which will update to reflect your customisations.
-
-(todo: image)
 
 ## Notes
 
