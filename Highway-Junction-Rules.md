@@ -58,12 +58,11 @@ As vehicles drive up an entry ramp, their speed should increase. As they drive d
 
 **Where can I highways with different numbers of lanes?**
 > There are many highway, expressway, motorway and national road assets in the Steam Workshop. Some of our favourites are:
-> * [Network Extensions 2](https://steamcommunity.com/sharedfiles/filedetails/?id=812125426)
 > * [Highway over a concrete wall](https://steamcommunity.com/workshop/filedetails/?id=1336987320)
 > * [中国高速 Langshao China Expressway](https://steamcommunity.com/workshop/filedetails/?id=1292187026)
 > * [CSUR](https://steamcommunity.com/workshop/filedetails/?id=1423096565) (advanced users only!)
-> * UK Roads Revived
-
+> * [UK Road Project: Motorways](https://steamcommunity.com/sharedfiles/filedetails/?id=1718180429)
+> * [Euro Highways](https://steamcommunity.com/sharedfiles/filedetails/?id=2682923095)
 # See Also
 
 [[Toolbar]]:
