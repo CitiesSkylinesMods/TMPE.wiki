@@ -2,7 +2,7 @@
 
 <details><summary>Getting Started (click to open)</summary>
 
-* [[Home]]
+* [Feature Summary](./Home)
 * [[Installation]]
     * [[Unified UI]]
     * [[Incompatible mods]]
