@@ -170,14 +170,15 @@ We found these guides useful too:
 
 ## Useful mods
 
-* [Anxiety Reducer](https://steamcommunity.com/sharedfiles/filedetails/?id=1766839841) - cims will wait longer for bus to arrive
-* [Customize It Extended](https://steamcommunity.com/sharedfiles/filedetails/?id=1806759255) - customise stats of buses and depots.
+* [Anxiety Reducer](https://steamcommunity.com/sharedfiles/filedetails/?id=1766839841) - reduce route popularity penalty caused by transport delays
+* [Customize It Extended](https://steamcommunity.com/sharedfiles/filedetails/?id=1806759255) - customise stats of buses and depots
 * [Express Bus Services](https://steamcommunity.com/sharedfiles/filedetails/?id=2262054175) - buses skip empty stops
 * [Intercity Bus Control](https://steamcommunity.com/sharedfiles/filedetails/?id=2499771767) - allows you to control which bus terminals and stations will be visited by intercity buses.
 * [Real Time](https://steamcommunity.com/sharedfiles/filedetails/?id=1420955187) - cims abandon journeys that are taking too long
 * [Stops & Stations](https://steamcommunity.com/sharedfiles/filedetails/?id=1776052533) - cims avoid overcrowded stops
+* [Ticket Price Customizer](https://steamcommunity.com/sharedfiles/filedetails/?id=1393820309) - change prices of passenger transport services
 * [Transit Vehicle Spawn Delay](https://steamcommunity.com/sharedfiles/filedetails/?id=2654110611) - adds a delay between each vehicle spawned from a depot
-* [Trolleybus Trailer AI](https://steamcommunity.com/sharedfiles/filedetails/?id=2275749683) - allows articulated trolleybus trailers to have poles.
+* [Trolleybus Trailer AI](https://steamcommunity.com/sharedfiles/filedetails/?id=2275749683) - allows articulated trolleybus trailers to have poles
 * [IPT](https://steamcommunity.com/sharedfiles/filedetails/?id=928128676) (basic) _or_ [TLM](https://steamcommunity.com/sharedfiles/filedetails/?id=1312767991) (advanced) - extends functionality of public transport lines
 
 ## FAQ
