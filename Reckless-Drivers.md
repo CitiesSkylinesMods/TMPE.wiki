@@ -8,7 +8,7 @@ You can choose to make some of your cims drive recklessly; they will **ignore**:
 
 * [[Speed Limits]]
 * [[Priority Signs]]
-* Red traffic lights
+* Red [[Traffic Lights]]
 * [[Lane Arrows]]
 * [[Vehicle Restrictions]]
 * [[Parking Restrictions]]
