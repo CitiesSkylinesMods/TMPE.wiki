@@ -1,4 +1,4 @@
-> Article verified: January 2020
+> Article verified: December 2021 - TM:PE 11.5.2
 
 ## Symptom
 
@@ -18,43 +18,35 @@ Unlike missing props and buildings, the game won't simply remove them from the m
 
 If you can still load your save game successfully, it's best to remove the neworks from the map before you unsubscribe them...
 
-#### The manual approach:
-
+* Subscribe and enable [RON, the network replacer](https://steamcommunity.com/sharedfiles/filedetails/?id=2405917899) (RON) mod.
+    * If you want to replace **Network Extensions 2** (NExt2) mod with normal roads, read the Network Extensions section on RON workshop page.
+    * If removing **Metro Overhaul Mod** (MOM) use its **Ghost Mode* as described on MOM workshop page.
 * Load your save
-* Find any instances of the network(s) you want o remove and eradicate them from the map
-    * Either **upgrade** them to a different network, **or bulldoze** them
-    * Tip: If you have [Move It](https://steamcommunity.com/sharedfiles/filedetails/?id=1619685021) mod, switch to the marquee tool, then click the "Picker" filter, then click ("pick") a network you want to remove. Zoom out and drag select over the entire map to select all instances of that network. Then you can see what to upgrade, or alternatively just bulldoze them.
+* Use the RON mod to replace networks as necessary
+    * Read the instructions on RON workshop page, or...
+    * Watch [this youtube video tutorial](https://www.youtube.com/watch?v=tXdqPqvp7Uk)
 * Save game under new file name
-* Exit to desktop, remove the workshop network asset and then try loading your save
-    * If it fails to load, see Solution 2 heading below
-
-#### The automated approach:
-
-* Subscribe and enable [Road Removal Tool](https://steamcommunity.com/sharedfiles/filedetails/?id=1243740191) (read mod workshop page first before using it!)
-* It lets you replace (with nearest vanilla equivalent) or demolish roads/rails from:
-    * New Roads for Network Extensions
-        - Alternatively, there is a [backwards compatibility mod](https://steamcommunity.com/sharedfiles/filedetails/?id=1737575423) (never tried it) which apparently upgrades the old roads in to Network Extensions 2 roads
-    * Metro Overhaul Mod (prior to MOM v9)
-        - For recent versions of MOM, you can alternatively use its **Ghost Mode**. For more info, see [workshop description page](https://steamcommunity.com/sharedfiles/filedetails/?id=816260433).
-    * Network Extensions 2
+* Exit to desktop, unsubscribe the networks (mods or assets) you no longer use
 
 ## Solution 2 - Fix a save broken by missing networks
 
 If your save game fails to load, due to missing networks...
 
-* Subscribe and enable the [Safenets](https://steamcommunity.com/sharedfiles/filedetails/?id=1620588636) mod.
+* Subscribe and enable [RON, the network replacer](https://steamcommunity.com/sharedfiles/filedetails/?id=2405917899) (RON) mod:
+    * If you want to replace Network Extensions 2 mod, subscribe [Network Extensions 2 Roads Replacements](https://steamcommunity.com/sharedfiles/filedetails/?id=2585558081) and set the RON mod option to replace on load, then load your city.
+* Subscribe and enable [Loading Screen Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=667342976) (LSM):
+    * In it's mod options, enable the **Safe Mode** options which help recover from errors during loading
+    * For more details: [Finding Broken & Bloated Assets](https://steamcommunity.com/sharedfiles/filedetails/?id=1846793796)
+* Subscribe and enable [Safenets](https://steamcommunity.com/sharedfiles/filedetails/?id=1620588636) mod:
     * This will overcome most issues with missing networks
     * Specifically, it tries to fix: [[Simulation error Object reference not set]] (the `RoadBaseAI.CanEnableTrafficLights` error)
-* Subscribe and enable [Loading Screen Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=667342976) (LSM):
-    * In it's mod options, enable the **Reporting** options and also the **Safe Mode** options
-    * You might find this guide useful: [Finding Broken & Bloated Assets](https://steamcommunity.com/sharedfiles/filedetails/?id=1846793796) - it explains Loading Screen Mod quite well
 * Try loading your game...
 
 If the save loads properly, save it under a new file name, then exit to desktop. It should work fine after that.
 
 #### Missing networks?
 
-If the save fails to load, look in the LSM asset report. You'll see a section about "Nets" or "Networks" which lists any missing network assets. Clicking on the links will take you to the workshop page where you can subscribe the asset and that might get your game running again (if so, refer to Solution 1 to remove those networks from the map then you can try unsubscribing them again).
+If the save fails to load, enable the reporting options in LSM mod, then try again. The LSM report contains a section about "Nets" or "Networks" which lists any missing network assets. Clicking on the links will take you to the workshop page where you can subscribe the asset and that might get your game running again (if so, refer to Solution 1 to remove those networks from the map then you can try unsubscribing them again).
 
 #### Required items missing?
 
