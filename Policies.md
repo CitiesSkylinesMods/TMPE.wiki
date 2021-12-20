@@ -64,6 +64,8 @@ Most policies can be overriden for individual lanes, junctions and roads using t
 
 #### Dedicated turning lanes
 
+> We decided not to update existing vehicles when this policy changes as it caused too much lag, so it may take a few minutes before you notice traffic respecting the rule changes.
+
 * If enabled, roads entering junctions will be given dedicated turning lanes, where feasible
     * See: [[Dedicated Turning Lanes]]
 * Override any junction with [[Lane Arrows]] or [[Lane Connectors]] tools
