@@ -16,8 +16,7 @@ In Cities: Skylines, there are five main types of bus:
 * **Trolleybus** (Sunset Harbor DLC) - similar to a bus, but needs roads with overhead wires
 * **Sightseeing bus** (Park Life DLC) - used by tourists to travel to city attractions
 * **Evacuation bus** (Natural Diasters DLC) - used by cims and tourists to travel to emergency shelters
-* **Intercity bus** (Sunset Harbor DLC) - a special bus that links bus terminals to outside connections
-    * It's the bus-equivalent of a passenger train/ship/plane
+* **Intercity bus** (Sunset Harbor DLC) - a special bus that links to outside connections
     * Only stops at intercity bus stations/terminals; doesn't have a depot
 
 All buses (except intercity) share some common features:
