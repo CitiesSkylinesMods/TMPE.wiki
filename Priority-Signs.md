@@ -46,31 +46,42 @@ Selection:
 
 Applicators:
 
+> These apply to a selected or previously customised junction.
+
 * `Click a spot` - cycle through priority signs (Priority > Yield > Stop > back to Priority...)
-* `Shift + Click a spot` - same as above, but updates all junctions along the route
+
+Overlays:
+
+> If you click with `Shift` and/or `Control` pressed, bulk applicators (see next section) will be applied.
+
+* `Shift` - highlight route the mouse is over
+    * It will try going "straight ahead" at junctions
+    * On one-way roads, it will try and find roundabouts / semi-roundabouts
+    * If no suitable ongoing route is found, the route will terminate at that junction
+* `Control` - show persistent summary overlays for [[Junction Restrictions]] and [[Speed Limits]]
 
 Bulk applicatators:
 
-> These apply additional customisations, such as junction restrictions and lane arrows.
+> These apply customisations along the highlighted route, which is shown as soon as you press `Shift` key (so you can check the route before clicking).
 
-* `Control`+`Click a junction` - apply [[High Priority Roads]] policies to the junction
+* `Shift`+`Click a segment` - apply priority signs to junctions along the route
+    * Repeat the shortcut to cycle through various configurations of priority signs
+* `Ctrl`+`Click a junction` - apply [[High Priority Roads]] policies to that junction
     * Use the shortcut a second time to remove the customisations
-* `Control`+`Shift`+`Click a junction` - apply [[High Priority Roads]] policies for all junctions along the route
-    * Use the shortcut a second time to remove the customisations
-    * If a roundabout is encountered, the junction with the roundabout will have [[Roundabout Policies]] applied
-* `Control`+`Shift`+`Click a junction on a roundabout` - apply [[Roundabout Policies]] to the roundabout
+* `Ctrl`+`Shift`+`Click a segment` - depends on the route:
+    * If route is a roundabout (loop of one-way roads) or semi-roundabout:
+        * Applies [[Roundabout Policies]]
+    * If not a roundabout:
+        * Applies [[High Priority Roads]] policies
+        * If a junction on roundabout is encountered, it will have [[Roundabout Policies]] applied
     * Use the shortcut a second time to remove the customisations
 
-Camera / Overlays:
-
-> If you click with `Shift` and/or `Control` pressed, applicators will be applied (see above).
+Camera:
 
 * `Mouse wheel` - zoom in or out
     * If you zoom out too far, icons may disappear
 * `PageDown` - underground view
 * `PageUp` - overground view
-* `Shift` - highlight route the mouse is over
-* `Control` - show [[Junction Restrictions]] persistent summary overlay
 
 ### Overlays
 
