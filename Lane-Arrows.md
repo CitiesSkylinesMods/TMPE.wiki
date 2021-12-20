@@ -16,13 +16,13 @@ You can set a keyboard shortcut to activate the tool in the [[Keybinds]] [[setti
 
 ### Applicators
 
+> See the **Shortcuts** section below for more applicators!
+
 1. **Click a road segment at a junction** to edit it.
 2. A panel appears showing arrows for each lane:  
     ![Lane Arrows](https://user-images.githubusercontent.com/1386719/146688808-4f8882a7-ba22-4073-9d41-7eca7034c335.png)  
     > In the image above, traffic entering from **Lane 1** must turn left, while **Lane 2** can go straight ahead or right.
 3. **Click arrow buttons** to toggle direction on/off for the associated lane.
-
-> See the **Shortcuts** section below for more applicators!
 
 ### Limitations
 
