@@ -4,19 +4,19 @@ Use this option to make some of your cims drive like lunatics.
 
 By default, cims will obey your traffic rules and road customisations.
 
-You can choose to make some of your cims drive recklessly; they will:
+You can choose to make some of your cims drive recklessly; they will **ignore**:
 
-* Ignore [[speed limits]]
-* Ignore [[stop, yield, priority]] signs
-* Ignore red traffic lights
-* Ignore [[lane arrows]]
-* Ignore [[vehicle restrictions]]
-* Ignore [[parking restrictions]]
+* [[Speed Limits]]
+* [[Priority Signs]]
+* Red traffic lights
+* [[Lane Arrows]]
+* [[Vehicle Restrictions]]
+* [[Parking Restrictions]]
 
 However, they will still obey some rules:
 
-* They will obey custom [[lane connectors]]
-* They will not [[enter blocked junctions]]
+* [[Lane Connectors]]
+* [[Enter Blocked Junctions]] setting in [[Junction Restrictions]]
 
 ### Enable
 
