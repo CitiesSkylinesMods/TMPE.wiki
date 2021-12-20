@@ -135,7 +135,7 @@ You can also provide more places where vehicles can change lanes by adding addit
 
 Sometimes busses need to turn around and travel back in the opposite direction. There's three ways they can do that:
 
-* At a junction that allows U-turns
+* At a junction that allows [[U-turns]]
 * Driving round the block or a roundabout (going through several junctions)
 * At the end of a cul-de-sac (dead-end road)
 
@@ -147,16 +147,17 @@ If cims have to wait a long time for the bus, or the bus route is slow at gettin
 
 To fix that:
 
-* Reduce travel times with bus lanes, lane changing points and turning points
-* Use the Line Details screen to find under-used stops, then remove them
+* Reduce travel times with **bus lanes**, **lane changing points** and **turning points**
+* Use the **Line Details** screen to find under-used stops, then remove them
 * Add more busses to the route (increase budgets) to reduce waiting times
+    * This can backfire in heavy traffic as the extra buses will exacerbate traffic jams
 * Maybe the bus is too crowded - use a bus with higher passenger capacity
 
 ## Bus stations, terminals and hubs
 
 If you want to connect two or more routes, simply have stops on each route near or at the same location. Note, however, that the patfinder adds a small penalty when a cim or tourist has to change between routes.
 
-To remove that penalty, use a bus station building - cims can transfer between bus routes with practically no penalty.
+Alternatively, use a bus station building - cims can transfer between bus routes with practically no penalty.
 
 If you want to transfer between different transport types (eg. bus and ferry), use a transport hub. These are essentially harbors or stations that have an integral bus station.
 
