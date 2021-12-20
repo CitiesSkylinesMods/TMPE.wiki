@@ -22,6 +22,8 @@ You can set a keyboard shortcut to activate the tool in the [[Keybinds]] [[setti
     > In the image above, traffic entering from **Lane 1** must turn left, while **Lane 2** can go straight ahead or right.
 3. **Click arrow buttons** to toggle direction on/off for the associated lane.
 
+See the **Shortcuts** section below for more!
+
 ### Limitations
 
 Lane arrows can't be changed on junctions using:
