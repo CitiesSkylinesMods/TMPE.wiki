@@ -1,6 +1,6 @@
 > Article Verified: May 2020 - TM:PE 11.5.0
 
-This guide covers the **passenger, sightseeing tour, and evacuation bus** services in your city, and looks at how to optimise them using a mixture of TM:PE, vanilla game and DLC features.
+This guide covers the various bus services in your city, and looks at how to optimise them using a mixture of TM:PE, vanilla game and DLC features.
 
 ## Overview
 
@@ -8,16 +8,19 @@ Buses are an important component of any public transport system becuase they are
 
 > Trivia: [Is it 'Buses' or 'Busses'?](https://www.merriam-webster.com/words-at-play/plural-of-bus)
 
-In Cities: Skylines, there are four main types of bus:
+In Cities: Skylines, there are five main types of bus:
 
-* **Passenger bus** - used by cims and tourists to travel around the city
-    * A biofuel bus is just a normal bus that's quieter and more efficient
-    * The "School bus" is just a normal passenger bus with a distinctive design
-* **Trolleybus** - similar to a bus, can only use roads with overhead wires (Sunset Harbor DLC)
-* **Sightseeing bus** - used by tourists to travel to city attractions (Park Life DLC)
-* **Evacuation bus** - used by cims and tourists to travel to emergency shelters (Natural Diasters DLC)
+* **Passenger buses** - used by cims and tourists to travel around the city
+    * **Biofuel bus** (Green Cities DLC) - just a normal bus that's quieter
+    * **School bus** (Campus DLC) - literally just a normal bus, painted yellow
+* **Trolleybus** (Sunset Harbor DLC) - similar to a bus, but needs roads with overhead wires
+* **Sightseeing bus** (Park Life DLC) - used by tourists to travel to city attractions
+* **Evacuation bus** (Natural Diasters DLC) - used by cims and tourists to travel to emergency shelters
+* **Intercity bus** (Sunset Harbor DLC) - a special bus that links bus terminals to outside connections
+    * It's the bus-equivalent of a passenger train/ship/plane
+    * Only stops at intercity bus stations/terminals; doesn't have a depot
 
-All buses share some common features:
+All buses (except intercity) share some common features:
 
 * They spawn from a depot and then travel to their bus route
 * They visit each stop on the route in turn, and keep doing that until the end of their shift
@@ -25,13 +28,13 @@ All buses share some common features:
 
 ## Depots
 
-Depots are special buildings which spawn buses. There are four main types, corresponding to the three types of bus:
+Depots are special buildings which spawn buses. There are four main types of depot:
 
-* **Bus and biofuel bus depots** spawn passenger buses
-    * The biofuel depot is just a normal depot that's quieter and more efficient
+* **Bus depots** & **Biofuel bus depots** spawn passenger buses
+    * Normal and biofuel buses can spawn from each depot (unless you use mods like IPT2 or TLM)
 * **Trolleybus depots** spawn passenger trolleybuses
-    * The entire route must have overhead wires connecting to the depot
-    * The depot is treated as teh first stop on the route
+    * The entire route must have overhead wires connecting to the depot building
+    * The depot is treated as the first stop on the route
 * **Sightseeing bus depots** spawn sightseeing busses
 * **Emergency shelters** spawn evacuation busses
     * The shelter is treated as the first stop on the route
@@ -40,7 +43,7 @@ Buses will always spawn from the depot nearest the first stop defined on the rou
 
 ## Routes
 
-_In this guide, _routes_ means _transport lines_ (not the 'journeys' shown in Traffic Routes info view)._
+> In this guide, _routes_ means _transport lines_ (not the 'journeys' shown in Traffic Routes info view).
 
 Buses loop around a predefined route consisting of two or more stops, visiting each stop in turn.
 
@@ -60,9 +63,9 @@ To customise a route:
 * Open **Info Views > Transport Routes** and click the magnifying glass on the relevant row
 * Alternatively, click any bus on the road and choose **Line Details** from it's info panel
 
-Note that on the line details screen, you can click individual stops to see more information about them and even rename them.
+Note that on the line details screen, you can click individual stops to see more information about them, and even rename them.
 
-> **Mods:** Y[IPT](https://steamcommunity.com/sharedfiles/filedetails/?id=928128676) or [TLM](https://steamcommunity.com/sharedfiles/filedetails/?id=1312767991) (only one, not both) provide more advanced route customisation options.
+> **Mods:** [IPT](https://steamcommunity.com/sharedfiles/filedetails/?id=928128676) or [TLM](https://steamcommunity.com/sharedfiles/filedetails/?id=1312767991) (only one, not both) provide more advanced route customisation options.
 
 ## Desirable routes
 
@@ -102,8 +105,6 @@ There are several ways to overcome such issues:
 * Don't place the first stop of two or more lines in the same spot
 * Spread several depots around your city so they service different lines
 
-> **Mods:** [IPT](https://steamcommunity.com/sharedfiles/filedetails/?id=928128676) or [TLM](https://steamcommunity.com/sharedfiles/filedetails/?id=1312767991) (only one, not both) let you specify which depot to use per line. [Customize It Extended](https://steamcommunity.com/sharedfiles/filedetails/?id=1806759255) can limit the number of buses a depot can spawn.
-
 ## Bus lanes
 
 Bus lanes allow busses (and often taxis, emergency and service vehicles) to avoid getting stuck in traffic jams caused by other road vehicles. The vanilla game has several bus roads, and there are huge numbers of additional roads in the Steam Workshop.
@@ -127,8 +128,8 @@ For evacuation buses, enabling **Evacuation busses may ignore traffic rules** in
 
 You can also provide more places where vehicles can change lanes by adding additional nodes to your road network:
 
-* Add a junction by connecting a road to an existing road; this creates a junction node. Then delete the newly added road; the junction node turns in to a normal node, where vehicles can change lane.
-* Alternatively, and more easily, install [Elektrix's Road Tools](https://steamcommunity.com/sharedfiles/filedetails/?id=1645781000) mod which includes a tool for adding nodes.
+* Add a junction by connecting a road to an existing road; this creates a junction node. Then delete the newly added road; the junction node turns in to a middle node, where vehicles can change lane.
+* Alternatively, and more easily, install [Network Multitool](https://steamcommunity.com/sharedfiles/filedetails/?id=2560782729) mod which includes a tool for adding nodes.
 * For more information on nodes, see: [[Nodes, Segments, Lanes]]
 
 ## Turning points
@@ -152,8 +153,6 @@ To fix that:
 * Add more busses to the route (increase budgets) to reduce waiting times
 * Maybe the bus is too crowded - use a bus with higher passenger capacity
 
-> **Mods:** [Real Time](https://steamcommunity.com/sharedfiles/filedetails/?id=1420955187) causes cims to abandon trips that are taking too long. [Stops & Stations](https://steamcommunity.com/sharedfiles/filedetails/?id=1776052533) discourages cims from using overcrowded stops. [Anxiety Reducer](https://steamcommunity.com/sharedfiles/filedetails/?id=1766839841) reduces the rate at which cims get bored.
-
 ## Bus stations, terminals and hubs
 
 If you want to connect two or more routes, simply have stops on each route near or at the same location. Note, however, that the patfinder adds a small penalty when a cim or tourist has to change between routes.
@@ -168,6 +167,18 @@ We found these guides useful too:
 
 * [Tips and How-To's: Buses](https://steamcommunity.com/sharedfiles/filedetails/?id=1186534752) (Steam Guide)
 * [How to make realistic/good looking bus network](https://steamcommunity.com/sharedfiles/filedetails/?id=1262357386) (Steam Guide)
+
+## Useful mods
+
+* [Anxiety Reducer](https://steamcommunity.com/sharedfiles/filedetails/?id=1766839841) - cims will wait longer for bus to arrive
+* [Customize It Extended](https://steamcommunity.com/sharedfiles/filedetails/?id=1806759255) - customise stats of buses and depots.
+* [Express Bus Services](https://steamcommunity.com/sharedfiles/filedetails/?id=2262054175) - buses skip empty stops
+* [Intercity Bus Control](https://steamcommunity.com/sharedfiles/filedetails/?id=2499771767) - allows you to control which bus terminals and stations will be visited by intercity buses.
+* [Real Time](https://steamcommunity.com/sharedfiles/filedetails/?id=1420955187) - cims abandon journeys that are taking too long
+* [Stops & Stations](https://steamcommunity.com/sharedfiles/filedetails/?id=1776052533) - cims avoid overcrowded stops
+* [Transit Vehicle Spawn Delay](https://steamcommunity.com/sharedfiles/filedetails/?id=2654110611) - adds a delay between each vehicle spawned from a depot
+* [Trolleybus Trailer AI](https://steamcommunity.com/sharedfiles/filedetails/?id=2275749683) - allows articulated trolleybus trailers to have poles.
+* [IPT](https://steamcommunity.com/sharedfiles/filedetails/?id=928128676) (basic) _or_ [TLM](https://steamcommunity.com/sharedfiles/filedetails/?id=1312767991) (advanced) - extends functionality of public transport lines
 
 ## FAQ
 
