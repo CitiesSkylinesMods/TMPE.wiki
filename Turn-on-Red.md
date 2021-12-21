@@ -49,10 +49,29 @@ To also allow **far-side turns** between **one-way roads**:
 2. Enable **Also apply to left & right turns between one-way streets** option
 3. Any road where **Turn on Red** is enabled can now also make far-side turns between one-way roads
 
+For best results, you should also create some [[Dedicated Turning Lanes]] at the junctions where you allow **turn on red**, otherwise traffic wishing to turn will get stuck behind traffic waiting to go straight on at the light.
+
 ## FAQ
 
 #### Does it affect frame rate or cause lag?
 > It can do, particularly on larger cities with lots of traffic lights (even if most of them don't have turn on red, the mod still has to check every frame).
+
+### Is there a way to make traffic lights indicate when vehicles can turn on red?
+> The traffic lights which come with vanilla game don't have any 'turn on red' signals.
+>  
+> However, it's possible to achieve with some workshop assets and mods:
+> 1. Subscribe traffic light assets which include **turn on red** signals, for example:
+>    * [Clus' Traffic Lights](https://steamcommunity.com/sharedfiles/filedetails/?id=2032407437)
+>    * Are there any others? Edit this page and link them please :)
+> 2. Subscribe and enable either [Traffic Lights Replacer](https://steamcommunity.com/linkfilter/?url=https://tlr.cgameworld.com/documentation/pack-creation/) (right-hand traffic only) or [BOB, the tree and prop replacer](https://steamcommunity.com/sharedfiles/filedetails/?id=2197863850&searchtext=bob) (works on left- and right-hand traffic).
+> 3. Replace the traffic lights on the road with props that contain 'turn on red' signals. Whenever the traffic light goes red, the 'turn on red' signal will light up (note the green arrow on the left):  
+>    ![Green arrow](https://user-images.githubusercontent.com/1386719/146990432-42a43c61-c355-49f8-ac0a-fc9d90175fc3.png)
+
+#### How to create traffic light props with 'turn on red' indicators?
+> Use the [illumination texture](https://tlr.cgameworld.com/documentation/pack-creation/#how-to-make-traffic-light-props) green light mask; it lights up when the traffic lights turn red.
+
+#### Is there a way to do flashing yellow?
+> Not currently (if you know otherwise, let us know!).
 
 ## See also
 
