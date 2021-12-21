@@ -15,7 +15,7 @@ High Priority Roads tackle those problem head-on:
 
 The result is essentially a minor arterial road capable of carrying moderate-to-large volumes of traffic at fairly high speed:
 
-![High Priority Road](https://user-images.githubusercontent.com/26344691/81164743-87d6f000-8f99-11ea-840f-fa8456b22841.png)
+![High Priority Roads](https://user-images.githubusercontent.com/26344691/81164743-87d6f000-8f99-11ea-840f-fa8456b22841.png)
 
 > The road pictured above was visually customised with the [Continues Junction Median](https://steamcommunity.com/sharedfiles/filedetails/?id=2104976832) and [Hide TMPE Crosswalks](https://steamcommunity.com/sharedfiles/filedetails/?id=1934023593) mods.
 
@@ -70,7 +70,7 @@ Also, where applicable, Yield signs will automatically be removed to improve tra
 
 The image bellow shows 3 applications of High priority road. Clicking on each part of the image bellow gives you more information about that setup.
 
-[![screenshot B2](https://user-images.githubusercontent.com/26344691/81387797-f8a81480-911f-11ea-87e8-8b5c29ea94b9.png)](./High-priority-Road#2-split-road-fork--y-junction)[![screenshot B3](https://user-images.githubusercontent.com/26344691/81387796-f8a81480-911f-11ea-95f8-08e418cf6cc2.png)](./High-priority-Road#1-alley-joins-a-main-road-see-screenshot-above)[![screenshot B4](https://user-images.githubusercontent.com/26344691/81387792-f80f7e00-911f-11ea-9fec-97ff32394a17.png)](./High-priority-Road#3-highwayroundabout-overpass)
+[![screenshot B2](https://user-images.githubusercontent.com/26344691/81387797-f8a81480-911f-11ea-87e8-8b5c29ea94b9.png)](./High-priority-Roads#2-split-road-fork--y-junction)[![screenshot B3](https://user-images.githubusercontent.com/26344691/81387796-f8a81480-911f-11ea-95f8-08e418cf6cc2.png)](./High-priority-Roads#1-alley-joins-a-main-road-see-screenshot-above)[![screenshot B4](https://user-images.githubusercontent.com/26344691/81387792-f80f7e00-911f-11ea-9fec-97ff32394a17.png)](./High-priority-Roads#3-highwayroundabout-overpass)
 
 ### 1. alley joins a main road (see screenshot above).
 
