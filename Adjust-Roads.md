@@ -23,7 +23,7 @@ Click the desired button to apply changes to the route:
 
 | Button | Purpose | Customisations |
 | :---: | :--- | :--- |
-| ![Delete Button](https://imgur.com/yAZDkkq.png) | Deletes all customisations (_except_ vehicle restrictions and timed traffic lights) along the route. | |
+| ![Delete Button](https://imgur.com/yAZDkkq.png) | Deletes all customisations along the route (_except_ vehicle restrictions and timed traffic lights). | |
 | ![Stop Button](https://imgur.com/FYLtZgW.png) | Toggle **Stop** signs on/off along [[Priority Routes]]. | [[Priority Signs]] |
 | ![Yield Button](https://imgur.com/1l6roVW.png) | Toggle **Yield** signs on/off along [[Priority Routes]]. | [[Priority Signs]] |
 | ![High Priority Button](https://imgur.com/uxnCXGD.png) | Toggle [[High Priority Roads]] policies on/off along a route. | [[Priority Signs]], [[Lane Arrows]], [[Junction Restrictions]] |
