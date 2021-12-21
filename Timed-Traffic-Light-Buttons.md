@@ -32,4 +32,4 @@ Once you're done, or if you need any help, let us know via [Discord chat](https:
 [[Contributing]]:
 
 * [[Localisation]] - help us localise TM:PE
-* [[Speed Limit Sign Themes]] - country-specific speed limit icons
+* [[Speed Limit Icons Themes]] - country-specific speed limit icons
