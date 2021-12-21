@@ -56,7 +56,10 @@ For best results, you should also create some [[Dedicated Turning Lanes]] at the
 #### Does it affect frame rate or cause lag?
 > It can do, particularly on larger cities with lots of traffic lights (even if most of them don't have turn on red, the mod still has to check every frame).
 
-### Is there a way to make traffic lights indicate when vehicles can turn on red?
+#### Does this work with normal traffic lights?
+> Yes, it works with the basic traffic lights. There's no need for [[Timed Traffic Lights]] if you only need **turn on red**.
+
+#### Is there a way to make traffic lights indicate when vehicles can turn on red?
 > The traffic lights which come with vanilla game don't have any 'turn on red' signals.
 >  
 > However, it's possible to achieve with some workshop assets and mods:
