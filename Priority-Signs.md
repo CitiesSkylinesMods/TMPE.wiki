@@ -48,11 +48,11 @@ Applicators:
 
 > These apply to a selected or previously customised junction.
 
-* `Click a spot` - cycle through priority signs (Priority > Yield > Stop > back to Priority...)
+* `Click a priority sign icon` - cycle through priority signs (Priority > Yield > Stop > back to Priority...)
 
 Overlays:
 
-> If you click with `Shift` and/or `Control` pressed, bulk applicators (see next section) will be applied.
+> Note: If you click with `Shift` and/or `Control` pressed, bulk applicators (see next section) will be applied.
 
 * `Shift` - highlight route the mouse is over
     * It will try going "straight ahead" at junctions
@@ -73,7 +73,7 @@ Bulk applicatators:
         * Applies [[Roundabout Policies]]
     * If not a roundabout:
         * Applies [[High Priority Roads]] policies
-        * If a junction on roundabout is encountered, it will have [[Roundabout Policies]] applied
+        * If a junction on roundabout is encountered, that junction will have [[Roundabout Policies]] applied
     * Use the shortcut a second time to remove the customisations
 
 Camera:
@@ -99,7 +99,7 @@ When you make changes, only vehicles spawned _after_ that point will be aware of
 
 To make existing vehicles aware of changes, enable **Customisations come in to effect immediately** in [[General]] [[settings]]. This may add some momentary lag on old potato computers or on big cities.
 
-Alternatively, use the [[Clear Traffic]] tool to delete all existing vehicles; it puts less strain on CPU so it's faster than the option above if you have potato computer or big city.
+Alternatively, use the [[Clear Traffic]] tool to delete all existing vehicles; it puts less strain on CPU so it's faster than the option above if you have old computer or big city.
 
 ## Notes
 
@@ -128,7 +128,7 @@ Now, taffic can flow much more freely along _Jim Street_ because it knows it has
 > Yes, especially on large cities or old computers. Managing traffic at junctions is computationally expensive.
 
 #### I Control + Clicked but nothing happened
-> If the tool can't determine which is the main road vs. side roads, it won't do anything
+> If the tool can't determine which is the main road vs. side roads, it won't do anything.
 
 #### What happens if Yield or Stop traffic waits too long?
 > If traffic on a Yield or Stop road is sat waiting too long, they'll eventually get annoyed and just drive in to the junction. If you notice this happening a lot, first try reconfiguring your priority signs to see if that hepls. If it's still not working, it's time to invest in some [[Traffic Lights]]!
