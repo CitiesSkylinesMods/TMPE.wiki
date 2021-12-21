@@ -46,11 +46,26 @@ These buttons choose the speed to be applied.
 | (todo) | Choose speed to apply. <br /><br /> See **Setting Speeds** section for details. |
 | (todo) | Choose unlimited speed. <br /><br /> See **Unlimited Speed** section for details. |
 
+### Default Speeds
+
+Default speeds are represented by green circular speed icons:
+
+![Default speed icon](https://imgur.com/oGHZmMY.png)
+
+Default speeds are defined by network assets (roads, tracks, etc), but you can customise them if desired:
+
+1. Activate default speeds mode (button lit)  
+![Default mode](https://imgur.com/CJ3INDR.png)
+2. Select desired speed on the Speed Bar
+3. Click a speed icon on the map to apply that speed
+
+This will set the default speed for all elevations (ground, elevated, bridge, slope, tunnel) of that network asset.
+
 ### Setting Speeds
 
 Lane and segment speed overrides are shown in your chosen speed icon theme (see **Icon Themes** section for details):
 
-(todo: image)
+![Various Speeds](https://user-images.githubusercontent.com/1386719/147005610-b3e4dabd-3793-4b69-a9be-c8a0db8f4952.png)
 
 To change a speed:
 
@@ -60,21 +75,6 @@ To change a speed:
 3. Click a speed icon on the map to apply that speed
 
 > Note: When setting the speed of a tram track that's part of a road, both the road and the tram track will be set to the same speed.
-
-### Default Speeds
-
-Default speeds are represented by green circular speed icons:
-
-![Default speed icon](https://imgur.com/oGHZmMY.png)
-
-Default speeds are defined by the network assets, but you can customise them if desired:
-
-1. Activate default speeds mode (button lit)  
-![Default mode](https://imgur.com/CJ3INDR.png)
-2. Select desired speed on the Speed Bar
-3. Click a speed icon on the map to apply that speed
-
-This will set the default speed for all elevations (ground, elevated, bridge, slope, tunnel) of that network asset.
 
 ### Unlimited Speed
 
