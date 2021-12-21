@@ -24,7 +24,7 @@ You can set a keyboard shortcut to activate the tool in the [[Keybinds]] [[Setti
 
 ### Icons
 
-All junctions:
+Junction nodes:
 
 | Icon  | Purpose |
 | :---: | :---    |
@@ -32,7 +32,7 @@ All junctions:
 | ![Allow Switch Lanes](https://imgur.com/chCdtd7.png) ![Deny Switch Lanes](https://imgur.com/ogINO6r.png) | Allow/Deny [[Lane Changes]]. |
 | ![Allow U-Turn](https://imgur.com/WrcpoKL.png) ![Deny U-Turn](https://imgur.com/Rfqca7L.png) | Allow/Deny [[U-Turns]]. |
 
-Any node with a pedestrian crossing:
+Junction, bend, and transition nodes:
 
 | Icon  | Purpose |
 | :---: | :---    |
