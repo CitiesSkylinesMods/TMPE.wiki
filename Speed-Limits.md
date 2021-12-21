@@ -161,7 +161,7 @@ The scale determines which icon themes are available for use in the overlay (the
 | ![German](https://imgur.com/2uISL75.png) | ![British](https://imgur.com/C6flCEc.png) | ![American](https://imgur.com/z9aLcTa.png) | ![Canadian](https://imgur.com/dzEdUFg.png) |
 | km/h & MPH | MPH | MPH | km/h |
 
-> Want to contribute an icon theme for your country? See: [[Speed Limit Sign Themes]]
+> Want to contribute an icon theme for your country? See: [[Speed Limit Icon Themes]]
 
 ## FAQ
 
