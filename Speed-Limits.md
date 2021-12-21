@@ -94,21 +94,6 @@ To reset customised speeds to default values:
 
 > If you are in default speeds mode, resetting will restore the speed defined by the network asset.
 
-### Icon Themes
-
-Speed limits can be set in either `km/h` (kilometers per hour) or `MPH` (miles per hour) scale.
-
-> The game uses it's own speed units, which are neither `km/h` or `mph`. See [`Constants.cs`](https://github.com/CitiesSkylinesMods/TMPE/blob/master/TLM/TLM/Constants.cs) for details on how we convert between game units and real units.
-
-The scale determines which icon themes are available for use in the overlay (these are purely visual, they don't alter road signs):
-
-| Germany | UK | US | Canada |
-| :---: | :---: | :---: | :---: |
-| ![German](https://imgur.com/2uISL75.png) | ![British](https://imgur.com/C6flCEc.png) | ![American](https://imgur.com/z9aLcTa.png) | ![Canadian](https://imgur.com/dzEdUFg.png) |
-| km/h & MPH | MPH | MPH | km/h |
-
-> Want to contribute an icon theme for your country? See: [[Speed Limit Sign Themes]]
-
 ### Shortcuts
 
 The following shortcuts are applicable when the Speed Limits tool is active...
@@ -162,6 +147,21 @@ While the tool is active, icons indicate speeds (relevant to current tool mode) 
 To see icons for distant roads/tracks, move the camera towards them. **Overlay transparency** can be set in [[General]] [[settings]].
 
 When the tool is deactivated, overlays will be removed. A persistent overlay, which shows speed limits whenever the [[Toolbar]] is visible, can be enabled in [[Overlays]] [[settings]].
+
+### Icon Themes
+
+Speed limits can be set in either `km/h` (kilometers per hour) or `MPH` (miles per hour) scale.
+
+> The game uses it's own speed units, which are neither `km/h` or `mph`. See [`Constants.cs`](https://github.com/CitiesSkylinesMods/TMPE/blob/master/TLM/TLM/Constants.cs) for details on how we convert between game units and real units.
+
+The scale determines which icon themes are available for use in the overlay (these are purely visual, they don't alter road signs):
+
+| Germany | UK | US | Canada |
+| :---: | :---: | :---: | :---: |
+| ![German](https://imgur.com/2uISL75.png) | ![British](https://imgur.com/C6flCEc.png) | ![American](https://imgur.com/z9aLcTa.png) | ![Canadian](https://imgur.com/dzEdUFg.png) |
+| km/h & MPH | MPH | MPH | km/h |
+
+> Want to contribute an icon theme for your country? See: [[Speed Limit Sign Themes]]
 
 ## FAQ
 
