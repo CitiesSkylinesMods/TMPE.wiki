@@ -22,9 +22,9 @@ You can set a keyboard shortcut to activate the tool in the [[Keybinds]] [[setti
 
 The speed palette controlls the various modes of the speed limits tool, and determines what speed will be set when clicking speed icons on the map.
 
-(todo: new speed palette)
+![Speed Palette](https://user-images.githubusercontent.com/1386719/147000591-b47725b7-40a2-4eb6-93d4-a1f76baf62f7.png)
 
-> You can change the size and opacity of the palette in [[General]] [[settings]]
+> Reposition it by dragging the title bar. Change the size and opacity of the palette in [[General]] [[settings]].
 
 #### Mode buttons
 
