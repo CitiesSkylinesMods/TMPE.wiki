@@ -93,6 +93,17 @@ To see customisations for more distant roads and tracks, move the camera towards
 
 When the tool is deactivated, overlays will be removed. You can enable a persistent summary overlay, which is visible whenever the Toolbar is visible, in [[Overlays]] [[settings]].
 
+### Icon Themes
+
+Depending on your languge settings (see [[General]] [[settings]]), TM:PE can show locaised signs.
+
+Currently available localisations:
+
+* American (`en` / `us`) - these signs are shown by default should localised signs not be available
+* Chinese (`zh`)
+* English (`gb`) - pending [Issue #1251](https://github.com/CitiesSkylinesMods/TMPE/issues/1251)
+* Welsh (`cy`) - pending [Issue #1251](https://github.com/CitiesSkylinesMods/TMPE/issues/1251)
+
 ### Refresh
 
 When you make changes, only vehicles spawned _after_ that point will be aware of them.
@@ -163,6 +174,10 @@ Guides:
     * [[Priority Routes]]
     * [[High Priority Roads]]
     * [[Roundabouts]]
+
+[[Contributing]]:
+
+* [[Priority Signs Icon Themes]] - localise icons for priority signs
 
 [Issue Tracker](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues):
 
