@@ -97,7 +97,7 @@ You can set the transparency of overlays in [[General]] [[settings]]. When the *
 
 > * [[Reckless Drivers]] ignore most traffic policies.
 > * Vehicles which are already driving aren't notified about changes by default:
->     * Enable **Customisations come in to effect immediately** in [[General]] [[settings]] if you want immediate updates.
+>     * Enable **Apply AI changes right away** in [[General]] [[settings]] if you want immediate updates.
 > * Short road segments entering junctions can confuse the vehicle AIs (eg. not enough time to yeild/stop):
 >     * Use [Broken Nodes Detector](https://steamcommunity.com/sharedfiles/filedetails/?id=1777173984) mod to locate them
 >     * Increasing the length of the segment usually fixes it, and setting a lower speed for the segment also sometimes works
