@@ -32,7 +32,7 @@ Click the desired button to apply changes to the route:
 
 Note:
 
-* Clicking the button a second time will remove the customisations.
+* Clicking the button a second time will remove the customisations (TM:PE 11.6 or later).
 * The roundabout button will only be enabled if the route consists entirely of one-way road.
 * To ensure customisations are applied, the features must be enabled in [[Maintenance]] [[settings]].
 
