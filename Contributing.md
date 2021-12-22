@@ -35,8 +35,9 @@
 
 > Use PNG format for all textures, unless stated otherwise in the guide...
 
-* [[Speed Limit Sign Themes]]
-* [[Timed Traffic Light Buttons]]
+* [[Priority Signs Icon Themes]] - localise UI for [[Priority Signs]]
+* [[Speed Limit Sign Themes]] - localise UI for [[Speed Limits]]
+* [[Timed Traffic Light Buttons]] - localise UI for [[Timed Traffic Lights]]
 * [[Creating animated GIFs]]
 
 ### User experience
