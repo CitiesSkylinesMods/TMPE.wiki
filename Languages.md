@@ -32,5 +32,6 @@ Note: The game currently doesn't have proper support for RTL languages, such as 
 
 [[Contributing]]:
 
-* [[Speed Limit Icon Themes]] - country-specific speed limit icons
+* [[Speed Limit Icon Themes]] - localise icons for [[Speed Limits]]
+* [[Priority Signs Icon Themes]] - localise icons for [[Priority Signs]]
 * [[Timed Traffic Light Buttons]] - localise UI for [[Timed Traffic Lights]]
