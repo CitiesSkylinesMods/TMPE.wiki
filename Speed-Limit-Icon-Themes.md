@@ -32,4 +32,5 @@ Once you're done, or if you need any help, let us know via [Discord chat](https:
 [[Contributing]]:
 
 * [[Localisation]] - help us localise TM:PE
+* [[Priority Signs Icon Themes]] - localise UI for [[Priority Signs]]
 * [[Timed Traffic Light Buttons]] - localise UI for [[Timed Traffic Lights]]
