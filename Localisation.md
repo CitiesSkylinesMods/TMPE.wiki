@@ -90,7 +90,8 @@ Then click "Open..." and you'll get the list of Language files again.
 
 [[Contributing]]:
 
-* [[Speed Limit Icon Themes]] - country-specific speed limit icons
+* [[Priority Signs Icon Themes]] - localise UI for [[Priority Signs]]
+* [[Speed Limit Icon Themes]] - localise UI for [[Speed Limits]]
 * [[Timed Traffic Light Buttons]] - localise UI for [[Timed Traffic Lights]]
 
 Old stuff:
