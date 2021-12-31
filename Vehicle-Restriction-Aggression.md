@@ -12,7 +12,7 @@ Before you can use this feature, you must enable **Vehicle Restrictions** in the
 
 ### Customise
 
-In the [[Policies]] settings, choose the desired **Vehicle Restriction Aggression** from the list:
+In the [[Policies]] settings, choose the desired **Vehicle Restriction Aggression** from the list (default setting is **Medium**):
 
 | Level  |  Penalty |
 | ------ | -------: |
