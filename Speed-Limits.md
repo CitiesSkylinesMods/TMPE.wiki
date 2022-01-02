@@ -150,16 +150,26 @@ When the tool is deactivated, overlays will be removed. A persistent overlay, wh
 
 ### Icon Themes
 
-Speed limits can be set in either `km/h` (kilometers per hour) or `MPH` (miles per hour) scale.
+The icon theme is set via [[General]] [[settings]] and determines the visual appearance of overlay icons and also the units to use - either `km/h` (kilometers per hour) or `MPH` (miles per hour) scale, depending on the theme.
 
 > The game uses it's own speed units, which are neither `km/h` or `mph`. See [`Constants.cs`](https://github.com/CitiesSkylinesMods/TMPE/blob/master/TLM/TLM/Constants.cs) for details on how we convert between game units and real units.
 
-The scale determines which icon themes are available for use in the overlay (these are purely visual, they don't alter road signs):
+<details><summary>Click here to see available themes</summary>
 
-| Germany | UK | US | Canada |
-| :---: | :---: | :---: | :---: |
-| ![German](https://imgur.com/2uISL75.png) | ![British](https://imgur.com/C6flCEc.png) | ![American](https://imgur.com/z9aLcTa.png) | ![Canadian](https://imgur.com/dzEdUFg.png) |
-| km/h & MPH | MPH | MPH | km/h |
+| Style        | Example | Units |
+| :---         | :---:   | :---: |
+| American     | ![American](https://imgur.com/z9aLcTa.png) | MPH |
+| Brazilian    | ![Brazilian](https://imgur.com/AU8ylSc.png) | km/h |
+| British      | ![British](https://imgur.com/C6flCEc.png) | MPH |
+| Canadian     | ![Canadian](https://imgur.com/dzEdUFg.png) | km/h |
+| French       | ![French](https://imgur.com/aSoUEOJ.png) | km/h |
+| German       | ![German](https://imgur.com/2uISL75.png) | km/h <br /> MPH |
+| Indonesian   | ![Indonesian](https://imgur.com/L4NM7Vm.png) | km/h |
+| Japanese     | ![Japanese](https://imgur.com/sKB1W5d.png) | km/h |
+| South Korean | ![South Korean](https://imgur.com/eqGr8X0.png) | km/h |
+| Swedish      | ![Swedish](https://imgur.com/BybYqKL.png) | km/h |
+
+</details>
 
 > Want to contribute an icon theme for your country? See: [[Speed Limit Icon Themes]]
 
