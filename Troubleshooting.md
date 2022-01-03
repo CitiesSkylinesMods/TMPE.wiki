@@ -86,7 +86,7 @@ We have replicated the following bugs and have temporary workarounds:
 * [[Busses not spawning from depots]] -- may also be applicable for tracked vehicles
 * [[Cims not using public transport]]
 * [[Cims wait for taxi in middle of road]]
-* [[Intercity busses not working]]
+* [[Intercity buses not working]]
 * [Problems routing tracked vehicles](./Tracked-vehicles-not-routing-or-spawning) - trains, metros, trams, monorail
 * [[Regional passenger trains not visiting city]]
 * [[Tracked vehicles not routing or spawning]] -- trains, metros, monorails, trams
@@ -102,7 +102,7 @@ We have replicated the following bugs and have temporary workarounds:
 
 * [[Cims stuck at crosswalks]]
 * [[How do I turn off dummy traffic]] -- the 'fake' traffic that just drives in and out of city
-* [[Intercity busses not spawning]]
+* [[Intercity buses not working]]
 * [[Floating vehicles]]
 * [[Outside connections not working]]
 * [[Population stuck at 0]]
