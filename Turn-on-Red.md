@@ -23,7 +23,7 @@ A near-side turn means the first road on the same side that traffic drives on (e
 
 The secondary **One-way roads** policy, if enabled, automatically applies wherever the main **Turn on Red** policy is applied; it enables far-side unprotected turns, but only between one-way roads (the vehicle must enter from, and exit to, a one-way road).
 
-A far-side turn means the first road on the opposite side that traffic drives on (eg. if traffic drives on the right, they can turn left - but only if it's a one-way road).
+A far-side turn means the first road on the opposite side that traffic drives on (eg. if traffic drives on the right, they can turn left - but only if it's from/to one-way roads).
 
 ### Appicators
 
