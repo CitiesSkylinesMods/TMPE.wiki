@@ -1,4 +1,4 @@
-> Article Verified: May 2020 - TM:PE 11.5.0
+> Verified: January 2022 - TM:PE 11.5.2 / TM:PE 11.6
 
 This guide covers the various bus services in your city, and looks at how to optimise them using a mixture of TM:PE, vanilla game and DLC features.
 
@@ -17,7 +17,9 @@ In Cities: Skylines, there are five main types of bus:
 * **Sightseeing bus** (Park Life DLC) - used by tourists to travel to city attractions
 * **Evacuation bus** (Natural Diasters DLC) - used by cims and tourists to travel to emergency shelters
 * **Intercity bus** (Sunset Harbor DLC) - a special bus that links to outside connections
-    * Only stops at intercity bus stations/terminals; doesn't have a depot
+    * Only stops at intercity bus stations/terminals
+    * Doesn't have a depot
+    * Buses choose their own route to/from outside connection
 
 All buses (except intercity) share some common features:
 
@@ -80,7 +82,15 @@ Differnet types of bus have different definitions of "desirable route", which in
 * The [[Public Transport Info View]] shows buildings that are difficult to reach via public transport
 * The [[Traffic Routes Info View]] helps find where cims are travelling to
 
-#### Sightseeing busses (tourists):
+#### Intercity buses (outside connection):
+
+* Trvel between your city and the outside world
+* Stations/terminals should ideally be placed near:
+    * Major transport hubs in your city
+    * Tourist areas
+    * Town/City centres
+
+#### Sightseeing buses (tourists):
 
 * Travel between beauty spots in your city
 * The Tourism Info View shows beauty spots
@@ -174,6 +184,7 @@ We found these guides useful too:
 * [Customize It Extended](https://steamcommunity.com/sharedfiles/filedetails/?id=1806759255) - customise stats of buses and depots
 * [Express Bus Services](https://steamcommunity.com/sharedfiles/filedetails/?id=2262054175) - buses skip empty stops
 * [Intercity Bus Control](https://steamcommunity.com/sharedfiles/filedetails/?id=2499771767) - allows you to control which bus terminals and stations will be visited by intercity buses.
+* [Intercity Bus Stop](https://steamcommunity.com/sharedfiles/filedetails/?id=2049510825) (asset) - a small intercity bus stop for detailers
 * [Real Time](https://steamcommunity.com/sharedfiles/filedetails/?id=1420955187) - cims abandon journeys that are taking too long
 * [Stops & Stations](https://steamcommunity.com/sharedfiles/filedetails/?id=1776052533) - cims avoid overcrowded stops
 * [Ticket Price Customizer](https://steamcommunity.com/sharedfiles/filedetails/?id=1393820309) - change prices of passenger transport services
@@ -196,6 +207,7 @@ Having problems? See these troubleshooting guides:
 * [[Busses are using weird routes]]
 * [[Busses not spawning from depots]]
 * [[Cims not using public transport]]
+* [[Intercity buses not working]]
 * [[Transport vehicles stuck on boarding]]
 
 > Tip: You can find and remove broken routes and stops with the [Broken Nodes Detector](https://steamcommunity.com/sharedfiles/filedetails/?id=1777173984) mod.
