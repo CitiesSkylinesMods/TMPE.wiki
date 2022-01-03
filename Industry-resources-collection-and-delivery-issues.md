@@ -1,41 +1,35 @@
-> Article verified: June 2019
+> Verified: January 2022 - TM:PE 11.5.2 / TM:PE 11.6
 
-> # Fixed!  
-> This bug is fixed by 10.18 release - if you still have this problem, please let us know!
-
-# Symptom
+## Symptoms
 
 One or more of these issues may occur:
 
 * Trucks aren't collecting raw resources from extraction buildings
 * Trucks aren't delivering raw resources to production buildings
 * Trucks aren't spawning from industry buildings (including storage and warehouses)
+* Industry vehicles not working outside central 25 Tile area
 
-# Cause
+## Causes
 
-This is likely a bug in TM:PE:
-
+* [Adjustable Business Consumption](https://steamcommunity.com/sharedfiles/filedetails/?id=1108715012) mod can cause problems with industry (regardless of whether you use TM:PE), in particular it can prevent trucks spawning from storage and warehouse buildings.
 * [#85](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/85): "Ban cars/trucks on bus lanes" causes issues with industry
+    * This is fixed in TM:PE v10.18 and above
+    * The issue was caused by the **Ban private cars and trucks on bus lanes** option in [[Policies]] settings
+* [#1097](https://github.com/CitiesSkylinesMods/TMPE/issues/1097): Industries vehicles not working outside central 25 Tile area
+    * This is fixed in TM:PE v11.6 and above
+    * It was caused by pathfinding issues outside central 25 Tile area
 
-The issue is caused by the **Ban private cars and trucks on bus lanes** option in [[Policies]] settings.
+## Solutions
 
-We have been able to reproduce the error and are investigating how to fix it.
-
-The mod [Adjustable Business Consumption](https://steamcommunity.com/sharedfiles/filedetails/?id=1108715012) has also been determined to cause problems with industry (regardless of whether you use TM:PE), in particular it can prevent trucks spawning from storage and warehouse buildings.
-
-# Workaround
-
-If you have the Adjustable Business Consumption mod, try disabling it to see if that solves the problem.
-
-For the bug in TM:PE, you can work around it by doing one of the following:
-
-* In [[Policies]] settings, disable **Ban private cars and trucks on bus lanes** option
-    * This completely solves the industry problem, but cars and trucks will start using bus lanes like normal roads
-* In [[Policies]] settings, set **Vehicle restrictions aggression** to **Medium** or **Low**
-    * This partially solves the industry problem, but with fewer cars and trucks driving on bus lanes
+* Make sure your're using TM:PE v11.6 or later
+    * At time of writing, v11.6 isn't released; use this [TEST version](https://steamcommunity.com/sharedfiles/filedetails/?id=2489276785) for now
+    * Once v11.6 is fully released, be sure to switch over to the main release as it contains lots of other bug fixes
+* If you use [Adjustable Business Consumption](https://steamcommunity.com/sharedfiles/filedetails/?id=1108715012) mod, disable it, exit to desktop
+    * The problem should be solved next time you load your city
+* If vehicles aren't spawning, see: [[Vehicles not spawning]]
 
 # Fixed?
 
-If neither of the workarounds worked, please let us know: [[Report a Bug]]
+If not, please let us know: [[Report a Bug]]
 
 Other problems? See: [[Troubleshooting]]
