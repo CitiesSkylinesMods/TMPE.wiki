@@ -1,4 +1,4 @@
-> Article verified: August 2019
+> Verified: January 2022
 
 The guidance below, mostly about vehicles and roads, is general-purpose - it also applies to unmodded vanilla game!
 
@@ -21,6 +21,8 @@ Boats in particular are very fussy:
 * Boats that are too fast might clog shipping lanes, which in turn can somehow use up the vehicle limit and prevent other vehicles spawning (see: [Issue #317](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/317))
 * Also, if too fast, the boat can struggle to make turns as it keeps 'overshooting' where it's trying to get to; it can end up going round in circles!
 * If a boat is too slow, it can struggle against strong water currents (the grey arrows you see in water info view; yes, the boat simulation is affected by them!).
+
+But it can affect other vehicles too, for example [Issue #1115](https://github.com/CitiesSkylinesMods/TMPE/issues/1115): Industry & Commercial vehicles getting stuck at every industrial & commercial area.
 
 Please note that TM:PE also affects vehicle speeds, mostly for road vehicles, in numerous ways:
 
