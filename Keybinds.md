@@ -50,3 +50,7 @@ If you use the [More Shortcuts](https://steamcommunity.com/sharedfiles/filedetai
 [[Toolbar]]:
 
 * [[Hints Panel]]
+
+[Issue Tracker](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues):
+
+* <a href="https://github.com/CitiesSkylinesMods/TMPE/labels/SETTINGS"><img src="https://img.shields.io/github/issues/CitiesSkylinesMods/TMPE/SETTINGS?label=SETTINGS&logo=github" /></a>
