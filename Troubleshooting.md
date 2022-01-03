@@ -104,6 +104,7 @@ We have replicated the following bugs and have temporary workarounds:
 * [[Cims stuck at crosswalks]]
 * [[How do I turn off dummy traffic]] -- the 'fake' traffic that just drives in and out of city
 * [[Industry and Commercial vehicles not working]]
+* [[Industry resources collection and delivery issues]]
 * [[Intercity buses not working]]
 * [[Floating vehicles]]
 * [[Outside connections not working]]
@@ -151,6 +152,5 @@ These issues should now be fixed (if not, let us know):
 * [[Traffic lights turning white]] - BP fixed the "More Flags" mod in August 2019
 * [[Mod options screen not showing properly]]
 * [[Options screen showing wrong options for selected mod]]
-* [[Industry resources collection and delivery issues]]
 * [#259](https://github.com/CitiesSkylinesMods/TMPE/issues/259): "Looking for parking" infinite loop / vehicle stuck in road looking for parking
 * [#225](https://github.com/CitiesSkylinesMods/TMPE/issues/225): Lane changes at toll booths
