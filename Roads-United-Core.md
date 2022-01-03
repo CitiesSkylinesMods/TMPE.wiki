@@ -1,4 +1,8 @@
+> Verified: January 2022
+
 ## Overview
+
+> This article is just some general information for users who experience problems with Roads United mods/assets which are external to TM:PE.
 
 Roads United Core mods allow you to retexture your roads by applying road themes.
 
@@ -14,6 +18,8 @@ There are two "Core" mods available:
 Only one of those mods should be used at a time. If you have both subscribed they will conflict and cause problems.
 
 ### Incompatible mods
+
+> We strongly recommend using [Compatibility Report](https://steamcommunity.com/sharedfiles/filedetails/?id=2633433869) mod as it helps identify incompatibility problems and suggests solutions.
 
 The Core mods _will break_ if you have any of the following mods subscribed:
 
