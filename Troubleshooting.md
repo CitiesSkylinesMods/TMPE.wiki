@@ -37,6 +37,8 @@ We have replicated the following bugs and have temporary workarounds:
 * [[How to remove ghost nodes and broken nodes]]
 * [[How to move the game to a different disk drive]]
 
+> Where did "Error Messages" section go? I've moved it to bottom of page as none of those errors are caused by TM:PE.
+
 ## Content manager / Mod options / Settings
 
 * [[TMPE mod options lost]] (or not saving/loading) in the mod options screen
@@ -44,41 +46,6 @@ We have replicated the following bugs and have temporary workarounds:
 * [[No Enable button in Content Manager]]
 * [[Mods missing in Content Manager]] (also applicable to assets)
 * [[Road and Rail customisations lost]] (lane arrows, traffic lights, restrictions, etc.)
-
-## Error messages
-
-* [[boost filesystem path]]
-* [[ArgumentException An element with the same key already exists in the dictionary]]
-* [[ArgumentNullException Argument cannot be null]]
-* **[[Could not get memory for large allocation]]** - not enough RAM or pagefile!
-* [[Could not load global config System.TypeLoadException]]
-* [[Could not load type TrafficManager.Geometry.Impl.SegmentGeometry]]
-* **[[Could not load type TrafficManager.Traffic.Data.VehicleState]]**
-* [[Exception BuildingInfo ..._Data failed]] - and also `Custom Assets: ..._Data: NetInfo missing`
-* [[FileNotFoundException Could not load file or assembly 'TrafficManager']]
-* [[FormatException Invalid Image Format]]
-* [[GetColors() format not supported System.NotImplementedException]]
-* [[InitD3D11RenderColorSurface]] (VR Device)
-* [[Invalid list detected]]
-* [[KeyNotFoundException The given key was not present in the dictionary]]
-* **[[Object reference not set to an instance of an object]]**
-    * Sometimes it might say `NullReferenceException` (same error, just logged differently)
-    * See also: [[Ploppable RICO errors]]
-* **[[Simulation error Array index is out of range]]**
-* [[Simulation error Cannot cast from source type to destination type]]
-* [[Simulation error Division by zero]]
-* [[Simulation error EndDeserialize(GameAreaManager) tag mismatch]]
-* [[Simulation error Object reference not set]] (`RoadBaseAI.CanEnableTrafficLights`)
-* [[Simulation failed Deserialisation tag mismatch]]
-* [[System.ArgumentNullException '' with 1 arguments]]
-* [[System.IO.IOException]] which might be shown as:
-    * `System.IO.IOException: Sharing violation`
-    * `System.Reflection.TargetInvocationException`
-* [[System.IO.IOException Win32 IO returned 112]]
-    * On screen, you might see something like `The Mod ... [.dll files] has caused an error`
-* [[System.StackOverflowException]] (also sometimes without the `System.` bit)
-* [[System.Reflection.TargetInvocationException TMPE.log is denined]] - or any other `TMPE.log` error
-* [[The class PropVehCount.PropVehCount could not be loaded]]
 
 ## Public transport, and Cargo trains
 
@@ -141,10 +108,6 @@ We have replicated the following bugs and have temporary workarounds:
 * [[Road names distorted]]
 * [[TMPE overlays not showing]]
 
-## Miscellaneous Log File Stuff
-
-* `Look rotation viewing vector is zero` - seems to be triggered by Vehicle Effects mod, doesn't seem to cause any issues but might impair performance due to log file spamming while in-game.
-
 ## Recently Fixed Bugs
 
 These issues should now be fixed (if not, let us know):
@@ -154,3 +117,41 @@ These issues should now be fixed (if not, let us know):
 * [[Options screen showing wrong options for selected mod]]
 * [#259](https://github.com/CitiesSkylinesMods/TMPE/issues/259): "Looking for parking" infinite loop / vehicle stuck in road looking for parking
 * [#225](https://github.com/CitiesSkylinesMods/TMPE/issues/225): Lane changes at toll booths - fixed in TM:PE v10.21
+
+## Error messages
+
+None of these are caused by TM:PE but we list them here as it's useful resource for anyone ecountering them.
+
+* [[boost filesystem path]]
+* [[ArgumentException An element with the same key already exists in the dictionary]]
+* [[ArgumentNullException Argument cannot be null]]
+* **[[Could not get memory for large allocation]]** - not enough RAM or pagefile!
+* [[Could not load global config System.TypeLoadException]]
+* [[Could not load type TrafficManager.Geometry.Impl.SegmentGeometry]]
+* **[[Could not load type TrafficManager.Traffic.Data.VehicleState]]**
+* [[Exception BuildingInfo ..._Data failed]] - and also `Custom Assets: ..._Data: NetInfo missing`
+* [[FileNotFoundException Could not load file or assembly 'TrafficManager']]
+* [[FormatException Invalid Image Format]]
+* [[GetColors() format not supported System.NotImplementedException]]
+* [[InitD3D11RenderColorSurface]] (VR Device)
+* [[Invalid list detected]]
+* [[KeyNotFoundException The given key was not present in the dictionary]]
+* **[[Object reference not set to an instance of an object]]**
+    * Sometimes it might say `NullReferenceException` (same error, just logged differently)
+    * See also: [[Ploppable RICO errors]]
+* **[[Simulation error Array index is out of range]]**
+* [[Simulation error Cannot cast from source type to destination type]]
+* [[Simulation error Division by zero]]
+* [[Simulation error EndDeserialize(GameAreaManager) tag mismatch]]
+* [[Simulation error Object reference not set]] (`RoadBaseAI.CanEnableTrafficLights`)
+* [[Simulation failed Deserialisation tag mismatch]]
+* [[System.ArgumentNullException '' with 1 arguments]]
+* [[System.IO.IOException]] which might be shown as:
+    * `System.IO.IOException: Sharing violation`
+    * `System.Reflection.TargetInvocationException`
+* [[System.IO.IOException Win32 IO returned 112]]
+    * On screen, you might see something like `The Mod ... [.dll files] has caused an error`
+* [[System.StackOverflowException]] (also sometimes without the `System.` bit)
+* [[System.Reflection.TargetInvocationException TMPE.log is denined]] - or any other `TMPE.log` error
+* [[The class PropVehCount.PropVehCount could not be loaded]]
+* `Look rotation viewing vector is zero` - triggered by Vehicle Effects mod? Causes in-game lag due to log file spamming during gameplay.
