@@ -1,4 +1,4 @@
-> Verified: February 2020 - TM:PE 11.0
+> Verified: January 2021 - TM:PE 11.5.2 / TM:PE 11.6
 
 ## Overview
 
@@ -102,6 +102,9 @@ If you have enabled **Enable highway-specific lane merging/splitting rules** in 
 
 #### Does it affect frame rate or cause lag?
 > Not really. The game already has to route through junctions, we just change the possible routes. However, if you go crazy with the tool you could force vehicles to take longer routes, which means more work for the pathfinder.
+
+#### When I load my city, my lane connector customisations are gone
+> Try unpausing the game. See [[Lane arrow and connector not loading]] for details.
 
 #### Can I allow buses to ignore lane connections to avoid them taking detours?
 > No. Unlike [[Lane Arrows]], the lane connectors are very strict and must be obeyed by all buses.
