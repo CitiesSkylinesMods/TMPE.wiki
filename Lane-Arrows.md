@@ -104,7 +104,10 @@ You could think of this as an arc drawn around the edge of the junction, and dep
 > * Enable **Evacuation busses may ignore traffic rules** for emergency evacuation buses
 
 #### Painted road arrows are not reflecting my changes
-> The arrows painted on the road surface are determined by the road asset, not TM:PE. Some roads have missing arrows, or don't show arrows at all.
+> The arrows painted on the road surface are determined by the road asset, not TM:PE. Some roads have missing arrows, or don't show arrows at all, or show incorrect arrows (particularly if the asset was designed for traffic driving on the other side of the road).
+
+#### When I load my city, my lane arrow customisations are gone
+> Try unpausing the game. See [[Lane arrow and connector not loading]] for details.
 
 #### Can I customise the painted road arrows?
 > Yes, use [BOB, the Tree and Prop Replacer](https://steamcommunity.com/sharedfiles/filedetails/?id=2197863850) mod (or similar):
