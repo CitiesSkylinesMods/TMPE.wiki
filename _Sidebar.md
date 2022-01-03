@@ -8,6 +8,10 @@
     * [[Incompatible mods]]
     * [[Supported Networks]]
     * [[Languages]]
+
+</details>
+<details><summary>Troubleshooting / Bugs (click to open)</summary>
+
 * [[Troubleshooting]]
     * **[[Report a Bug]]**
     * [Share Savegame](./Share-your-Savegame-on-Steam)
