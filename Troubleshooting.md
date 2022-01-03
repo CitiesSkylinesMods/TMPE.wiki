@@ -24,6 +24,7 @@ We have replicated the following bugs and have temporary workarounds:
 ## General
 
 * [[How to remove workshop networks]] -- Roads, tracks, MOM, NExt2, etc.
+    * [RON - Replace Our Networks](https://steamcommunity.com/sharedfiles/filedetails/?id=2405917899) mod is highly recommended
 * Mods:
     * [[Incompatible Mods]] (mods that are incompatible with TM:PE)
     * [Online list of game breaking mods](https://docs.google.com/spreadsheets/d/1mVFkj_7ij4FLzKs2QJaONNmb9Z-SRqUeG6xFGqEX1ew/htmlview)
@@ -102,6 +103,7 @@ We have replicated the following bugs and have temporary workarounds:
 
 * [[Cims stuck at crosswalks]]
 * [[How do I turn off dummy traffic]] -- the 'fake' traffic that just drives in and out of city
+* [[Industry and Commercial vehicles not working]]
 * [[Intercity buses not working]]
 * [[Floating vehicles]]
 * [[Outside connections not working]]
