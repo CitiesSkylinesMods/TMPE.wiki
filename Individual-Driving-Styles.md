@@ -1,3 +1,5 @@
+> Verified: January 2022 - TM:PE 11.5.2 / TM:PE 11.6
+
 > In TM:PE v10.20 and earlier, this feature was called **Realistic speeds**. In TM:PE v10.21 it was renamed to **Individual Driving Styles** due to additional features being added.
 
 Use this feature to give each cim their own unique driving style.
@@ -8,16 +10,14 @@ In the vanilla game, the only difference between drivers is the vehicle asset th
 
 To make traffic more realistic, TM:PE can give each cim their own unique driving style. It determines:
 
-* Their driving speed preferences
-* Their lane changing habits
+* Their driving speed preferences (above/below speed limit)
+* Their lane changing habits (frequent/rare lane changes)
 
-## Activate
+## Usage
 
 Enable the **Individual driving styles** option in [[Gameplay]] [[settings]].
 
-## Customisation
-
-Once activated, the feature is automatically applied to all drivers.
+Once activated, the feature is automatically applied to all drivers. The feature can be disabled at any time by turning off the option in Gameplay settings.
 
 For even more realism, you could also activate the following options:
 
@@ -25,31 +25,27 @@ For even more realism, you could also activate the following options:
 * [[Road Conditions]]
 * [[Dynamic Lane Selection]]
 
-## Deactivate
-
-The feature can be disabled at any time by turning off the option in Gameplay settings.
-
 ## Notes
 
 When the feature is activated, each cim is given a unique 'pseudo-random seed' which will determine their driving speeds and lane changing habits.
 
 #### Lane changes
 
-The driving style of a cim determines when and where they will make lane changes. It can greatly reduce the amount of "single lane bunching", particularly near junctions.
+The driving style of a cim determines when and where they will make lane changes. It helps reduce "single lane bunching", particularly near junctions ([[Dedicated Turning Lanes]] also help with that).
 
-The effect is applied in the pathfinder and, if activated, the [[Advanced Vehicle AI]] - specifically its [[Dynamic Lane Selection]] (DLS) feature. DLS greatly reduces lane bunching along long stretches of road, however it adds extra workload to the CPU which might be problematic on slower computers.
+The effect is applied in the pathfinder and, if activated, the [[Advanced Vehicle AI]] - specifically its [[Dynamic Lane Selection]] (DLS) feature. DLS further reduces lane bunching along long stretches of road, however it adds extra workload to the CPU which might be problematic on older computers.
 
 #### Driving speed
 
 The speed a cim drives at is determined by several factors. It can be summarised as: Maximum speed modified by individual driving style. The effect of the individual driving style is dependent on the category of vehicle being driven.
 
-This means that if two cims were to drive the same vehicle asset, on the same road, in the same driving conditions, they would both drive at different speeds.
+This means that if two cims were to drive the same vehicle asset, on the same road, in the same [[Road Conditions]], they would both drive at different speeds.
 
 #### Maximum speeds
 
 Maximum vehicle speeds are determined by roads and vehicles:
 
-* Roads: [[Speed limits]] and, if activated, [[Road conditions]]
+* Roads: [[Speed limits]] and, if activated, the [[Road conditions]]
     * [[Reckless drivers]] ignore speed limits
 * Vehicles: Maximum speed defined by the vehicle asset
     * [Advanced Vehicle Options](https://steamcommunity.com/sharedfiles/filedetails/?id=1548831935) mod can be used to view/alter the vehicle speed
@@ -82,4 +78,20 @@ Note: Emergency vehicles will behave like reckless drivers when they are respond
 > * Helicopters (police, fire, ambulance, disaster recovery)
 > * Meteors (requires [Natural Disasters DLC](https://store.steampowered.com/app/515191/Cities_Skylines__Natural_Disasters/?curator_clanid=6625556))
 > * Tornados (requires [Natural Disasters DLC](https://store.steampowered.com/app/515191/Cities_Skylines__Natural_Disasters/?curator_clanid=6625556))
-> * Space Ships
+> * Space Ships (eg. ChirpX)
+
+## See also
+
+[[Settings]]:
+
+* [[Gameplay]]
+
+[[Toolbar]]:
+
+* [[Speed Limits]]
+
+Guides:
+
+* [[Reckless Drivers]]
+* [[Road Conditions]]
+* [[Dynamic Lane Selection]]
