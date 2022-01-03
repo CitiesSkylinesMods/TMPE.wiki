@@ -153,4 +153,4 @@ These issues should now be fixed (if not, let us know):
 * [[Mod options screen not showing properly]]
 * [[Options screen showing wrong options for selected mod]]
 * [#259](https://github.com/CitiesSkylinesMods/TMPE/issues/259): "Looking for parking" infinite loop / vehicle stuck in road looking for parking
-* [#225](https://github.com/CitiesSkylinesMods/TMPE/issues/225): Lane changes at toll booths
+* [#225](https://github.com/CitiesSkylinesMods/TMPE/issues/225): Lane changes at toll booths - fixed in TM:PE v10.21
