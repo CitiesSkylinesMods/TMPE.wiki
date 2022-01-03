@@ -122,7 +122,7 @@ We have replicated the following bugs and have temporary workarounds:
 * [[Lane arrow and connector not loading]]
 * [[Road LODs look ugly or glitching]] - can also cause massive "terrain spikes" on the map
 * [[Road texture flickers, or terrain showing through roads]] - also applies to paths, tracks, etc.
-* [[Roads United Core]]
+* [[Roads United Core]] - can break toll roads
 * [[Section of road becomes blue void]] - often happens after renaming a road / changing route
 * [[Toll Booths not working]]
 * [[Traffic on highways not behaving properly]]
