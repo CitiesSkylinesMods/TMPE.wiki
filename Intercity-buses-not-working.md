@@ -1,4 +1,6 @@
-## Symptom 
+> Verified: January 2022 - TM:PE 11.5.2 / 11.6
+
+## Symptom
 
 Intercity buses were introduced with the Sunset Harbor update, but some users report:
 
