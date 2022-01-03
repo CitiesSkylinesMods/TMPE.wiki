@@ -70,3 +70,7 @@ Use these settings to enable or disable TM:PE features that appear on the main [
 [TM:PE v10.x Wiki](https://tmpe.viathinksoft.com/wiki):
 
 * [Maintenance options](https://tmpe.viathinksoft.com/wiki/index.php?title=Options#Maintenance)
+
+[Issue Tracker](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues):
+
+* <a href="https://github.com/CitiesSkylinesMods/TMPE/labels/SETTINGS"><img src="https://img.shields.io/github/issues/CitiesSkylinesMods/TMPE/SETTINGS?label=SETTINGS&logo=github" /></a>
