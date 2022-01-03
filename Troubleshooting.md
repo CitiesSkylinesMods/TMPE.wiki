@@ -16,7 +16,8 @@ We have replicated the following bugs and have temporary workarounds:
 * [#817](https://github.com/CitiesSkylinesMods/TMPE/issues/817) (Linux/Mac): Game crashes while loading, or stuck on pause after loading.
     * Fixed in TM:PE 11.6 which will be released soon; until then use the [11.6 TEST mod](https://steamcommunity.com/sharedfiles/filedetails/?id=2489276785) in Steam workshop.
 * [#244](https://github.com/CitiesSkylinesMods/TMPE/issues/244): Changing roads (adding junctions, upgrading, etc) breaks nearby transport routes.
-    * Caused by Network Extensions 2 (NExt2); there is now a full "normal road asset" alternative to NExt2 - see [[How to remove workshop networks]] for details on replacing your NExt2 roads with normal assets.
+    * Caused by Network Extensions 2 (NExt2)
+    * How to fix - replace NExt2 roads with normal road asset replicas: [[How to remove workshop networks]]
 
 > Tip: Our feature documentaion pages often have an "Issues" link at the bottom which will display currently known problems and ideas for that feature.
 
@@ -85,10 +86,11 @@ We have replicated the following bugs and have temporary workarounds:
 * [[Busses not spawning from depots]] -- may also be applicable for tracked vehicles
 * [[Cims not using public transport]]
 * [[Cims wait for taxi in middle of road]]
-* [[Train network clogged with near-empty cargo trains]]
-* [[Regional passenger trains not visiting city]]
+* [[Intercity busses not spawning]]
 * [Problems routing tracked vehicles](./Tracked-vehicles-not-routing-or-spawning) - trains, metros, trams, monorail
+* [[Regional passenger trains not visiting city]]
 * [[Tracked vehicles not routing or spawning]] -- trains, metros, monorails, trams
+* [[Train network clogged with near-empty cargo trains]]
 * [[Transport vehicles stuck on boarding]]
 
 ## Services
@@ -98,19 +100,21 @@ We have replicated the following bugs and have temporary workarounds:
 
 ## Cims / Vehicles / Outside connections
 
+* [[Cims stuck at crosswalks]]
 * [[How do I turn off dummy traffic]] -- the 'fake' traffic that just drives in and out of city
+* [[Intercity busses not spawning]]
+* [[Floating vehicles]]
 * [[Outside connections not working]]
 * [[Population stuck at 0]]
 * [[Red cars everywhere]]
-* [[Floating vehicles]]
 * [[Vehicles not spawning]] -- industry, services, public transport
-* [[Cims stuck at crosswalks]]
 
 ## Roads & Tracks
 
 * [[Cars driving through red traffic lights]]
 * [[Change which side traffic drives on]]
 * [[Blue void showing near roads]] - also applies to paths, tracks, etc.
+* [[Bulldozing road causes vehicles to despawn nearby]]
 * [[Flickering blue road building guides]]
 * [[Flying Trees]]
 * [[Lane arrow and connector not loading]]
@@ -146,6 +150,5 @@ These issues should now be fixed (if not, let us know):
 * [[Mod options screen not showing properly]]
 * [[Options screen showing wrong options for selected mod]]
 * [[Industry resources collection and delivery issues]]
-* [[Bulldozing road causes vehicles to despawn nearby]]
 * [#259](https://github.com/CitiesSkylinesMods/TMPE/issues/259): "Looking for parking" infinite loop / vehicle stuck in road looking for parking
 * [#225](https://github.com/CitiesSkylinesMods/TMPE/issues/225): Lane changes at toll booths
