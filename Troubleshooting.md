@@ -1,6 +1,6 @@
-> Verified: November 2021 - TM:PE 11.5
+> Verified: December 2021 - TM:PE 11.5.2 / 11.6
 
-Solutions to some common problems are listed below.
+Solutions to some common problems are listed below. We strongly recommend using [Compatibility Report mod](https://steamcommunity.com/sharedfiles/filedetails/?id=2633433869) as it will help you keep all your mods up-to-date.
 
 [![Mod Checker](https://i.imgur.com/r1cot3A.png)](https://steamcommunity.com/sharedfiles/filedetails/?id=2633433869)
 
@@ -13,11 +13,12 @@ We have replicated the following bugs and have temporary workarounds:
     * How to fix - see: [[How to remove ghost nodes and broken nodes]]
 * [#273](https://github.com/CitiesSkylinesMods/TMPE/issues/273) (vanilla game bug): Tourists unable to leave via 2-way outside connections
     * Try the [Crazy Tourists Fix](https://steamcommunity.com/sharedfiles/filedetails/?id=1759269367) mod
-
-We are seeking more savegames / log files to try and replicate the following bug(s):
-
 * [#817](https://github.com/CitiesSkylinesMods/TMPE/issues/817) (Linux/Mac): Game crashes while loading, or stuck on pause after loading.
-* [#244](https://github.com/CitiesSkylinesMods/TMPE/issues/244): Changing roads (adding junctions, upgrading, etc) breaks nearby transport routes. We have some reports that Network Extensions 2 might be the cause.
+    * Fixed in TM:PE 11.6 which will be released soon; until then use the [11.6 TEST mod](https://steamcommunity.com/sharedfiles/filedetails/?id=2489276785) in Steam workshop.
+* [#244](https://github.com/CitiesSkylinesMods/TMPE/issues/244): Changing roads (adding junctions, upgrading, etc) breaks nearby transport routes.
+    * Caused by Network Extensions 2 (NExt2); there is now a full "normal road asset" alternative to NExt2 - see [[How to remove workshop networks]] for details on replacing your NExt2 roads with normal assets.
+
+> Tip: Our feature documentaion pages often have an "Issues" link at the bottom which will display currently known problems and ideas for that feature.
 
 ## General
 
@@ -112,10 +113,11 @@ We are seeking more savegames / log files to try and replicate the following bug
 * [[Blue void showing near roads]] - also applies to paths, tracks, etc.
 * [[Flickering blue road building guides]]
 * [[Flying Trees]]
-* [[Section of road becomes blue void]]
+* [[Lane arrow and connector not loading]]
 * [[Road LODs look ugly or glitching]] - can also cause massive "terrain spikes" on the map
 * [[Road texture flickers, or terrain showing through roads]] - also applies to paths, tracks, etc.
 * [[Roads United Core]]
+* [[Section of road becomes blue void]] - often happens after renaming a road / changing route
 * [[Toll Booths not working]]
 * [[Traffic on highways not behaving properly]]
 * [[Vehicles driving over medians]]
