@@ -1,4 +1,4 @@
-> Verified: December 2021 - TM:PE 11.5.2 / 11.6
+> Verified: January 2022 - TM:PE 11.5.2 / 11.6
 
 Solutions to some common problems are listed below. We strongly recommend using [Compatibility Report mod](https://steamcommunity.com/sharedfiles/filedetails/?id=2633433869) as it will help you keep all your mods up-to-date.
 
@@ -86,7 +86,7 @@ We have replicated the following bugs and have temporary workarounds:
 * [[Busses not spawning from depots]] -- may also be applicable for tracked vehicles
 * [[Cims not using public transport]]
 * [[Cims wait for taxi in middle of road]]
-* [[Intercity busses not spawning]]
+* [[Intercity busses not working]]
 * [Problems routing tracked vehicles](./Tracked-vehicles-not-routing-or-spawning) - trains, metros, trams, monorail
 * [[Regional passenger trains not visiting city]]
 * [[Tracked vehicles not routing or spawning]] -- trains, metros, monorails, trams
