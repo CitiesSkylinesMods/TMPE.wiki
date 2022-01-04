@@ -1,5 +1,4 @@
-> Article verified: January 2020  
-> **This article needs updating. New version of "Broken Nodes Detector" mod is much better at detecting and removing ghost nodes and several related problems.**
+> Verified: January 2022
 
 > This is one cause of the [[Simulation error Array index is out of range]] error.
 
@@ -35,14 +34,10 @@ As long as the ghost node exists, you will likely get array index errors as the 
 
 ## Solution
 
-* If you haven't already done so, install **Move It** mod:
-    * Exit game to desktop
-    * Subscribe [**Move It!**](https://steamcommunity.com/sharedfiles/filedetails/?id=1619685021) mod
-    * Relaunch the game and enable Move It (Content Manager > Mods > Move It! > Enable)
-    * Reload your save
-* From **Pause Menu** in-game, choose **Options**
-* Select **Move It** in the sidebar, then click the **Remove ghost nodes** button
-    * You will need to scroll down through the options to see the button ![Move It button](https://i.imgur.com/uQ9A1Uh.png)
+1. Subscribe and enable [Broken Nodes Detector](https://steamcommunity.com/sharedfiles/filedetails/?id=1777173984) mod.
+2. Load your save
+3. Open Broken Nodes Detector window with `Ctrl+0` (zero)
+4. Run the various tests to detect and resolve issues.
 
 That should clear away any ghost nodes.
 
