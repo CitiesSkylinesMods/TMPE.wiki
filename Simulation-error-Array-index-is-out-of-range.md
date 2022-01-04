@@ -1,4 +1,4 @@
-> Verified: November 2021 - TM:PE 11.5
+> Verified: January 2022 - TM:PE 11.5.2 / TM:PE 11.6
 >  
 > **Notes:**
 > * If the error is `IndexOutOfRangeException: Array index is out of range`, it might be caused by [[Broken road assets]] (see that link for solutions).
@@ -122,7 +122,8 @@ In some cases it might only work once, but the error will come back on the next 
 
 * Please post details of your error on the workshop page of the mod or asset causing the problem
 * You can often get help on the official [Cities: Skylines Discord server](https://discordapp.com/channels/263634513861541888/513313798875119657).
-* If you use **More Vehicles mod** please note that lots of other mods aren't compatible as they generally hard-code the vehicle limit. TM:PE versions 10.21.1, 11.0 and later are all compatible with More Vehicles. The "Compatibility Report" mod will often tell you if that is the case.
+* If you use **More Vehicles mod** please note that lots of other mods aren't compatible as they generally hard-code the vehicle limit. The "Compatibility Report" mod will often tell you if that is the case.
+    * TM:PE versions 10.21.1, 11.0 and later are all compatible with More Vehicles.
 * If you think it's caused by TM:PE, please [[Report a bug]] (TM:PE users only, please - we can't help debug other mods, sorry) and we'll investigate.
 
 Other problems? See: [[Troubleshooting]]
