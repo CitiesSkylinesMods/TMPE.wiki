@@ -35,9 +35,12 @@ There are no further customisations required. After the feature is enabled, the 
 
 # See Also
 
-* [[Vehicle Restriction Aggression]]
+Guides:
+
+* [[Individual Driving Styles]] (formerly called "Realistic Speeds")
 * [[Flexible Bus Routing]]
 * [[Evacuation Bus Rules]]
 * [[Highway Junction Rules]]
 * [[Realistic Speeds]]
 * [[Road Conditions]]
+* [[Vehicle Restriction Aggression]]
