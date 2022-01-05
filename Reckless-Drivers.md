@@ -37,10 +37,9 @@ There are no further customisations required. After the feature is enabled, the 
 
 Guides:
 
-* [[Individual Driving Styles]] (formerly called "Realistic Speeds")
-* [[Flexible Bus Routing]]
 * [[Evacuation Bus Rules]]
+* [[Flexible Bus Routing]]
 * [[Highway Junction Rules]]
-* [[Realistic Speeds]]
+* [[Individual Driving Styles]] (formerly called "Realistic Speeds")
 * [[Road Conditions]]
 * [[Vehicle Restriction Aggression]]
