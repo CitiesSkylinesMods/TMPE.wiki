@@ -99,7 +99,7 @@ Most policies can be overriden for individual lanes, junctions and roads using t
 
 * Normally **transition nodes** will get two pedestrian crossings, one for each segment
 * If enabled, this option removes the crossing from the larger road
-* If both roads at the same size... ?
+* If both roads at the same size neither crossing is removed
 
 ### In Case of Emergency
 
