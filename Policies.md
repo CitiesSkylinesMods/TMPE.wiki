@@ -1,4 +1,4 @@
-> Verified: December 2021 - TM:PE 11.5.2 STABLE / 11.6.1 TEST
+> Verified: Janyary 2022 - TM:PE 11.5.2 STABLE / 11.6.1 TEST
 
 [[Settings]]: [[General]] | [[Gameplay]] | **Policies** | [[Overlays]] | [[Maintenance]] | [[Keybinds]]
 
