@@ -63,6 +63,7 @@ We have replicated the following bugs and have temporary workarounds:
 
 ## Services
 
+* [[Vehicle Count Flickering Between 1 and 0]] -- most commonly seen on service buildings, but can also affect industries, etc.
 * [[Hearses not Spawning]] - dead people not being collected
 * [[Helicopters and trucks from wrong depots]] - eg. fire helicopter spawns from a road-based fire station, or trucks spawning from helipads
 
