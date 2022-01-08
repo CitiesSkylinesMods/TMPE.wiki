@@ -1,11 +1,11 @@
-> Verified: November 2021
+> Verified: January 2022
 
 # Symptoms
 
 Any of the following:
 
 * Outside traffic not spawning at highway outside connections
-* Vehicle count on building info panel flickers between 0 and 1
+* [[Vehicle Count Flickering Between 1 and 0]] on building info panels
 * Vehicles spawn, but quickly disappear (despawn)
 * One or more buildings never spawn vehicles
 * Buildings spawn only a few vehicles, but never reach their full capacity
@@ -43,12 +43,13 @@ There are many possible causes for this, including:
 
 ### Still not working? Check vehicle and citizen limits:
 
-Install the **[Watch It](https://steamcommunity.com/sharedfiles/filedetails/?id=1643902284)** mod, enable the limits display in its settings. Then, in-game, click the limits button to show all the game limits. In particular, the vehicle and citizen limits can stop vehicles spawning.
-
-> **Note:** Don't use [Show Limits](https://steamcommunity.com/sharedfiles/filedetails/?id=494094728) or [Show More Limits](https://steamcommunity.com/sharedfiles/filedetails/?id=531738447) mods; they are older and do not list all game limits.
+Install a mod that lists game limits and check Vehicle, Citizen, and Path limits:
+    * [Watch It](https://steamcommunity.com/sharedfiles/filedetails/?id=1643902284) - enable it's "Game Limits" option then click the button on its toolbar to show the game limits screen
+    * [Extended Managers Library](https://steamcommunity.com/sharedfiles/filedetails/?id=2696146165) - press `Ctrl`+`L` in-game to show its limits panel
+    * **Note:** Don't use [Show Limits](https://steamcommunity.com/sharedfiles/filedetails/?id=494094728) or [Show More Limits](https://steamcommunity.com/sharedfiles/filedetails/?id=531738447) mods; they are older and do not list all game limits.
 
 * **Vehicle limit reached?**
-    * TM:PE users: Use the **[[Clear Traffic]]** tool, and also the **Despawn... buttons** found in **[[Maintenance]]** settings. This will eradicate any "stuck vehicles".
+    * TM:PE users: Use the [[Clear Traffic]] tool, and also the **Despawn... buttons** found in [[Maintenance]] [[settings]]. This will eradicate any "stuck vehicles".
     * Use [Rebalanced Industries](https://steamcommunity.com/sharedfiles/filedetails/?id=1562650024) mod to reduce amount of industry traffic, especially in farms and forestry areas.
     * Use [Optimised Outside Connections](https://steamcommunity.com/sharedfiles/filedetails/?id=1721492498) mod to ensure cargo vehicles are more fully filled with cargo.
     * Use [Advanced Vehicle Options](https://steamcommunity.com/sharedfiles/filedetails/?id=1548831935) to increase capacity of vehicles. Don't go crazy - AIs get confused if the capacity is too big (see: [[Vanilla Capacities]]).
@@ -162,6 +163,7 @@ There's also some information in [this Steam discussion](https://steamcommunity.
 
 If not, do any of the following apply?
 
+* [[Vehicle Count Flickering Between 1 and 0]]
 * [[Outside connections not working]]
 * [[Hearses not spawning]]
 * [[Busses not spawning from depots]]
