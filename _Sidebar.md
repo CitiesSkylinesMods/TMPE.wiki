@@ -4,19 +4,19 @@
 
 * [Feature Summary](./Home)
 * [[Installation]]
-    * [[Unified UI]]
-    * [[Incompatible mods]]
-    * [[Supported Networks]]
-    * [[Languages]]
+* [[Unified UI]]
+* [[Incompatible mods]]
+* [[Supported Networks]]
+* [[Languages]]
 
 </details>
 <details><summary>Troubleshooting / Bugs (click to open)</summary>
 
 * [[Troubleshooting]]
-    * **[[Report a Bug]]**
-    * [Share Savegame](./Share-your-Savegame-on-Steam)
-    * [Share Screenshot](./Share-screenshots)
-    * [Share Log file](./Share-your-Cities-Skylines-log-file)
+* **[[Report a Bug]]**
+* [Share Savegame](./Share-your-Savegame-on-Steam)
+* [Share Screenshot](./Share-screenshots)
+* [Share Log file](./Share-your-Cities-Skylines-log-file)
 
 </details>
 
