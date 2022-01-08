@@ -1,10 +1,10 @@
-> Verified: February 2020 - TM:PE 11.0
+> Verified: January 2022 - TM:PE 11.5.2 / TM:PE 11.6
 
 ## Overview
 
 This guide explains how to fix two node-related problems which can adversely affect vehicles, pathfinding and mods.
 
-## Ghost Nodes
+### Ghost Nodes
 
 > This issue is usually caused by bugs in anarchy mods; luckily it is trivial to fix!
 
@@ -12,7 +12,7 @@ Ghost nodes are a rare issue that might cause [[Simulation error Array index is 
 
 For more details, see: [[Array Index - Symptom 9]]
 
-## Broken Nodes
+### Broken Nodes
 
 > This is a [bug in vanilla game](https://forum.paradoxplaza.com/forum/index.php?threads/cities-skylines-steam-vibrating-node-replicable-bug.1187861/) which we have made Paradox and CO aware of.
 
