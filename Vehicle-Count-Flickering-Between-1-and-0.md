@@ -35,4 +35,4 @@ If not, try these guides:
 * [[Hearses not spawning]]
 * [[Vehicles not spawning]]
 
-Other issues? See: [[Troubleshooting Guide]]
+Other issues? See: [[Troubleshooting]]
