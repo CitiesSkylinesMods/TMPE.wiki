@@ -1,3 +1,5 @@
+> Verified: January 2022 - TM:PE 11.5.2 / TM:PE 11.6
+
 ## Overview
 
 The **Traffic Routes** info view allows you to examine active transport routes in your city.
@@ -10,9 +12,10 @@ With the info view active, you can click any of the following to see associated 
     * Shows all vehicle routes that will drive over the selected segment
 * Vehicles of any kind
     * Shows where the vehicle is going to
-    * You can use [Snooper](https://steamcommunity.com/sharedfiles/filedetails/?id=1435741602) mod to show where vehicle came from (on its info panel)
 * Pedestrians and cyclists
     * Works the same way as vehicles (see above)
+
+> Selecting any road in this view activates [[Adjust Roads]] panel which provides bulk applicators for [[High Priority Roads]] and [[Roundabout Policies]].
 
 ## Real Time mod
 
@@ -42,5 +45,5 @@ Info Views:
 
 Mods:
 
-* [Real Time](https://steamcommunity.com/sharedfiles/filedetails/?id=1420955187) - creates more realistic daily routines for your city and cims
-* [Snooper](https://steamcommunity.com/sharedfiles/filedetails/?id=1435741602) - provides more detailed info panels for vehicles and cims
+* [Real Time](https://steamcommunity.com/sharedfiles/filedetails/?id=1420955187) - realistic daily routines for your city and cims
+* [Snooper](https://steamcommunity.com/sharedfiles/filedetails/?id=1435741602) - detailed info panels for vehicles and cims
