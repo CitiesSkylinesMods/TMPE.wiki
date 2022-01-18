@@ -41,9 +41,9 @@ The game log is called **`Player.log`** and can be found at:
 
 #### Custom log file location
 
-> Note: Only tested on Windows, might not work on Linux/Mac?
+The location of the log file can be changed with the `-LogFile` [launch option](https://steamcommunity.com/sharedfiles/filedetails/?id=466981085) (standard Unity feature).
 
-As of TM:PE 11.6.2 we check for the `-LogFile` command line parameter. If specified, it overrides where the Unity log file goes, and the `TMPE.log` will be also placed in the same folder. For details see [PR #1151](https://github.com/CitiesSkylinesMods/TMPE/pull/1151).
+> The `TMPE.log` will be also placed in the same folder. For details see [PR #1151](https://github.com/CitiesSkylinesMods/TMPE/pull/1151).
 
 ## Obtaining list of mods
 
