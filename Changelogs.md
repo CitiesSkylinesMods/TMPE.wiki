@@ -45,10 +45,7 @@ The page also contains release notes for the most recent `STABLE` and `TEST` rel
 
 > This is a recently introduced feature and is subject to ongoing change, eg. see [Issue #1288](https://github.com/CitiesSkylinesMods/TMPE/issues/1288).
 
-A curated changelog is displayed in-game whenever the mod is updated. The details are currently pulled from two `.txt` resources in the `TLM/TLM/Resources` folder:
-
-* `whats_new_development.txt` - this is shown for `DEBUG`|`TEST` builds
-* `whats_new_stable.txt` - this is shown for `STABLE`|`RELEASE` builds.
+A curated changelog is displayed in-game whenever the mod is updated. The details are pulled from the `whats_new.txt` resource in the `TLM/TLM/Resources` folder.
 
 Each release has a `[Version] ... [/Version]` block in the file, for example:
 
@@ -58,6 +55,7 @@ Each release has a `[Version] ... [/Version]` block in the file, for example:
 [Link] tmpe-v1161-test-14102021
 [Fixed] Cannot setup timed traffic lights on monorail nodes #1160
 [Updated] Performance, memory efficiency #1161 #1162 #1164 #1165 (thanks Egi)
+[Updated] ...
 [/Version]
 ```
 
@@ -65,6 +63,8 @@ The tags are:
 
 * `[Version]` - postfix the mod version number (see above for example)
     * This appears in purple panel in the UI
+* `[Stable]` - this keyword indicates a version has been released to STABLE workshop page
+    * In STABLE releases, only the `[Stable]` versions are displayed (others hidden)
 * `[Released]` - postfix the release date (month day year)
     * This appears next to the version number in the UI
 * `[Link]` (optional) - the anchor link (excluding `#`) for the `CHANGELOG.md` file as discussed earlier on this page
