@@ -1,4 +1,4 @@
-> Verified: November 2021 - TM:PE 11.5
+> Verified: January 2022 - TM:PE 11.5.2 / TM:PE 11.6.2
 
 ## Overview
 
@@ -32,8 +32,7 @@ Then right-click `Cities` and choose **Show Package Options** (Yosemite users: C
 
 > Note: Only tested on Windows, might not work on Linux/Mac?
 
-As of TM:PE 11.6.2 we check for the `-LogFile` command line parameter. If specified, it overrides where the Unity log file goes, and the `TMPE.log` will be also placed in the same folder. For details see [PR #1151](https://github.com/CitiesSkylinesMods/TMPE/pull/1151).
-
+As of TM:PE 11.6.2 we check for the `-LogFile` command line parameter. If specified, `TMPE.log` will be placed in the specified folder. For details see [PR #1151](https://github.com/CitiesSkylinesMods/TMPE/pull/1151).
 
 ## Sharing
 
@@ -59,3 +58,5 @@ If another mod conflicts with TM:PE, details will appear in the `TMPE.log`. You'
 ```
 
 In the example above, another mod has altered the `ResidentAI.GetVehicleInfo` and `TouristAI.GetVehicleInfo` methods in such a way that TM:PE wasn't able to apply its own alterations to those methods.
+
+We also highly recommend using the [Compatibility Report](https://steamcommunity.com/sharedfiles/filedetails/?id=2633433869) mod which scans all your mods and identifies any that are outdated/incompatible.
