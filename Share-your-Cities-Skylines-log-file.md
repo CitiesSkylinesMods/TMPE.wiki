@@ -1,4 +1,4 @@
-> Article verified: August 2019
+> Verified: January 2022 - TM:PE 11.5.2 / TM:PE 11.6
 
 ## Why we need the log file
 
