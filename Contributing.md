@@ -52,6 +52,6 @@
 ### Release process
 
 * [[Milestone]]
-* [[Readme and Changelog]]
+* [[Changelogs]]
 * [[Release Binaries]]
 * [[Steam Workshop]]
