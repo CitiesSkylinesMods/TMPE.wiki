@@ -85,7 +85,7 @@ Camera / Overlays:
 
 While the **Adjust Roads** panel is open, multiple TM:PE [[Overlays]] will be visible, such as speed limits, lane connectors, and priority signs. To reduce clutter, these overlays only show where changes have been made:
 
-(todo: image)
+![Overlays](https://user-images.githubusercontent.com/1386719/150238814-172b89e6-ac62-45aa-8ac1-aa99e9427848.jpg)
 
 To see overlays for more distant roads, scroll the camera towards them. Depending on camera position, you might need to zoom in a little.
 
