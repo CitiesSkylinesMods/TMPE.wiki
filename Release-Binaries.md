@@ -31,7 +31,8 @@ Test in game, in particular the `What's New` panel should popup. Check the [`TMP
 
 On the [Draft a new release](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/releases/new) screen:
 
-* **Tag** = Version number (eg. `10.20`; don't prefix with `v`)
+* **Tag** = Version number (eg. `11.6.4.0`; don't prefix with `v`)
+    * If it's a hotfix, you can postfix the verison with something like `-hotfix-1` etc.
 * **Release title** = Same as **Tag**
 * **Description** = Changelog
     * You can usually find the changelog in the description of the [Milestone](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/milestones) associated with the release
