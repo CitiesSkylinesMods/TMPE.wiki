@@ -107,6 +107,8 @@ _These settings apply during an evacuation. Fire, ambulance and police vehicles 
 
 #### Evacuation busses may ignore traffic rules
 
+> This option is only shown if you have Natural Disasters DLC.
+
 * Allows evacuation busses to ignore the rules and possibly save more people
 * For more information, see: [[Buses]]
 
