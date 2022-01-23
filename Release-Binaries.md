@@ -18,7 +18,7 @@ If the game version has changed, you'll also need to update:
     * `EXPECTED_GAME_VERSION_U` - set to value of `BuildConfig.APPLICATION_VERSION`
     * `ExpectedGameVersion` - see `CurrentGameVersion` for where to get the values
 
-## Building
+## Build & Verify
 
 Choose build config as applicable:
 
