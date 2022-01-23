@@ -17,6 +17,8 @@ If the game version has changed, you'll also need to update:
 * [`/TLM/TLM/Util/VersionUtil.cs`](https://github.com/CitiesSkylinesMods/TMPE/blob/master/TLM/TLM/Util/VersionUtil.cs)
     * `EXPECTED_GAME_VERSION_U` - set to value of `BuildConfig.APPLICATION_VERSION`
     * `ExpectedGameVersion` - see `CurrentGameVersion` for where to get the values
+* [`/README.md`](https://github.com/CitiesSkylinesMods/TMPE/blob/master/README.md)
+    * Update version in `cities: skylines` lozenge
 
 ## Build & Verify
 
