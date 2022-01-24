@@ -152,6 +152,7 @@ None of these are caused by TM:PE but we list them here as it's useful resource 
     * `System.Reflection.TargetInvocationException`
 * [[System.IO.IOException Win32 IO returned 112]]
     * On screen, you might see something like `The Mod ... [.dll files] has caused an error`
+* `System.MissingFieldException`: [[Field .PathUnit.m_vehicleTypes not found]]
 * [[System.StackOverflowException]] (also sometimes without the `System.` bit)
 * [[System.Reflection.TargetInvocationException TMPE.log is denined]] - or any other `TMPE.log` error
 * [[The class PropVehCount.PropVehCount could not be loaded]]
