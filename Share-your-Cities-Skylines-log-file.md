@@ -13,7 +13,7 @@ We always need the game log as it contains hardware details and detailed error r
 * `output_log.txt` (Windows)
 * `Player.log` (Mac / Linux)
 
-A problem with TM:PE? We _also_ need your `TMPE.log` (see [[TMPE.log]] for details).
+A problem with TM:PE? We _also_ need your `TMPE.log`, usually in same folder as game log (see [[TMPE.log]] for details).
 
 ## Log file locations
 
