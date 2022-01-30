@@ -103,6 +103,7 @@ This tool is designed to provide fine tuning of traffic restrictions, for exampl
 Remember to provide alternate routes for vehicles, otherwise they might not be able to reach their destination.
 
 * [[Reckless Drivers]] ignore vehicle restrictions
+* Emergency vehicles, when responding to an emergency (red/blue lights flashing), also ingore vehicle restrictions
 
 ### How it works
 
