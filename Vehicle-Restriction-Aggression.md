@@ -21,7 +21,10 @@ In the [[Policies]] settings, choose the desired **Vehicle Restriction Aggressio
 | High   | 1000     |
 | Strict | Infinity |
 
-> For reference, in the vanilla game, the **Old Town** policy has a penalty of 5 while the **Heavy Traffic Ban** policy has a penalty of 10.
+> For reference, in the vanilla game:
+>  
+> * **Old Town** policy has a penalty of 5
+> * **Heavy Traffic Ban** policy has a penalty of 10.
 
 For beginners, we recommend using **Low** or **Medium** level. For advanced users, we recommend using the **Medium** level, lol.
 
