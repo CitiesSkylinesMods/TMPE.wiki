@@ -21,11 +21,13 @@ In the [[Policies]] settings, choose the desired **Vehicle Restriction Aggressio
 | High   | 1000     |
 | Strict | Infinity |
 
+> For reference, in the vanilla game, the **Old Town** policy has a penalty of 5 while the **Heavy Traffic Ban** policy has a penalty of 10.
+
 For beginners, we recommend using **Low** or **Medium** level. For advanced users, we recommend using the **Medium** level, lol.
 
 ### Notes
 
-The penalty influences how likely a vehicle is to obey or disobey your vehicle restrictions. For reference, in the vanilla game, the **Old Town** policy has a penalty of 5 while the **Heavy Traffic Ban** policy has a penalty of 10.
+The penalty influences how likely a vehicle is to obey or disobey your vehicle restrictions.
 
 The **Strict** level virtually removes the restricted lanes from the road or rail network for that type of vehicle, even those driven by [[Reckless Drivers]].
 
