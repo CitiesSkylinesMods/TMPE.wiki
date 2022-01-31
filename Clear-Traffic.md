@@ -35,10 +35,10 @@ You will see a confirmation dialog asking if you are sure:
 
 ## FAQ
 
-**Does this affect frame rate or cause lag?**
+#### Does this affect frame rate or cause lag?
 > Temporarily. There might be some lag if large numbers of vehicles need to respawn (lots of work for pathfinder).
 
-**[Which vehicles are affected?](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/35)**
+#### [Which vehicles are affected?](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/35)
 > These are removed:
 > * Bicycles, busses, taxis
 > * Cars, motorcycles, vans, trucks, lorries
@@ -53,6 +53,9 @@ You will see a confirmation dialog asking if you are sure:
 > * Industry workers (eg. farmers, miners...)
 > * Service workers and animals (eg. disaster recovery teams and their dogs, firemen...)
 > * Birds, livestock (farm animals) and other wildlife (deer, dolphins...)
+
+#### Can I despawn specific categories of vehicles?
+> Yes - use the filtered `Despawn` tool in [[Maintenance]] [[settings]].
 
 ## See Also
 
