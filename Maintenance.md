@@ -56,7 +56,7 @@ Use these settings to enable or disable TM:PE features that appear on the main [
 
 * Despawn selected categories of vehicles. Select what you want to despawn, then click the `Despawn` button.
 * There is some overlap between categories; for example `Road Vehicles` includes `Service vehicles` and some `Public Transport vehicles`, etc.
-* See also: [[Clear Traffic]] and [[Disable Despawning]]
+* See also: [[Clear Traffic]] and [[Toggle Despawn]]
 
 ## FAQ
 
