@@ -24,8 +24,7 @@ Use these [[settings]] to perform some maintenance tasks, and also to enable or 
 #### Remove all existing traffic lights
 
 * Removes all traffic lights on the map
-
-> To prevent more being automatically added, _disable_ **Automatically add traffic lights if applicable** in [[Policies]]
+* To prevent more being automatically added, _disable_ **Automatically add traffic lights if applicable** in [[Policies]]
 
 #### Reload global configuration
 
@@ -41,7 +40,7 @@ Use these [[settings]] to perform some maintenance tasks, and also to enable or 
 
 Use these settings to enable or disable TM:PE features that appear on the main [[Toolbar]].
 
-> If you are struggling with low frame rate or lag, disabling unused features could help improve performance.
+> If you are struggling with low frame rate or lag, disabling unused features could help improve performance. But first, check out the [Performance Tuning Guide](https://steamcommunity.com/sharedfiles/filedetails/?id=465790009).
 
 * [[Priority signs]]
 * [[Timed traffic lights]]
@@ -55,9 +54,9 @@ Use these settings to enable or disable TM:PE features that appear on the main [
 
 > This group of options only appears in-game. It won't appear if you access the options screen from Main Menu or from within Asset Editors.
 
-These options allow you to despawn certain categories of vehicles. Select what you want to despawn, then click the `Despawn` button.
-
-Note that there is some overlap between the categories, for example `Road Vehicles` includes `Service vehicles` and some `Public Transport vehicles`, etc.
+* Despawn selected categories of vehicles. Select what you want to despawn, then click the `Despawn` button.
+* There is some overlap between categories; for example `Road Vehicles` includes `Service vehicles` and some `Public Transport vehicles`, etc.
+* See also: [[Clear Traffic]] and [[Disable Despawning]]
 
 ## FAQ
 
