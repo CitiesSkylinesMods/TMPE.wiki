@@ -1,4 +1,4 @@
-> Verified: December 2021 - TM:PE 11.5.2
+> Verified: January 2022 - TM:PE 11.6.4.4
 
 [[Settings]]: [[General]] | [[Gameplay]] | [[Policies]] | [[Overlays]] | **Maintenance** | [[Keybinds]]
 
@@ -16,6 +16,8 @@ Use these [[settings]] to perform some maintenance tasks, and also to enable or 
 * A less-destructive alternative to the [[Clear Traffic]] tool
 
 #### Remove parked vehicles
+
+> This option was moved in to the **Despawn** section (see later) in TM:PE 11.6.4.4.
 
 * Instantly despawns all parked vehicles on the map
 
@@ -48,6 +50,14 @@ Use these settings to enable or disable TM:PE features that appear on the main [
 * [[Parking restrictions]]
 * [[Junction restrictions]]
 * [[Lane connectors]]
+
+### Despawn
+
+> This group of options only appears in-game. It won't appear if you access the options screen from Main Menu or from within Asset Editors.
+
+These options allow you to despawn certain categories of vehicles. Select what you want to despawn, then click the `Despawn` button.
+
+Note that there is some overlap between the categories, for example `Road Vehicles` includes `Service vehicles` and some `Public Transport vehicles`, etc.
 
 ## FAQ
 
