@@ -1,4 +1,8 @@
-> Verified: January 2022 - TM:PE 11.5.2 / TM:PE 11.6
+> Verified: February 2022 - TM:PE 11.6.4.7
+
+> # Check the Compatibility Report first
+>  
+> About 50% of the error reports we get are due to old / broken / incompatible mods. The [Compatibility Report](https://steamcommunity.com/sharedfiles/filedetails/?id=2633433869) mod is the fastest way to find known problems with your mods - it's a collaboration between end-users and mod developers to help navigate the vast array of mods that are out there.
 
 ## Why we need the log file
 
@@ -13,7 +17,9 @@ We always need the game log as it contains hardware details and detailed error r
 * `output_log.txt` (Windows)
 * `Player.log` (Mac / Linux)
 
-A problem with TM:PE? We _also_ need your `TMPE.log`, usually in same folder as game log (see [[TMPE.log]] for details).
+We also need:
+
+* `TMPE.log` - usually in same folder as game log (see [[TMPE.log]] for details)
 
 ## Log file locations
 
