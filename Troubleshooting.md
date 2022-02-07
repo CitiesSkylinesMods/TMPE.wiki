@@ -1,8 +1,8 @@
-> Verified: January 2022 - TM:PE 11.5.2 / 11.6
+> Verified: February 2022 - TM:PE 11.6.4.7
 
-Solutions to some common problems are listed below. We strongly recommend using [Compatibility Report mod](https://steamcommunity.com/sharedfiles/filedetails/?id=2633433869) as it will help you keep all your mods up-to-date.
-
-[![Mod Checker](https://i.imgur.com/r1cot3A.png)](https://steamcommunity.com/sharedfiles/filedetails/?id=2633433869)
+> # Check the Compatibility Report first
+>  
+> About 50% of the error reports we get are due to old / broken / incompatible mods. The [Compatibility Report](https://steamcommunity.com/sharedfiles/filedetails/?id=2633433869) mod is the fastest way to find known problems with your mods - it's a collaboration between end-users and mod developers to help navigate the vast array of mods that are out there.
 
 ## Known bugs
 
