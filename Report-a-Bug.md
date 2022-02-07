@@ -1,4 +1,4 @@
-> Verified: February 2020 - TM:PE 11.0
+> Verified: February 2022 - TM:PE 11.6.4.7
 
 > # Check the Compatibility Report first
 >  
@@ -22,10 +22,11 @@ Bugs can be reported in following places:
 * **Steam Workshop** - on either the [**Stable**](https://steamcommunity.com/sharedfiles/filedetails/?id=583429740) or [**Labs**](https://steamcommunity.com/sharedfiles/filedetails/?id=1637663252) page (not both!)
     * If you haven't already done so, provide concise details about the problem
 * **Github**
-    * _This is our preferred way of getting bug reports._
+    * _This is our preferred way of getting bug reports because it ensures they are properly tracked._
     * [**Click here to report a bug**](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/new?labels=bug%2C+triage&template=bug-report.md) (you'll need a _free_ personal GitHub account to do this)
     * Please provide as much info as you can to help us understand the problem
 * **Discord chat**
+    * Get almost instant response to questions and support queries
     * Send a message in the [**#Issues**](https://discord.gg/faKUnST) channel
     * Please include a comment summarising what the problem is
 
