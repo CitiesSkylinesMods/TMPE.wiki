@@ -13,8 +13,6 @@ We have replicated the following bugs and have temporary workarounds:
     * How to fix - see: [[How to remove ghost nodes and broken nodes]]
 * [#273](https://github.com/CitiesSkylinesMods/TMPE/issues/273) (vanilla game bug): Tourists unable to leave via 2-way outside connections
     * Try the [Crazy Tourists Fix](https://steamcommunity.com/sharedfiles/filedetails/?id=1759269367) mod
-* [#817](https://github.com/CitiesSkylinesMods/TMPE/issues/817) (Linux/Mac): Game crashes while loading, or stuck on pause after loading.
-    * Fixed in TM:PE 11.6 which will be released soon; until then use the [11.6 TEST mod](https://steamcommunity.com/sharedfiles/filedetails/?id=2489276785) in Steam workshop.
 * [#244](https://github.com/CitiesSkylinesMods/TMPE/issues/244): Changing roads (adding junctions, upgrading, etc) breaks nearby transport routes.
     * Caused by Network Extensions 2 (NExt2)
     * How to fix - replace NExt2 roads with normal road asset replicas: [[How to remove workshop networks]]
@@ -118,6 +116,7 @@ These issues should now be fixed (if not, let us know):
 * [[Options screen showing wrong options for selected mod]]
 * [#259](https://github.com/CitiesSkylinesMods/TMPE/issues/259): "Looking for parking" infinite loop / vehicle stuck in road looking for parking
 * [#225](https://github.com/CitiesSkylinesMods/TMPE/issues/225): Lane changes at toll booths - fixed in TM:PE v10.21
+* [#817](https://github.com/CitiesSkylinesMods/TMPE/issues/817) (Linux/Mac): Game crashes while loading, or stuck on pause after loading.
 
 ## Error messages
 
