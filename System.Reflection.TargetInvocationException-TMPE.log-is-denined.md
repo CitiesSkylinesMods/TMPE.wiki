@@ -1,4 +1,6 @@
-> Article verified: June 2019
+> Article verified: February 2022 - TM:PE 11.6.5.7
+
+> Note to TM:PE team: Check the folder path for stuff like `DODI-Repacks` which indicates pirated copy of the game.
 
 ## Symptom
 
