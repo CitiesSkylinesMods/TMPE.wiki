@@ -1,4 +1,4 @@
-> Article verified July 2019
+> Verified: February 2022 - TM:PE 11.6.4.8
 
 ## Symptom
 
@@ -45,6 +45,11 @@ If there are huge numbers of dead people:
 
 If hearses aren't spawning, or despawning quickly afterwards, or there are just not enough of them:
 
+* Make sure there isn't a road blockage causing a massive traffic jam
+    * Do you have a train jam on a level crossing?
+    * Is there a flooded road causing a traffic jam?
+    * Is there a collapsed road that needs repairing? (Natural Diasters DLC)
+    * Is there a fire or collapsed building next to a road? (causes road to be marked blocked until resolved)
 * If you use a Hearse AI mod:
     * Disable it (in Content Manager)
     * Exit to desktop, then restart the game
@@ -53,7 +58,7 @@ If hearses aren't spawning, or despawning quickly afterwards, or there are just 
     * Any more will confuse the AIs leading to big problems
     * You can check capacity using [Advanced Vehicle Restrictions (AVO)](https://steamcommunity.com/sharedfiles/filedetails/?id=1548831935) mod
     * See [[Vanilla Capacities]] for detailed explanation
-    * If in doubt, unsubscribe any custom hears assets and see if that fixes problem
+    * If in doubt, unsubscribe any custom hearse assets and see if that fixes problem
 * Check that you don't have any mods which prevent deaths:
     * No deaths = no hearses.
     * Some mods which cause problems:
