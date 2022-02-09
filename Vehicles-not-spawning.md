@@ -1,4 +1,6 @@
-> Verified: January 2022
+> Verified: February 2022 - TM:PE 11.6.4.8
+
+> Note: Make sure you are using TM:PE 11.6.4.8 or later as it fixed a bug that could cause this problem.
 
 # Symptoms
 
@@ -33,12 +35,11 @@ There are many possible causes for this, including:
 
 ### TM:PE users: Try these first...
 
-* In [[Policies]] settings, disable **Ban private cars and trucks on bus lanes**
-    * If that fixed it, please [[Report a bug]] (Ref: #85)
 * In [[Policies]] settings, set **[[Vehicle restriction aggression]]** to **Low**
     * If that fixed it, your [[Vehicle Restrictions]] and/or [[Speed Limits]] are the problem
     * A route that's too slow or incurs too many restriction penalties will prevent routing
 * Check your [[Lane Connectors]] and [[Lane Arrows]] - can vehicles reach their destinations? ([example](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/256))
+    * Sometimes drawing a temporary bus route can help find problems
 * Likewise, check any [[Traffic Lights]] - do they have 'green time' for the required route?
 
 ### Still not working? Check vehicle and citizen limits:
@@ -94,9 +95,10 @@ There's also some information in [this Steam discussion](https://steamcommunity.
     * Not meeting building requirements (services, etc) can cause problems
     * For example, industry needs more than just transport - it needs medical, fire, etc.
     * Use [Show It!](https://steamcommunity.com/sharedfiles/filedetails/?id=1556715327) mod to see exactly what your buildings require
-* **If you have Natural Disasters DLC:**
-    * Check for flooded or destroyed roads, collapsed or burning buildings, etc.
-    * These will block roads to most or all traffic (eg. floods block all traffic; fires block some traffic)
+* **Are there road blockages causing traffic jams?**
+    * Is there a train jam clogging up a level crossing?
+    * Check for flooded or destroyed roads, collapsed or burning buildings, etc?
+    * These will block roads for most traffic (eg. floods block all traffic; fires block some traffic)
 
 ### Still not working? Check budgets, mods and assets:
 
