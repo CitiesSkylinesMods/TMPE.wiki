@@ -4,7 +4,7 @@
 
 ## Overview
 
-Use these [[settings]] to configure the user interface and simulation.
+Use these [[settings]] to set general options such as language, user inteface, simulation, and mod compatibility checks.
 
 ## Settings
 
