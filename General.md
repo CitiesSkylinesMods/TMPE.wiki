@@ -128,9 +128,9 @@ _Use these options to customise the inbuilt mod compatibility checker..._
 
 #### Do these settings alter frame rate or cause lag?
 
-> * Only the **Simulation** options have an effect on in-game peformance:
->     * **Simulation accuracy**: Higher accuracy increases CPU workload at junctions, particularly noticeable on large cities
->     * **Apply AI changes right away**: May cause _momentary_ lag when applying traffic customisations, particularly on larger cities
+> Only the **Simulation** options have an effect on in-game peformance:
+> * **Simulation accuracy**: Higher accuracy increases CPU workload at junctions, particularly noticeable on large cities
+> * **Apply AI changes right away**: May cause _momentary_ lag when applying traffic customisations, particularly on larger cities
 
 ## See Also
 
