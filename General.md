@@ -1,4 +1,4 @@
-> Verified: Dcember 2021 - TM:PE 11.5.2 STABLE / 11.6.1 TEST
+> Verified: February 2022 - TM:PE 11.6.5.0
 
 [[Settings]]: **General** | [[Gameplay]] | [[Policies]] | [[Overlays]] | [[Maintenance]] | [[Keybinds]]
 
@@ -8,12 +8,33 @@ Use these [[settings]] to configure the user interface and simulation.
 
 ## Settings
 
-### General
+### Localisation
+
+_Use these options to apply regional language and icon themes to TM:PE..._
 
 #### Select language
 
 * Defaults to same language as the game, but you can choose a different language if desired
 * For a list of current translations, see: [[Languages]]. To contribute translations, see: [[Localisation]].
+
+#### Display speed limits as MPH instead of km/h
+
+* If enabled, the [[Speed Limits]] tool will work in **Miles Per Hour** instead of **km/h**
+
+#### Road signs theme
+
+> Want to add a new themes? See **Images** section in [[Contributing]] guide.
+
+* Select a country-specific style for road signs
+* This effects overlay icons for multiple tools, including:
+    * [[Speed Limits]]
+    * [[Priority Signs]]
+    * [[Parking Restrictions]]
+* It only affects user interface; it does not alter roadside props
+
+### Interface
+
+_Use these options to further customise the TM:PE user interface..._
 
 #### Lock main menu button position
 
@@ -55,33 +76,9 @@ Use these [[settings]] to configure the user interface and simulation.
 * You can still click the "(?)" advisor help button in-game to show tutorials at any time
 * See also: [[Hints Panel]]
 
-#### Notify me if there is an unexpected mod conflict
-
-* If enabled, a warning will be shown if another mod overwrites or conflcits with TM:PE code
-* Conflicts will always be logged to the [[TMPE.log]] file, regardless of this setting
-* See also: [[Incompatible Mods]]
-
-#### Scan for known incompatible mods on startup
-
-* If enabled, TM:PE will scan for mods it knows are incompatible on startup
-* If any are found, a panel will be shown asking you to unsubscribe them
-* Conflicts will always be logged to the [[TMPE.log]] file, regardless of this setting
-
-#### Ignore disabled mods
-
-* If enabled, disabled mods will be ignored when peforming the startup checks
-* Only applies if the **Scan for known incompatibel mods on startup** option is enabled
-
-#### Display speed limits as MPH instead of km/h
-
-* If enabled, the [[Speed Limits]] tool will work in Miles Per Hour instead of km/h
-* Does not (currently) affect roadside props such as speed limit sign posts
-
-#### Theme for MPH road signs
-
-* Choose road sign style for MPH road signs: European, British, American
-
 ### Simulation
+
+_Use these options to cusomise vehicle simulation detail and updates..._
 
 #### Simulation accuracy
 
@@ -106,12 +103,34 @@ Use these [[settings]] to configure the user interface and simulation.
     * If they run in to a problem (eg. desired lane change no longer available), their route will be recalculated at that point.
     * Vehicles spawned _after_ you make changes will always be aware of those changes.
 
+### Compatibility
+
+_Use these options to customise the inbuilt mod compatibility checker..._
+
+#### Scan for known incompatible mods on startup
+
+* If enabled, TM:PE will scan for mods it knows are incompatible on startup
+* If any are found, a panel will be shown asking you to unsubscribe them
+* Conflicts will always be logged to the [[TMPE.log]] file, regardless of this setting
+
+#### Ignore disabled mods
+
+* If enabled, the startup scan will ignore any mods which are disabled
+* Only applies if the **Scan for known incompatibel mods on startup** option is enabled
+
+#### Notify me if there is an unexpected mod conflict
+
+* If enabled, a warning will be shown if another mod overwrites or conflcits with TM:PE code
+* Conflicts will always be logged to the [[TMPE.log]] file, regardless of this setting
+* See also: [[Incompatible Mods]]
+
 ## FAQ
 
 #### Do these settings alter frame rate or cause lag?
 
-> * Generally, no, these options have no effect at all on performance.
-> * However, if enabled, **Customisations come in to effect immediately** option may cause momentary lag on older computers or big cities.
+> * Only the **Simulation** options have an effect on in-game peformance:
+>     * **Simulation accuracy**: Higher accuracy increases CPU workload at junctions, particularly noticeable on large cities
+>     * **Apply AI changes right away**: May cause _momentary_ lag when applying traffic customisations, particularly on larger cities
 
 ## See Also
 
