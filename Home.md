@@ -16,25 +16,23 @@
 
 The main features and where they can be used (see [[Nodes, Segments, Lanes]]) are shown in the table below.
 
-> Note: Some features are 🔲disabled by default; you can enable them in [[Maintenance]] [[settings]].
-
 | Button | Feature | Junction | Transition | Middle | Bend  | Segment |
 | :----: | ------- | :------: | :--------: | :----: | :---: | :-----: |
-|![Button](https://imgur.com/fhxfKzv.png)| 🔲[[Lane Connectors]]        | ✔️ | ✔️ | ✔️ | ✔️ | ❌ |
+|![Button](https://imgur.com/fhxfKzv.png)| [[Lane Connectors]]        | ✔️ | ✔️ | ✔️ | ✔️ | ❌ |
 |![Button](https://imgur.com/y9KjHFD.png)| [[Lane Arrows]]              | ✔️ | ✔️ | ❌ | ❌ | ❌ |
-|![Button](https://imgur.com/Txc7Oqd.png)| 🔲[[Priority Signs]]         | ✔️ | ❔  | ❌ | ❌ | ❌ |
+|![Button](https://imgur.com/Txc7Oqd.png)| [[Priority Signs]]         | ✔️ | ❔  | ❌ | ❌ | ❌ |
 |![Button](https://imgur.com/WPaP08X.png)| [[Toggle Traffic Lights]]    | ✔️ | ✔️ | ❌ | ❌ | ❌ |
-|![Button](https://imgur.com/CsD5YfD.png)| 🔲[[Manual Traffic Lights]]  | ✔️ | ✔️ | ❌ | ❌ | ❌ |
-|![Button](https://imgur.com/WxKOlyS.png)| 🔲[[Timed Traffic Lights]]   | ✔️ | ✔️ | ❌ | ❌ | ❌ |
-|![Button](https://imgur.com/KDDmUbj.png)| 🔲[[Junction Restrictions]]: | ✔️ | ✔️ | ❌ | ✔️ | ❌ |
+|![Button](https://imgur.com/CsD5YfD.png)| [[Manual Traffic Lights]]  | ✔️ | ✔️ | ❌ | ❌ | ❌ |
+|![Button](https://imgur.com/WxKOlyS.png)| [[Timed Traffic Lights]]   | ✔️ | ✔️ | ❌ | ❌ | ❌ |
+|![Button](https://imgur.com/KDDmUbj.png)| [[Junction Restrictions]]: | ✔️ | ✔️ | ❌ | ✔️ | ❌ |
 |                                        | - [[Enter Blocked Junctions]]| ✔️ | ❔  | ❌ | ❌ | ❌ |
 |                                        | - [[Pedestrian Crossings]]   | ✔️ | ✔️ | ❌ | ✔️ | ❌ |
 |                                        | - [[U-Turns]]                | ✔️ | ✔️ | ❌ | ❔  | ❌ |
 |                                        | - [[Turn on Red]]            | ✔️ | ❌ | ❌ | ❌ | ❌ |
 |                                        | - [[Lane Changes]]           | ✔️ | ❌ | ❌ | ❌ | ❌ |
-|![Button](https://imgur.com/822LJ9P.png)| 🔲[[Speed Limits]]           | ❌ | ❌ | ❌ | ❌ | ✔️ |
-|![Button](https://imgur.com/7785e0i.png)| 🔲[[Parking Restrictions]]   | ❌ | ❌ | ❌ | ❌ | ✔️ |
-|![Button](https://imgur.com/TmBFsCs.png)| 🔲[[Vehicle Restrictions]]   | ❌ | ❌ | ❌ | ❌ | ✔️ |
+|![Button](https://imgur.com/822LJ9P.png)| [[Speed Limits]]           | ❌ | ❌ | ❌ | ❌ | ✔️ |
+|![Button](https://imgur.com/7785e0i.png)| [[Parking Restrictions]]   | ❌ | ❌ | ❌ | ❌ | ✔️ |
+|![Button](https://imgur.com/TmBFsCs.png)| [[Vehicle Restrictions]]   | ❌ | ❌ | ❌ | ❌ | ✔️ |
 |![Button](https://imgur.com/0k5ZaU6.png)| [[Adjust Roads]]:            | ❌ | ❌ | ❌ | ❌ | ✔️ |
 |                                        | - [[Priority Routes]]        | ❌ | ❌ | ❌ | ❌ | ✔️ |
 |                                        | - [[High Priority Roads]]    | ❌ | ❌ | ❌ | ❌ | ✔️ |
