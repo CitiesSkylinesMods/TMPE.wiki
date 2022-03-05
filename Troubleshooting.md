@@ -83,6 +83,7 @@ We have replicated the following bugs and have temporary workarounds:
 * [[Cars driving through red traffic lights]]
 * [[Change which side traffic drives on]]
 * [[Blue void showing near roads]] - also applies to paths, tracks, etc.
+* [[Blue void roads or tracks]]
 * [[Bulldozing road causes vehicles to despawn nearby]]
 * [[Flickering blue road building guides]]
 * [[Flying Trees]]
