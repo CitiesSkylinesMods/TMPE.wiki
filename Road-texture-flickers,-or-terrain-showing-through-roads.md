@@ -17,13 +17,15 @@ Both symptoms are caused when the ground terrain isn't fully underneath the road
 
 # Solutions
 
-The most common solution is to use the [Move It!](https://steamcommunity.com/sharedfiles/filedetails/?id=1619685021) mod to move nodes to more level terrain or raise/lower nodes so they cause the terrain to conform in a more uniform manner.
+The most common solution is to use the [Move It!](https://steamcommunity.com/sharedfiles/filedetails/?id=1619685021) mod to move nodes to more level terrain or raise/lower nodes so they cause the terrain to conform in a more uniform manner. Moving nodes further apart often helps too.
 
 An alternative is to use terrain-clipping [surfaces](https://steamcommunity.com/sharedfiles/filedetails/?id=1762784478) or [networks](https://steamcommunity.com/sharedfiles/filedetails/?id=1516956630) ([different widths version](https://steamcommunity.com/sharedfiles/filedetails/?id=1875956729)), as illustrated below:
 
 ![Terrain clipping surface](https://i.imgur.com/YUM7kIv.gif)
 
 Those networks or surfaces just remove the terrain completely, which can solve the flickering problem and also remove any grass or other stuff showing through the road. You'll need to use Move It mod to precisely align and position them under your road.
+
+For junctions on roads and tracks, particularly if the terrain is sloped, try and ensure that nearby nodes are exactly the same height (you can do that using Move It mod to align heights). Alternatively, you can use [Node Controller](https://steamcommunity.com/sharedfiles/filedetails/?id=2085403475) or [Node Controller Renewal](https://steamcommunity.com/sharedfiles/filedetails/?id=2472062376) (only subscribe one, not both!) to fine-tune the nodes, for example to make them sloped, tilted, etc.
 
 # Fixed?
 
