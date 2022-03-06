@@ -1,3 +1,5 @@
+> Verified: March 2022 - TM:PE 11.6.5.1
+
 > This page is intended for TM:PE support team who maintain the incompatible mods list.  
 > If you are an end-user (subscriber), see [[Incompatible Mods]] page instead.
 
@@ -33,23 +35,28 @@ Notes:
 
 ## Adding a mod to the list 
 
-With over a million subscribers, adding a mod to the TM:PE incompatible mod list can cripple subscriptions to that mod. As such, every attempt must be made to avoid adding mods to the list.
+With over a million subscribers, adding a mod to the TM:PE incompatible mod list can cripple subscriptions to that mod.
+
+As such, every attempt must be made to avoid adding mods to the list.
+
+Ask yourself:
+
+* Does it really merit adding this mod to the list?
+* Is it really causing a big problem for us or end users?
+
+If the incompatibility is likely to be temporary, a better alternative might be to have that incompatibility added to the [Compatibility Report mod](https://steamcommunity.com/sharedfiles/filedetails/?id=2633433869) which gets more frequent updates.
+
+If you are sure the mod needs to be on the list:
 
 * Create a page in the [[Troubleshooting]] guide to help users solve or work around with the issue
 * Contact the mod author, to see if the situation can be resolved
-* Try and identify alternative mods (or settings) that offer the same or similar functionality
-    * Update the [[Recommended Mod Substitutions]] page
 * Only if the mod conflict can't be resolved, add to the incompatible mods list
-    * Ask yourself:
-        * Does it really merit adding this mod to the list?
-        * Is it really causing a big problem for us or end users?
-    * If a mod is added to the list, also update the [Incompatible Mod Information](https://steamcommunity.com/workshop/filedetails/discussion/1637663252/1678063648163943780/) page on Steam
 
 ## Removing mods from the list
 
 Don't remove a mod from the list just because it no longer exists in the workshop:
 
-* The game does not automatically unsubscribe mods that are removed from workshop
+* The game doesn't always remove the local copy of a mod, even if it's deleted on the workshop
 * As such, we need to keep removed mods on the incompatible list permanently
 
 If a mod is about to become compatible, don't remove it from the list until it both _is_ compatible and has also been updated in the workshop. Only after the workshop contains an updated (compatible) version of a mod should it be removed from the list.
@@ -73,4 +80,6 @@ In version 11 and above, the incompatible mod checker will always run, even if u
     * A warning panel will be shown to user even if they disabled mod checker
     * The updated mod checker now successfully detects all other TM:PE instances
 
-As such, the `TMPE.log` is now more useful for support purposes
+As such, the `TMPE.log` is now more useful for support purposes.
+
+In TM:PE 11.6, an additional list of game-breaking mods was added (in source code of the mod checker) which works by comparing the mod _name_ rather than it's workshop ID.
