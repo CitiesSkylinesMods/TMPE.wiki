@@ -1,5 +1,8 @@
 > Verified: March 2022 - TM:PE 11.6.5.1
 
+> We very strongly recommend using the [Compatibility Report mod](https://steamcommunity.com/sharedfiles/filedetails/?id=2633433869) which will tell you if you have broken / incompatible / outdated mods:
+> [![Compatibility Report](https://imgur.com/0nfe3VY.png)](https://steamcommunity.com/sharedfiles/filedetails/?id=2633433869)
+
 ## Overview
 
 We take every effort to make TM:PE compatible with other mods, but due to the nature of modding conflicts may still occur.
