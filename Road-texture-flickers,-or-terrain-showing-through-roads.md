@@ -1,4 +1,4 @@
-> Article verified: October 2019
+> Verified: March 2022 - TM:PE 11.6.5.1
 
 # Symptoms
 
@@ -8,8 +8,6 @@ One or both of the following occurs:
 
 * When I rotate the map, the road texture flickers (usually at junctions)
 * Grass or other terrain artefacts are showing through roads (usually at junctions or connections between different kinds of road)
-
-> See also: [[Blue void showing near roads]]
 
 # Causes
 
@@ -29,6 +27,10 @@ Those networks or surfaces just remove the terrain completely, which can solve t
 
 # Fixed?
 
-If not, consult the internet. It's not a TM:PE bug, we can't do anything to fix it.
+If not, see if any of these guides help:
+
+* [[Section of road becomes blue void]] - when using "Adjust Roads" info view
+* [[Blue void roads or tracks]] - when placing buildings that contain road/track
+* [[Blue void showing near roads]] - also applies to paths, tracks, etc.
 
 Other issues? See: [[Troubleshooting]]
