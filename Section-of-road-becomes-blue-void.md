@@ -23,10 +23,14 @@ In Routes info view > Adjust Roads tab, examine the road. If one end is blue voi
 
 ![Image](https://i.imgur.com/ONBX7y0.png)
 
-That _should_ sort it out, as shown in image above.
+That _should_ sort it out, as shown in image above. Sometimes bulldozing / upgrading / replacing the road will fix it too.
 
 ## Fixed?
 
-If not, you might need to bulldoze the road and rebuild it.
+If not, see if any of these guides help:
+
+* [[Blue void showing near roads]] - also applies to paths, tracks, etc
+* [[Blue void roads or tracks]] - when placing buildings that contain road/track
+* [[Road texture flickers, or terrain showing through roads]]
 
 Other issues? See: [[Troubleshooting]]
