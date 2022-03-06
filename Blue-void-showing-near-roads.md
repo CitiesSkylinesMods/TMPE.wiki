@@ -1,4 +1,4 @@
-> Article verified: October 2019
+> Verified: March 2022 - TM:PE 11.6.5.1
 
 # Symptom
 
