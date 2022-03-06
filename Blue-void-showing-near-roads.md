@@ -4,10 +4,6 @@
 
 * "Blue void" gaps are appearing on or near roads, paths or tracks
 
-> See also:
-> * [[Section of road becomes blue void]] - when using "Adjust Roads" info view
-> * [[Road texture flickers, or terrain showing through roads]]
-
 # Cause
 
 This is _not_ caused by TM:PE.
@@ -52,6 +48,10 @@ Another alternative is to place rocks, trees/bushes, props or some other asset o
 
 # Fixed?
 
-If not, consult the internet. It's not a TM:PE bug so we can't fix it.
+If not, see if any of these guides help:
+
+* [[Section of road becomes blue void]] - when using "Adjust Roads" info view
+* [[Blue void roads or tracks]] - when placing buildings that contain road/track
+* [[Road texture flickers, or terrain showing through roads]]
 
 Other issues? See: [[Troubleshooting]]
