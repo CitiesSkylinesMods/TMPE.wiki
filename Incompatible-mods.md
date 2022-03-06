@@ -1,6 +1,9 @@
 > Verified: March 2022 - TM:PE 11.6.5.1
 
-> We very strongly recommend using the [Compatibility Report mod](https://steamcommunity.com/sharedfiles/filedetails/?id=2633433869) which will tell you if you have broken / incompatible / outdated mods:
+> We very strongly recommend using the [Compatibility Report mod](https://steamcommunity.com/sharedfiles/filedetails/?id=2633433869)
+> * It detects broken / incompatible / outdated mods
+> * It recommends alternatives and fixes
+>  
 > [![Compatibility Report](https://imgur.com/0nfe3VY.png)](https://steamcommunity.com/sharedfiles/filedetails/?id=2633433869)
 
 ## Overview
