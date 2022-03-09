@@ -19,7 +19,7 @@ It is likely a temporary workshop error or problem with another mod.
 
 Try each of these in turn; if it starts working you can stop.
 
-* Completely log out of your Steam client account, then log back in again.
+* Completely **log out** of your Steam client account, then log back in again.
     * Exit Cities: Skylines (exit to desktop)
     * In Steam client, click your profile link (top right corer of window)
     * Log out
