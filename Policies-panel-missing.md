@@ -1,4 +1,4 @@
-> Article verified: June 2019
+> Verified: March 2022 - TM:PE 11.6.5.1
 
 Note: This issue relates to the vanilla game [city and district policies](https://skylines.paradoxwikis.com/Policies), _not_ the TM:PE [[Policies]] settings.
 
