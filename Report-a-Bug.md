@@ -1,11 +1,8 @@
-> Verified: February 2022 - TM:PE 11.6.4.7
-
-> # Check the Compatibility Report first
->  
-> About 50% of the error reports we get are due to old / broken / incompatible mods. The [Compatibility Report](https://steamcommunity.com/sharedfiles/filedetails/?id=2633433869) mod is the fastest way to find known problems with your mods - it's a collaboration between end-users and mod developers to help navigate the vast array of mods that are out there.
+> Verified: March 2022 - TM:PE 11.6.5.1
 
 ### Before you start
 
+* Try the [Compatibility Report](https://steamcommunity.com/sharedfiles/filedetails/?id=2633433869) mod - it finds broken and incompatible mods real quick.
 * Check the **[[Troubleshooting]]** guide, which contains solutions to common problems.
 * You can also view lists of issues for [**known bugs**](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues?q=is%3Aissue+is%3Aopen+label%3Abug), [**mod conflicts**](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues?utf8=%E2%9C%93&q=is%3Aissue+label%3AEXTERNAL+), or [**all open issues**](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues).
 
