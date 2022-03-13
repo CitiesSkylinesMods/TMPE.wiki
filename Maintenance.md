@@ -1,4 +1,4 @@
-> Verified: January 2022 - TM:PE 11.6.4.4
+> Verified: March 2022 - TM:PE 11.6.5.1
 
 [[Settings]]: [[General]] | [[Gameplay]] | [[Policies]] | [[Overlays]] | **Maintenance** | [[Keybinds]]
 
@@ -8,23 +8,55 @@ Use these [[settings]] to perform some maintenance tasks, and also to enable or 
 
 ## Settings
 
-### Maintenance
+### Tools
+
+_These are just some general tools you may find useful on occasion..._
 
 #### Reset stuck cims and vehicles
 
 * Finds then removes any 'stuck' cims and vehicles, and gives them a straight "ignore everything" path to their destination so they can safely reach it
 * A less-destructive alternative to the [[Clear Traffic]] tool
 
-#### Remove parked vehicles
-
-> This option was moved in to the **Despawn** section (see later) in TM:PE 11.6.4.4.
-
-* Instantly despawns all parked vehicles on the map
-
 #### Remove all existing traffic lights
 
 * Removes all traffic lights on the map
 * To prevent more being automatically added, _disable_ **Automatically add traffic lights if applicable** in [[Policies]]
+
+#### Reset speed limits
+
+> This option currently only appears in `DEBUG` builds of the mod tht developers use.
+
+* Reverts all speed limits to their default values
+
+### Activated features
+
+_Use these options to enable or disable TM:PE features that appear on the main [[Toolbar]]..._
+
+> Mod features will automatically be enabled if you enable another option that requires them (such as [[Overlays]] or [[Policies]]). Likewise, disabling a mod feature will automatically disable any options that rely on that feature.
+
+> If you are struggling with low frame rate or lag, disabling unused features could help improve performance. But first, check out the [Performance Tuning Guide](https://steamcommunity.com/sharedfiles/filedetails/?id=465790009).
+
+* [[Priority signs]]
+* [[Timed traffic lights]] - this option is not availble in asset editors, but is available in map/asset editor
+* [[Speed limits]]
+* [[Vehicle restrictions]]
+* [[Parking restrictions]]
+* [[Junction restrictions]]
+* [[Lane connectors]]
+
+### Despawn
+
+> This group of options only appears in-game. It won't appear if you access the options screen from Main Menu or from within Content Editors.
+
+* Despawn selected categories of vehicles. Select what you want to despawn, then click the `Despawn` button.
+* There is some overlap between categories; for example `Road Vehicles` includes `Service vehicles` and some `Public Transport vehicles`, etc.
+* See also: [[Clear Traffic]] and [[Toggle Despawn]]
+
+### Configuration
+
+> Note: Global options in [[General]] [[settings]] don't currently update when global config is reloaded/reset.
+
+_Use these buttons to update the global configuration..._
 
 #### Reload global configuration
 
@@ -36,39 +68,16 @@ Use these [[settings]] to perform some maintenance tasks, and also to enable or 
 * Reset [[Global Configuration]] file to default values
 * Deleting the config file has the same effect
 
-### Activated features
-
-Use these settings to enable or disable TM:PE features that appear on the main [[Toolbar]].
-
-> If you are struggling with low frame rate or lag, disabling unused features could help improve performance. But first, check out the [Performance Tuning Guide](https://steamcommunity.com/sharedfiles/filedetails/?id=465790009).
-
-* [[Priority signs]]
-* [[Timed traffic lights]]
-* [[Speed limits]]
-* [[Vehicle restrictions]]
-* [[Parking restrictions]]
-* [[Junction restrictions]]
-* [[Lane connectors]]
-
-### Despawn
-
-> This group of options only appears in-game. It won't appear if you access the options screen from Main Menu or from within Asset Editors.
-
-* Despawn selected categories of vehicles. Select what you want to despawn, then click the `Despawn` button.
-* There is some overlap between categories; for example `Road Vehicles` includes `Service vehicles` and some `Public Transport vehicles`, etc.
-* See also: [[Clear Traffic]] and [[Toggle Despawn]]
-
 ## FAQ
 
 #### Do these settings affect frame rate or cause lag?
-> * The **Maintenance** buttons do not cause any problems.
 > * The **Activated features** can cause some lag, as each tool adds a little extra workload to the game; see the documentation pages of the tools for more details.
 
-### Does disabling a feature remove settings of that feature?
-> No. The settings will be retained and will still be stored in save games. If you later re-enable the tool, it's previous settings will continue to work as before.
+#### Does disabling a feature remove settings of that feature?
+> No. Settings will be retained and will still be stored in save games. If you later re-enable the tool, it's previous settings will continue to work as before.
 
 #### Some features can't be disabled?
-> Correct, the following features are always enabled (they don't affect frame rate or cause lag):
+> Some features are just customisations of the vanilla game functionality and are always enabled:
 > * [[Toggle traffic lights]]
 > * [[Lane arrows]]
 > * [[Toggle despawn]]
