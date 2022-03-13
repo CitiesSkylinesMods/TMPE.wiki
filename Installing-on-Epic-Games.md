@@ -1,0 +1,48 @@
+> Verified: March 2022 - TM:PE 11.6.5.1
+
+The version of Cities: Skylines on [Epic Games](https://www.epicgames.com/store/en-US/p/cities-skylines) doesn't have Steam Workshop, so you'll need to manually download and install the mod.
+
+## 1. Update game
+
+Make sure you have the latest version of the game - TM:PE only works on latest game version.
+
+## 2. Downloads
+
+You will need to download two mods - Harmony, and TM:PE.
+
+### Harmony
+
+In your browser, go to the [Harmony Releases page](https://github.com/boformer/CitiesHarmony/releases) and follow the instructions there to download and install it.
+
+### TM:PE
+
+In your browser, go to [TM:PE Releases page](https://github.com/CitiesSkylinesMods/TMPE/releases).
+
+Click the **Assets** link for the latest release and then download the **`TMPE_<verison>_STABLE.zip`** (for example: `TrafficManager_11.6.4.8_STABLE.zip` or whatever the latest version is) file to your computer.
+
+## 3. Install
+
+Find your mods folder, it's usually something like:
+
+```shell
+<EpicFolder>\CitiesSkylines\Files\Mods
+```
+
+_The `<EpicFolder>` is usually at `C:\Epic Games` or `C:\Program Files\Epic Games` or `C:\Program Files (x86)\Epic Games`._
+
+Inside that `Mods` folder, create two new folders:
+
+* `TrafficManager` - for TM:PE
+* `CitiesHarmony` - for Harmony
+
+Make sure the folder names are correct, including the capitalisation! Other mods look for those exact folder names as it's the only way mods can identify each other when not running in Steam version of the game.
+
+Next, double-click the zips you downloaded to view their contents (should be a load of `.dll` files) and copy those files in to the folders.
+
+See also: [Youtube video of how to install stuff on Epic Games version of Cities: Skylines](https://www.youtube.com/watch?v=aeDH668eCMs).
+
+## Updating the mod
+
+Because there's no Steam Workshop integration, you'll have to manually update the mod - this is particularly important after any updates to Cities: Skylines app.
+
+To update, just download the latest version of TM:PE and copy the new `.dll` files to the `TrafficManager` folder (delete the old files first). Don't forget to check for updates to the Harmony mod too (in the `CitiesHarmony` folder)!
