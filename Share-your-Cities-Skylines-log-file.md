@@ -27,39 +27,45 @@ Location depends on operating system...
 
 ### Windows:
 
-The game log is called **`output_log.txt`**.
+The game log is called **`output_log.txt`**. Location depends on the game portal you use to play the game (click portal name below to show paths):
 
-If you use **Steam** game portal:
+<ul>
+<li><details><summary><b>Steam</b></summary>
 
 ```shell
 <SteamFolder>\SteamApps\common\Cities_Skylines\Cities_Data\output_log.txt
 ```
 
-* _The `<SteamFolder>` is _usually_ found at `C:\Program Files (x86)\Steam`._
+_The `<SteamFolder>` is _usually_ found at `C:\Program Files (x86)\Steam`._
+</details></li>
 
-If you use **Epic** game portal:
+<li><details><summary><b>Epic</b></summary>
 
 ```shell
 <EpicFolder>\CitiesSkylines\Cities_Data\output_log.txt
 ```
 
-* _The `<EpicFolder>` is _usually_ found at either `C:\Epic Games` or `C:\Program Files\Epic Games` or `C:\Program Files (x86)\Epic Games`._
+_The `<EpicFolder>` is _usually_ found at either `C:\Epic Games` or `C:\Program Files\Epic Games` or `C:\Program Files (x86)\Epic Games`._
+</details></li>
 
-If you use **GOG** game portal:
+<li><details><summary><b>GOG (Galaxy of Games)</b></summary>
 
 ```shell
 <GOGFolder>\CitiesSkylines\Cities_Data\output_log.txt
 ```
 
-* _The `<GOGFolder>` is _usually_ found at `C:\GOG Games` or `C:\Program Files (x86)\GOG.com`._
+_The `<GOGFolder>` is _usually_ found at `C:\GOG Games` or `C:\Program Files (x86)\GOG.com`._
+</details></li>
 
-If you use **Origin** game portal:
+<li><details><summary><b>EA Origin</b></summary>
 
 ```shell
 <OriginFolder>\CitiesSkylines\Cities_Data\output_log.txt
 ```
 
-* _The `<OriginFolder>` is _usually_ found at `C:\Program Files(x86)\Origin Games`._
+_The `<OriginFolder>` is _usually_ found at `C:\Program Files(x86)\Origin Games`._
+</details></li>
+</ul>
 
 ### Apple Mac:
 
