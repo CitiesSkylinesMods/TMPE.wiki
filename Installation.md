@@ -16,9 +16,9 @@ You can use TM:PE on the following game portals:
 * **GeForce Now**:
     * You must launch the game from Steam within GF Now (use **Steam** procedure above)
     * If the mod doesn't download, [Change Steam Download Region](https://support.steampowered.com/kb_article.php?ref=9498-WPDF-3220) then [Verify Integrity of Game Files](https://support.steampowered.com/kb_article.php?ref=2037-QEUH-3335)
-* **EA's Origin** / GOG / Epic / or other game portal:
-    * TM:PE download: <a href="https://github.com/CitiesSkylinesMods/TMPE/releases"><img src="https://img.shields.io/github/v/release/CitiesSkylinesMods/TMPE?label=downloads&include_prereleases&logo=origin" /></a>
-    * Harmony download: <a href="https://github.com/boformer/CitiesHarmony/releases"><img src="https://img.shields.io/github/v/release/boformer/CitiesHarmony?label=downloads&include_prereleases&logo=harmony" /></a>
+* **EA's Origin** / **GOG** / **Epic** / or similar game portal:
+    * Donwload **TM:PE**: <a href="https://github.com/CitiesSkylinesMods/TMPE/releases"><img src="https://img.shields.io/github/v/release/CitiesSkylinesMods/TMPE?label=downloads&include_prereleases&logo=origin" /></a>
+    * Downlaod **Harmony**: <a href="https://github.com/boformer/CitiesHarmony/releases"><img src="https://img.shields.io/github/v/release/boformer/CitiesHarmony?label=downloads&include_prereleases&logo=buffer" /></a>
     * See: [[Installing on Origin]]
 
 Unfortunately, the following game portals don't allow code mods:
