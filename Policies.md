@@ -1,49 +1,49 @@
-> Verified: Janyary 2022 - TM:PE 11.5.2 STABLE / 11.6.1 TEST
+> Verified: March 2022 - TM:PE 11.6.5.1
 
 [[Settings]]: [[General]] | [[Gameplay]] | **Policies** | [[Overlays]] | [[Maintenance]] | [[Keybinds]]
 
 ## Overview
 
-Use these [[settings]] to set transport and road customisation policies in your city.
+Use these [[settings]] to set the _default_ transport and road customisation policies in your entire city.
 
-Most policies can be overriden for individual lanes, junctions and roads using the features of the [[Toolbar]].
+Most policies can be overriden for individual lanes, junctions or roads using the features of the [[Toolbar]].
 
 ## Settings
 
 ### At Junctions
 
+_Use these options to set default traffic policies at road junctions..._
+
 #### Busses may ignore lane arrows
 
-* Allow more flexible routing of [[Buses]]
+> In TM:PE 11.6.5.1 and later, this option is enabled by default for new cities.
+
+* When enabled, [[Buses]] can ignore [[Lane Arrows]], making bus routes more flexible
+* Note: Buses must always obey [[Lane Connectors]], regardless of this setting
 
 #### Vehicles may enter blocked junctions
 
-* Reduce vehicle hesistation at all junctions
-    * See: [[Enter Blocked Junctions]]
+* Determines whether vehicles can [[Enter Blocked Junctions]]
 * Override any junction with [[Junction Restrictions]] tool
 
 #### Vehicles may do U-turns at junctions
 
-* Allow vehicles to do [[U-Turns]] at all junctions
+* Allow vehicles to do [[U-Turns]] at junctions
 * Override any junction with [[Junction Restrictions]] tool
 
 #### Vehicles may turn at red traffic lights
 
-> Enable **Turn on Red** option in [[Maintenance]] [[settings]] to use this feature.
-
 * Allow vehicles to [[Turn on Red]] in to a _near-side_ road:
     * Depending on which side traffic drives on, it can turn in that direction
-    * Example: If traffic drives on the left, it's a left turn
+    * Example: If traffic drives on the right, it's a right turn
 * Override any junction with [[Junction Restrictions]] tool
 
 #### Also apply to left & right turns between one-way streets
 
-> Enable **Turn on Red** option in [[Maintenance]] [[settings]] to use this feature.
-
 * Allows vehicles to [[Turn on Red]] in to a _far-side_ road:
     * Depending on which side traffic drives on, it can turn in the opposite direction
-    * Example: If traffic drives on the left, it's a right turn
-    * Only allowed if the destination is a **one-way road**
+    * Example: If traffic drives on the right, it's a left turn
+    * Only applied if the destination is a **one-way road**
     * They must stop and wait for clear path before making the turn
 * Requires the incoming road to have **Turn on Red** enabled
 
@@ -64,10 +64,9 @@ Most policies can be overriden for individual lanes, junctions and roads using t
 
 #### Dedicated turning lanes
 
-> We decided not to update existing vehicles when this policy changes as it caused too much lag, so it may take a few minutes before you notice traffic respecting the rule changes.
+> It may take _a few minutes_ before changes to this setting take effect.
 
-* If enabled, roads entering junctions will be given dedicated turning lanes, where feasible
-    * See: [[Dedicated Turning Lanes]]
+* If enabled, roads entering junctions will be given [[Dedicated Turning Lanes]], where feasible
 * Override any junction with [[Lane Arrows]] or [[Lane Connectors]] tools
 
 ### On Roads
@@ -75,46 +74,53 @@ Most policies can be overriden for individual lanes, junctions and roads using t
 #### Vehicle restrictions aggression
 
 * Set the pathfinding penalty incurred by [[Vehicle Restrictions]]
-    * Setting it too high can cause problems for traffic routing
 * See: [[Vehicle Restriction Aggression]]
 
 #### Ban private cars and trucks on bus lanes
 
-* Prevent cars and trucks from using bus lanes (even at junctions)
-    * See: [[Buses]]
+> Note: Vehicles will still be able to use bus lane when spawning, delivering, or arriving at destination.
+
+* When enabled, only [[Buses]] can use bus lanes
 * If disabled: Override any bus lanes with [[Vehicle Restrictions]] tool
+
+#### At a segment to segment transition, only the smaller segment gets crossings
+
+> For definition of **transition nodes**, see [[Nodes, Segments, Lanes]]
+
+* Normally **transition nodes** will get two pedestrian crossings, one for each segment
+* When enabled, this option removes the crossing from the larger road
+* If both roads are the same size, neither crossing is removed
+
+### On Highways
+
+_Use these options to control vehicles on highways and ramps..._
 
 #### Enable highway-specific lane merging/splitting rules
 
-* Enforce correct merging/splitting rules on all highway roads
-    * See: [[Highway Junction Rules]]
+* Force [[Highway Junction Rules]] on all highway roads
 * Override any junction with [[Lane Connectors]] tool
 
 #### Heavy vehicles prefer outer lanes on highways
 
 * Encourage large vehicles to use outside lane on highways
-    * See: [[Heavy Truck Highway Rules]]
-
-#### At a segment to segment transition, only the smaller segment gets crossings
-
-* Normally **transition nodes** will get two pedestrian crossings, one for each segment
-* If enabled, this option removes the crossing from the larger road
-* If both roads at the same size neither crossing is removed
+* See: [[Heavy Truck Highway Rules]]
 
 ### In Case of Emergency
 
-_These settings apply during an evacuation. Fire, ambulance and police vehicles can always ingore traffic rules when responding to emergencies._
+> This section is only shown if you have [Natural Disasters DLC](https://store.steampowered.com/app/515191/Cities_Skylines__Natural_Disasters/).
+
+_Use this option to give evacuation buses more flexibility during disasters..._
 
 #### Evacuation busses may ignore traffic rules
-
-> This option is only shown if you have Natural Disasters DLC.
 
 * Allows evacuation busses to ignore the rules and possibly save more people
 * For more information, see: [[Buses]]
 
 ### Roundabouts
 
-> These settings affect bulk applicators for [[Roundabout Policies]]. Also, if [[High Priority Roads]] bulk applicators encounter a roundabout, they'll use these settings at that junction.
+Use these options to customise the [[Roundabout Policies]] bulk applicators...
+
+> Note: If [[High Priority Roads]] bulk applicators encounter a roundabout, they'll use these settings at the roundabout junction.
 
 #### Pedestrians shall not cross to the center of roundabout
 
@@ -150,62 +156,56 @@ _These settings apply during an evacuation. Fire, ambulance and police vehicles 
 
 #### Yielding vehicles keep clear of blocked roundabout
 
-> New in TM:PE 11.6.1
-
-* If priority signs are added, traffic entering via **Yield** sign will not be able to enter blocked junctions
-* See: [[Enter Blocked Junctions]], [[Priority Signs]]
+* Traffic entering via **Yield** [[Priority Signs]] will not be able to [[Enter Blocked Junctions]] 
+* Override any junction with [[Junction Restrictions]] tool
 
 #### Assign realistic speed limits to roundabouts
-
-> New in TM:PE 11.6.1
 
 * If enabled, the speed limits on roundabouts will be adjusted based on road curvature
     * This is just to make roundabout traffic look more realistic
 
 #### Put parking ban inside roundabouts
 
-> New in TM:PE 11.6.1
-
 * If enabled, any parking lanes on the roundabout itself (1-way roads) will be disabled
 * Override any segment with [[Parking Restrictions]] tool
 
 #### Put parking bans on roundabout branches
-
-> New in TM:PE 11.6.1
 
 * If enabled, parking lanes on roads at junctions on the roundabout will be disabled
 * Override any segment with [[Parking Restrictions]] tool
 
 ### High priority roads
 
-> These settings affect bulk applicators for [[High Priority Roads]]. You will likely require [[Collector Roads]] to enable cims and vehicles to reach the other side of the high priority road.
+_Use these options to customise the [[High Priority Roads]] bulk applicators..._
+
+> Important: Provide [[Collector Roads]] (or tunnels/bridges) to enable cims and vehicles to reach the other side of a high priority road.
 
 #### Allow pedestrian crossings on main road
 
-* Determines whether pedestrian crosswalks are allowed or not on the priority road
+* Determines whether pedestrians can cross over the priority road
 * If disabled, cims will need another way to cross (bridge, traffic lights...)
-* You can use [[Junction Restrictions]] to modify individual crossings
+* Override any junction with [[Junction Restrictions]] tool
 
 #### Allow cars to take far turn from/into main road (not recommended)
 
 * Determines whether vehicles can cut across oncoming traffic on the priority road
 * If disabled, vehicles will need another way to reach the other side (traffic lights, [[collector roads]]...)
-* You can use [[Lane Arrows]] or [[Lane Connectors]] to modify individual junctions
+* Override any junction with [[Lane Arrows]] or [[Lane Connectors]] tools
 
 #### Allow cars on yield road to enter blocked main road
 
-> This option is ignored if you enable **Use stop signs when entering main road**.
+> This option is _ignored_ if you enable **Use stop signs when entering main road**.
 
-* Determines whether traffic entering via **Yield** sign can enter a blocked junction
-* If enabled, reduces congestion on side-roads, but disrupts priority road traffic
-* _Note: Vehicles on the priority road can always enter blocked junctions_
-* You can use [[Junction Restrictions]] to modify individual junctions
+* If enabled, traffic entering via **Yield** [[Priority Signs]] can [[Enter Blocked Junctions]] 
+    * Reduces congestion on side-roads, but disrupts priority road traffic
+    * Vehicles already on the priority road can always enter blocked junctions
+* Override any junction with [[Junction Restrictions]] tool
 
 #### Use stop signs when entering main road
 
-* Determines whether side-roads use **Stop** signs instead of **Yield** signs
-* If enabled, reduces disruption of priority road traffic, but increases congestion on side-roads
-* You can use [[Junction Restrictions]] to modify individual junctions
+* If enabled, side-roads use **Stop** signs instead of **Yield** signs
+    * Reduces disruption of priority road traffic, but increases congestion on side-roads
+* Override any junction with [[Priority Signs]] tool
 
 ## FAQ
 
@@ -216,7 +216,7 @@ _These settings apply during an evacuation. Fire, ambulance and police vehicles 
 
 #### What happens if I change the policies later in the game?
 
-> * Roads, lanes and junctions that are using default values will be updated to the new policies
+> * Roads, junctions, etc., which were using default values will be updated
 > * However, custom settings (via [[Toolbar]]) will be retained
 
 ## See Also
