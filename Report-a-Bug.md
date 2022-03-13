@@ -8,16 +8,11 @@
 
 ### Create a bug report
 
-To help us find and fix the bug, please:
-
-* **[[Share your Savegame on Steam]]** - this helps us recreate the problem you were having
-* **[[Share your Cities Skylines log file]]** - this provides full details about any errors that occurred
-* Optional: [[Share screenshots]] - a picture is worth a thousand words!
-
 Bugs can be reported in following places:
 
 * **Steam Workshop** - on either the [**Stable**](https://steamcommunity.com/sharedfiles/filedetails/?id=583429740) or [**Labs**](https://steamcommunity.com/sharedfiles/filedetails/?id=1637663252) page (not both!)
     * If you haven't already done so, provide concise details about the problem
+    * **[[Share your Cities Skylines log file]]** - we need this to track down errors!
 * **Github**
     * _This is our preferred way of getting bug reports because it ensures they are properly tracked._
     * [**Click here to report a bug**](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/new?labels=bug%2C+triage&template=bug-report.md) (you'll need a _free_ personal GitHub account to do this)
