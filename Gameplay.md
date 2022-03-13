@@ -1,4 +1,4 @@
-> Verified: December 2021 - TM:PE 11.5.2
+> Verified: March 2022 - TM:PE 11.6.5.1
 
 [[Settings]]: [[General]] | **Gameplay** | [[Policies]] | [[Overlays]] | [[Maintenance]] | [[Keybinds]]
 
@@ -9,6 +9,8 @@ Use these [[settings]] to make traffic more realistic.
 ## Settings
 
 ### Vehicle Behaviour
+
+_Use these options to control some key aspects of vehicle behaviour throughout your city..._
 
 #### Reckless drivers percentage
 
@@ -36,9 +38,21 @@ Use these [[settings]] to make traffic more realistic.
 
 #### Disable despawning
 
+> Vehicle **despawning** is a feature of the vanilla game, and causes vehicles to disappear if they get stuck in traffic too long. While that helps reduce traffic jams, it's not very realistic. 
+
+* When enabled, this prevents vehicles from "despawning"
+* See: [[Toggle Despawn]]
+
+#### Filter Disable despawning vehicle types
+
+> These filters only apply when **Disable Despawning** is active. This feature was added in TM:PE 11.6.5.1.
+
+* Allows you to allow _some_ vehicle types to always despawn
 * See: [[Toggle Despawn]]
 
 ### Advanced Vehicle AI
+
+_Use these options to improve road lane usage throughout your city..._
 
 #### Enable Advanced AI
 
@@ -53,6 +67,8 @@ Use these [[settings]] to make traffic more realistic.
 
 ### Parking AI
 
+_Use this option to make car parking behaviour mandatory and more realistic..._
+
 #### Enable more realistic parking
 
 * If enabled:
@@ -62,6 +78,8 @@ Use these [[settings]] to make traffic more realistic.
 * See: [[Parking AI]]
 
 ### Public Transport
+
+_Use this option to make cims behave more realistically at stations..._
 
 #### Prevent unnecessary transfers at public transport stations
 
@@ -77,7 +95,8 @@ Use these [[settings]] to make traffic more realistic.
 > * **Parking AI**
 
 #### Which settings are best for full lane usage?
-> Use **Individual driving styles**, **Advanced vehicle AI** and non-zero **Dynamic lane selection**.
+> * Enable **Individual driving styles**, **Advanced vehicle AI**, then experiment with the **Dynamic lane selection** (DLS) setting.
+> * Note that DLS often works best when the slider is somewhere in the middle, because reasons.
 
 ## See Also
 
