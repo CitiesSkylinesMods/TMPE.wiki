@@ -1,4 +1,4 @@
-> Verified: December 2021 - TM:PE 11.5.2
+> Verified: March 2022 - TM:PE 11.6.5.1
 
 [[Settings]]: [[General]] | [[Gameplay]] | [[Policies]] | **Overlays** | [[Maintenance]] | [[Keybinds]]
 
@@ -12,9 +12,9 @@ Use these [[settings]] to create persistent overlays:
 
 ## Settings
 
-#### Tool overlays:
+### Tool overlays:
 
-> The corresponding tool must be enabled in [[Maintenance]] settings for the overlay to work!
+_Use these options to choose which overlays are shown..._
 
 * [[Priority Signs]]
 * [[Timed Traffic Lights]]
@@ -24,12 +24,28 @@ Use these [[settings]] to create persistent overlays:
 * [[Junction Restrictions]]
 * Connected Lanes = [[Lane Connectors]]
 
-#### Debug overlays:
+### Developer overlays:
 
-> These are only used for mod development and debugging. They show information about [[Nodes, Segments, Lanes]].
+> These overlays are not intended for normal gameplay; they are very slow.
 
-* Nodes and Segments - displays IDs of nodes and segments on the map
-* Lanes - displays IDs and other details of lanes on the map
+_Use these overlays to show information about [[Nodes, Segments, Lanes]]..._
+
+* **Nodes and Segments** - displays IDs of nodes and segments on the map
+* **Lanes** - displays IDs and other details of lanes on the map
+
+### Debug overlays:
+
+> These overlays are only available in `DEBUG` builds of the mod used by developers.
+
+* **Vehicles**
+* **Citizens**
+* **Buildings**
+
+### Pathfinder overlays:
+
+_Use this option to display number of queued tasks in the pathfinding manager..._
+
+* **Path Find Stats** - unlike other overlays, pathfinder stats are shown in green text under the main [[Toolbar]].
 
 ## FAQ
 
@@ -42,7 +58,8 @@ Use these [[settings]] to create persistent overlays:
 > * Distant overlays are hidden; move camera closer to reveal them.
 
 **Some icons disappear from overlays if associated tool is not active**
-> Only non-default customisations are shown, to reduce clutter and reduce lag. Anything using default values is hidden.
+> * To reduce clutter and reduce lag, only _non-default_ customisations are shown (anything using default values is hidden).
+> * If a tool is active (on the [[Toolbar]]), its associated overlay will always show full detail.
 
 ## See also
 
