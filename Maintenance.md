@@ -37,7 +37,7 @@ _Use these options to enable or disable TM:PE features that appear on the main [
 > If you are struggling with low frame rate or lag, disabling unused features could help improve performance. But first, check out the [Performance Tuning Guide](https://steamcommunity.com/sharedfiles/filedetails/?id=465790009).
 
 * [[Priority signs]]
-* [[Timed traffic lights]] - this option is not availble in asset editors, but is available in map/asset editor
+* [[Timed traffic lights]] - this option is not availble in asset editors, but is available in map/scenario editor
 * [[Speed limits]]
 * [[Vehicle restrictions]]
 * [[Parking restrictions]]
