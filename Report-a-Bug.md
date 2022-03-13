@@ -10,7 +10,7 @@
 
 Bugs can be reported in following places:
 
-* **Steam Workshop** - on either the [**Stable**](https://steamcommunity.com/sharedfiles/filedetails/?id=583429740) or [**Labs**](https://steamcommunity.com/sharedfiles/filedetails/?id=1637663252) page (not both!)
+* **Steam Workshop** - on either the [**STABLE**](https://steamcommunity.com/sharedfiles/filedetails/?id=1637663252) or [**TEST**](https://steamcommunity.com/sharedfiles/filedetails/?id=2489276785) page (not both!)
     * If you haven't already done so, provide concise details about the problem
     * **[[Share your Cities Skylines log file]]** - we need this to track down errors!
 * **Github**
