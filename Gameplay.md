@@ -95,7 +95,8 @@ _Use this option to make cims behave more realistically at stations..._
 > * **Parking AI**
 
 #### Which settings are best for full lane usage?
-> * Enable **Individual driving styles**, **Advanced vehicle AI**, then experiment with the **Dynamic lane selection** (DLS) setting.
+> * Enable **Individual driving styles** and **Advanced vehicle AI**
+> * Experiment with the **Dynamic lane selection** (DLS) setting
 > * Note that DLS often works best when the slider is somewhere in the middle, because reasons.
 
 ## See Also
