@@ -2,7 +2,7 @@
 
 The version of Cities: Skylines on [EA Origin](https://www.origin.com/gbr/en-us/store/cities-skylines/cities-skylines) doesn't have Steam Workshop, so you'll need to manually download and install the mod.
 
-## Update game
+## 1. Update game
 
 Make sure you have the latest version of the game. You can do this by turning on auto-update feature in Origin:
 
@@ -18,34 +18,36 @@ TM:PE needs the latest stable release of Harmony.
 
 In your browser, go to the [Harmony Releases page](https://github.com/boformer/CitiesHarmony/releases) and follow the instructions there to download and install it.
 
-The process will be similar to that of TM:PE (below), but put the files in a folder called `CitiesHarmony`.
-
 ### TM:PE
 
 In your browser, go to [TM:PE Releases page](https://github.com/CitiesSkylinesMods/TMPE/releases).
 
 Click the **Assets** link for the latest release and then download the **`TMPE_<verison>_STABLE.zip`** (for example: `TrafficManager_11.6.4.8_STABLE.zip`) file to your computer (ignore the `Source code` files, those are for developers).
 
-## Extracting files
+## 3. Install
 
-Find the `Mods` folder, usually it will be something like:
+Find the `Mods` folder, it's usually something like:
 
 ```shell
 <OriginFolder>\CitiesSkylines\Files\Mods\
 ```
 
-_The `<OriginFolder>` is usually found at `C:\Program Files(x86)\Origin Games`._
+_The `<OriginFolder>` is usually found at `C:\Program Files(x86)\Origin Games`_
 
-Next:
+Inside that `Mods` folder, create two new folders:
 
-* In the `Mods` folder, create a subfolder - it must be called: `TrafficManager`
-* Unzip the downloaded `TMPE_<version>.zip` file
-* Copy the `.dll` files to the `TrafficManager` folder you just created
+* `TrafficManager` - for TM:PE
+* `CitiesHarmony` - for Harmony
 
-## Enable the mod
+Make sure the folder names are correct, including the capitalisation! Other mods look for those exact folder names as it's the only way mods can identify each other when not running in Steam version of the game.
+
+Next, double-click the zips you downloaded to view their contents (should be a load of `.dll` files) and copy those files in to the folders.
+
+## 4. Enable the mod
 
 * Launch **Cities: Skylines**
 * Choose **Main Menu > Content Manager > Mods**
+* Find **Harmony** and **Enable** it (you only need to do this once)
 * Find **TM:PE** and **Enable** it (you only need to do this once)
 
 ## Updating the mod
