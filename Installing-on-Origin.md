@@ -8,7 +8,7 @@ Make sure you have the latest version of the game. You can do this by turning on
 
 > ![Origin auto-update](https://user-images.githubusercontent.com/1386719/60513570-811f8280-9ccf-11e9-8f34-845aa09e0d56.png)
 
-## Downloads
+## 2. Downloads
 
 You will need to download two mods - Harmony, and TM:PE.
 
