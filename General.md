@@ -1,4 +1,4 @@
-> Verified: February 2022 - TM:PE 11.6.5.0
+> Verified: March 2022 - TM:PE 11.6.5.1
 
 [[Settings]]: **General** | [[Gameplay]] | [[Policies]] | [[Overlays]] | [[Maintenance]] | [[Keybinds]]
 
@@ -64,7 +64,9 @@ _Use these options to further customise the TM:PE user interface..._
 * Use this slider to set opacity of all TM:PE panels and windows, including the [[Toolbar]].
 * Lower value = more transparent, higher value = more solid.
 
-#### Overlay transparency
+#### Overlay opacity
+
+> The older **Overlay Transparency** slider was replaced by the new **Overlay Opacity** slider in TM:PE 11.6.5.1.
 
 * Use this option to set the transparency of icon overlays that appear on the map
 * Lower value = less transparent, higher value = more transparent.
@@ -91,7 +93,7 @@ _Use these options to cusomise vehicle simulation detail and updates..._
 
 #### Apply AI changes right away
 
-> This option was previously called **Customisations come in to effect immediately**.
+> This option was previously called **Customisations come in to effect immediately** and has been completely removed in TM:PE 11.6.5.1 (changes will always come in to effect immediately now).
 
 * If enabled, the routes of _existing_ vehicles will be recalculated (from their current position) whenever you alter:
     * [[Junction Restrictions]]
@@ -128,9 +130,7 @@ _Use these options to customise the inbuilt mod compatibility checker..._
 
 #### Do these settings alter frame rate or cause lag?
 
-> Only the **Simulation** options have an effect on in-game peformance:
-> * **Simulation accuracy**: Higher accuracy increases CPU workload at junctions, particularly noticeable on large cities
-> * **Apply AI changes right away**: May cause _momentary_ lag when applying traffic customisations, particularly on larger cities
+> The **Simulation accuracy** can have a significant effect on in-game frame rate due to increased CPU workload, particularly on **Medium**, **High**, or **Very High** setting.
 
 ## See Also
 
