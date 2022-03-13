@@ -33,6 +33,12 @@ _Use these overlays to show information about [[Nodes, Segments, Lanes]]..._
 * **Nodes and Segments** - displays IDs of nodes and segments on the map
 * **Lanes** - displays IDs and other details of lanes on the map
 
+### Pathfinder overlays:
+
+_Use this option to display number of queued tasks in the pathfinding manager..._
+
+* **Path Find Stats** - unlike other overlays, pathfinder stats are shown in green text under the main [[Toolbar]].
+
 ### Debug overlays:
 
 > These overlays are only available in `DEBUG` builds of the mod used by developers.
@@ -40,12 +46,6 @@ _Use these overlays to show information about [[Nodes, Segments, Lanes]]..._
 * **Vehicles**
 * **Citizens**
 * **Buildings**
-
-### Pathfinder overlays:
-
-_Use this option to display number of queued tasks in the pathfinding manager..._
-
-* **Path Find Stats** - unlike other overlays, pathfinder stats are shown in green text under the main [[Toolbar]].
 
 ## FAQ
 
