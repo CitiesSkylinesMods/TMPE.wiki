@@ -25,31 +25,65 @@ We also need:
 
 Location depends on operating system...
 
-#### Windows:
+### Windows:
 
-The game log is called **`output_log.txt`** and can be found at:
+The game log is called **`output_log.txt`**.
 
-> ```<SteamFolder>\SteamApps\common\Cities_Skylines\Cities_Data\output_log.txt```
+If you use **Steam** game portal:
 
-Note: The ```<SteamFolder>``` is _usually_ found at ```C:\Program Files (x86)\Steam```.
+```shell
+<SteamFolder>\SteamApps\common\Cities_Skylines\Cities_Data\output_log.txt
+```
 
-#### Apple Mac:
+* _The `<SteamFolder>` is _usually_ found at `C:\Program Files (x86)\Steam`._
+
+If you use **Epic** game portal:
+
+```shell
+<EpicFolder>\CitiesSkylines\Cities_Data\output_log.txt
+```
+
+* _The `<EpicFolder>` is _usually_ found at either `C:\Epic Games` or `C:\Program Files\Epic Games` or `C:\Program Files (x86)\Epic Games`._
+
+If you use **GOG** game portal:
+
+```shell
+<GOGFolder>\CitiesSkylines\Cities_Data\output_log.txt
+```
+
+* _The `<GOGFolder>` is _usually_ found at `C:\GOG Games` or `C:\Program Files (x86)\GOG.com`._
+
+If you use **Origin** game portal:
+
+```shell
+<OriginFolder>\CitiesSkylines\Cities_Data\output_log.txt
+```
+
+* _The `<OriginFolder>` is _usually_ found at `C:\Program Files(x86)\Origin Games`._
+
+### Apple Mac:
 
 The game log is called **`Player.log`** and can be found at:
 
-> ```Users/<username>/Library/Logs/Unity/Player.log```
+```shell
+Users/<username>/Library/Logs/Unity/Player.log
+```
 
-#### Linux:
+* _The `<username>` folder is normally your login name._
+
+### Linux:
 
 The game log is called **`Player.log`** and can be found at:
 
-> ```~/.config/unity3d/Colossal Order/Cities: Skylines/Player.log```
+```shell
+~/.config/unity3d/Colossal Order/Cities: Skylines/Player.log
+```
 
-#### Custom log file location
+### Custom location
 
-The location of the log file can be changed with the `-LogFile` [launch option](https://steamcommunity.com/sharedfiles/filedetails/?id=466981085) (standard Unity feature).
+The location of the log file can be changed with the `-LogFile` [launch option](https://steamcommunity.com/sharedfiles/filedetails/?id=466981085) (standard Unity feature). The `TMPE.log` will be also placed in the same folder.
 
-> The `TMPE.log` will be also placed in the same folder. For details see [PR #1151](https://github.com/CitiesSkylinesMods/TMPE/pull/1151).
+> Mod developers: See [PR #1151](https://github.com/CitiesSkylinesMods/TMPE/pull/1151) for how we did that.
 
 ## Obtaining list of mods
 
