@@ -66,7 +66,7 @@ The game log is called **`Player.log`** and can be found at:
 Users/<username>/Library/Logs/Unity/Player.log
 ```
 
-* _The `<username>` folder is normally your login name._
+_The `<username>` folder is normally your login name._
 
 ### Linux:
 
@@ -92,7 +92,7 @@ The location of the log file can be changed with the `-LogFile` [launch option](
 
 Where are you contacting us?
 
-#### On Steam:
+### On Steam:
 
 Log files are too big for Steam, so you'll have to upload the file somewhere. Here are some upload sites that people commonly use:
 
@@ -104,10 +104,10 @@ Log files are too big for Steam, so you'll have to upload the file somewhere. He
 
 Make sure the file is publicly viewable, then share the URL in a comment.
 
-#### In Discord chat:
+### In Discord chat:
 
 Drag the file in to the `#support` chat window to attach it. Also tell us why you're sharing the file, otherwise it's just a random file and we have no idea what we're looking for.
 
-#### On GitHub:
+### On GitHub:
 
 On your issue ticket, drag and drop your log file in to the large text box. Wait for it to upload (the text will change from `[Uploading ...]()` to something else), then click the green button (**Submit new issue**, if you're creating a new issue, or **Comment**, if you're posting to existing issue).
