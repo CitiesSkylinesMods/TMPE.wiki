@@ -1,4 +1,4 @@
-> Verified: December 2021 - TM:PE 11.5.2
+> Verified: March 2022 - TM:PE 11.6.5.1
 
 [[Settings]]: [[General]] | [[Gameplay]] | [[Policies]] | [[Overlays]] | [[Maintenance]] | **Keybinds**
 
@@ -18,22 +18,24 @@ To delete a shortcut, either:
 * `Click the (x) button`, or
 * `Click shortcut button` then press `Esc` key
 
-### Keybinds
+### Global keys
 
-#### Global keys
+_Use these options to customise general keboard shortcuts..._
 
-* The **Exit** shortcut will exit, as applicable, from the current selection, the tool or the toolbar
+* The **Exit** shortcut will exit, as applicable, from the current selection, the tool, or the toolbar
+    * This shortcut is not editable
     * You can often use `Right click` to do the same
+* The **Elevation** shortcuts toggle between overground/underground views while a tool is active on the [[Toolbar]]
+    * These shortcuts use the keys defined by the game **Build elevation up/down** shortcuts
+    * To edit them, go in to games' **Keymapping** screen, and select the **Shared** category
 * The **Main Menu** shortcut toggles the [[Toolbar]]
     * If you're using [[Unified UI]], this will only work if the `UnifiedUI` panel is open
 * The **Tool** shortcuts will activate a tool, but only if the [[Toolbar]] is visible
     * Tip: Hover the mouse over a button on the toolbar to see the shortcut
 
-#### Tool-specific shortcuts
+### Tool-specific shortcuts
 
-Most tools provide one or more shortcuts, but not all are editable:
-
-* For a full list of shortcuts and what they do, refer to the **Shortcuts** section in the documentation
+* Most tools provide one or more shortcuts, some of which can be customised
 * The context-sensitive [[Hints Panel]] lists important shorcuts for the selected tool
 
 ## Notes
@@ -49,7 +51,7 @@ If you use the [More Shortcuts](https://steamcommunity.com/sharedfiles/filedetai
 
 [[Toolbar]]:
 
-* [[Hints Panel]]
+* [[Hints Panel]] - automatically lists shortcuts relevant to the current TM:PE tool/mode
 
 [Issue Tracker](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues):
 
