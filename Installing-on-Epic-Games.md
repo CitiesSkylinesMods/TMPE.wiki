@@ -28,7 +28,7 @@ Find your mods folder, it's usually something like:
 <EpicFolder>\CitiesSkylines\Files\Mods
 ```
 
-_The `<EpicFolder>` is usually at `C:\Epic Games` or `C:\Program Files\Epic Games` or `C:\Program Files (x86)\Epic Games`._
+_The `<EpicFolder>` is usually at `C:\Epic Games` or `C:\Program Files\Epic Games` or `C:\Program Files (x86)\Epic Games`_
 
 Inside that `Mods` folder, create two new folders:
 
