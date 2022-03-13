@@ -41,6 +41,13 @@ Next, double-click the zips you downloaded to view their contents (should be a l
 
 See also: [Youtube video of how to install stuff on Epic Games version of Cities: Skylines](https://www.youtube.com/watch?v=aeDH668eCMs).
 
+## 4. Enable the mod
+
+* Launch **Cities: Skylines**
+* Choose **Main Menu > Content Manager > Mods**
+* Find **Harmony** and **Enable** it (you only need to do this once)
+* Find **TM:PE** and **Enable** it (you only need to do this once)
+
 ## Updating the mod
 
 Because there's no Steam Workshop integration, you'll have to manually update the mod - this is particularly important after any updates to Cities: Skylines app.
