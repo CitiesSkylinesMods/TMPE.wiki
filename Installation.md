@@ -1,4 +1,4 @@
-> Verified: February 2020 - TM:PE 11.1.1
+> Verified: March 2022 - TM:PE 11.6.5.1
 
 **Exit the game** first, then follow these steps...
 
@@ -21,7 +21,7 @@ You can use TM:PE on the following game portals:
     * [[Installing on Origin]]
 * Downloads for manual install:
     * Download **Harmony**: <a href="https://github.com/boformer/CitiesHarmony/releases"><img src="https://img.shields.io/github/v/release/boformer/CitiesHarmony?label=downloads&include_prereleases&logo=buffer" /></a>
-    * Donwload **TM:PE**: <a href="https://github.com/CitiesSkylinesMods/TMPE/releases"><img src="https://img.shields.io/github/v/release/CitiesSkylinesMods/TMPE?label=downloads&include_prereleases&logo=origin" /></a>
+    * Download **TM:PE**: <a href="https://github.com/CitiesSkylinesMods/TMPE/releases"><img src="https://img.shields.io/github/v/release/CitiesSkylinesMods/TMPE?label=downloads&include_prereleases&logo=buffer" /></a>
 
 Unfortunately, the following game portals don't allow code mods:
 
