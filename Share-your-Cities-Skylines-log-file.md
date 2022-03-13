@@ -48,15 +48,6 @@ _The `<SteamFolder>` is _usually_ found at `C:\Program Files (x86)\Steam`._
 _The `<EpicFolder>` is _usually_ found at either `C:\Epic Games` or `C:\Program Files\Epic Games` or `C:\Program Files (x86)\Epic Games`._
 </details></li>
 
-<li><details><summary><b>GOG (Galaxy of Games)</b></summary>
-
-```shell
-<GOGFolder>\CitiesSkylines\Cities_Data\output_log.txt
-```
-
-_The `<GOGFolder>` is _usually_ found at `C:\GOG Games` or `C:\Program Files (x86)\GOG.com`._
-</details></li>
-
 <li><details><summary><b>EA Origin</b></summary>
 
 ```shell
