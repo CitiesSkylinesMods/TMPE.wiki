@@ -46,9 +46,11 @@ _Use these options to enable or disable TM:PE features that appear on the main [
 
 ### Despawn
 
+_Use these options to immediately despawn one or more categories of vehicles in your city..._
+
 > This group of options only appears in-game. It won't appear if you access the options screen from Main Menu or from within Content Editors.
 
-* Despawn selected categories of vehicles. Select what you want to despawn, then click the `Despawn` button.
+* Select what you want to despawn, then click the `Despawn` button.
 * There is some overlap between categories; for example `Road Vehicles` includes `Service vehicles` and some `Public Transport vehicles`, etc.
 * See also: [[Clear Traffic]] and [[Toggle Despawn]]
 
