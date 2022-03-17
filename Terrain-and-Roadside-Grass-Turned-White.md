@@ -33,6 +33,7 @@ Inside the file you'll see something like this:
 Themes:
 921636136.Springwood
 828037844.Farmland
+1566764377.Athenian Theme
 1196125311.Sedona
 1447046893.Aiguille Verte
 ```
@@ -43,9 +44,9 @@ The number at the start of each line is the Workshop ID of the theme. Put that i
 https://steamcommunity.com/sharedfiles/filedetails/?id=<WorkshopID>
 ```
 
-For example: https://steamcommunity.com/sharedfiles/filedetails/?id=1447046893
+For example: https://steamcommunity.com/sharedfiles/filedetails/?id=1566764377
 
-In the URL above, I found that the `Aiguille Verte` theme (id: `1447046893`) had been removed from the workshop - and that's why I'm getting white grass textures.
+In the URL above, I found that the `Athenian Theme` theme (id: `1566764377`) had been removed from the workshop - and that's why I'm getting white grass textures.
 
 Next, work out which specific theme mix elements are affected by the missing theme. In the same folder that contains `UsedAssets.txt`, you'll find another file called `ThemeMix.xml` - open that file, then search for the numeric ID, and you'll be able to determine which theme elements are affected.
 
