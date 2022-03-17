@@ -1,4 +1,4 @@
-> Verified: February 2022 - TM:PE 11.6.4.7
+> Verified: March 2022 - TM:PE 11.6.5.2
 
 > # Check the Compatibility Report first
 >  
@@ -92,6 +92,7 @@ We have replicated the following bugs and have temporary workarounds:
 * [[Road texture flickers, or terrain showing through roads]] - also applies to paths, tracks, etc.
 * [[Roads United Core]] - can break toll roads
 * [[Section of road becomes blue void]] - often happens after renaming a road / changing route
+* [[Terrain and Roadside Grass Turned White]]
 * [[Toll Booths not working]]
 * [[Traffic on highways not behaving properly]]
 * [[Vehicles driving over medians]]
