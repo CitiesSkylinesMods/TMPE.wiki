@@ -48,7 +48,7 @@ For example: https://steamcommunity.com/sharedfiles/filedetails/?id=1566764377
 
 In the URL above, I found that the `Athenian Theme` theme (id: `1566764377`) had been removed from the workshop - and that's why I'm getting white grass textures.
 
-Next, work out which specific theme mix elements are affected by the missing theme. In the same folder that contains `UsedAssets.txt`, you'll find another file called `ThemeMix.xml` - open that file, then search for the numeric ID, and you'll be able to determine which theme elements are affected.
+Next, work out which specific theme mix elements are affected by the missing theme. In the same folder that contains `UsedAssets.txt`, you'll find another file called `ThemeMix.xml` - open that file, then search for the numeric ID, and you'll be able to determine which theme elements are affected. In my case it was only the `Grass Diffuse Texture` which used textures from that theme.
 
 To resolve the issue, load your city, open Theme Mixer 2 panel, then navigate to the affected elements and update them to use another theme.
 
