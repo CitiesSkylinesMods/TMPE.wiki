@@ -47,6 +47,7 @@ We have replicated the following bugs and have temporary workarounds:
 
 ## Public transport, and Cargo trains
 
+* [[Allow Intercity Trains button not working]]
 * [[Broken transport routes]]
 * [[Busses are using weird routes]]
 * [[Busses not spawning from depots]] -- may also be applicable for tracked vehicles
