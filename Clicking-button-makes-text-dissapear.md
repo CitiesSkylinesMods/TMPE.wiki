@@ -1,3 +1,5 @@
+> Verified: April 2022 - TM:PE 11.6.5.2
+
 ## Symptom
 
 * Clicking a button makes some or all text disappear
