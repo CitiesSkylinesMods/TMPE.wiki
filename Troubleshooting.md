@@ -102,6 +102,7 @@ We have replicated the following bugs and have temporary workarounds:
 ## UI (User Interface)
 
 * [[Buttons missing in asset editor]]
+* [[Clicking button makes text dissapear]]
 * [[Electricity lines and water pipes missing]]
 * [[Interface text missing]] (usually on the timed traffic lights panel)
 * [[Lane Arrows buttons missing arrows]]
