@@ -1,4 +1,4 @@
-> Article verified: June 2019
+> Verified: April 2022 - TM:PE 11.6.5.2
 
 # Symptom
 
@@ -14,10 +14,13 @@ There are some indications that it can also be caused by old mods that remove di
 
 Restart the game and see if that fixes it.
 
-If not, check to see if you have any old mods that hide district names or policy icons. If so, unsubscribe them and use the modern [Hide It!](https://steamcommunity.com/sharedfiles/filedetails/?id=1591417160) mod instead.
+If not, check to see if you have any old mods that hide district names or policy icons. If so, unsubscribe them and use more recent [Hide It, Bobby!](https://steamcommunity.com/sharedfiles/filedetails/?id=2513657277) or [Toggle It!](https://steamcommunity.com/sharedfiles/filedetails/?id=1764637396) mod instead.
 
 # Fixed?
 
-If not, consult the internet :)
+If not, it could be caused by other issues such as:
+
+* [[Clicking button makes text dissapear]]
+* [[Interface text missing]]
 
 Other issues? See: [[Troubleshooting]]
