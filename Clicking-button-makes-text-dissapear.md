@@ -17,6 +17,9 @@ Disable the **Custom Font Manager** in the FPS Booster mod options.
 
 ## Fixed?
 
-If not, check if you have any other mods that alter fonts. The issue is due to the game trying to render text from a blank font sprite sheet.
+If not, it could be:
+
+* [[Interface text missing]]
+* [[Road names distorted]]
 
 Other issues? See: [[Troubleshooting]]
