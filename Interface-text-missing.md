@@ -1,4 +1,4 @@
-> Article verified: June 2019
+> Verified: April 2022 - TM:PE 11.6.5.2
 
 # Symptom
 
@@ -18,11 +18,14 @@ Find out which font the game is using and ensure it (or an alias to an alternati
 
 Alternatively, you can change the font with one of these mods:
 
-* [Font Selector](https://steamcommunity.com/sharedfiles/filedetails/?id=412149127) (confirmed working as of April 2009)
+* [Font Selector](https://steamcommunity.com/sharedfiles/filedetails/?id=412149127) (last checked: April 2009)
 * [Skylines Font](https://steamcommunity.com/sharedfiles/filedetails/?id=408286108) (seems to work, but Font Selector might be easier to use)
 
 # Fixed?
 
-If not, please let us know: [[Report a bug]]
+If not, it could be caused by other issues such as:
+
+* [[Clicking button makes text dissapear]]
+* [[Road names distorted]]
 
 Other issues? See: [[Troubleshooting]]
