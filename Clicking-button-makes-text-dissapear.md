@@ -5,7 +5,7 @@
 
 Example (note the text in the game toolbar strip at bottom of screen):
 
-[example](https://imgur.com/BbSbQRQ.gif)
+[example](https://i.imgur.com/BbSbQRQ.gif)
 
 ## Cause
 
