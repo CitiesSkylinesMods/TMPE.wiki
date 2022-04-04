@@ -1,4 +1,4 @@
-> Verified: March 2022 - TM:PE 11.6.5.1
+> Verified: April 2022 - TM:PE 11.6.5.2
 
 **Exit the game** first, then follow these steps...
 
@@ -14,6 +14,7 @@ You can use TM:PE on the following game portals:
     * Subscribe only one: <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1637663252"><img src="https://img.shields.io/github/v/release/CitiesSkylinesMods/TMPE?label=stable&color=7cc17b&logo=steam&logoColor=F5F5F5" /></a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2489276785"><img src="https://img.shields.io/github/v/release/CitiesSkylinesMods/TMPE?include_prereleases&label=test&color=f7b73c&logo=steam&logoColor=F5F5F5" /></a>
     * Enable the mod in **Main Menu > Content Manager > Mods**
 * **GeForce Now**:
+    * **EDIT: Apparently GeForce Now platform no longer allows mods to be used :(**
     * You must launch the game from Steam within GF Now (use **Steam** procedure above)
     * If the mod doesn't download, [Change Steam Download Region](https://support.steampowered.com/kb_article.php?ref=9498-WPDF-3220) then [Verify Integrity of Game Files](https://support.steampowered.com/kb_article.php?ref=2037-QEUH-3335)
 * **Other portals**:
