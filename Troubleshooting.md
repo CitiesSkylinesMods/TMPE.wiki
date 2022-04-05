@@ -106,6 +106,7 @@ We have replicated the following bugs and have temporary workarounds:
 * [[Electricity lines and water pipes missing]]
 * [[Interface text missing]] (usually on the timed traffic lights panel)
 * [[Lane Arrows buttons missing arrows]]
+* [[Middle Mouse Button Rotation Not Working]]
 * [[No audio]]
 * [[Policies panel missing]]
 * [[Road names distorted]]
