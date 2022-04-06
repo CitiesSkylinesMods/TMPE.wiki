@@ -1,8 +1,14 @@
+> Verified: April 2022 - TM:PE 11.6.5.2
+
 ## Overview
 
-This article contains some info on what the various `Vehicle.Flags` do.
+This article contains some info on what the various vehicle flags do.
+
+⚠️ Note that some vehicles, particularly aircraft, use flags in unexpected ways.
 
 > Please edit more info in if you have it.
+
+### `Vehicle.Flags`
 
 | Flag               | Value          | Purpose |
 | :---               | :---           | :---    |
@@ -38,6 +44,16 @@ This article contains some info on what the various `Vehicle.Flags` do.
 | `Transition`       | `0x20000000`   | Slope segments set this flag. Set by segment `NetInfo.m_setvehicleflags` (see later). |
 | `InsideBuilding`   | `0x40000000`   | |
 | `LeftHandDrive`    | `int.MinValue` | |
+
+### `Vehicle.Flags2`
+
+| Flag               | Value          | Purpose |
+| :---               | :---           | :---    |
+| `Floating`         | `0x1`          | Vehicle is swept away by water (eg. tsunami). Will eventually despawn unless it lands on dry land. |
+| `Blown`            | `0x2`          | Vehicle is sucked in to a tornado/chirpnado. Will eventually despawn unless dropped from tornado. |
+| `Yielding`         | `0x4`          | |
+| `EndStop`          | `0x8`          | |
+
 
 ## `NetInfo.m_setvehicleflags`
 
