@@ -24,10 +24,6 @@ In your browser, go to the [Harmony Releases page](https://github.com/boformer/C
 * Click the **Assets** link at the bottom of that page
 * Download the **`TrafficManager_<verison>_STABLE.zip`** (for example: `TrafficManager_`<a href="https://github.com/CitiesSkylinesMods/TMPE/releases/latest"><img src="https://img.shields.io/github/v/release/CitiesSkylinesMods/TMPE?label= &color=313131" /></a>`_STABLE.zip` or whatever the latest version is)
 
-In your browser, go to [TM:PE Releases page](https://github.com/CitiesSkylinesMods/TMPE/releases).
-
-Click the **Assets** link for the latest release and then download the **`TMPE_<verison>_STABLE.zip`** (for example: `TrafficManager_11.6.4.8_STABLE.zip`) file to your computer (ignore the `Source code` files, those are for developers).
-
 ## 3. Install
 
 Find the `Mods` folder, it's usually something like:
