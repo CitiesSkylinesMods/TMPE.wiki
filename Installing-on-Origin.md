@@ -16,7 +16,7 @@ You will need to download two mods - Harmony, and TM:PE.
 
 TM:PE needs the latest stable release of Harmony.
 
-In your browser, go to the [Harmony Releases page](https://github.com/boformer/CitiesHarmony/releases) and follow the instructions there to download and install it.
+In your browser, go to the [Harmony Releases page](https://github.com/boformer/CitiesHarmony/releases/latest) and follow the instructions there to download and install it.
 
 ### TM:PE
 
