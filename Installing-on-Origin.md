@@ -1,4 +1,4 @@
-> Verified: March 2022 - TM:PE 11.6.5.1
+> Verified: April 2022 - TM:PE 11.6.5.1
 
 The version of Cities: Skylines on [EA Origin](https://www.origin.com/gbr/en-us/store/cities-skylines/cities-skylines) doesn't have Steam Workshop, so you'll need to manually download and install the mod.
 
@@ -19,6 +19,10 @@ TM:PE needs the latest stable release of Harmony.
 In your browser, go to the [Harmony Releases page](https://github.com/boformer/CitiesHarmony/releases) and follow the instructions there to download and install it.
 
 ### TM:PE
+
+* Go to our releases page: <a href="https://github.com/CitiesSkylinesMods/TMPE/releases/latest"><img src="https://img.shields.io/github/v/release/CitiesSkylinesMods/TMPE?label=Origin - TM:PE&color=F56C2D&logo=origin&logoColor=F56C2D" /></a>
+* Click the **Assets** link at the bottom of that page
+* Download the **`TrafficManager_<verison>_STABLE.zip`** (for example: `TrafficManager_`<a href="https://github.com/CitiesSkylinesMods/TMPE/releases/latest"><img src="https://img.shields.io/github/v/release/CitiesSkylinesMods/TMPE?label= &color=313131" /></a>`_STABLE.zip` or whatever the latest version is)
 
 In your browser, go to [TM:PE Releases page](https://github.com/CitiesSkylinesMods/TMPE/releases).
 
