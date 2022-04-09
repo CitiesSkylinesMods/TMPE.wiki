@@ -1,3 +1,5 @@
+> Verified: April 2022 - TM:PE 11.6.5.2
+
 ## Symptoms
 
 This error usually appears on the loading screen (if using Loading Screen Mod), or as a error popup after a city loads, or in the game log.
@@ -7,6 +9,8 @@ This error usually appears on the loading screen (if using Loading Screen Mod), 
 The word in brackets (eg. `VehicleManager`) may change depending on the root cause of the error.
 
 ## Causes
+
+These errors are _not_ caused by TM:PE.
 
 There are two known causes of the error:
 
@@ -25,7 +29,7 @@ If the error mentions `Tiles` or `Areas` then it is likely an issue with 81 Tile
 * Subscribe and enable [81 Tiles](https://steamcommunity.com/sharedfiles/filedetails/?id=576327847) mod
 * Try loading the city - if you still get a tag mismatch, try the button in 81 Tiles mod options
 
-In both cases, make sure you don't have any incompatible mods: [Mod Compatibility Checker](https://steamcommunity.com/sharedfiles/filedetails/?id=2034713132)
+In both cases, make sure you don't have any incompatible mods: [Compatibility Report](https://steamcommunity.com/sharedfiles/filedetails/?id=2633433869)
 
 (Thanks to BloodyPenguin, Dymanoid, AquilaSol and 夕林樱花Adonis for info about these errors)
 
