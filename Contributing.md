@@ -39,6 +39,7 @@
 * [[Speed Limit Icon Themes]] - localise UI for [[Speed Limits]]
 * [[Timed Traffic Light Buttons]] - localise UI for [[Timed Traffic Lights]]
 * [[Creating animated GIFs]]
+* [[Credits]] - images should be credited to their author
 
 ### User experience
 
