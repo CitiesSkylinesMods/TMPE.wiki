@@ -73,6 +73,7 @@ We have replicated the following bugs and have temporary workarounds:
 * [[Industry and Commercial vehicles not working]]
 * [[Industry resources collection and delivery issues]]
 * [[Intercity buses not working]]
+* [[Floating cyclists and discarded bicycles]]
 * [[Floating vehicles]]
 * [[Outside connections not working]]
 * [[Population stuck at 0]]
@@ -83,8 +84,10 @@ We have replicated the following bugs and have temporary workarounds:
 
 * [[Cars driving through red traffic lights]]
 * [[Change which side traffic drives on]]
-* [[Blue void showing near roads]] - also applies to paths, tracks, etc.
-* [[Blue void roads or tracks]] - usually after placing buildings that contain road/tracks
+* "Blue Void":
+    * [[Blue void showing near roads]] - also applies to paths, tracks, etc.
+    * [[Blue void roads or tracks]] - usually after placing buildings that contain road/tracks
+    * [[Section of road becomes blue void]] - often happens after renaming a road / changing route
 * [[Bulldozing road causes vehicles to despawn nearby]]
 * [[Flickering blue road building guides]]
 * [[Flying Trees]]
@@ -92,7 +95,6 @@ We have replicated the following bugs and have temporary workarounds:
 * [[Road LODs look ugly or glitching]] - can also cause massive "terrain spikes" on the map
 * [[Road texture flickers, or terrain showing through roads]] - also applies to paths, tracks, etc.
 * [[Roads United Core]] - can break toll roads
-* [[Section of road becomes blue void]] - often happens after renaming a road / changing route
 * [[Terrain and Roadside Grass Turned White]]
 * [[Toll Booths not working]]
 * [[Traffic on highways not behaving properly]]
