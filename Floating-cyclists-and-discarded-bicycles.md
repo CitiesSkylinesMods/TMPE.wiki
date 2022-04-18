@@ -1,10 +1,12 @@
-## Symptoms
+> Verified: April 2022 - TM:PE 11.6.5.2
 
-> This article below relates to cyclists/bikes. If you are seeing floating cars/trucks, see [[Floating vehicles]] instead.
+## Symptoms
 
 [#1472](https://github.com/CitiesSkylinesMods/TMPE/issues/1472): You see discarded bicycles and the cyclists are "hovering" down the road without their bike:
 
 ![Floating cyclist](https://user-images.githubusercontent.com/1386719/158747056-013833b5-c327-4016-a997-047baa017621.png)
+
+> This article is specifically about cyclists/bikes. If you are seeing floating cars/trucks, see [[Floating vehicles]] instead.
 
 ## Cause
 
