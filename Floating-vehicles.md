@@ -1,3 +1,5 @@
+> Verified: April 2022 - TM:PE 11.6.5.2
+
 ## Symptom
 
 One or more of these issues:
@@ -5,6 +7,8 @@ One or more of these issues:
 * Vehicles floating to car parking spaces
 * Vehicles floating randomly across the map
 * Cims walking long distance over terrain (not on a path)
+
+> There is a similar issue that affects cyclists/bikes: [[Floating cyclists and discarded bicycles]]
 
 ## Cause
 
