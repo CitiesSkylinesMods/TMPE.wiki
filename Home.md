@@ -41,8 +41,9 @@ The main features and where they can be used (see [[Nodes, Segments, Lanes]]) ar
 |![Button](https://imgur.com/gdnZLHp.png)| [[Toggle Despawn]]           | ➖ | ➖ | ➖ | ➖ | ➖ |
 
 \* **2segment** means a junction that has only two segments.
-## See also
 \* ❔denotes a feature that should not exist but it does.
+
+## See also
 * [[Contributing]] - TM:PE is open source, help us improve it!
 * [Old Wiki (TM:PE 10.x and earlier)](https://tmpe.viathinksoft.com/wiki/)
 * [Cities Skylines Wiki](https://skylines.paradoxwikis.com/Cities:_Skylines_Wiki)
