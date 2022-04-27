@@ -20,14 +20,14 @@ The main features and where they can be used (see [[Nodes, Segments, Lanes]]) ar
 | :----: | ------- | :------: | :--------: | :----: | :---: | :-----: |
 |![Button](https://imgur.com/fhxfKzv.png)| [[Lane Connectors]]        | ✔️ | ✔️ | ✔️ | ✔️ | ❌ |
 |![Button](https://imgur.com/y9KjHFD.png)| [[Lane Arrows]]              | ✔️ | ✔️ | ❌ | ❌ | ❌ |
-|![Button](https://imgur.com/Txc7Oqd.png)| [[Priority Signs]]         | ✔️ | ❔  | ❌ | ❌ | ❌ |
+|![Button](https://imgur.com/Txc7Oqd.png)| [[Priority Signs]]         | ✔️ | ❔* | ❌ | ❌ | ❌ |
 |![Button](https://imgur.com/WPaP08X.png)| [[Toggle Traffic Lights]]    | ✔️ | ✔️ | ❌ | ❌ | ❌ |
 |![Button](https://imgur.com/CsD5YfD.png)| [[Manual Traffic Lights]]  | ✔️ | ✔️ | ❌ | ❌ | ❌ |
 |![Button](https://imgur.com/WxKOlyS.png)| [[Timed Traffic Lights]]   | ✔️ | ✔️ | ❌ | ❌ | ❌ |
 |![Button](https://imgur.com/KDDmUbj.png)| [[Junction Restrictions]]: | ✔️ | ✔️ | ❌ | ✔️ | ❌ |
 |                                        | - [[Enter Blocked Junctions]]| ✔️ | ✔️ | ❌ | ❌ | ❌ |
 |                                        | - [[Pedestrian Crossings]]   | ✔️ | ✔️ | ❌ | ✔️ | ❌ |
-|                                        | - [[U-Turns]]                | ✔️ | ✔️ | ❌ | ❔  | ❌ |
+|                                        | - [[U-Turns]]                | ✔️ | ✔️ | ❌ | ❔* | ❌ |
 |                                        | - [[Turn on Red]]            | ✔️ | ❌ | ❌ | ❌ | ❌ |
 |                                        | - [[Lane Changes]]           | ✔️ | ❌ | ❌ | ❌ | ❌ |
 |![Button](https://imgur.com/822LJ9P.png)| [[Speed Limits]]           | ❌ | ❌ | ❌ | ❌ | ✔️ |
@@ -42,7 +42,7 @@ The main features and where they can be used (see [[Nodes, Segments, Lanes]]) ar
 
 \* **2segment** means a junction that has only two segments.
 ## See also
-
+\* ❔denotes a feature that should not exist but it does.
 * [[Contributing]] - TM:PE is open source, help us improve it!
 * [Old Wiki (TM:PE 10.x and earlier)](https://tmpe.viathinksoft.com/wiki/)
 * [Cities Skylines Wiki](https://skylines.paradoxwikis.com/Cities:_Skylines_Wiki)
