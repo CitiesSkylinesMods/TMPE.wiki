@@ -116,9 +116,9 @@ Tracks:
 * AVOID!!
 * Bend nodes are likely to break the vehicle AIs
 
-### Transition nodes
+### junction with two segments
 
-**Transition nodes** occur between segments of different kinds of road. Generally, if there are different number of lanes, or the other road is different size or elevation, you'll get a transition node:
+they occur between segments of different kinds of road. Generally, if there are different number of lanes, or the other road is different size or elevation, you'll get a junction instead of a bend/middle node:
 
 > todo: image
 
