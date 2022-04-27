@@ -25,7 +25,7 @@ The main features and where they can be used (see [[Nodes, Segments, Lanes]]) ar
 |![Button](https://imgur.com/CsD5YfD.png)| [[Manual Traffic Lights]]  | ✔️ | ✔️ | ❌ | ❌ | ❌ |
 |![Button](https://imgur.com/WxKOlyS.png)| [[Timed Traffic Lights]]   | ✔️ | ✔️ | ❌ | ❌ | ❌ |
 |![Button](https://imgur.com/KDDmUbj.png)| [[Junction Restrictions]]: | ✔️ | ✔️ | ❌ | ✔️ | ❌ |
-|                                        | - [[Enter Blocked Junctions]]| ✔️ | ❔  | ❌ | ❌ | ❌ |
+|                                        | - [[Enter Blocked Junctions]]| ✔️ | ✔️ | ❌ | ❌ | ❌ |
 |                                        | - [[Pedestrian Crossings]]   | ✔️ | ✔️ | ❌ | ✔️ | ❌ |
 |                                        | - [[U-Turns]]                | ✔️ | ✔️ | ❌ | ❔  | ❌ |
 |                                        | - [[Turn on Red]]            | ✔️ | ❌ | ❌ | ❌ | ❌ |
