@@ -118,7 +118,7 @@ Tracks:
 
 ### Transition nodes
 
-**Transition nodes** (sometimes called **Stretch nodes**) occur between segments of different kinds of road. Generally, if there are different number of lanes, or the other road is different size or elevation, you'll get a transition node:
+**Transition nodes** occur between segments of different kinds of road. Generally, if there are different number of lanes, or the other road is different size or elevation, you'll get a transition node:
 
 > todo: image
 
