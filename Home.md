@@ -41,7 +41,8 @@ The main features and where they can be used (see [[Nodes, Segments, Lanes]]) ar
 |![Button](https://imgur.com/gdnZLHp.png)| [[Toggle Despawn]]           | ➖ | ➖ | ➖ | ➖ | ➖ |
 
 \* **2segment** means a junction that has only two segments.
-\* ❔denotes a feature that should not exist but it does.
+
+\* ❔denotes a redundant feature.
 
 ## See also
 * [[Contributing]] - TM:PE is open source, help us improve it!
