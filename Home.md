@@ -40,7 +40,7 @@ The main features and where they can be used (see [[Nodes, Segments, Lanes]]) ar
 |![Button](https://imgur.com/gryQItl.png)| [[Clear Traffic]]            | ➖ | ➖ | ➖ | ➖ | ➖ |
 |![Button](https://imgur.com/gdnZLHp.png)| [[Toggle Despawn]]           | ➖ | ➖ | ➖ | ➖ | ➖ |
 
-* **2segment** means a junction that has only two segments.
+\* **2segment** means a junction that has only two segments.
 ## See also
 
 * [[Contributing]] - TM:PE is open source, help us improve it!
