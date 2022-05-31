@@ -23,4 +23,4 @@ The save code uses this object model as a basis for structuring the save data an
 
 The load/save code includes a versioning framework, but it is not needed for the initial conversion to this strategy. The very existence of the new type of save data is itself an implicit versioning indicator.
 
-At this time, #1392 will be the first known use of versioning, and therefore may serve as the reference implementation when complete. However, due to the size of that project, something else may come first.
+At this time, [#1392](https://github.com/CitiesSkylinesMods/TMPE/issues/1392) will be the first known use of versioning, and therefore may serve as the reference implementation when complete. However, due to the size of that project, something else may come first.
