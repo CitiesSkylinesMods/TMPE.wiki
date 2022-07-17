@@ -25,10 +25,16 @@ In your browser, go to the [Harmony Releases page](https://github.com/boformer/C
 Find your mods folder, it's usually something like:
 
 ```shell
-<EpicFolder>\CitiesSkylines\Files\Mods
-```
+Windows:
+C:\Users\<your name>\AppData\Local\Colossal Order\Cities_Skylines\Addons\Mods
 
-_The `<EpicFolder>` is usually at `C:\Epic Games` or `C:\Program Files\Epic Games` or `C:\Program Files (x86)\Epic Games`_
+MacOS:
+~/Library/Application Support/Colossal Order/Cities_Skylines/Addons/Mods
+
+Linux:
+/home/<username>/.local/share/Colossal Order/Cities_Skylines/Addons/Mods
+```
+**DO NOT PLACE MODS IN `<game_installation_directory>\Cities_Skylines\Files\Mods` DIRECTORY. MOST OF THEM WON'T WORK PROPERTLY WHEN PLACED THERE.**
 
 Inside that `Mods` folder, create two new folders:
 
