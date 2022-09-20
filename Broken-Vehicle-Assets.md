@@ -43,7 +43,7 @@ Troubleshooting guide: [[Shiny Black Vehicle LODs]]
 * [JR East series E231-500 (11 Cars)](https://steamcommunity.com/sharedfiles/filedetails/?id=1692260417)
 * [SBB Re 460 EuroCity (12 Cars)](https://steamcommunity.com/sharedfiles/filedetails/?id=1635422665)
 * [Small Boat](https://steamcommunity.com/sharedfiles/filedetails/?id=667891104) - confirmed to cause issue
-* [Small Ship](https://steamcommunity.com/sharedfiles/filedetails/?id=931760630) - derived from the 'Small Boat' asset above, so possibly has the same issue
+* ~~[Small Ship](https://steamcommunity.com/sharedfiles/filedetails/?id=931760630) - derived from the 'Small Boat' asset above, so possibly has the same issue~~
 * [STADLER EURODUAL DIESEL MOD Passenger Train (Concept)](https://steamcommunity.com/sharedfiles/filedetails/?id=1424374795)
 * [Stadler KISS - Caltrain (4Cars)](https://steamcommunity.com/sharedfiles/filedetails/?id=1292613603) - REVO will update asset to fix (October 2019)
 * [Stadler KISS - Caltrain (6Cars)](https://steamcommunity.com/sharedfiles/filedetails/?id=1290545737) - REVO will update asset to fix (October 2019)
