@@ -12,8 +12,8 @@ These can crash the game or throw up errors in-game:
 * [Cemetery Block 8x8 02](https://steamcommunity.com/sharedfiles/filedetails/?id=601914878) - `BrokenAssetException` (LOD has too many vertices)
 * [Cemetery Block 8x8 03](https://steamcommunity.com/sharedfiles/filedetails/?id=601915213) - `BrokenAssetException` (LOD has too many vertices)
 * [Cemetery Block 8x8 04](https://steamcommunity.com/sharedfiles/filedetails/?id=601915518) - `BrokenAssetException` (LOD has too many vertices)
-* [Dump National Hotel](https://steamcommunity.com/sharedfiles/filedetails/?id=527008015) - `System.NullReferenceException`
-    * Asset author states that this require After Dark and also PloppableRICO.
+* ~~[Dump National Hotel](https://steamcommunity.com/sharedfiles/filedetails/?id=527008015) - `System.NullReferenceException`
+    * Asset author states that this require After Dark and also PloppableRICO.~~
 * [Eurocorner 11 L3 3x3](https://steamcommunity.com/sharedfiles/filedetails/?id=804986196) - `System.BadImageFormatException`
 * [Gas Station](https://steamcommunity.com/sharedfiles/filedetails/?id=1131926009) - `ArgumentException: Offset and length were out of bounds` - this is the most horribly broken asset I've ever seen.
 * [LRT - Tram Station (Center Platform)](https://steamcommunity.com/sharedfiles/filedetails/?id=1564762222) - many users report placement issues, and it also seems to confuse Move It mod. Also, it's possible cause of "Array Index Out Of Range" errors (not confirmed but we've had reports that removing this specific station resolved that issue for one user).
