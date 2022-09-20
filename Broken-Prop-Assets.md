@@ -12,7 +12,7 @@ The following assets are broken, you should unsubscribe them:
 
 These props could potentially cause graphics issues (such as causing other props or assets to have black LODs when zoomed out):
 
-* [Alstom AGV - NTV Italo (Prop Pack)](https://steamcommunity.com/sharedfiles/filedetails/?id=1596847658) - REVO will update with fixed texture (October 2019)
+* ~~[Alstom AGV - NTV Italo (Prop Pack)](https://steamcommunity.com/sharedfiles/filedetails/?id=1596847658) - REVO will update with fixed texture (October 2019)~~ - FIXED!
 * [Prop SBB EC/IC/IR PC set](https://steamcommunity.com/sharedfiles/filedetails/?id=1275358819)
 * [ron_fu-ta Train Prop](https://steamcommunity.com/sharedfiles/filedetails/?id=549549940) - several props in the collection have invalid texture size
 
