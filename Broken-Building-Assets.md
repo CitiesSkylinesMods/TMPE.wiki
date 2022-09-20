@@ -24,7 +24,7 @@ These can crash the game or throw up errors in-game:
 * [Sagrada Familia (2026), Barcelona, CATALUNYA - Right side (2/2)](https://steamcommunity.com/sharedfiles/filedetails/?id=479191809) - `BrokenAssetException` (LOD has too many vertices)
 * [Skytree with Complex](https://steamcommunity.com/sharedfiles/filedetails/?id=1478663564) - `BrokenAssetException` (LOD has too many vertices)
 * [Small Hanger no Reqs](https://steamcommunity.com/sharedfiles/filedetails/?id=438937962) - `System.IO.InvalidDataException`
-* [XXL Solar Power Sub Station](https://steamcommunity.com/sharedfiles/filedetails/?id=1565619102) - `NULL asset`
+* ~~[XXL Solar Power Sub Station](https://steamcommunity.com/sharedfiles/filedetails/?id=1565619102) - `NULL asset`~~ - Removed from workshop
 
 ## Bad asset configs
 
