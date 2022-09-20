@@ -36,7 +36,7 @@ These broken assets are usually filtered out by the loading process, but you sho
 * [Etihad Tower-Abu Dhabi](https://steamcommunity.com/sharedfiles/filedetails/?id=1494819715) - `Invalid dimensions`
 * [Guangzhou(Canton) CTF Finance Centre](https://steamcommunity.com/sharedfiles/filedetails/?id=692327582) - `Invalid dimensions`
 * ~~[Hiraya_00](https://steamcommunity.com/sharedfiles/filedetails/?id=418205510) - `FormatException: Invalid DDS Image: failed to load`~~ - Removed from Workshop
-* [HSBC Tower](https://steamcommunity.com/sharedfiles/filedetails/?id=421304643) - `Private building cannot include roads or other net types`
+* ~~[HSBC Tower](https://steamcommunity.com/sharedfiles/filedetails/?id=421304643) - `Private building cannot include roads or other net types`~~ - Removed from Workshop
 * [Massachusets state house](https://steamcommunity.com/sharedfiles/filedetails/?id=965492462) - `Invalid dimensions`
 * [Tree Foundation Owner's HQ](https://steamcommunity.com/sharedfiles/filedetails/?id=457132578) - `Private building cannot include roads or other net types`
 * [Tropical Villa](https://steamcommunity.com/sharedfiles/filedetails/?id=1543164365) - `Private building cannot include roads or other net types`
