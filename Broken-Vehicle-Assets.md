@@ -1,4 +1,4 @@
-> Article verified: December 2021 - TM:PE 11.5.2
+> Article verified: September 2022 - TM:PE 11.7.0
 
 > If you haven't already done so, subscribe and enable [Loading Screen Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=667342976) - it loads maps much faster, reduces RAM consumption for better in-game performance, and fixes a load of common workshop bugs.
 
@@ -88,17 +88,20 @@ If you see [[Helicopters and trucks from wrong depots]]:
 
 If vehicles stop spawning ([Issue #317](https://github.com/krzychu124/Cities-Skylines-Traffic-Manager-President-Edition/issues/317)):
 
-* [Alfa Romeo 164](https://steamcommunity.com/sharedfiles/filedetails/?id=453021816)
-    * Author of this asset states the problem has been fixed
+* Alfa Romeo 164
+    * Asset id: 453021816 (no longer in workshop)
 * NoMads Semi class F
     * Asset id: 450619803 (no longer in workshop)
     * Solution: Unsubscribe it
-* [Red Fishing Boat](https://steamcommunity.com/sharedfiles/filedetails/?id=1107521505)
+* Red Fishing Boat
+    * Asset id: 1107521505 (no longer in workshop)
     * The boat is too fast, which seems to confuse the cargo ship AI. As a result, it blocks shipping lanes and somehow uses up all the available vehicle limit which in turn prevents other vehicles from spawning.
     * Solution: Use "Advanced Vehicle Options" mod to slow it down; if that doesn't work, unsubscribe it
-* [Blue Fishing Boat](https://steamcommunity.com/sharedfiles/filedetails/?id=1107517568)
+* Blue Fishing Boat
+    * Asset id: 1107517568 (no longer in workshop)
     * Same issue as the Red Fishing Boat above.
-* [Tugboat](https://steamcommunity.com/sharedfiles/filedetails/?id=1107513981)
+* Tugboat
+    * Asset id: 1107513981 (no longer in workshop)
     * Same issue as the fishing boats above.
 * VW Golf GTI 2010
     * Asset id: 450652597 (no longer in workshop)
