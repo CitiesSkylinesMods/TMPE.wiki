@@ -116,6 +116,39 @@ _Use this option to give evacuation buses more flexibility during disasters..._
 * Allows evacuation busses to ignore the rules and possibly save more people
 * For more information, see: [[Buses]]
 
+### High priority roads
+
+_Use these options to customise the [[High Priority Roads]] bulk applicators..._
+
+> Important: Provide [[Collector Roads]] (or tunnels/bridges) to enable cims and vehicles to reach the other side of a high priority road.
+
+#### Allow pedestrian crossings on main road
+
+* Determines whether pedestrians can cross over the priority road
+* If disabled, cims will need another way to cross (bridge, traffic lights...)
+* Override any junction with [[Junction Restrictions]] tool
+
+#### Allow cars to take far turn from/into main road (not recommended)
+
+* Determines whether vehicles can cut across oncoming traffic on the priority road
+* If disabled, vehicles will need another way to reach the other side (traffic lights, [[collector roads]]...)
+* Override any junction with [[Lane Arrows]] or [[Lane Connectors]] tools
+
+#### Allow cars on yield road to enter blocked main road
+
+> This option is _ignored_ if you enable **Use stop signs when entering main road**.
+
+* If enabled, traffic entering via **Yield** [[Priority Signs]] can [[Enter Blocked Junctions]] 
+    * Reduces congestion on side-roads, but disrupts priority road traffic
+    * Vehicles already on the priority road can always enter blocked junctions
+* Override any junction with [[Junction Restrictions]] tool
+
+#### Use stop signs when entering main road
+
+* If enabled, side-roads use **Stop** signs instead of **Yield** signs
+    * Reduces disruption of priority road traffic, but increases congestion on side-roads
+* Override any junction with [[Priority Signs]] tool
+
 ### Roundabouts
 
 Use these options to customise the [[Roundabout Policies]] bulk applicators...
@@ -173,39 +206,6 @@ Use these options to customise the [[Roundabout Policies]] bulk applicators...
 
 * If enabled, parking lanes on roads at junctions on the roundabout will be disabled
 * Override any segment with [[Parking Restrictions]] tool
-
-### High priority roads
-
-_Use these options to customise the [[High Priority Roads]] bulk applicators..._
-
-> Important: Provide [[Collector Roads]] (or tunnels/bridges) to enable cims and vehicles to reach the other side of a high priority road.
-
-#### Allow pedestrian crossings on main road
-
-* Determines whether pedestrians can cross over the priority road
-* If disabled, cims will need another way to cross (bridge, traffic lights...)
-* Override any junction with [[Junction Restrictions]] tool
-
-#### Allow cars to take far turn from/into main road (not recommended)
-
-* Determines whether vehicles can cut across oncoming traffic on the priority road
-* If disabled, vehicles will need another way to reach the other side (traffic lights, [[collector roads]]...)
-* Override any junction with [[Lane Arrows]] or [[Lane Connectors]] tools
-
-#### Allow cars on yield road to enter blocked main road
-
-> This option is _ignored_ if you enable **Use stop signs when entering main road**.
-
-* If enabled, traffic entering via **Yield** [[Priority Signs]] can [[Enter Blocked Junctions]] 
-    * Reduces congestion on side-roads, but disrupts priority road traffic
-    * Vehicles already on the priority road can always enter blocked junctions
-* Override any junction with [[Junction Restrictions]] tool
-
-#### Use stop signs when entering main road
-
-* If enabled, side-roads use **Stop** signs instead of **Yield** signs
-    * Reduces disruption of priority road traffic, but increases congestion on side-roads
-* Override any junction with [[Priority Signs]] tool
 
 ## FAQ
 
