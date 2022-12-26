@@ -122,7 +122,7 @@ You will sometimes find cars and trucks using bus lanes, particularly near junct
 
 Bus lanes are preferred when routing between spots on a bus route. However, if a normal lane provides a much faster/shorter alternative, the bus will use that lane instead. Use [[Vehicle Restrictions]] to discourage buses from using undesirable routes.
 
-> Tip: [[Vehicle Restrictions]] can be used to create fake bus lanes (by bannig cars/trucks from a normal lane), however those lanes won't be seen as 'preferred' lanes like proper bus lanes; there's no guarantee that buses will use them.
+> Tip: [[Vehicle Restrictions]] can be used to create fake bus lanes (by banning cars/trucks from a normal lane), however those lanes won't be seen as 'preferred' lanes like proper bus lanes; there's no guarantee that buses will use them.
 
 ## Lane changes
 
