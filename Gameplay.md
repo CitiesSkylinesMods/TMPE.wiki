@@ -62,7 +62,7 @@ _Use these options to improve road lane usage throughout your city..._
 
 #### Dynamic lane selection
 
-* Detrermines the rate at which vehicles will change lanes on long roads
+* Determines the rate at which vehicles will change lanes on long roads
 * See: [[Dynamic Lane Selection]]
 
 ### Parking AI
