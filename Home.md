@@ -1,4 +1,4 @@
-> Verified: Jun 2023 - TM:PE 11.8.0.0
+> Verified: June 2023 - TM:PE 11.8.0.0
 
 ## Welcome to TM:PE
 
