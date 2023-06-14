@@ -1,4 +1,4 @@
-> Verified: April 2022 - TM:PE 11.6.5.2
+> Verified: Jun 2023 - TM:PE 11.8.0.0
 
 **Exit the game** first, then follow these steps...
 
