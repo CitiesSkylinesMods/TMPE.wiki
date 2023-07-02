@@ -45,8 +45,6 @@ Make sure the folder names are correct, including the capitalisation! Other mods
 
 Next, double-click the zips you downloaded to view their contents (should be a load of `.dll` files) and copy those files in to the folders.
 
-See also: [Youtube video of how to install stuff on Epic Games version of Cities: Skylines](https://www.youtube.com/watch?v=aeDH668eCMs).
-
 ## 4. Enable the mod
 
 * Launch **Cities: Skylines**
